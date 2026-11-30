@@ -43,6 +43,14 @@ export interface MapaEventosCombate {
         danioRecibido: number;
         fuente: FuenteDanio;
     };
+    AL_ENEMIGO_RECIBIR_DANIO: {
+        state: SpireState;
+        cola: ActionQueue;
+        enemigo: EnemyState;
+        atacante?: EntidadCombate;
+        danioRecibido: number;
+        fuente: FuenteDanio;
+    };
     AL_MORIR_ENTIDAD: {
         state: SpireState;
         cola: ActionQueue;

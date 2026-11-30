@@ -1,4 +1,5 @@
 import { Color } from "cc";
+import { obtenerDataCarta } from "../../compartido/Cartas";
 import { EventoVisualCombate } from "../../compartido/GameTypes";
 import { CATALOGO_RELIQUIAS } from "../../compartido/Reliquias";
 import { CombatEntityView } from "./CombatEntityView";
@@ -139,6 +140,58 @@ export class CombatSequencer {
                 if (portador && infoReliquia) {
                     portador.mostrarTextoFlotante(`✨ ${infoReliquia.nombre}`, new Color(255, 215, 80));
                     await this.esperar(160);
+                }
+                break;
+            }
+
+            case "CARTA_AGREGADA_PILA_ROBO": {
+                const portador = this.buscarVistaEntidad(ev.jugadorId);
+                if (portador) {
+                    const nombreCarta = obtenerDataCarta(ev.cartaId)?.nombre || ev.cartaId;
+                    portador.mostrarTextoFlotante(
+                        `+${ev.cantidad} ${nombreCarta} (al mazo)`,
+                        new Color(220, 110, 255)
+                    );
+                    await this.esperar(140);
+                }
+                break;
+            }
+
+            case "CARTA_AGREGADA_DESCARTE": {
+                const portador = this.buscarVistaEntidad(ev.jugadorId);
+                if (portador) {
+                    const nombreCarta = obtenerDataCarta(ev.cartaId)?.nombre || ev.cartaId;
+                    portador.mostrarTextoFlotante(
+                        `+${ev.cantidad} ${nombreCarta} (descarte)`,
+                        new Color(255, 130, 90)
+                    );
+                    await this.esperar(140);
+                }
+                break;
+            }
+
+            case "CARTA_AGREGADA_MANO": {
+                const portador = this.buscarVistaEntidad(ev.jugadorId);
+                if (portador) {
+                    const nombreCarta = obtenerDataCarta(ev.cartaId)?.nombre || ev.cartaId;
+                    portador.mostrarTextoFlotante(
+                        `+${ev.cantidad} ${nombreCarta} (mano)`,
+                        new Color(255, 110, 80)
+                    );
+                    await this.esperar(140);
+                }
+                break;
+            }
+
+            case "CARTA_AGOTADA_DESCARTE": {
+                const portador = this.buscarVistaEntidad(ev.jugadorId);
+                if (portador) {
+                    const nombreCarta = obtenerDataCarta(ev.cartaId)?.nombre || ev.cartaId;
+                    portador.mostrarTextoFlotante(
+                        `⚡ Agotada: ${nombreCarta}`,
+                        new Color(140, 220, 255)
+                    );
+                    await this.esperar(140);
                 }
                 break;
             }

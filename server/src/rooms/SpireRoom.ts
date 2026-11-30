@@ -18,6 +18,7 @@ import { ShopService } from "./services/ShopService";
 import { EventService } from "./services/EventService";
 import { CombatCoordinator } from "./services/CombatCoordinator";
 import { RelicEngine } from "../engine/RelicEngine";
+import { CombatEngine } from "../engine/CombatEngine";
 
 export class SpireRoom extends Room<SpireState> {
     maxClients = 4;
@@ -149,6 +150,14 @@ export class SpireRoom extends Room<SpireState> {
         });
 
         this.onMessage(
+            MENSAJES.RESOLVER_SELECCION_MANO,
+            (client, data: { indicesMano?: number[] }) => {
+                if (!Array.isArray(data?.indicesMano)) return;
+                this.combatCoordinator.resolverSeleccionMano(client.sessionId, data.indicesMano);
+            }
+        );
+
+        this.onMessage(
             MENSAJES.ELEGIR_RECOMPENSA,
             (
                 client,
@@ -250,13 +259,13 @@ export class SpireRoom extends Room<SpireState> {
                 j.accionReliquiaPendienteParam = "";
                 j.accionReliquiaPendienteRestantes = 0;
                 j.colaAccionesReliquiaPendientes = [];
+                CombatEngine.limpiarSeleccionesManoPendientes(j);
                 j.aplicarDatosPersonaje(j.personajeId);
             });
 
             this.state.faseActual = "LOBBY";
         });
 
-        // Atajos de teclado para testeo local rápido (Teclas 1 a 6)
         this.onMessage("debug_comando", (client, data: { accion: string }) => {
             const jugador = this.state.jugadores.get(client.sessionId);
             if (!jugador || !data?.accion) return;
@@ -317,6 +326,7 @@ export class SpireRoom extends Room<SpireState> {
             j.accionReliquiaPendienteParam = "";
             j.accionReliquiaPendienteRestantes = 0;
             j.colaAccionesReliquiaPendientes = [];
+            CombatEngine.limpiarSeleccionesManoPendientes(j);
 
             const info = PERSONAJES_INFO[j.personajeId];
             if (info?.reliquiaInicial) {

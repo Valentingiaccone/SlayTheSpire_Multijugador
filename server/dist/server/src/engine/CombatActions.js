@@ -1,19 +1,109 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AccionVerificarFinCombate = exports.AccionProcesarMuerte = exports.AccionRobarCartas = exports.AccionGanarEnergia = exports.AccionCurarHp = exports.AccionAplicarEstado = exports.AccionGanarBloqueo = exports.AccionAplicarDanio = void 0;
+exports.AccionVerificarFinCombate = exports.AccionProcesarMuerte = exports.AccionRobarCartas = exports.AccionAgotarCartaDescarteAzar = exports.AccionAgregarCartaAManoODescarte = exports.AccionAgregarCartaADescarte = exports.AccionAgregarCartaAPilaRobo = exports.AccionGanarEnergia = exports.AccionCurarHp = exports.AccionAplicarEstado = exports.AccionGanarBloqueo = exports.AccionAplicarDanio = exports.AccionPerderHp = exports.AccionModificarOro = void 0;
 exports.obtenerIdEntidad = obtenerIdEntidad;
 const SpireState_1 = require("../rooms/schema/SpireState");
 const CalculadoraCombate_1 = require("../../../assets/cliente/compartido/CalculadoraCombate");
+const Cartas_1 = require("../../../assets/cliente/compartido/Cartas");
 const Mapa_1 = require("../../../assets/cliente/compartido/Mapa");
+const PlayerStatsHelper_1 = require("./PlayerStatsHelper");
 function obtenerIdEntidad(entidad) {
     return entidad instanceof SpireState_1.PlayerState ? entidad.sessionId : entidad.uid;
 }
+function sincronizarArraySchemaLocal(schemaArr, nuevoContenido) {
+    while (schemaArr.length > nuevoContenido.length) {
+        schemaArr.pop();
+    }
+    for (let i = 0; i < nuevoContenido.length; i++) {
+        if (i < schemaArr.length) {
+            if (schemaArr[i] !== nuevoContenido[i]) {
+                schemaArr[i] = nuevoContenido[i];
+            }
+        }
+        else {
+            schemaArr.push(nuevoContenido[i]);
+        }
+    }
+}
+class AccionModificarOro {
+    constructor(jugador, delta) {
+        this.jugador = jugador;
+        this.delta = delta;
+    }
+    ejecutar(_state, cola) {
+        PlayerStatsHelper_1.PlayerStatsHelper.modificarOro(this.jugador, this.delta, cola);
+    }
+}
+exports.AccionModificarOro = AccionModificarOro;
+class AccionPerderHp {
+    constructor(objetivo, cantidad, autor) {
+        this.objetivo = objetivo;
+        this.cantidad = cantidad;
+        this.autor = autor;
+    }
+    ejecutar(state, cola, bus) {
+        if (this.objetivo.hp <= 0 || this.cantidad <= 0)
+            return;
+        let cantidadFinal = this.cantidad;
+        const cargasCaparazon = this.objetivo.estados.get("CAPARAZON") || 0;
+        if (cargasCaparazon > 0 && cantidadFinal >= 1) {
+            cantidadFinal = 1;
+            if (cargasCaparazon > 1) {
+                this.objetivo.estados.set("CAPARAZON", cargasCaparazon - 1);
+            }
+            else {
+                this.objetivo.estados.delete("CAPARAZON");
+            }
+        }
+        if ((this.objetivo.estados.get("INTANGIBLE") || 0) > 0 && cantidadFinal >= 1) {
+            cantidadFinal = 1;
+        }
+        let perdidoReal = 0;
+        if (this.objetivo instanceof SpireState_1.PlayerState) {
+            const res = PlayerStatsHelper_1.PlayerStatsHelper.aplicarPerdidaHpJugador(state, this.objetivo, cantidadFinal, {
+                permitirMuerte: true,
+                cola
+            });
+            perdidoReal = res.hpPerdidoReal;
+        }
+        else {
+            const antes = this.objetivo.hp;
+            this.objetivo.hp = Math.max(0, this.objetivo.hp - cantidadFinal);
+            perdidoReal = antes - this.objetivo.hp;
+        }
+        cola.emitirVisual({
+            tipo: "IMPACTO_DANIO",
+            objetivoId: obtenerIdEntidad(this.objetivo),
+            atacanteId: this.autor ? obtenerIdEntidad(this.autor) : undefined,
+            danioAlHp: perdidoReal,
+            danioBloqueado: 0,
+            hpRestante: this.objetivo.hp,
+            bloqueoRestante: this.objetivo.bloqueo,
+            fuente: "EFECTO_DIRECTO"
+        });
+        if (this.objetivo instanceof SpireState_1.EnemyState && perdidoReal > 0 && this.objetivo.hp > 0) {
+            bus.emitir("AL_ENEMIGO_RECIBIR_DANIO", {
+                state,
+                cola,
+                enemigo: this.objetivo,
+                atacante: this.autor,
+                danioRecibido: perdidoReal,
+                fuente: "EFECTO_DIRECTO"
+            });
+        }
+        if (this.objetivo.hp <= 0) {
+            cola.encolarAlInicio(new AccionProcesarMuerte(this.objetivo, this.autor));
+        }
+    }
+}
+exports.AccionPerderHp = AccionPerderHp;
 class AccionAplicarDanio {
-    constructor(atacante, defensor, danioBase, fuente = "ATAQUE_CARTA") {
+    constructor(atacante, defensor, danioBase, fuente = "ATAQUE_CARTA", extra = {}) {
         this.atacante = atacante;
         this.defensor = defensor;
         this.danioBase = danioBase;
         this.fuente = fuente;
+        this.extra = extra;
     }
     ejecutar(state, cola, bus) {
         if (this.defensor.hp <= 0 || state.faseActual !== "COMBAT")
@@ -23,55 +113,158 @@ class AccionAplicarDanio {
             this.atacante.hp <= 0) {
             return;
         }
-        const monto = this.fuente === "ATAQUE_CARTA" || this.fuente === "ATAQUE_ENEMIGO"
-            ? CalculadoraCombate_1.CalculadoraCombate.calcularDanioAtaque(this.danioBase, this.atacante?.estados, this.defensor.estados)
-            : Math.max(0, this.danioBase);
+        let baseConBonos = this.danioBase;
+        if (this.extra.esDaga && this.atacante) {
+            baseConBonos += CalculadoraCombate_1.CalculadoraCombate.leerEstado(this.atacante.estados, "PRECISION_DAGAS");
+        }
+        const multFuerza = this.extra.multiplicadorFuerza ?? 1;
+        const esAtaque = this.fuente === "ATAQUE_CARTA" || this.fuente === "ATAQUE_ENEMIGO";
+        let monto;
+        let activoVuelo = false;
+        if (esAtaque) {
+            const fuerza = CalculadoraCombate_1.CalculadoraCombate.leerEstado(this.atacante?.estados, "FUERZA") * multFuerza;
+            let montoSinDefensaPasiva = baseConBonos + fuerza;
+            if (CalculadoraCombate_1.CalculadoraCombate.leerEstado(this.atacante?.estados, "DEBIL") > 0) {
+                montoSinDefensaPasiva = Math.floor(montoSinDefensaPasiva * 0.75);
+            }
+            if (CalculadoraCombate_1.CalculadoraCombate.leerEstado(this.defensor.estados, "VULNERABLE") > 0) {
+                montoSinDefensaPasiva = Math.floor(montoSinDefensaPasiva * 1.5);
+            }
+            if (CalculadoraCombate_1.CalculadoraCombate.leerEstado(this.atacante?.estados, "DOBLE_DANIO_TURNO") > 0) {
+                montoSinDefensaPasiva = montoSinDefensaPasiva * 2;
+            }
+            montoSinDefensaPasiva = Math.max(0, montoSinDefensaPasiva);
+            const cargasVuelo = this.defensor.estados.get("VUELO") || 0;
+            if (cargasVuelo > 0 && montoSinDefensaPasiva > 0) {
+                activoVuelo = true;
+                monto = Math.floor(montoSinDefensaPasiva * 0.5);
+            }
+            else {
+                monto = montoSinDefensaPasiva;
+            }
+        }
+        else {
+            monto = Math.max(0, baseConBonos);
+        }
+        if (activoVuelo) {
+            const cargasVuelo = this.defensor.estados.get("VUELO") || 0;
+            const restantes = cargasVuelo - 1;
+            if (restantes > 0) {
+                this.defensor.estados.set("VUELO", restantes);
+            }
+            else {
+                this.defensor.estados.delete("VUELO");
+                if (this.defensor instanceof SpireState_1.EnemyState) {
+                    this.defensor.intencionTipo = "ESTUNEADO";
+                    this.defensor.intencionValor = 0;
+                    this.defensor.intencionBloqueo = 0;
+                    this.defensor.intencionGolpes = 1;
+                    this.defensor.intencionInvocarId = "";
+                    this.defensor.intencionEfectos = [];
+                }
+            }
+        }
+        const cargasCaparazon = this.defensor.estados.get("CAPARAZON") || 0;
+        if (cargasCaparazon > 0 && monto >= 1) {
+            monto = 1;
+            if (cargasCaparazon > 1) {
+                this.defensor.estados.set("CAPARAZON", cargasCaparazon - 1);
+            }
+            else {
+                this.defensor.estados.delete("CAPARAZON");
+            }
+        }
+        if ((this.defensor.estados.get("INTANGIBLE") || 0) > 0 && monto >= 1) {
+            monto = 1;
+        }
         const ignoraBloqueo = this.fuente === "VENENO";
         const danioBloqueado = ignoraBloqueo ? 0 : Math.min(this.defensor.bloqueo, monto);
-        const danioAlHp = Math.max(0, monto - danioBloqueado);
+        const danioRestante = Math.max(0, monto - danioBloqueado);
         this.defensor.bloqueo = Math.max(0, this.defensor.bloqueo - danioBloqueado);
-        this.defensor.hp = Math.max(0, this.defensor.hp - danioAlHp);
+        let hpPerdidoReal = 0;
+        if (this.defensor instanceof SpireState_1.PlayerState) {
+            const res = PlayerStatsHelper_1.PlayerStatsHelper.aplicarPerdidaHpJugador(state, this.defensor, danioRestante, {
+                permitirMuerte: true,
+                cola
+            });
+            hpPerdidoReal = res.hpPerdidoReal;
+        }
+        else {
+            const hpAntes = this.defensor.hp;
+            this.defensor.hp = Math.max(0, this.defensor.hp - danioRestante);
+            hpPerdidoReal = hpAntes - this.defensor.hp;
+        }
         cola.emitirVisual({
             tipo: "IMPACTO_DANIO",
             objetivoId: obtenerIdEntidad(this.defensor),
             atacanteId: this.atacante ? obtenerIdEntidad(this.atacante) : undefined,
-            danioAlHp,
+            danioAlHp: hpPerdidoReal,
             danioBloqueado,
             hpRestante: this.defensor.hp,
             bloqueoRestante: this.defensor.bloqueo,
             fuente: this.fuente
         });
+        if (this.atacante instanceof SpireState_1.PlayerState && this.defensor instanceof SpireState_1.EnemyState) {
+            if (hpPerdidoReal > 0 && this.extra.oroPorGolpeAlHp && this.extra.oroPorGolpeAlHp > 0) {
+                cola.encolarAlInicio(new AccionModificarOro(this.atacante, this.extra.oroPorGolpeAlHp));
+            }
+            if (this.defensor.hp <= 0 && this.extra.oroSiMata && this.extra.oroSiMata > 0) {
+                cola.encolarAlInicio(new AccionModificarOro(this.atacante, this.extra.oroSiMata));
+            }
+        }
         if (this.defensor instanceof SpireState_1.PlayerState &&
             this.atacante instanceof SpireState_1.EnemyState &&
             this.fuente === "ATAQUE_ENEMIGO") {
-            if (danioAlHp > 0) {
+            if (hpPerdidoReal > 0) {
                 bus.emitir("AL_RECIBIR_DANIO", {
                     state,
                     cola,
                     defensor: this.defensor,
                     atacante: this.atacante,
-                    danioRecibido: danioAlHp,
+                    danioRecibido: hpPerdidoReal,
                     fuente: this.fuente
                 });
+                const cargasHerir = this.atacante.estados.get("HERIR") || 0;
+                if (cargasHerir > 0 && this.defensor.hp > 0) {
+                    cola.encolarAlInicio(new AccionAgregarCartaAPilaRobo(this.defensor, "maldicion_herida", cargasHerir));
+                }
+            }
+            const cargasQuemar = this.atacante.estados.get("QUEMAR") || 0;
+            if (cargasQuemar > 0 && this.defensor.hp > 0) {
+                cola.encolarAlInicio(new AccionAgregarCartaAManoODescarte(this.defensor, "maldicion_quemadura", cargasQuemar));
             }
             const espinas = this.defensor.estados.get("ESPINAS") || 0;
             if (espinas > 0 && this.atacante.hp > 0) {
                 cola.encolarAlInicio(new AccionAplicarDanio(this.defensor, this.atacante, espinas, "ESPINAS"));
             }
         }
-        if (this.atacante instanceof SpireState_1.PlayerState &&
-            this.defensor instanceof SpireState_1.EnemyState &&
-            this.fuente === "ATAQUE_CARTA" &&
-            danioAlHp > 0 &&
-            this.defensor.hp > 0) {
-            bus.emitir("AL_INFLIGIR_DANIO", {
+        if (this.defensor instanceof SpireState_1.EnemyState && hpPerdidoReal > 0 && this.defensor.hp > 0) {
+            bus.emitir("AL_ENEMIGO_RECIBIR_DANIO", {
                 state,
                 cola,
+                enemigo: this.defensor,
                 atacante: this.atacante,
-                defensor: this.defensor,
-                danioInfligido: danioAlHp,
+                danioRecibido: hpPerdidoReal,
                 fuente: this.fuente
             });
+        }
+        if (this.atacante instanceof SpireState_1.PlayerState &&
+            this.defensor instanceof SpireState_1.EnemyState &&
+            this.fuente === "ATAQUE_CARTA") {
+            if (hpPerdidoReal > 0 && this.defensor.hp > 0) {
+                bus.emitir("AL_INFLIGIR_DANIO", {
+                    state,
+                    cola,
+                    atacante: this.atacante,
+                    defensor: this.defensor,
+                    danioInfligido: hpPerdidoReal,
+                    fuente: this.fuente
+                });
+            }
+            const espinasEnemigo = this.defensor.estados.get("ESPINAS") || 0;
+            if (espinasEnemigo > 0 && this.atacante.hp > 0) {
+                cola.encolarAlInicio(new AccionAplicarDanio(this.defensor, this.atacante, espinasEnemigo, "ESPINAS"));
+            }
         }
         if (this.defensor.hp <= 0) {
             cola.encolarAlInicio(new AccionProcesarMuerte(this.defensor, this.atacante));
@@ -80,20 +273,40 @@ class AccionAplicarDanio {
 }
 exports.AccionAplicarDanio = AccionAplicarDanio;
 class AccionGanarBloqueo {
-    constructor(objetivo, valor) {
+    constructor(objetivo, valor, lanzadorParaDestreza, esBloqueoCompartido = false) {
         this.objetivo = objetivo;
         this.valor = valor;
+        this.lanzadorParaDestreza = lanzadorParaDestreza;
+        this.esBloqueoCompartido = esBloqueoCompartido;
     }
-    ejecutar(_state, cola) {
-        if (this.objetivo.hp <= 0 || this.valor <= 0)
+    ejecutar(state, cola) {
+        if (this.objetivo.hp <= 0)
             return;
-        this.objetivo.bloqueo += this.valor;
+        const montoFinal = this.lanzadorParaDestreza
+            ? CalculadoraCombate_1.CalculadoraCombate.calcularBloqueo(this.valor, this.lanzadorParaDestreza.estados)
+            : Math.max(0, this.valor);
+        if (montoFinal <= 0)
+            return;
+        this.objetivo.bloqueo += montoFinal;
         cola.emitirVisual({
             tipo: "BLOQUEO_GANADO",
             entidadId: obtenerIdEntidad(this.objetivo),
-            cantidad: this.valor,
+            cantidad: montoFinal,
             bloqueoTotal: this.objetivo.bloqueo
         });
+        if (!this.esBloqueoCompartido &&
+            this.objetivo instanceof SpireState_1.EnemyState &&
+            state.faseActual === "COMBAT") {
+            const enemigoOrigen = this.objetivo;
+            const escudoCompartido = enemigoOrigen.estados.get("ESCUDO_COMPARTIDO") || 0;
+            if (escudoCompartido > 0) {
+                state.enemigos.forEach((otroEnemigo) => {
+                    if (otroEnemigo.hp > 0 && otroEnemigo.uid !== enemigoOrigen.uid) {
+                        cola.encolarAlFinal(new AccionGanarBloqueo(otroEnemigo, escudoCompartido, undefined, true));
+                    }
+                });
+            }
+        }
     }
 }
 exports.AccionGanarBloqueo = AccionGanarBloqueo;
@@ -108,7 +321,12 @@ class AccionAplicarEstado {
             return;
         const actual = this.objetivo.estados.get(this.estadoId) || 0;
         const nuevoTotal = actual + this.valor;
-        this.objetivo.estados.set(this.estadoId, nuevoTotal);
+        if (nuevoTotal === 0) {
+            this.objetivo.estados.delete(this.estadoId);
+        }
+        else {
+            this.objetivo.estados.set(this.estadoId, nuevoTotal);
+        }
         cola.emitirVisual({
             tipo: "ESTADO_APLICADO",
             entidadId: obtenerIdEntidad(this.objetivo),
@@ -153,6 +371,133 @@ class AccionGanarEnergia {
     }
 }
 exports.AccionGanarEnergia = AccionGanarEnergia;
+class AccionAgregarCartaAPilaRobo {
+    constructor(jugador, cartaId, cantidad = 1) {
+        this.jugador = jugador;
+        this.cartaId = cartaId;
+        this.cantidad = cantidad;
+    }
+    ejecutar(_state, cola) {
+        if (this.jugador.hp <= 0 || this.cantidad <= 0)
+            return;
+        for (let i = 0; i < this.cantidad; i++) {
+            const indiceAleatorio = Math.floor(Math.random() * (this.jugador.pilaRoboInterna.length + 1));
+            this.jugador.pilaRoboInterna.splice(indiceAleatorio, 0, this.cartaId);
+        }
+        this.jugador.cantPilaRobo = this.jugador.pilaRoboInterna.length;
+        sincronizarArraySchemaLocal(this.jugador.pilaRobo, this.jugador.pilaRoboInterna);
+        cola.emitirVisual({
+            tipo: "CARTA_AGREGADA_PILA_ROBO",
+            jugadorId: this.jugador.sessionId,
+            cartaId: this.cartaId,
+            cantidad: this.cantidad
+        });
+    }
+}
+exports.AccionAgregarCartaAPilaRobo = AccionAgregarCartaAPilaRobo;
+class AccionAgregarCartaADescarte {
+    constructor(jugador, cartaId, cantidad = 1) {
+        this.jugador = jugador;
+        this.cartaId = cartaId;
+        this.cantidad = cantidad;
+    }
+    ejecutar(_state, cola) {
+        if (this.jugador.hp <= 0 || this.cantidad <= 0)
+            return;
+        for (let i = 0; i < this.cantidad; i++) {
+            this.jugador.descarteInterno.push(this.cartaId);
+        }
+        this.jugador.cantDescarte = this.jugador.descarteInterno.length;
+        sincronizarArraySchemaLocal(this.jugador.descarte, this.jugador.descarteInterno);
+        cola.emitirVisual({
+            tipo: "CARTA_AGREGADA_DESCARTE",
+            jugadorId: this.jugador.sessionId,
+            cartaId: this.cartaId,
+            cantidad: this.cantidad
+        });
+    }
+}
+exports.AccionAgregarCartaADescarte = AccionAgregarCartaADescarte;
+class AccionAgregarCartaAManoODescarte {
+    constructor(jugador, cartaId, cantidad = 1) {
+        this.jugador = jugador;
+        this.cartaId = cartaId;
+        this.cantidad = cantidad;
+    }
+    ejecutar(_state, cola) {
+        if (this.jugador.hp <= 0 || this.cantidad <= 0)
+            return;
+        let agregadasMano = 0;
+        let agregadasDescarte = 0;
+        for (let i = 0; i < this.cantidad; i++) {
+            if (this.jugador.mano.length < 10) {
+                this.jugador.mano.push(this.cartaId);
+                agregadasMano++;
+            }
+            else {
+                this.jugador.descarteInterno.push(this.cartaId);
+                agregadasDescarte++;
+            }
+        }
+        if (agregadasDescarte > 0) {
+            this.jugador.cantDescarte = this.jugador.descarteInterno.length;
+            sincronizarArraySchemaLocal(this.jugador.descarte, this.jugador.descarteInterno);
+        }
+        if (agregadasMano > 0) {
+            cola.emitirVisual({
+                tipo: "CARTA_AGREGADA_MANO",
+                jugadorId: this.jugador.sessionId,
+                cartaId: this.cartaId,
+                cantidad: agregadasMano
+            });
+        }
+        if (agregadasDescarte > 0) {
+            cola.emitirVisual({
+                tipo: "CARTA_AGREGADA_DESCARTE",
+                jugadorId: this.jugador.sessionId,
+                cartaId: this.cartaId,
+                cantidad: agregadasDescarte
+            });
+        }
+    }
+}
+exports.AccionAgregarCartaAManoODescarte = AccionAgregarCartaAManoODescarte;
+class AccionAgotarCartaDescarteAzar {
+    constructor(jugador, cantidad = 1) {
+        this.jugador = jugador;
+        this.cantidad = cantidad;
+    }
+    ejecutar(_state, cola) {
+        if (this.jugador.hp <= 0 || this.cantidad <= 0)
+            return;
+        const agotadasAhora = [];
+        for (let i = 0; i < this.cantidad; i++) {
+            if (this.jugador.descarteInterno.length === 0)
+                break;
+            const idx = Math.floor(Math.random() * this.jugador.descarteInterno.length);
+            const [carta] = this.jugador.descarteInterno.splice(idx, 1);
+            if (carta) {
+                this.jugador.agotadasInterno.push(carta);
+                agotadasAhora.push(carta);
+            }
+        }
+        if (agotadasAhora.length === 0)
+            return;
+        this.jugador.cantDescarte = this.jugador.descarteInterno.length;
+        this.jugador.cantAgotadas = this.jugador.agotadasInterno.length;
+        sincronizarArraySchemaLocal(this.jugador.descarte, this.jugador.descarteInterno);
+        sincronizarArraySchemaLocal(this.jugador.agotadas, this.jugador.agotadasInterno);
+        for (const cartaId of agotadasAhora) {
+            cola.emitirVisual({
+                tipo: "CARTA_AGOTADA_DESCARTE",
+                jugadorId: this.jugador.sessionId,
+                cartaId,
+                cantidad: 1
+            });
+        }
+    }
+}
+exports.AccionAgotarCartaDescarteAzar = AccionAgotarCartaDescarteAzar;
 class AccionRobarCartas {
     constructor(jugador, cantidad, mezclarCallback, actualizarContadoresCallback) {
         this.jugador = jugador;
@@ -160,24 +505,59 @@ class AccionRobarCartas {
         this.mezclarCallback = mezclarCallback;
         this.actualizarContadoresCallback = actualizarContadoresCallback;
     }
-    ejecutar() {
+    ejecutar(_state, cola) {
         if (this.jugador.hp <= 0 || this.cantidad <= 0)
             return;
+        if ((this.jugador.estados.get("SIN_ROBO") || 0) > 0)
+            return;
+        let loteRobadas = [];
+        const emitirLoteRobadas = () => {
+            if (loteRobadas.length > 0) {
+                cola?.emitirVisual({
+                    tipo: "CARTAS_ROBADAS",
+                    jugadorId: this.jugador.sessionId,
+                    cantidad: loteRobadas.length,
+                    cartasIds: [...loteRobadas]
+                });
+                loteRobadas = [];
+            }
+        };
         for (let i = 0; i < this.cantidad; i++) {
             if (this.jugador.mano.length >= 10)
                 break;
             if (this.jugador.pilaRoboInterna.length === 0) {
                 if (this.jugador.descarteInterno.length === 0)
                     break;
+                emitirLoteRobadas();
+                const cantMezclada = this.jugador.descarteInterno.length;
                 this.jugador.pilaRoboInterna = [...this.jugador.descarteInterno];
                 this.jugador.descarteInterno = [];
                 this.mezclarCallback(this.jugador.pilaRoboInterna);
+                cola?.emitirVisual({
+                    tipo: "MAZO_MEZCLADO",
+                    jugadorId: this.jugador.sessionId,
+                    cantidadCartas: cantMezclada
+                });
             }
             const cartaRobada = this.jugador.pilaRoboInterna.pop();
             if (cartaRobada) {
                 this.jugador.mano.push(cartaRobada);
+                loteRobadas.push(cartaRobada);
+                // Agonía interminable: al robar esta carta, añade una copia a tu mano (o descarte si está llena)
+                const data = (0, Cartas_1.obtenerDataCarta)(cartaRobada);
+                if (data?.duplicarAlRobar) {
+                    const copia = (0, Cartas_1.limpiarMarcadoresTemporalesCarta)(cartaRobada);
+                    if (this.jugador.mano.length < 10) {
+                        this.jugador.mano.push(copia);
+                        loteRobadas.push(copia);
+                    }
+                    else {
+                        this.jugador.descarteInterno.push(copia);
+                    }
+                }
             }
         }
+        emitirLoteRobadas();
         this.actualizarContadoresCallback(this.jugador);
     }
 }
@@ -209,14 +589,25 @@ class AccionProcesarMuerte {
     }
 }
 exports.AccionProcesarMuerte = AccionProcesarMuerte;
+class AccionFinalizarFaseCombate {
+    constructor(faseDestino) {
+        this.faseDestino = faseDestino;
+    }
+    ejecutar(state) {
+        state.combateFinalizando = false;
+        state.faseActual = this.faseDestino;
+    }
+}
 class AccionVerificarFinCombate {
     ejecutar(state, cola, bus) {
-        if (state.faseActual !== "COMBAT")
+        if (state.faseActual !== "COMBAT" || state.combateFinalizando)
             return;
         const quedaEnemigoVivo = state.enemigos.some((e) => e.hp > 0);
         if (!quedaEnemigoVivo) {
+            state.combateFinalizando = true;
             bus.emitir("AL_FINALIZAR_COMBATE", { state, cola });
-            state.faseActual = state.pisoActual >= Mapa_1.CONFIG_MAPA.CANTIDAD_PISOS ? "VICTORY" : "REWARD";
+            const esJefeFinalRun = state.esCombateJefe && state.mapaActual >= Mapa_1.CONFIG_MAPA.TOTAL_MAPAS;
+            cola.encolarAlFinal(new AccionFinalizarFaseCombate(esJefeFinalRun ? "VICTORY" : "REWARD"));
             return;
         }
         let quedaJugadorVivo = false;

@@ -15,6 +15,10 @@ exports.MENSAJES = {
     COMPRAR_RELIQUIA_TIENDA: "comprar_reliquia_tienda",
     ELIMINAR_CARTA_TIENDA: "eliminar_carta_tienda",
     SALIR_TIENDA: "salir_tienda",
+    ACCION_EVENTO: "accion_evento",
+    VOTAR_OPCION_EVENTO: "votar_opcion_evento",
+    RESOLVER_ACCION_RELIQUIA: "resolver_accion_reliquia",
+    RESOLVER_SELECCION_MANO: "resolver_seleccion_mano",
     REINICIAR_PARTIDA: "reiniciar_partida",
     SECUENCIA_COMBATE: "secuencia_combate"
 };
@@ -53,9 +57,9 @@ exports.PERSONAJES_INFO = {
         descripcion: "Envenena a sus enemigos y lanza muchos ataques para acabar con sus enemigos.",
         clases: ["veneno", "asesino", "crow"],
         mazoInicial: [
-            "golpe_veneno", "golpe_veneno", "golpe_veneno", "golpe_veneno",
-            "defender_veneno", "defender_veneno", "defender_veneno", "defender_veneno",
-            "bash"
+            "golpe_combate", "golpe_combate", "golpe_combate", "golpe_combate",
+            "defender_combate", "defender_combate", "defender_combate", "defender_combate",
+            "neutralizar", "superviviente"
         ],
         reliquiaInicial: "cocoroch"
     }

@@ -89,7 +89,7 @@ export class UIManager extends Component {
     }
 
     private onEstadoActualizado(state: IEstadoSalaCliente) {
-        this.sincronizarAccionReliquiaPendiente(state);
+        this.sincronizarVisorObligatorio(state);
 
         const fase: FaseSala = state.faseActual;
         if (fase === this.ultimaFaseAplicada) return;
@@ -112,14 +112,26 @@ export class UIManager extends Component {
         this.aplicarCambioDeFase(fase);
     }
 
-    private sincronizarAccionReliquiaPendiente(state: IEstadoSalaCliente) {
+    private sincronizarVisorObligatorio(state: IEstadoSalaCliente) {
         if (!this.visorMazo) return;
         const miId = NetworkManager.instance?.room?.sessionId;
         const miJugador = miId ? state.jugadores.get(miId) : undefined;
         if (!miJugador) return;
 
-        const pendiente = miJugador.accionReliquiaPendienteTipo;
+        // 1. Selección de cartas de la mano durante el combate (Superviviente, Acrobacia, Concentración, etc.)
+        if (state.faseActual === "COMBAT" && miJugador.seleccionManoPendienteTipo) {
+            if (!this.visorMazo.node.active || !this.visorMazo.esModoSeleccionMano()) {
+                this.visorMazo.abrirModoSeleccionMano();
+            }
+            return;
+        }
 
+        if (this.visorMazo.node.active && this.visorMazo.esModoSeleccionMano()) {
+            this.visorMazo.cerrarVisor();
+        }
+
+        // 2. Acciones pendientes de reliquias (Pasaporte / Tacho de basura)
+        const pendiente = miJugador.accionReliquiaPendienteTipo;
         if (pendiente === "ENCANTAR_CARTA") {
             if (!this.visorMazo.node.active || !this.visorMazo.esModoAccionReliquia()) {
                 this.visorMazo.abrirModoEncantarReliquia();
@@ -197,7 +209,7 @@ export class UIManager extends Component {
     }
 
     public onClickToggleMazoConsulta() {
-        if (!this.visorMazo || this.visorMazo.esModoAccionReliquia()) return;
+        if (!this.visorMazo || this.visorMazo.esModoObligatorio()) return;
         if (this.visorMazo.node.active) {
             this.visorMazo.cerrarVisor();
         } else {

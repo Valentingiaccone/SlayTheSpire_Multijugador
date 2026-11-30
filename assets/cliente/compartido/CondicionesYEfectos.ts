@@ -14,7 +14,29 @@ export type EstadoId =
     | "BLOQUEO_SIGUIENTE_TURNO"
     | "ENERGIA_SIGUIENTE_TURNO"
     | "PRECISION_DAGAS"
-    | "RECUPERAR_FUERZA";
+    | "RECUPERAR_FUERZA"
+    | "HERIR"
+    | "ENFURECER"
+    | "ESCUDO_COMPARTIDO"
+    | "INVOCAR_LARRY_AL_DANIO"
+    | "CAPARAZON"
+    | "VUELO"
+    | "QUEMAR"
+    | "BLINDAJE"
+    | "AGREGAR_DAGA"
+    | "ROBAR_SIGUIENTE_TURNO"
+    | "ENVENENAR_A_TODOS"
+    | "RETENCION"
+    | "ATACAR_AL_JUGAR"
+    | "ESCUDO_AL_JUGAR"
+    | "PESADILLA"
+    | "DOBLE_DANIO_PROXIMO_TURNO"
+    | "DOBLE_DANIO_TURNO"
+    | "TRADE"
+    | "INTANGIBLE"
+    | "DETERIORO"
+    | "DOBLE_HABILIDAD_TURNO"
+    | "EXPLOSION_CORPORAL";
 
 export type TipoObjetivo =
     | "PROPIO"
@@ -35,7 +57,14 @@ export type FuenteDanio =
 
 export type EncantamientoId = "GRATIS";
 
-export type TipoAccionSeleccionMano = "DESCARTAR" | "AGOTAR" | "MEJORAR" | "HACER_GRATIS";
+export type TipoAccionSeleccionMano =
+    | "DESCARTAR"
+    | "AGOTAR"
+    | "MEJORAR"
+    | "HACER_GRATIS"
+    | "TRAER_DE_PILA_ROBO_GRATIS"
+    | "RETENER"
+    | "COPIAR_PROXIMO_TURNO";
 
 export interface IInfoEncantamiento {
     id: EncantamientoId;
@@ -74,6 +103,7 @@ export type DescriptorEfecto =
           valor: number;
           objetivo: TipoObjetivo;
           repeticiones?: number;
+          repeticionesDinamicas?: "ATAQUES_JUGADOS_TURNO" | "HABILIDADES_EN_MANO" | "ENERGIA_X";
           fuente?: FuenteDanio;
           oroPorGolpeAlHp?: number;
           oroSiMata?: number;
@@ -93,6 +123,9 @@ export type DescriptorEfecto =
           valor: number;
           objetivo: TipoObjetivo;
           repeticiones?: number;
+          valorDinamico?: "ENERGIA_X";
+          bonoValorX?: number;
+          negativo?: boolean;
       }
     | {
           tipo: "REDUCIR_FUERZA_TEMPORAL";
@@ -111,6 +144,20 @@ export type DescriptorEfecto =
           objetivo: "PROPIO" | "ALIADO" | "TODOS_ALIADOS";
       }
     | {
+          tipo: "ROBAR_Y_SI_ES_TIPO";
+          tipoCarta: "ATAQUE" | "HABILIDAD" | "PODER" | "MALDICION";
+          valorBloqueo: number;
+      }
+    | {
+          tipo: "ROBAR_HASTA_MANO";
+          objetivoMano: number;
+      }
+    | {
+          tipo: "SELECCIONAR_CARTAS_PILA_ROBO";
+          accion: "TRAER_DE_PILA_ROBO_GRATIS";
+          cantidad: number;
+      }
+    | {
           tipo: "AGREGAR_CARTA_A_MANO";
           cartaId: string;
           cantidad: number;
@@ -127,9 +174,18 @@ export type DescriptorEfecto =
           tipo: "DESCARTAR_TODA_LA_MANO_Y_ROBAR";
       }
     | {
+          tipo: "DESCARTAR_MANO_Y_AGREGAR_CARTAS";
+          cartaId: string;
+      }
+    | {
+          tipo: "DESCARTAR_CARTAS_MANO_NO_TIPO";
+          tipoConservar: "ATAQUE" | "HABILIDAD" | "PODER" | "MALDICION";
+      }
+    | {
           tipo: "SELECCIONAR_CARTAS_MANO";
           accion: TipoAccionSeleccionMano;
           cantidad: number;
+          copias?: number;
           efectosAlCompletar?: DescriptorEfecto[];
       }
     | {
@@ -182,6 +238,9 @@ export type DescriptorEfecto =
     | {
           tipo: "HACER_CARTA_MANO_GRATIS_TURNO";
           cantidad: number;
+      }
+    | {
+          tipo: "HACER_TODA_LA_MANO_GRATIS_TURNO";
       }
     | {
           tipo: "ORO_POR_HP_FALTANTE_ENEMIGO";

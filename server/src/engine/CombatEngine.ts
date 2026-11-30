@@ -1,17 +1,24 @@
 import { SpireState, PlayerState, EnemyState } from "../rooms/schema/SpireState";
 import {
     esCartaGratisEsteTurno,
+    esCartaGratisHastaJugar,
+    incrementarReduccionDanioCarta,
     limpiarMarcadoresTemporalesCarta,
+    limpiarTodosMarcadoresTemporalesCarta,
     marcarCartaGratisEsteTurno,
+    marcarCartaGratisHastaJugar,
     obtenerDataCarta,
     obtenerEncantamientoCarta,
     obtenerIdCartaMejoradaPreservandoExtras,
+    obtenerPoderAleatorio,
+    obtenerReduccionDanioCombateCarta,
     puedeMejorarseCarta
 } from "../../../assets/cliente/compartido/Cartas";
 import {
     DescriptorEfecto,
     EstadoId,
     FuenteDanio,
+    TipoAccionSeleccionMano,
     TipoObjetivo
 } from "../../../assets/cliente/compartido/CondicionesYEfectos";
 import { CalculadoraCombate } from "../../../assets/cliente/compartido/CalculadoraCombate";
@@ -30,6 +37,10 @@ import {
 import { ActionQueue } from "./ActionQueue";
 import { CombatEventBus, EntidadCombate } from "./CombatEventBus";
 import {
+    AccionAgregarCartaADescarte,
+    AccionAgregarCartaAManoODescarte,
+    AccionAgregarCartaAPilaRobo,
+    AccionAgotarCartaDescarteAzar,
     AccionAplicarDanio,
     AccionAplicarEstado,
     AccionCurarHp,
@@ -70,6 +81,29 @@ export class CombatEngine {
                 { cartaJugada: carta, objetivoId },
                 cola
             );
+
+            if (jugador.hp > 0 && state.faseActual === "COMBAT") {
+                const danioAlJugar = jugador.estados.get("ATACAR_AL_JUGAR") || 0;
+                if (danioAlJugar > 0) {
+                    state.enemigos.forEach((enemigo) => {
+                        if (enemigo.hp > 0) {
+                            cola.encolarAlFinal(
+                                new AccionAplicarDanio(
+                                    jugador,
+                                    enemigo,
+                                    danioAlJugar,
+                                    "EFECTO_DIRECTO"
+                                )
+                            );
+                        }
+                    });
+                }
+
+                const escudoAlJugar = jugador.estados.get("ESCUDO_AL_JUGAR") || 0;
+                if (escudoAlJugar > 0) {
+                    cola.encolarAlFinal(new AccionGanarBloqueo(jugador, escudoAlJugar));
+                }
+            }
         });
 
         bus.suscribir("AL_INFLIGIR_DANIO", ({ state, cola, atacante, defensor, danioInfligido }) => {
@@ -96,6 +130,22 @@ export class CombatEngine {
             );
         });
 
+        bus.suscribir("AL_ENEMIGO_RECIBIR_DANIO", ({ state, cola, enemigo, danioRecibido, fuente }) => {
+            if (danioRecibido <= 0 || enemigo.hp <= 0 || state.faseActual !== "COMBAT") return;
+
+            if (fuente === "ATAQUE_CARTA") {
+                const enfurecer = enemigo.estados.get("ENFURECER") || 0;
+                if (enfurecer > 0) {
+                    cola.encolarAlInicio(new AccionAplicarEstado(enemigo, "FUERZA", enfurecer));
+                }
+            }
+
+            const invocarLarry = enemigo.estados.get("INVOCAR_LARRY_AL_DANIO") || 0;
+            if (invocarLarry > 0) {
+                this.invocarEnemigosEnCombate(state, "larry", invocarLarry);
+            }
+        });
+
         bus.suscribir("AL_MORIR_ENTIDAD", ({ state, cola, entidadMuerta }) => {
             if (entidadMuerta instanceof EnemyState) {
                 RelicEngine.dispararParaTodos(
@@ -104,6 +154,24 @@ export class CombatEngine {
                     { objetivoId: entidadMuerta.uid },
                     cola
                 );
+
+                const cargasExplosion = entidadMuerta.estados.get("EXPLOSION_CORPORAL") || 0;
+                if (cargasExplosion > 0 && entidadMuerta.hpMax > 0 && state.faseActual === "COMBAT") {
+                    for (let c = 0; c < cargasExplosion; c++) {
+                        state.enemigos.forEach((otroEnemigo) => {
+                            if (otroEnemigo.hp > 0 && otroEnemigo.uid !== entidadMuerta.uid) {
+                                cola.encolarAlFinal(
+                                    new AccionAplicarDanio(
+                                        entidadMuerta,
+                                        otroEnemigo,
+                                        entidadMuerta.hpMax,
+                                        "EFECTO_DIRECTO"
+                                    )
+                                );
+                            }
+                        });
+                    }
+                }
             }
         });
 
@@ -146,9 +214,10 @@ export class CombatEngine {
 
         const cantidadJugadores = Math.max(1, state.jugadores.size);
         const numeroMapa = state.mapaActual || 1;
+        const pisoActual = state.pisoActual || 1;
 
         const hpBaseSorteado = sortearRangoEntero(info.hpMin, info.hpMax);
-        const hpEscaladoMapa = escalarVidaEnemigo(hpBaseSorteado, numeroMapa);
+        const hpEscaladoMapa = escalarVidaEnemigo(hpBaseSorteado, numeroMapa, pisoActual);
 
         const enemigo = new EnemyState();
         enemigo.uid = uid;
@@ -157,6 +226,21 @@ export class CombatEngine {
         enemigo.hpMax = hpEscaladoMapa * cantidadJugadores;
         enemigo.hp = enemigo.hpMax;
         enemigo.indicePatron = 0;
+
+        if (info.estadosIniciales) {
+            for (const [estadoKey, configValor] of Object.entries(info.estadosIniciales)) {
+                if (configValor === undefined) continue;
+                const valorFinal =
+                    typeof configValor === "number"
+                        ? configValor
+                        : configValor.escalarPorJugadores
+                        ? configValor.valor * cantidadJugadores
+                        : configValor.valor;
+                if (valorFinal !== 0) {
+                    enemigo.estados.set(estadoKey as EstadoId, valorFinal);
+                }
+            }
+        }
 
         this.asignarIntencionSorteada(enemigo, info, 0, numeroMapa);
         return enemigo;
@@ -171,8 +255,10 @@ export class CombatEngine {
         const resuelta = resolverIntencionPatron(info, indicePatron, numeroMapa);
         enemigo.intencionTipo = resuelta.tipo;
         enemigo.intencionValor = resuelta.valor;
+        enemigo.intencionBloqueo = resuelta.bloqueo;
         enemigo.intencionGolpes = resuelta.golpes;
         enemigo.intencionInvocarId = resuelta.invocarEnemigoId;
+        enemigo.intencionEfectos = resuelta.efectos;
     }
 
     public static invocarEnemigosEnCombate(
@@ -207,12 +293,65 @@ export class CombatEngine {
         return cant;
     }
 
+    public static contarHabilidadesEnMano(jugador: PlayerState): number {
+        let cant = 0;
+        for (let i = 0; i < jugador.mano.length; i++) {
+            const c = obtenerDataCarta(jugador.mano[i]);
+            if (c?.tipo === "HABILIDAD") cant++;
+        }
+        return cant;
+    }
+
+    private static procesarDescartePorEfecto(
+        state: SpireState,
+        cola: ActionQueue,
+        jugador: PlayerState,
+        cartasDescartadasIds: string[]
+    ): void {
+        if (cartasDescartadasIds.length === 0) return;
+
+        jugador.descartoEnTurno = true;
+        jugador.cartasDescartadasTurno += cartasDescartadasIds.length;
+
+        for (const rawId of cartasDescartadasIds) {
+            const data = obtenerDataCarta(rawId);
+            if (data?.efectosAlDescartar && data.efectosAlDescartar.length > 0) {
+                this.encolarEfectos(
+                    state,
+                    cola,
+                    jugador,
+                    data.efectosAlDescartar,
+                    undefined,
+                    undefined,
+                    "EFECTO_DIRECTO"
+                );
+            }
+        }
+    }
+
     public static manoTieneSoloAtaques(jugador: PlayerState): boolean {
         for (let i = 0; i < jugador.mano.length; i++) {
             const c = obtenerDataCarta(jugador.mano[i]);
             if (!c || c.tipo !== "ATAQUE") return false;
         }
         return jugador.mano.length > 0;
+    }
+
+    public static contarInnatasEnPila(jugador: PlayerState): number {
+        let cant = 0;
+        for (const id of jugador.pilaRoboInterna) {
+            if (obtenerDataCarta(id)?.innato) cant++;
+        }
+        return cant;
+    }
+
+    public static limpiarSeleccionesManoPendientes(jugador: PlayerState): void {
+        jugador.seleccionManoPendienteTipo = "";
+        jugador.seleccionManoPendienteCantidad = 0;
+        jugador.seleccionManoPendienteTitulo = "";
+        jugador.seleccionManoPendienteEfectosAlCompletar = [];
+        jugador.seleccionManoPendienteParamNumero = 0;
+        jugador.colaSeleccionesManoPendientes = [];
     }
 
     public static resolverObjetivos(
@@ -263,12 +402,28 @@ export class CombatEngine {
         efectos: DescriptorEfecto[],
         objetivoId?: string,
         atacanteContexto?: EntidadCombate,
-        fuentePorDefecto: FuenteDanio = "ATAQUE_CARTA"
+        fuentePorDefecto: FuenteDanio = "ATAQUE_CARTA",
+        contextoJuego?: {
+            energiaGastadaX?: number;
+            ataquesPreviosTurno?: number;
+            reduccionDanioCombate?: number;
+        }
     ): void {
         for (const efecto of efectos) {
             switch (efecto.tipo) {
                 case "DANIO": {
-                    const golpes = Math.max(1, efecto.repeticiones || 1);
+                    let golpes = Math.max(1, efecto.repeticiones || 1);
+                    if (efecto.repeticionesDinamicas === "ATAQUES_JUGADOS_TURNO") {
+                        golpes = Math.max(
+                            0,
+                            contextoJuego?.ataquesPreviosTurno ?? lanzador.ataquesJugadosTurno
+                        );
+                    } else if (efecto.repeticionesDinamicas === "HABILIDADES_EN_MANO") {
+                        golpes = this.contarHabilidadesEnMano(lanzador);
+                    } else if (efecto.repeticionesDinamicas === "ENERGIA_X") {
+                        golpes = Math.max(0, contextoJuego?.energiaGastadaX ?? 0);
+                    }
+
                     const fuente = efecto.fuente || fuentePorDefecto;
 
                     for (let hit = 1; hit <= golpes; hit++) {
@@ -285,6 +440,16 @@ export class CombatEngine {
                                 let valorBase = efecto.danioIgualABloqueo
                                     ? lanzador.bloqueo
                                     : efecto.valor;
+
+                                if (
+                                    contextoJuego?.reduccionDanioCombate &&
+                                    !efecto.danioIgualABloqueo
+                                ) {
+                                    valorBase = Math.max(
+                                        0,
+                                        valorBase - contextoJuego.reduccionDanioCombate
+                                    );
+                                }
 
                                 if (efecto.danioExtraPorAtaqueEnMano) {
                                     valorBase +=
@@ -307,7 +472,8 @@ export class CombatEngine {
                                         new AccionAplicarDanio(lanzador, obj, valorBase, fuente, {
                                             oroPorGolpeAlHp: efecto.oroPorGolpeAlHp,
                                             oroSiMata: efecto.oroSiMata,
-                                            multiplicadorFuerza: efecto.multiplicadorFuerza
+                                            multiplicadorFuerza: efecto.multiplicadorFuerza,
+                                            esDaga: efecto.esDaga
                                         })
                                     );
                                 }
@@ -331,16 +497,89 @@ export class CombatEngine {
                     break;
                 }
                 case "APLICAR_ESTADO": {
-                    const objetivos = this.resolverObjetivos(
-                        state,
-                        lanzador,
-                        efecto.objetivo,
-                        objetivoId,
-                        atacanteContexto
-                    );
-                    for (const obj of objetivos) {
-                        cola.encolarAlFinal(new AccionAplicarEstado(obj, efecto.estadoId, efecto.valor));
+                    const repeticiones = Math.max(1, efecto.repeticiones || 1);
+                    for (let rep = 0; rep < repeticiones; rep++) {
+                        cola.encolarAlFinal({
+                            ejecutar: (st, q) => {
+                                const objetivos = this.resolverObjetivos(
+                                    st,
+                                    lanzador,
+                                    efecto.objetivo,
+                                    objetivoId,
+                                    atacanteContexto
+                                );
+                                let valorAplicar = efecto.valor;
+                                if (efecto.valorDinamico === "ENERGIA_X") {
+                                    const baseX =
+                                        Math.max(0, contextoJuego?.energiaGastadaX ?? 0) +
+                                        (efecto.bonoValorX || 0);
+                                    valorAplicar = efecto.negativo ? -baseX : baseX;
+                                }
+                                // Esquivar y rodar: la Destreza suma también al bloqueo del siguiente turno
+                                if (
+                                    efecto.estadoId === "BLOQUEO_SIGUIENTE_TURNO" &&
+                                    fuentePorDefecto === "ATAQUE_CARTA"
+                                ) {
+                                    valorAplicar = CalculadoraCombate.calcularBloqueo(
+                                        efecto.valor,
+                                        lanzador.estados
+                                    );
+                                }
+                                for (const obj of objetivos) {
+                                    q.encolarAlInicio(
+                                        new AccionAplicarEstado(obj, efecto.estadoId, valorAplicar)
+                                    );
+                                }
+                            }
+                        });
                     }
+                    break;
+                }
+                case "REDUCIR_FUERZA_TEMPORAL": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            if (efecto.valor <= 0) return;
+                            const objetivos = this.resolverObjetivos(
+                                st,
+                                lanzador,
+                                efecto.objetivo,
+                                objetivoId,
+                                atacanteContexto
+                            );
+                            for (const obj of objetivos) {
+                                q.encolarAlInicio(
+                                    new AccionAplicarEstado(obj, "RECUPERAR_FUERZA", efecto.valor)
+                                );
+                                q.encolarAlInicio(
+                                    new AccionAplicarEstado(obj, "FUERZA", -efecto.valor)
+                                );
+                            }
+                        }
+                    });
+                    break;
+                }
+                case "MULTIPLICAR_ESTADO": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            if (efecto.multiplicador <= 1) return;
+                            const objetivos = this.resolverObjetivos(
+                                st,
+                                lanzador,
+                                efecto.objetivo,
+                                objetivoId,
+                                atacanteContexto
+                            );
+                            for (const obj of objetivos) {
+                                const actual = obj.estados.get(efecto.estadoId) || 0;
+                                if (actual > 0) {
+                                    const agregado = actual * (efecto.multiplicador - 1);
+                                    q.encolarAlInicio(
+                                        new AccionAplicarEstado(obj, efecto.estadoId, agregado)
+                                    );
+                                }
+                            }
+                        }
+                    });
                     break;
                 }
                 case "ROBAR_CARTA": {
@@ -363,6 +602,379 @@ export class CombatEngine {
                             );
                         }
                     }
+                    break;
+                }
+                case "ROBAR_Y_SI_ES_TIPO": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            if (lanzador.hp <= 0) return;
+                            const cantAntes = lanzador.mano.length;
+                            const accionRobo = new AccionRobarCartas(
+                                lanzador,
+                                1,
+                                (arr) => this.mezclarArray(arr),
+                                (j) => this.actualizarContadoresMazo(j)
+                            );
+                            accionRobo.ejecutar(st, q);
+                            if (lanzador.mano.length > cantAntes) {
+                                const cartaRobadaId = lanzador.mano[cantAntes];
+                                const dataRobada = obtenerDataCarta(cartaRobadaId);
+                                if (
+                                    dataRobada?.tipo === efecto.tipoCarta &&
+                                    efecto.valorBloqueo > 0
+                                ) {
+                                    const aplicaDestreza =
+                                        fuentePorDefecto === "ATAQUE_CARTA" ? lanzador : undefined;
+                                    q.encolarAlInicio(
+                                        new AccionGanarBloqueo(
+                                            lanzador,
+                                            efecto.valorBloqueo,
+                                            aplicaDestreza
+                                        )
+                                    );
+                                }
+                            }
+                        }
+                    });
+                    break;
+                }
+                case "ROBAR_HASTA_MANO": {
+                    cola.encolarAlFinal({
+                        ejecutar: (_st, q) => {
+                            if (lanzador.hp <= 0) return;
+                            const objetivo = Math.min(10, Math.max(0, efecto.objetivoMano));
+                            const faltan = Math.max(0, objetivo - lanzador.mano.length);
+                            if (faltan > 0) {
+                                q.encolarAlInicio(
+                                    new AccionRobarCartas(
+                                        lanzador,
+                                        faltan,
+                                        (arr) => this.mezclarArray(arr),
+                                        (j) => this.actualizarContadoresMazo(j)
+                                    )
+                                );
+                            }
+                        }
+                    });
+                    break;
+                }
+                case "SELECCIONAR_CARTAS_PILA_ROBO": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            if (lanzador.hp <= 0 || st.faseActual !== "COMBAT") return;
+                            if (lanzador.pilaRoboInterna.length === 0 || lanzador.mano.length >= 10) {
+                                return;
+                            }
+                            const espacioMano = Math.max(0, 10 - lanzador.mano.length);
+                            const cantNecesaria = Math.min(
+                                Math.max(1, efecto.cantidad),
+                                lanzador.pilaRoboInterna.length,
+                                espacioMano
+                            );
+                            if (cantNecesaria <= 0) return;
+
+                            if (lanzador.pilaRoboInterna.length <= cantNecesaria) {
+                                const todosIndices = lanzador.pilaRoboInterna.map((_, idx) => idx);
+                                this.aplicarAccionSobreIndicesMano(
+                                    st,
+                                    q,
+                                    lanzador,
+                                    efecto.accion,
+                                    todosIndices,
+                                    []
+                                );
+                                return;
+                            }
+
+                            const titulo = this.construirTituloSeleccionMano(
+                                efecto.accion,
+                                cantNecesaria
+                            );
+                            this.encolarSeleccionManoPendiente(
+                                lanzador,
+                                efecto.accion,
+                                cantNecesaria,
+                                titulo,
+                                []
+                            );
+                        }
+                    });
+                    break;
+                }
+                case "AGREGAR_CARTA_A_MANO": {
+                    cola.encolarAlFinal({
+                        ejecutar: () => {
+                            const copias = Math.max(1, efecto.cantidad || 1);
+                            const manoTemp = [...lanzador.mano];
+                            for (let i = 0; i < copias; i++) {
+                                if (manoTemp.length < 10) {
+                                    manoTemp.push(efecto.cartaId);
+                                } else {
+                                    // Igual que en Slay the Spire: el sobrante va al descarte
+                                    lanzador.descarteInterno.push(
+                                        limpiarMarcadoresTemporalesCarta(efecto.cartaId)
+                                    );
+                                }
+                            }
+                            this.sincronizarArraySchema(lanzador.mano, manoTemp);
+                            this.actualizarContadoresMazo(lanzador);
+                        }
+                    });
+                    break;
+                }
+                case "AGREGAR_PODER_ALEATORIO_GRATIS_MANO": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st) => {
+                            const copias = Math.max(1, efecto.cantidad || 1);
+                            const manoTemp = [...lanzador.mano];
+                            const cantJugadores = Math.max(1, st.jugadores.size);
+
+                            for (let i = 0; i < copias; i++) {
+                                const poderId = obtenerPoderAleatorio(
+                                    lanzador.personajeId,
+                                    cantJugadores
+                                );
+                                if (!poderId) break;
+
+                                if (manoTemp.length < 10) {
+                                    manoTemp.push(marcarCartaGratisEsteTurno(poderId));
+                                } else {
+                                    lanzador.descarteInterno.push(poderId);
+                                }
+                            }
+                            this.sincronizarArraySchema(lanzador.mano, manoTemp);
+                            this.actualizarContadoresMazo(lanzador);
+                        }
+                    });
+                    break;
+                }
+                case "DESCARTAR_CARTA_MANO_AZAR": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            const manoTemp = [...lanzador.mano];
+                            const indicesOriginales = manoTemp.map((_, idx) => idx);
+                            const cartasDescartadas: ICartaDescartadaVisual[] = [];
+
+                            for (let i = 0; i < efecto.cantidad; i++) {
+                                if (manoTemp.length === 0) break;
+                                const idxAzar = Math.floor(Math.random() * manoTemp.length);
+                                const descartada = manoTemp.splice(idxAzar, 1)[0];
+                                const idxOrig = indicesOriginales.splice(idxAzar, 1)[0];
+                                if (descartada) {
+                                    lanzador.descarteInterno.push(
+                                        limpiarMarcadoresTemporalesCarta(descartada)
+                                    );
+                                    cartasDescartadas.push({
+                                        indiceMano: idxOrig,
+                                        cartaId: descartada
+                                    });
+                                }
+                            }
+
+                            this.sincronizarArraySchema(lanzador.mano, manoTemp);
+                            this.actualizarContadoresMazo(lanzador);
+
+                            if (cartasDescartadas.length > 0) {
+                                q.emitirVisual({
+                                    tipo: "CARTAS_DESCARTADAS",
+                                    jugadorId: lanzador.sessionId,
+                                    cartas: cartasDescartadas,
+                                    destino: "DESCARTE"
+                                });
+                                this.procesarDescartePorEfecto(
+                                    st,
+                                    q,
+                                    lanzador,
+                                    cartasDescartadas.map((c) => c.cartaId)
+                                );
+                            }
+                        }
+                    });
+                    break;
+                }
+                case "DESCARTAR_TODA_LA_MANO_Y_ROBAR": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            const manoActual = [...lanzador.mano];
+                            const cantidad = manoActual.length;
+                            if (cantidad === 0) return;
+
+                            const cartasDescartadas: ICartaDescartadaVisual[] = [];
+                            for (let i = 0; i < manoActual.length; i++) {
+                                const c = manoActual[i];
+                                lanzador.descarteInterno.push(limpiarMarcadoresTemporalesCarta(c));
+                                cartasDescartadas.push({ indiceMano: i, cartaId: c });
+                            }
+
+                            this.sincronizarArraySchema(lanzador.mano, []);
+                            this.actualizarContadoresMazo(lanzador);
+
+                            q.emitirVisual({
+                                tipo: "CARTAS_DESCARTADAS",
+                                jugadorId: lanzador.sessionId,
+                                cartas: cartasDescartadas,
+                                destino: "DESCARTE"
+                            });
+
+                            q.encolarAlInicio(
+                                new AccionRobarCartas(
+                                    lanzador,
+                                    cantidad,
+                                    (arr) => this.mezclarArray(arr),
+                                    (j) => this.actualizarContadoresMazo(j)
+                                )
+                            );
+
+                            this.procesarDescartePorEfecto(
+                                st,
+                                q,
+                                lanzador,
+                                cartasDescartadas.map((c) => c.cartaId)
+                            );
+                        }
+                    });
+                    break;
+                }
+                case "DESCARTAR_MANO_Y_AGREGAR_CARTAS": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            const manoActual = [...lanzador.mano];
+                            const cantidad = manoActual.length;
+                            if (cantidad === 0) return;
+
+                            const cartasDescartadas: ICartaDescartadaVisual[] = [];
+                            for (let i = 0; i < manoActual.length; i++) {
+                                const c = manoActual[i];
+                                lanzador.descarteInterno.push(limpiarMarcadoresTemporalesCarta(c));
+                                cartasDescartadas.push({ indiceMano: i, cartaId: c });
+                            }
+
+                            this.sincronizarArraySchema(lanzador.mano, []);
+                            this.actualizarContadoresMazo(lanzador);
+
+                            q.emitirVisual({
+                                tipo: "CARTAS_DESCARTADAS",
+                                jugadorId: lanzador.sessionId,
+                                cartas: cartasDescartadas,
+                                destino: "DESCARTE"
+                            });
+
+                            q.encolarAlInicio(
+                                new AccionAgregarCartaAManoODescarte(
+                                    lanzador,
+                                    efecto.cartaId,
+                                    cantidad
+                                )
+                            );
+
+                            this.procesarDescartePorEfecto(
+                                st,
+                                q,
+                                lanzador,
+                                cartasDescartadas.map((c) => c.cartaId)
+                            );
+                        }
+                    });
+                    break;
+                }
+                case "DESCARTAR_CARTAS_MANO_NO_TIPO": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            const manoActual = [...lanzador.mano];
+                            const conservadas: string[] = [];
+                            const cartasDescartadas: ICartaDescartadaVisual[] = [];
+
+                            for (let i = 0; i < manoActual.length; i++) {
+                                const c = manoActual[i];
+                                const data = obtenerDataCarta(c);
+                                if (data?.tipo === efecto.tipoConservar) {
+                                    conservadas.push(c);
+                                } else {
+                                    lanzador.descarteInterno.push(
+                                        limpiarMarcadoresTemporalesCarta(c)
+                                    );
+                                    cartasDescartadas.push({ indiceMano: i, cartaId: c });
+                                }
+                            }
+
+                            if (cartasDescartadas.length === 0) return;
+
+                            this.sincronizarArraySchema(lanzador.mano, conservadas);
+                            this.actualizarContadoresMazo(lanzador);
+
+                            q.emitirVisual({
+                                tipo: "CARTAS_DESCARTADAS",
+                                jugadorId: lanzador.sessionId,
+                                cartas: cartasDescartadas,
+                                destino: "DESCARTE"
+                            });
+
+                            this.procesarDescartePorEfecto(
+                                st,
+                                q,
+                                lanzador,
+                                cartasDescartadas.map((c) => c.cartaId)
+                            );
+                        }
+                    });
+                    break;
+                }
+                case "SELECCIONAR_CARTAS_MANO": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            if (lanzador.hp <= 0 || st.faseActual !== "COMBAT") return;
+
+                            const elegibles = this.obtenerIndicesElegiblesMano(
+                                lanzador,
+                                efecto.accion
+                            );
+                            const cantNecesaria = Math.max(1, efecto.cantidad);
+                            const paramNumero = efecto.copias || 0;
+
+                            if (elegibles.length === 0) {
+                                if (efecto.efectosAlCompletar && efecto.efectosAlCompletar.length > 0) {
+                                    this.encolarEfectos(
+                                        st,
+                                        q,
+                                        lanzador,
+                                        efecto.efectosAlCompletar,
+                                        undefined,
+                                        undefined,
+                                        "EFECTO_DIRECTO"
+                                    );
+                                }
+                                return;
+                            }
+
+                            // Si la cantidad elegible es igual o menor a N, se resuelve automáticamente
+                            if (elegibles.length <= cantNecesaria) {
+                                this.aplicarAccionSobreIndicesMano(
+                                    st,
+                                    q,
+                                    lanzador,
+                                    efecto.accion,
+                                    elegibles,
+                                    efecto.efectosAlCompletar || [],
+                                    paramNumero
+                                );
+                                return;
+                            }
+
+                            const titulo = this.construirTituloSeleccionMano(
+                                efecto.accion,
+                                cantNecesaria,
+                                paramNumero
+                            );
+                            this.encolarSeleccionManoPendiente(
+                                lanzador,
+                                efecto.accion,
+                                cantNecesaria,
+                                titulo,
+                                efecto.efectosAlCompletar || [],
+                                paramNumero
+                            );
+                        }
+                    });
                     break;
                 }
                 case "GANAR_ENERGIA": {
@@ -510,7 +1122,11 @@ export class CombatEngine {
                                     cData.reduccionCostoPorHpPerdido,
                                     lanzador.hpPerdidoCombate,
                                     obtenerEncantamientoCarta(manoTemp[i]),
-                                    esCartaGratisEsteTurno(manoTemp[i])
+                                    esCartaGratisEsteTurno(manoTemp[i]),
+                                    cData.reduccionCostoPorDescarteTurno,
+                                    lanzador.cartasDescartadasTurno,
+                                    esCartaGratisHastaJugar(manoTemp[i]),
+                                    Boolean(cData.esCostoX)
                                 );
                                 if (costoActual > 0) elegibles.push(i);
                             }
@@ -519,6 +1135,20 @@ export class CombatEngine {
                             for (let k = 0; k < limite; k++) {
                                 const idx = elegibles[k];
                                 manoTemp[idx] = marcarCartaGratisEsteTurno(manoTemp[idx]);
+                            }
+                            this.sincronizarArraySchema(lanzador.mano, manoTemp);
+                        }
+                    });
+                    break;
+                }
+                case "HACER_TODA_LA_MANO_GRATIS_TURNO": {
+                    cola.encolarAlFinal({
+                        ejecutar: () => {
+                            const manoTemp = [...lanzador.mano];
+                            for (let i = 0; i < manoTemp.length; i++) {
+                                const cData = obtenerDataCarta(manoTemp[i]);
+                                if (!cData || cData.injugable || cData.esCostoX) continue;
+                                manoTemp[i] = marcarCartaGratisEsteTurno(manoTemp[i]);
                             }
                             this.sincronizarArraySchema(lanzador.mano, manoTemp);
                         }
@@ -700,6 +1330,7 @@ export class CombatEngine {
         objetivoId?: string
     ): boolean {
         if (state.faseActual !== "COMBAT" || jugador.hp <= 0 || jugador.turnoTerminado) return false;
+        if (jugador.seleccionManoPendienteTipo) return false;
         if (indiceMano < 0 || indiceMano >= jugador.mano.length) return false;
 
         const cartaId = jugador.mano[indiceMano];
@@ -710,15 +1341,30 @@ export class CombatEngine {
             return false;
         }
 
+        if (cartaData.requierePilaRoboVacia && jugador.pilaRoboInterna.length > 0) {
+            return false;
+        }
+
+        if (
+            cartaData.minimoOtrasCartasEnMano &&
+            jugador.mano.length - 1 < cartaData.minimoOtrasCartasEnMano
+        ) {
+            return false;
+        }
+
         const costoRealEnergia = CalculadoraCombate.calcularCostoCarta(
             cartaData.costo,
             cartaData.reduccionCostoPorHpPerdido,
             jugador.hpPerdidoCombate,
             obtenerEncantamientoCarta(cartaId),
-            esCartaGratisEsteTurno(cartaId)
+            esCartaGratisEsteTurno(cartaId),
+            cartaData.reduccionCostoPorDescarteTurno,
+            jugador.cartasDescartadasTurno,
+            esCartaGratisHastaJugar(cartaId),
+            Boolean(cartaData.esCostoX)
         );
 
-        if (jugador.energia < costoRealEnergia) return false;
+        if (!cartaData.esCostoX && jugador.energia < costoRealEnergia) return false;
         if (cartaData.costoOro && jugador.oro < cartaData.costoOro) return false;
 
         if (cartaData.objetivoSeleccion === "ENEMIGO") {
@@ -730,7 +1376,13 @@ export class CombatEngine {
             if (!aliado || aliado.hp <= 0) return false;
         }
 
-        jugador.energia -= costoRealEnergia;
+        const energiaGastadaX = cartaData.esCostoX ? Math.max(0, jugador.energia) : 0;
+        if (cartaData.esCostoX) {
+            jugador.energia = 0;
+        } else {
+            jugador.energia -= costoRealEnergia;
+        }
+
         const nuevaMano = [...jugador.mano];
         nuevaMano.splice(indiceMano, 1);
         this.sincronizarArraySchema(jugador.mano, nuevaMano);
@@ -739,6 +1391,7 @@ export class CombatEngine {
             this.colaActiva.encolarAlFinal(new AccionModificarOro(jugador, -cartaData.costoOro));
         }
 
+        const ataquesPreviosTurno = jugador.ataquesJugadosTurno;
         jugador.cartasJugadasTurno += 1;
         jugador.cartasJugadasCombate += 1;
         if (cartaData.tipo === "ATAQUE") {
@@ -761,6 +1414,22 @@ export class CombatEngine {
             destinoCarta
         });
 
+        const reduccionDanioCombate = obtenerReduccionDanioCombateCarta(cartaId);
+        const contextoJuego = { energiaGastadaX, ataquesPreviosTurno, reduccionDanioCombate };
+
+        let duplicarEfectos = false;
+        if (cartaData.tipo === "HABILIDAD") {
+            const cargasDoble = jugador.estados.get("DOBLE_HABILIDAD_TURNO") || 0;
+            if (cargasDoble > 0) {
+                duplicarEfectos = true;
+                if (cargasDoble > 1) {
+                    jugador.estados.set("DOBLE_HABILIDAD_TURNO", cargasDoble - 1);
+                } else {
+                    jugador.estados.delete("DOBLE_HABILIDAD_TURNO");
+                }
+            }
+        }
+
         this.encolarEfectos(
             state,
             this.colaActiva,
@@ -768,8 +1437,22 @@ export class CombatEngine {
             cartaData.efectos,
             objetivoId,
             undefined,
-            "ATAQUE_CARTA"
+            "ATAQUE_CARTA",
+            contextoJuego
         );
+
+        if (duplicarEfectos) {
+            this.encolarEfectos(
+                state,
+                this.colaActiva,
+                jugador,
+                cartaData.efectos,
+                objetivoId,
+                undefined,
+                "ATAQUE_CARTA",
+                contextoJuego
+            );
+        }
 
         this.busEventos.emitir("AL_JUGAR_CARTA", {
             state,
@@ -779,7 +1462,13 @@ export class CombatEngine {
             objetivoId
         });
 
-        const cartaLimpia = limpiarMarcadoresTemporalesCarta(cartaId);
+        let cartaLimpia = limpiarTodosMarcadoresTemporalesCarta(cartaId);
+        if (cartaData.reduccionDanioAlJugar && cartaData.reduccionDanioAlJugar > 0) {
+            cartaLimpia = incrementarReduccionDanioCarta(
+                cartaLimpia,
+                cartaData.reduccionDanioAlJugar
+            );
+        }
         if (destinoCarta === "PODER") {
             // Los poderes se consumen al jugarse
         } else if (destinoCarta === "AGOTADAS") {
@@ -795,6 +1484,311 @@ export class CombatEngine {
         return true;
     }
 
+    public static iniciarSeleccionRetencionFinTurno(
+        jugador: PlayerState,
+        maxRetener: number
+    ): boolean {
+        if (jugador.hp <= 0 || maxRetener <= 0) return false;
+        const elegibles = this.obtenerIndicesElegiblesMano(jugador, "RETENER");
+        if (elegibles.length === 0) return false;
+
+        const limite = Math.min(maxRetener, elegibles.length);
+        const titulo = this.construirTituloSeleccionMano("RETENER", limite);
+        this.encolarSeleccionManoPendiente(jugador, "RETENER", limite, titulo, []);
+        return true;
+    }
+
+    public static resolverSeleccionRetencion(
+        state: SpireState,
+        jugador: PlayerState,
+        indicesMano: number[]
+    ): Set<number> | null {
+        if (state.faseActual !== "COMBAT" || jugador.hp <= 0) return null;
+        if (jugador.seleccionManoPendienteTipo !== "RETENER") return null;
+
+        const elegibles = this.obtenerIndicesElegiblesMano(jugador, "RETENER");
+        const setElegibles = new Set<number>(elegibles);
+        const maxPermitido = Math.min(jugador.seleccionManoPendienteCantidad, elegibles.length);
+
+        const retenidas = new Set<number>();
+        for (const idx of indicesMano) {
+            if (typeof idx !== "number" || !Number.isInteger(idx)) continue;
+            if (!setElegibles.has(idx) || retenidas.has(idx)) continue;
+            retenidas.add(idx);
+        }
+
+        if (retenidas.size > maxPermitido) return null;
+
+        this.avanzarSiguienteSeleccionMano(jugador);
+        return retenidas;
+    }
+
+    public static resolverSeleccionMano(
+        state: SpireState,
+        jugador: PlayerState,
+        indicesMano: number[]
+    ): boolean {
+        if (state.faseActual !== "COMBAT" || jugador.hp <= 0) return false;
+        const accion = jugador.seleccionManoPendienteTipo;
+        if (!accion || accion === "RETENER") return false;
+
+        const elegibles = this.obtenerIndicesElegiblesMano(jugador, accion);
+        const setElegibles = new Set<number>(elegibles);
+        const limiteEspacio =
+            accion === "TRAER_DE_PILA_ROBO_GRATIS"
+                ? Math.max(0, 10 - jugador.mano.length)
+                : elegibles.length;
+        const cantEsperada = Math.min(
+            jugador.seleccionManoPendienteCantidad,
+            elegibles.length,
+            limiteEspacio
+        );
+
+        const indicesUnicos: number[] = [];
+        const vistos = new Set<number>();
+        for (const idx of indicesMano) {
+            if (typeof idx !== "number" || !Number.isInteger(idx)) continue;
+            if (!setElegibles.has(idx) || vistos.has(idx)) continue;
+            vistos.add(idx);
+            indicesUnicos.push(idx);
+        }
+
+        if (indicesUnicos.length !== cantEsperada) return false;
+
+        const efectosAlCompletar = [...jugador.seleccionManoPendienteEfectosAlCompletar];
+        const paramNumero = jugador.seleccionManoPendienteParamNumero;
+        this.avanzarSiguienteSeleccionMano(jugador);
+
+        this.aplicarAccionSobreIndicesMano(
+            state,
+            this.colaActiva,
+            jugador,
+            accion,
+            indicesUnicos,
+            efectosAlCompletar,
+            paramNumero
+        );
+
+        this.colaActiva.encolarAlFinal(new AccionVerificarFinCombate());
+        this.procesarColaPendiente(state);
+        return true;
+    }
+
+    private static obtenerIndicesElegiblesMano(
+        jugador: PlayerState,
+        accion: TipoAccionSeleccionMano
+    ): number[] {
+        const res: number[] = [];
+        if (accion === "TRAER_DE_PILA_ROBO_GRATIS") {
+            for (let i = 0; i < jugador.pilaRoboInterna.length; i++) {
+                res.push(i);
+            }
+            return res;
+        }
+
+        for (let i = 0; i < jugador.mano.length; i++) {
+            const rawId = jugador.mano[i];
+            if (accion === "MEJORAR") {
+                if (puedeMejorarseCarta(rawId)) res.push(i);
+            } else if (accion === "HACER_GRATIS") {
+                const cData = obtenerDataCarta(rawId);
+                if (!cData || cData.injugable) continue;
+                const costoActual = CalculadoraCombate.calcularCostoCarta(
+                    cData.costo,
+                    cData.reduccionCostoPorHpPerdido,
+                    jugador.hpPerdidoCombate,
+                    obtenerEncantamientoCarta(rawId),
+                    esCartaGratisEsteTurno(rawId),
+                    cData.reduccionCostoPorDescarteTurno,
+                    jugador.cartasDescartadasTurno,
+                    esCartaGratisHastaJugar(rawId),
+                    Boolean(cData.esCostoX)
+                );
+                if (costoActual > 0) res.push(i);
+            } else if (accion === "RETENER") {
+                const cData = obtenerDataCarta(rawId);
+                if (!cData || cData.eterea || cData.eterno) continue;
+                res.push(i);
+            } else {
+                res.push(i);
+            }
+        }
+        return res;
+    }
+
+    private static construirTituloSeleccionMano(
+        accion: TipoAccionSeleccionMano,
+        cantidad: number,
+        paramNumero: number = 0
+    ): string {
+        const sufijo = cantidad === 1 ? "1 carta" : `${cantidad} cartas`;
+        switch (accion) {
+            case "DESCARTAR":
+                return `♻️ Seleccioná ${sufijo} de tu mano para descartar`;
+            case "AGOTAR":
+                return `🔥 Seleccioná ${sufijo} de tu mano para agotar`;
+            case "MEJORAR":
+                return `🔨 Seleccioná ${sufijo} de tu mano para mejorar`;
+            case "HACER_GRATIS":
+                return `✨ Seleccioná ${sufijo} de tu mano para que cueste 0 este turno`;
+            case "TRAER_DE_PILA_ROBO_GRATIS":
+                return `🎯 Elegí ${sufijo} de tu pila de robo (costará 0 hasta jugarla)`;
+            case "RETENER":
+                return `📌 Elegí hasta ${sufijo} para retener para el próximo turno`;
+            case "COPIAR_PROXIMO_TURNO": {
+                const copias = Math.max(1, paramNumero || 3);
+                return `🌙 Elegí ${sufijo} para recibir ${copias} copias el próximo turno`;
+            }
+        }
+    }
+
+    private static encolarSeleccionManoPendiente(
+        jugador: PlayerState,
+        tipo: TipoAccionSeleccionMano,
+        cantidad: number,
+        titulo: string,
+        efectosAlCompletar: DescriptorEfecto[],
+        paramNumero: number = 0
+    ): void {
+        if (!jugador.seleccionManoPendienteTipo) {
+            jugador.seleccionManoPendienteTipo = tipo;
+            jugador.seleccionManoPendienteCantidad = cantidad;
+            jugador.seleccionManoPendienteTitulo = titulo;
+            jugador.seleccionManoPendienteEfectosAlCompletar = [...efectosAlCompletar];
+            jugador.seleccionManoPendienteParamNumero = paramNumero;
+        } else {
+            jugador.colaSeleccionesManoPendientes.push({
+                tipo,
+                cantidad,
+                titulo,
+                efectosAlCompletar: [...efectosAlCompletar],
+                paramNumero
+            });
+        }
+    }
+
+    private static avanzarSiguienteSeleccionMano(jugador: PlayerState): void {
+        const sig = jugador.colaSeleccionesManoPendientes.shift();
+        if (sig) {
+            jugador.seleccionManoPendienteTipo = sig.tipo;
+            jugador.seleccionManoPendienteCantidad = sig.cantidad;
+            jugador.seleccionManoPendienteTitulo = sig.titulo;
+            jugador.seleccionManoPendienteEfectosAlCompletar = [...sig.efectosAlCompletar];
+            jugador.seleccionManoPendienteParamNumero = sig.paramNumero || 0;
+        } else {
+            jugador.seleccionManoPendienteTipo = "";
+            jugador.seleccionManoPendienteCantidad = 0;
+            jugador.seleccionManoPendienteTitulo = "";
+            jugador.seleccionManoPendienteEfectosAlCompletar = [];
+            jugador.seleccionManoPendienteParamNumero = 0;
+        }
+    }
+
+    private static aplicarAccionSobreIndicesMano(
+        state: SpireState,
+        cola: ActionQueue,
+        jugador: PlayerState,
+        accion: TipoAccionSeleccionMano,
+        indicesSeleccionados: number[],
+        efectosAlCompletar: DescriptorEfecto[],
+        paramNumero: number = 0
+    ): void {
+        const manoTemp = [...jugador.mano];
+        const ordenAsc = [...indicesSeleccionados].sort((a, b) => a - b);
+        const ordenDesc = [...ordenAsc].reverse();
+
+        if (accion === "DESCARTAR" || accion === "AGOTAR") {
+            const visuales: ICartaDescartadaVisual[] = [];
+            for (const idx of ordenAsc) {
+                const carta = manoTemp[idx];
+                if (carta) {
+                    visuales.push({ indiceMano: idx, cartaId: carta });
+                }
+            }
+
+            for (const idx of ordenDesc) {
+                const extraida = manoTemp.splice(idx, 1)[0];
+                if (!extraida) continue;
+                const limpia = limpiarMarcadoresTemporalesCarta(extraida);
+                if (accion === "AGOTAR") {
+                    jugador.agotadasInterno.push(limpia);
+                } else {
+                    jugador.descarteInterno.push(limpia);
+                }
+            }
+
+            this.sincronizarArraySchema(jugador.mano, manoTemp);
+            this.actualizarContadoresMazo(jugador);
+
+            if (visuales.length > 0) {
+                cola.emitirVisual({
+                    tipo: "CARTAS_DESCARTADAS",
+                    jugadorId: jugador.sessionId,
+                    cartas: visuales,
+                    destino: accion === "AGOTAR" ? "AGOTADAS" : "DESCARTE"
+                });
+                if (accion === "DESCARTAR") {
+                    this.procesarDescartePorEfecto(
+                        state,
+                        cola,
+                        jugador,
+                        visuales.map((v) => v.cartaId)
+                    );
+                }
+            }
+        } else if (accion === "MEJORAR") {
+            for (const idx of ordenAsc) {
+                const mejoradaId = obtenerIdCartaMejoradaPreservandoExtras(manoTemp[idx]);
+                if (mejoradaId) manoTemp[idx] = mejoradaId;
+            }
+            this.sincronizarArraySchema(jugador.mano, manoTemp);
+        } else if (accion === "HACER_GRATIS") {
+            for (const idx of ordenAsc) {
+                if (manoTemp[idx]) {
+                    manoTemp[idx] = marcarCartaGratisEsteTurno(manoTemp[idx]);
+                }
+            }
+            this.sincronizarArraySchema(jugador.mano, manoTemp);
+        } else if (accion === "TRAER_DE_PILA_ROBO_GRATIS") {
+            for (const idx of ordenDesc) {
+                if (manoTemp.length >= 10) break;
+                const extraida = jugador.pilaRoboInterna.splice(idx, 1)[0];
+                if (!extraida) continue;
+                const marcada = marcarCartaGratisHastaJugar(extraida);
+                manoTemp.push(marcada);
+                cola.emitirVisual({
+                    tipo: "CARTA_AGREGADA_MANO",
+                    jugadorId: jugador.sessionId,
+                    cartaId: marcada,
+                    cantidad: 1
+                });
+            }
+            this.sincronizarArraySchema(jugador.mano, manoTemp);
+            this.actualizarContadoresMazo(jugador);
+        } else if (accion === "COPIAR_PROXIMO_TURNO") {
+            const copias = Math.max(1, paramNumero || 3);
+            for (const idx of ordenAsc) {
+                const elegida = manoTemp[idx];
+                if (!elegida) continue;
+                const copiaLimpia = limpiarMarcadoresTemporalesCarta(elegida);
+                jugador.pesadillasPendientes.push({ cartaId: copiaLimpia, cantidad: copias });
+                cola.encolarAlFinal(new AccionAplicarEstado(jugador, "PESADILLA", copias));
+            }
+        }
+
+        if (efectosAlCompletar.length > 0) {
+            this.encolarEfectos(
+                state,
+                cola,
+                jugador,
+                efectosAlCompletar,
+                undefined,
+                undefined,
+                "EFECTO_DIRECTO"
+            );
+        }
+    }
+
     public static aplicarDanio(
         state: SpireState,
         atacante: EntidadCombate,
@@ -808,16 +1802,33 @@ export class CombatEngine {
 
     public static prepararMazoCombate(jugador: PlayerState): void {
         jugador.estados.clear();
+        this.limpiarSeleccionesManoPendientes(jugador);
         this.sincronizarArraySchema(jugador.mano, []);
         jugador.bloqueo = 0;
         jugador.hpPerdidoCombate = 0;
         jugador.descarteInterno = [];
         jugador.agotadasInterno = [];
-        jugador.pilaRoboInterna = [...jugador.mazoMaestro];
+        jugador.pesadillasPendientes = [];
         jugador.cartasJugadasTurno = 0;
         jugador.ataquesJugadosTurno = 0;
+        jugador.cartasDescartadasTurno = 0;
         jugador.cartasJugadasCombate = 0;
-        this.mezclarArray(jugador.pilaRoboInterna);
+        jugador.descartoEnTurno = false;
+
+        // Las cartas "Innato" se colocan al tope de la pila (el final del array, porque pop() roba del final)
+        const innatas: string[] = [];
+        const normales: string[] = [];
+        for (const id of jugador.mazoMaestro) {
+            if (obtenerDataCarta(id)?.innato) {
+                innatas.push(id);
+            } else {
+                normales.push(id);
+            }
+        }
+        this.mezclarArray(normales);
+        this.mezclarArray(innatas);
+        jugador.pilaRoboInterna = [...normales, ...innatas];
+
         this.actualizarContadoresMazo(jugador);
     }
 
@@ -831,7 +1842,13 @@ export class CombatEngine {
         accion.ejecutar(undefined, this.colaActiva);
     }
 
-    public static descartarMano(jugador: PlayerState, state?: SpireState): void {
+    public static descartarMano(
+        jugador: PlayerState,
+        state?: SpireState,
+        indicesRetener?: Set<number>
+    ): void {
+        this.limpiarSeleccionesManoPendientes(jugador);
+
         if (state && jugador.hp > 0) {
             for (let i = 0; i < jugador.mano.length; i++) {
                 const cartaId = jugador.mano[i];
@@ -874,8 +1891,34 @@ export class CombatEngine {
                 );
             }
 
+            const recupFuerza = jugador.estados.get("RECUPERAR_FUERZA") || 0;
+            if (recupFuerza > 0) {
+                jugador.estados.delete("RECUPERAR_FUERZA");
+                this.colaActiva.encolarAlFinal(
+                    new AccionAplicarEstado(jugador, "FUERZA", recupFuerza)
+                );
+            }
+
             if (jugador.estados.has("SIN_ROBO")) {
                 jugador.estados.delete("SIN_ROBO");
+            }
+
+            if (jugador.estados.has("DOBLE_HABILIDAD_TURNO")) {
+                jugador.estados.delete("DOBLE_HABILIDAD_TURNO");
+            }
+
+            const dobleDanioActual = jugador.estados.get("DOBLE_DANIO_TURNO") || 0;
+            if (dobleDanioActual > 1) {
+                jugador.estados.set("DOBLE_DANIO_TURNO", dobleDanioActual - 1);
+            } else if (dobleDanioActual === 1) {
+                jugador.estados.delete("DOBLE_DANIO_TURNO");
+            }
+
+            const deterioro = jugador.estados.get("DETERIORO") || 0;
+            if (deterioro > 0 && jugador.hp > 0) {
+                this.colaActiva.encolarAlFinal(
+                    new AccionAplicarEstado(jugador, "DESTREZA", -deterioro)
+                );
             }
 
             this.procesarColaPendiente(state);
@@ -894,7 +1937,7 @@ export class CombatEngine {
             if (data?.eterea) {
                 jugador.agotadasInterno.push(cartaLimpia);
                 cartasAgotadas.push({ indiceMano: i, cartaId: carta });
-            } else if (data?.eterno) {
+            } else if (data?.eterno || indicesRetener?.has(i)) {
                 retenidasEnMano.push(cartaLimpia);
             } else {
                 jugador.descarteInterno.push(cartaLimpia);
@@ -961,6 +2004,18 @@ export class CombatEngine {
         if (entidad.hp <= 0) return;
 
         if (entidad instanceof PlayerState && state) {
+            const bloqueoSiguiente = entidad.estados.get("BLOQUEO_SIGUIENTE_TURNO") || 0;
+            if (bloqueoSiguiente > 0) {
+                entidad.estados.delete("BLOQUEO_SIGUIENTE_TURNO");
+                this.colaActiva.encolarAlFinal(new AccionGanarBloqueo(entidad, bloqueoSiguiente));
+            }
+
+            const energiaSiguiente = entidad.estados.get("ENERGIA_SIGUIENTE_TURNO") || 0;
+            if (energiaSiguiente > 0) {
+                entidad.estados.delete("ENERGIA_SIGUIENTE_TURNO");
+                this.colaActiva.encolarAlFinal(new AccionGanarEnergia(entidad, energiaSiguiente));
+            }
+
             const oroPorTramo = entidad.estados.get("ARRIESGAR_GANAR") || 0;
             if (oroPorTramo > 0) {
                 const tramosDeVeinte = Math.floor(entidad.oro / 20);
@@ -970,9 +2025,70 @@ export class CombatEngine {
                 if (oroGanado > 0) {
                     this.colaActiva.encolarAlFinal(new AccionModificarOro(entidad, oroGanado));
                 }
-                this.procesarColaPendiente(state);
             }
+
+            const dagasInicio = entidad.estados.get("AGREGAR_DAGA") || 0;
+            if (dagasInicio > 0) {
+                this.colaActiva.encolarAlFinal(
+                    new AccionAgregarCartaAManoODescarte(entidad, "daga", dagasInicio)
+                );
+            }
+
+            const venenoTodos = entidad.estados.get("ENVENENAR_A_TODOS") || 0;
+            if (venenoTodos > 0) {
+                state.enemigos.forEach((enemigo) => {
+                    if (enemigo.hp > 0) {
+                        this.colaActiva.encolarAlFinal(
+                            new AccionAplicarEstado(enemigo, "VENENO", venenoTodos)
+                        );
+                    }
+                });
+            }
+
+            const dobleProx = entidad.estados.get("DOBLE_DANIO_PROXIMO_TURNO") || 0;
+            if (dobleProx > 0) {
+                if (dobleProx > 1) {
+                    entidad.estados.set("DOBLE_DANIO_PROXIMO_TURNO", dobleProx - 1);
+                } else {
+                    entidad.estados.delete("DOBLE_DANIO_PROXIMO_TURNO");
+                }
+                this.colaActiva.encolarAlFinal(
+                    new AccionAplicarEstado(entidad, "DOBLE_DANIO_TURNO", 1)
+                );
+            }
+
+            if (entidad.pesadillasPendientes.length > 0) {
+                const pendientes = [...entidad.pesadillasPendientes];
+                entidad.pesadillasPendientes = [];
+                entidad.estados.delete("PESADILLA");
+                for (const item of pendientes) {
+                    this.colaActiva.encolarAlFinal(
+                        new AccionAgregarCartaAManoODescarte(entidad, item.cartaId, item.cantidad)
+                    );
+                }
+            }
+
+            this.procesarColaPendiente(state);
         }
+    }
+
+    public static iniciarTradeInicioTurno(
+        state: SpireState,
+        jugador: PlayerState,
+        cantidad: number
+    ): void {
+        if (jugador.hp <= 0 || cantidad <= 0 || state.faseActual !== "COMBAT") return;
+        this.robarCartas(jugador, cantidad);
+        this.encolarEfectos(
+            state,
+            this.colaActiva,
+            jugador,
+            [{ tipo: "SELECCIONAR_CARTAS_MANO", accion: "DESCARTAR", cantidad }],
+            undefined,
+            undefined,
+            "EFECTO_DIRECTO"
+        );
+        this.procesarColaPendiente(state);
     }
 
     public static ejecutarTurnoEnemigos(state: SpireState): void {
@@ -998,29 +2114,7 @@ export class CombatEngine {
 
             switch (enemigo.intencionTipo) {
                 case "ATACAR": {
-                    const golpes = Math.max(1, enemigo.intencionGolpes || 1);
-                    for (let hit = 1; hit <= golpes; hit++) {
-                        state.jugadores.forEach((jugador) => {
-                            if (enemigo.hp > 0 && jugador.hp > 0 && state.faseActual === "COMBAT") {
-                                this.colaActiva.emitirVisual({
-                                    tipo: "ATAQUE_EJECUTADO",
-                                    atacanteId: enemigo.uid,
-                                    objetivoId: jugador.sessionId,
-                                    indiceGolpe: hit,
-                                    totalGolpes: golpes
-                                });
-                                this.colaActiva.encolarAlFinal(
-                                    new AccionAplicarDanio(
-                                        enemigo,
-                                        jugador,
-                                        enemigo.intencionValor,
-                                        "ATAQUE_ENEMIGO"
-                                    )
-                                );
-                                this.procesarColaPendiente(state);
-                            }
-                        });
-                    }
+                    this.ejecutarAtaqueEnemigoContraJugadores(state, enemigo);
                     break;
                 }
                 case "BLOQUEAR": {
@@ -1031,32 +2125,22 @@ export class CombatEngine {
                     break;
                 }
                 case "ATACAR_Y_BLOQUEAR": {
-                    state.jugadores.forEach((jugador) => {
-                        if (enemigo.hp > 0 && jugador.hp > 0 && state.faseActual === "COMBAT") {
-                            this.colaActiva.emitirVisual({
-                                tipo: "ATAQUE_EJECUTADO",
-                                atacanteId: enemigo.uid,
-                                objetivoId: jugador.sessionId,
-                                indiceGolpe: 1,
-                                totalGolpes: 1
-                            });
-                            this.colaActiva.encolarAlFinal(
-                                new AccionAplicarDanio(
-                                    enemigo,
-                                    jugador,
-                                    enemigo.intencionValor,
-                                    "ATAQUE_ENEMIGO"
-                                )
-                            );
-                            this.procesarColaPendiente(state);
-                        }
-                    });
+                    this.ejecutarAtaqueEnemigoContraJugadores(state, enemigo);
                     if (enemigo.hp > 0 && state.faseActual === "COMBAT") {
                         this.colaActiva.encolarAlFinal(
-                            new AccionGanarBloqueo(enemigo, enemigo.intencionValor)
+                            new AccionGanarBloqueo(enemigo, enemigo.intencionBloqueo)
                         );
                         this.procesarColaPendiente(state);
                     }
+                    break;
+                }
+                case "ATACAR_Y_EFECTO": {
+                    this.ejecutarAtaqueEnemigoContraJugadores(state, enemigo);
+                    this.aplicarEfectoIntencionEnemigo(state, enemigo);
+                    break;
+                }
+                case "EFECTO": {
+                    this.aplicarEfectoIntencionEnemigo(state, enemigo);
                     break;
                 }
                 case "GANAR_FUERZA": {
@@ -1116,11 +2200,39 @@ export class CombatEngine {
                     }
                     break;
                 }
+                case "ESTUNEADO": {
+                    // Pierde este turno sin actuar
+                    break;
+                }
+            }
+
+            if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") continue;
+
+            // Blindaje (ej. Magikarp): al final de su turno gana bloqueo igual a su Blindaje y reduce 1
+            const blindaje = enemigo.estados.get("BLINDAJE") || 0;
+            if (blindaje > 0) {
+                this.colaActiva.encolarAlFinal(new AccionGanarBloqueo(enemigo, blindaje));
+                if (blindaje > 1) {
+                    enemigo.estados.set("BLINDAJE", blindaje - 1);
+                } else {
+                    enemigo.estados.delete("BLINDAJE");
+                }
+                this.procesarColaPendiente(state);
             }
 
             if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") continue;
 
             this.reducirEstadosPorTurno(enemigo);
+
+            // Recuperar fuerza perdida temporalmente (ej. por Debilidad) al terminar el turno del enemigo
+            const recupFuerza = enemigo.estados.get("RECUPERAR_FUERZA") || 0;
+            if (recupFuerza > 0) {
+                enemigo.estados.delete("RECUPERAR_FUERZA");
+                this.colaActiva.encolarAlFinal(
+                    new AccionAplicarEstado(enemigo, "FUERZA", recupFuerza)
+                );
+                this.procesarColaPendiente(state);
+            }
 
             const info = ENEMIGOS_INFO[enemigo.enemigoId];
             if (info && info.patron.length > 0) {
@@ -1143,6 +2255,137 @@ export class CombatEngine {
         });
 
         this.verificarVictoriaCombate(state);
+    }
+
+    private static ejecutarAtaqueEnemigoContraJugadores(
+        state: SpireState,
+        enemigo: EnemyState
+    ): void {
+        const golpes = Math.max(1, enemigo.intencionGolpes || 1);
+        for (let hit = 1; hit <= golpes; hit++) {
+            state.jugadores.forEach((jugador) => {
+                if (enemigo.hp > 0 && jugador.hp > 0 && state.faseActual === "COMBAT") {
+                    this.colaActiva.emitirVisual({
+                        tipo: "ATAQUE_EJECUTADO",
+                        atacanteId: enemigo.uid,
+                        objetivoId: jugador.sessionId,
+                        indiceGolpe: hit,
+                        totalGolpes: golpes
+                    });
+                    this.colaActiva.encolarAlFinal(
+                        new AccionAplicarDanio(
+                            enemigo,
+                            jugador,
+                            enemigo.intencionValor,
+                            "ATAQUE_ENEMIGO"
+                        )
+                    );
+                    this.procesarColaPendiente(state);
+                }
+            });
+        }
+    }
+
+    private static aplicarEfectoIntencionEnemigo(
+        state: SpireState,
+        enemigo: EnemyState
+    ): void {
+        const efectos = enemigo.intencionEfectos;
+        if (!efectos || efectos.length === 0 || enemigo.hp <= 0 || state.faseActual !== "COMBAT") {
+            return;
+        }
+
+        for (const efecto of efectos) {
+            if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") break;
+
+            switch (efecto.tipo) {
+                case "APLICAR_ESTADO": {
+                    if (efecto.valor === 0) break;
+                    switch (efecto.objetivo) {
+                        case "PROPIO": {
+                            this.colaActiva.encolarAlFinal(
+                                new AccionAplicarEstado(enemigo, efecto.estadoId, efecto.valor)
+                            );
+                            break;
+                        }
+                        case "TODOS_ENEMIGOS": {
+                            state.enemigos.forEach((aliadoEnemigo) => {
+                                if (aliadoEnemigo.hp > 0) {
+                                    this.colaActiva.encolarAlFinal(
+                                        new AccionAplicarEstado(
+                                            aliadoEnemigo,
+                                            efecto.estadoId,
+                                            efecto.valor
+                                        )
+                                    );
+                                }
+                            });
+                            break;
+                        }
+                        case "TODOS_JUGADORES": {
+                            state.jugadores.forEach((jugador) => {
+                                if (jugador.hp > 0) {
+                                    this.colaActiva.encolarAlFinal(
+                                        new AccionAplicarEstado(
+                                            jugador,
+                                            efecto.estadoId,
+                                            efecto.valor
+                                        )
+                                    );
+                                }
+                            });
+                            break;
+                        }
+                    }
+                    break;
+                }
+                case "AGREGAR_CARTA_JUGADORES": {
+                    if (efecto.cantidad <= 0) break;
+                    state.jugadores.forEach((jugador) => {
+                        if (jugador.hp <= 0) return;
+                        if (efecto.destino === "PILA_ROBO") {
+                            this.colaActiva.encolarAlFinal(
+                                new AccionAgregarCartaAPilaRobo(
+                                    jugador,
+                                    efecto.cartaId,
+                                    efecto.cantidad
+                                )
+                            );
+                        } else if (efecto.destino === "DESCARTE") {
+                            this.colaActiva.encolarAlFinal(
+                                new AccionAgregarCartaADescarte(
+                                    jugador,
+                                    efecto.cartaId,
+                                    efecto.cantidad
+                                )
+                            );
+                        } else {
+                            this.colaActiva.encolarAlFinal(
+                                new AccionAgregarCartaAManoODescarte(
+                                    jugador,
+                                    efecto.cartaId,
+                                    efecto.cantidad
+                                )
+                            );
+                        }
+                    });
+                    break;
+                }
+                case "AGOTAR_DESCARTE_AZAR_JUGADORES": {
+                    if (efecto.cantidad <= 0) break;
+                    state.jugadores.forEach((jugador) => {
+                        if (jugador.hp > 0) {
+                            this.colaActiva.encolarAlFinal(
+                                new AccionAgotarCartaDescarteAzar(jugador, efecto.cantidad)
+                            );
+                        }
+                    });
+                    break;
+                }
+            }
+        }
+
+        this.procesarColaPendiente(state);
     }
 
     public static verificarVictoriaCombate(state: SpireState): void {

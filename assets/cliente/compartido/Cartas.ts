@@ -23,18 +23,24 @@ export interface IMejoraCartaConfig {
     costo?: number;
     costoOro?: number;
     agotar?: boolean;
+    innato?: boolean;
     minimoOtrasCartasEnMano?: number;
     descripcion: string;
     efectos: DescriptorEfecto[];
+    efectosAlDescartar?: DescriptorEfecto[];
 }
 
 export interface ICartaData {
     id: string;
     nombre: string;
     costo: number;
+    esCostoX?: boolean;
     costoOro?: number;
     reduccionCostoPorHpPerdido?: boolean;
+    reduccionCostoPorDescarteTurno?: boolean;
     requiereManoSoloAtaques?: boolean;
+    requierePilaRoboVacia?: boolean;
+    reduccionDanioAlJugar?: number;
     minimoOtrasCartasEnMano?: number;
     descripcion: string;
     sprite: string;
@@ -42,6 +48,8 @@ export interface ICartaData {
     calidad?: CalidadCarta;
     tipo: TipoCartaId;
     enPoolRecompensa: boolean;
+    /** Para maldiciones: si es false, no puede aparecer en eventos aleatorios (solo combates). Default: true */
+    enPoolEventos?: boolean;
     precioTienda?: number;
     objetivoSeleccion?: "ENEMIGO" | "ALIADO";
     soloMultijugador?: boolean;
@@ -54,6 +62,7 @@ export interface ICartaData {
     esDaga?: boolean;
     efectos: DescriptorEfecto[];
     efectosFinTurnoEnMano?: DescriptorEfecto[];
+    efectosAlDescartar?: DescriptorEfecto[];
     mejora?: IMejoraCartaConfig;
     esMejorada?: boolean;
     idMejora?: string;
@@ -64,6 +73,8 @@ export interface IInstanciaCartaParseada {
     cartaIdBase: string;
     encantamiento?: EncantamientoId;
     gratisEsteTurno: boolean;
+    gratisHastaJugar: boolean;
+    reduccionDanioCombate: number;
 }
 
 const PRECIOS_POR_CALIDAD: Record<CalidadCarta, number> = {
@@ -119,10 +130,12 @@ for (const base of TODAS_LAS_CARTAS_BASE) {
             costo: base.mejora.costo ?? base.costo,
             costoOro: base.mejora.costoOro ?? base.costoOro,
             agotar: base.mejora.agotar ?? base.agotar,
+            innato: base.mejora.innato ?? base.innato,
             minimoOtrasCartasEnMano:
                 base.mejora.minimoOtrasCartasEnMano ?? base.minimoOtrasCartasEnMano,
             descripcion: base.mejora.descripcion,
             efectos: base.mejora.efectos,
+            efectosAlDescartar: base.mejora.efectosAlDescartar ?? base.efectosAlDescartar,
             calidad: calidadFinal,
             soloMultijugador: esSoloMulti,
             enPoolRecompensa: false,
@@ -137,13 +150,38 @@ for (const base of TODAS_LAS_CARTAS_BASE) {
 }
 
 export function parsearCartaInstancia(rawId: string): IInstanciaCartaParseada {
-    if (!rawId) return { cartaIdBase: "", gratisEsteTurno: false };
+    if (!rawId) {
+        return {
+            cartaIdBase: "",
+            gratisEsteTurno: false,
+            gratisHastaJugar: false,
+            reduccionDanioCombate: 0
+        };
+    }
     let texto = rawId;
     let gratisEsteTurno = false;
+    let gratisHastaJugar = false;
+    let reduccionDanioCombate = 0;
 
-    if (texto.endsWith("~0")) {
-        gratisEsteTurno = true;
-        texto = texto.slice(0, -2);
+    let cambio = true;
+    while (cambio) {
+        cambio = false;
+        if (texto.endsWith("~0")) {
+            gratisEsteTurno = true;
+            texto = texto.slice(0, -2);
+            cambio = true;
+        } else if (texto.endsWith("~P")) {
+            gratisHastaJugar = true;
+            texto = texto.slice(0, -2);
+            cambio = true;
+        } else {
+            const matchDanio = /~D(\d+)$/.exec(texto);
+            if (matchDanio) {
+                reduccionDanioCombate = parseInt(matchDanio[1], 10) || 0;
+                texto = texto.slice(0, -matchDanio[0].length);
+                cambio = true;
+            }
+        }
     }
 
     const idxArroba = texto.indexOf("@");
@@ -151,20 +189,26 @@ export function parsearCartaInstancia(rawId: string): IInstanciaCartaParseada {
         return {
             cartaIdBase: texto.slice(0, idxArroba),
             encantamiento: texto.slice(idxArroba + 1) as EncantamientoId,
-            gratisEsteTurno
+            gratisEsteTurno,
+            gratisHastaJugar,
+            reduccionDanioCombate
         };
     }
 
-    return { cartaIdBase: texto, gratisEsteTurno };
+    return { cartaIdBase: texto, gratisEsteTurno, gratisHastaJugar, reduccionDanioCombate };
 }
 
 export function construirIdInstanciaCarta(
     cartaIdBase: string,
     encantamiento?: EncantamientoId,
-    gratisEsteTurno: boolean = false
+    gratisEsteTurno: boolean = false,
+    gratisHastaJugar: boolean = false,
+    reduccionDanioCombate: number = 0
 ): string {
     let res = cartaIdBase;
     if (encantamiento) res += `@${encantamiento}`;
+    if (reduccionDanioCombate > 0) res += `~D${Math.floor(reduccionDanioCombate)}`;
+    if (gratisHastaJugar) res += "~P";
     if (gratisEsteTurno) res += "~0";
     return res;
 }
@@ -182,14 +226,66 @@ export function esCartaGratisEsteTurno(rawId: string): boolean {
     return parsearCartaInstancia(rawId).gratisEsteTurno;
 }
 
+export function esCartaGratisHastaJugar(rawId: string): boolean {
+    return parsearCartaInstancia(rawId).gratisHastaJugar;
+}
+
+export function obtenerReduccionDanioCombateCarta(rawId: string): number {
+    return parsearCartaInstancia(rawId).reduccionDanioCombate;
+}
+
+export function incrementarReduccionDanioCarta(rawId: string, delta: number): string {
+    const parsed = parsearCartaInstancia(rawId);
+    return construirIdInstanciaCarta(
+        parsed.cartaIdBase,
+        parsed.encantamiento,
+        parsed.gratisEsteTurno,
+        parsed.gratisHastaJugar,
+        Math.max(0, parsed.reduccionDanioCombate + delta)
+    );
+}
+
+/** Limpia marcadores que expiran al terminar el turno (~0), preservando ~P, ~D y encantamientos */
 export function limpiarMarcadoresTemporalesCarta(rawId: string): string {
-    const { cartaIdBase, encantamiento } = parsearCartaInstancia(rawId);
-    return construirIdInstanciaCarta(cartaIdBase, encantamiento, false);
+    const { cartaIdBase, encantamiento, gratisHastaJugar, reduccionDanioCombate } =
+        parsearCartaInstancia(rawId);
+    return construirIdInstanciaCarta(
+        cartaIdBase,
+        encantamiento,
+        false,
+        gratisHastaJugar,
+        reduccionDanioCombate
+    );
+}
+
+/** Limpia marcadores temporales de costo (~0 y ~P) al jugarse la carta, preservando ~D y encantamientos */
+export function limpiarTodosMarcadoresTemporalesCarta(rawId: string): string {
+    const { cartaIdBase, encantamiento, reduccionDanioCombate } = parsearCartaInstancia(rawId);
+    return construirIdInstanciaCarta(cartaIdBase, encantamiento, false, false, reduccionDanioCombate);
 }
 
 export function marcarCartaGratisEsteTurno(rawId: string): string {
-    const { cartaIdBase, encantamiento } = parsearCartaInstancia(rawId);
-    return construirIdInstanciaCarta(cartaIdBase, encantamiento, true);
+    const { cartaIdBase, encantamiento, gratisHastaJugar, reduccionDanioCombate } =
+        parsearCartaInstancia(rawId);
+    return construirIdInstanciaCarta(
+        cartaIdBase,
+        encantamiento,
+        true,
+        gratisHastaJugar,
+        reduccionDanioCombate
+    );
+}
+
+export function marcarCartaGratisHastaJugar(rawId: string): string {
+    const { cartaIdBase, encantamiento, gratisEsteTurno, reduccionDanioCombate } =
+        parsearCartaInstancia(rawId);
+    return construirIdInstanciaCarta(
+        cartaIdBase,
+        encantamiento,
+        gratisEsteTurno,
+        true,
+        reduccionDanioCombate
+    );
 }
 
 export function puedeEncantarseCarta(rawId: string): boolean {
@@ -199,7 +295,13 @@ export function puedeEncantarseCarta(rawId: string): boolean {
 
 export function aplicarEncantamientoCarta(rawId: string, encantamiento: EncantamientoId): string {
     const parsed = parsearCartaInstancia(rawId);
-    return construirIdInstanciaCarta(parsed.cartaIdBase, encantamiento, parsed.gratisEsteTurno);
+    return construirIdInstanciaCarta(
+        parsed.cartaIdBase,
+        encantamiento,
+        parsed.gratisEsteTurno,
+        parsed.gratisHastaJugar,
+        parsed.reduccionDanioCombate
+    );
 }
 
 export function puedeMejorarseCarta(rawId: string): boolean {
@@ -217,7 +319,13 @@ export function obtenerIdCartaMejoradaPreservandoExtras(rawId: string): string |
     const parsed = parsearCartaInstancia(rawId);
     const mejorada = obtenerCartaMejorada(rawId);
     if (!mejorada) return undefined;
-    return construirIdInstanciaCarta(mejorada.id, parsed.encantamiento, parsed.gratisEsteTurno);
+    return construirIdInstanciaCarta(
+        mejorada.id,
+        parsed.encantamiento,
+        parsed.gratisEsteTurno,
+        parsed.gratisHastaJugar,
+        parsed.reduccionDanioCombate
+    );
 }
 
 export function obtenerPrecioCarta(rawId: string): number {
@@ -232,9 +340,10 @@ export function obtenerMazoInicial(personajeId: string): string[] {
 }
 
 export function obtenerMaldicionAleatoria(): string {
-    if (CARTAS_MALDICION.length === 0) return "maldicion_herida";
-    const idx = Math.floor(Math.random() * CARTAS_MALDICION.length);
-    return CARTAS_MALDICION[idx].id;
+    const elegibles = CARTAS_MALDICION.filter((c) => c.enPoolEventos !== false);
+    if (elegibles.length === 0) return "maldicion_herida";
+    const idx = Math.floor(Math.random() * elegibles.length);
+    return elegibles[idx].id;
 }
 
 export function obtenerPoderAleatorio(

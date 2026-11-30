@@ -4,10 +4,16 @@ import {
     PersonajeId,
     PERSONAJES_INFO,
     ECONOMIA_CONFIG,
-    TipoAccionReliquiaPendiente
+    TipoAccionReliquiaPendiente,
+    TipoSeleccionManoPendiente
 } from "../../../../assets/cliente/compartido/GameTypes";
+import { DescriptorEfecto } from "../../../../assets/cliente/compartido/CondicionesYEfectos";
 import { EstadoNodoMapa, TipoNodoMapa } from "../../../../assets/cliente/compartido/Mapa";
-import { AmbientacionId, TipoIntencion } from "../../../../assets/cliente/compartido/Enemigos";
+import {
+    AmbientacionId,
+    IEfectoIntencionResuelto,
+    TipoIntencion
+} from "../../../../assets/cliente/compartido/Enemigos";
 
 export class MapNodeState extends Schema {
     @type("string") id: string = "";
@@ -34,6 +40,16 @@ export class EnemyState extends Schema {
     @type({ map: "number" }) estados = new MapSchema<number>();
 
     indicePatron: number = 0;
+    intencionBloqueo: number = 0;
+    intencionEfectos: IEfectoIntencionResuelto[] = [];
+}
+
+export interface ISeleccionManoPendienteInterna {
+    tipo: TipoSeleccionManoPendiente;
+    cantidad: number;
+    titulo: string;
+    efectosAlCompletar: DescriptorEfecto[];
+    paramNumero?: number;
 }
 
 export class PlayerState extends Schema {
@@ -49,6 +65,8 @@ export class PlayerState extends Schema {
     @type("number") energiaMax: number = 3;
     @type("number") oro: number = ECONOMIA_CONFIG.ORO_INICIAL;
     @type("number") hpPerdidoCombate: number = 0;
+    @type("number") ataquesJugadosTurno: number = 0;
+    @type("number") cartasDescartadasTurno: number = 0;
 
     @type("boolean") turnoTerminado: boolean = false;
     @type("string") nodoVotadoId: string = "";
@@ -84,6 +102,10 @@ export class PlayerState extends Schema {
     @type("string") accionReliquiaPendienteParam: string = "";
     @type("number") accionReliquiaPendienteRestantes: number = 0;
 
+    @type("string") seleccionManoPendienteTipo: TipoSeleccionManoPendiente = "";
+    @type("number") seleccionManoPendienteCantidad: number = 0;
+    @type("string") seleccionManoPendienteTitulo: string = "";
+
     @type("number") cantPilaRobo: number = 0;
     @type("number") cantDescarte: number = 0;
     @type("number") cantAgotadas: number = 0;
@@ -92,13 +114,19 @@ export class PlayerState extends Schema {
     descarteInterno: string[] = [];
     agotadasInterno: string[] = [];
     cartasJugadasTurno: number = 0;
-    ataquesJugadosTurno: number = 0;
     cartasJugadasCombate: number = 0;
+    descartoEnTurno: boolean = false;
+
     colaAccionesReliquiaPendientes: {
         tipo: TipoAccionReliquiaPendiente;
         param: string;
         restantes: number;
     }[] = [];
+
+    seleccionManoPendienteEfectosAlCompletar: DescriptorEfecto[] = [];
+    seleccionManoPendienteParamNumero: number = 0;
+    colaSeleccionesManoPendientes: ISeleccionManoPendienteInterna[] = [];
+    pesadillasPendientes: { cartaId: string; cantidad: number }[] = [];
 
     public aplicarDatosPersonaje(personajeId: PersonajeId) {
         const info = PERSONAJES_INFO[personajeId];

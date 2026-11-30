@@ -15,6 +15,8 @@ export interface IReglaAparicionNodo {
     min: number;
     max: number;
     probabilidad: number;
+    /** Piso mínimo (inclusive) a partir del cual puede aparecer este tipo de nodo */
+    pisoMinimo?: number;
 }
 
 export const CONFIG_MAPA = {
@@ -28,6 +30,8 @@ export const CONFIG_MAPA = {
     COLUMNAS: 5,
     MIN_HOJAS_INICIO: 3,
     MAX_HOJAS_INICIO: 4,
+    /** Fila (piso) mínima a partir de la cual pueden aparecer combates Élite */
+    PISO_MINIMO_ELITE: 5,
     SEGUNDOS_CUENTA_REGRESIVA: 3,
     PROBABILIDAD_INTERROGANTE_FALSO: 3
 };
@@ -36,9 +40,13 @@ export function obtenerCantidadPisosMapa(numeroMapa: number = 1): number {
     return CONFIG_MAPA.PISOS_POR_MAPA[numeroMapa] || CONFIG_MAPA.CANTIDAD_PISOS;
 }
 
+export function obtenerPisoCentralMapa(totalPisos: number): number {
+    return Math.ceil(totalPisos / 2);
+}
+
 export const REGLAS_NODOS_MAPA: Partial<Record<TipoNodoMapa, IReglaAparicionNodo>> = {
     EVENTO: { min: 4, max: 7, probabilidad: 35 },
-    ELITE: { min: 3, max: 5, probabilidad: 25 },
+    ELITE: { min: 3, max: 5, probabilidad: 25, pisoMinimo: CONFIG_MAPA.PISO_MINIMO_ELITE },
     TIENDA: { min: 3, max: 5, probabilidad: 20 },
     COFRE: { min: 3, max: 4, probabilidad: 15 },
     HOGUERA: { min: 4, max: 5, probabilidad: 20 }
@@ -133,8 +141,15 @@ export function generarMapaRun(numeroMapa: number = 1): INodoMapaData[] {
         nodo.siguientesIds.push(nodoJefe.id);
     }
 
+    // 3.5. Fila central (mitad del mapa): todos los nodos son COFRE para garantizar un cofre en todo camino
+    const pisoCentral = obtenerPisoCentralMapa(totalPisos);
+    const nodosPisoCentral = Array.from(mapaPorPiso.get(pisoCentral)!.values());
+    for (const nodo of nodosPisoCentral) {
+        nodo.tipo = "COFRE";
+    }
+
     // 4. Distribuir tipos intermedios y camuflar interrogantes falsos
-    distribuirTiposNodosIntermedios(mapaPorPiso, totalPisos);
+    distribuirTiposNodosIntermedios(mapaPorPiso, totalPisos, pisoCentral);
 
     const resultado: INodoMapaData[] = [];
     for (let p = 1; p <= totalPisos; p++) {
@@ -146,10 +161,12 @@ export function generarMapaRun(numeroMapa: number = 1): INodoMapaData[] {
 
 function distribuirTiposNodosIntermedios(
     mapaPorPiso: Map<number, Map<number, INodoMapaData>>,
-    totalPisos: number
+    totalPisos: number,
+    pisoCentral: number
 ) {
     const nodosIntermedios: INodoMapaData[] = [];
     for (let p = 2; p <= totalPisos - 2; p++) {
+        if (p === pisoCentral) continue;
         nodosIntermedios.push(...Array.from(mapaPorPiso.get(p)!.values()));
     }
     mezclarArray(nodosIntermedios);
@@ -158,9 +175,15 @@ function distribuirTiposNodosIntermedios(
     const entradasReglas = Object.entries(REGLAS_NODOS_MAPA) as [TipoNodoMapa, IReglaAparicionNodo][];
     entradasReglas.forEach(([tipo]) => (conteoActual[tipo] = 0));
 
-    for (const [tipo, regla] of entradasReglas) {
+    // Asignar mínimos priorizando reglas con restricción de piso mínimo
+    const entradasOrdenadasMin = [...entradasReglas].sort(
+        ([, a], [, b]) => (b.pisoMinimo ?? 0) - (a.pisoMinimo ?? 0)
+    );
+
+    for (const [tipo, regla] of entradasOrdenadasMin) {
         for (const nodo of nodosIntermedios) {
             if (conteoActual[tipo] >= regla.min) break;
+            if (regla.pisoMinimo !== undefined && nodo.piso < regla.pisoMinimo) continue;
             if (nodo.tipo === "COMBATE") {
                 nodo.tipo = tipo;
                 conteoActual[tipo]++;
@@ -173,6 +196,7 @@ function distribuirTiposNodosIntermedios(
 
         for (const [tipo, regla] of entradasReglas) {
             if (conteoActual[tipo] >= regla.max) continue;
+            if (regla.pisoMinimo !== undefined && nodo.piso < regla.pisoMinimo) continue;
             if (Math.random() * 100 < regla.probabilidad) {
                 nodo.tipo = tipo;
                 conteoActual[tipo]++;

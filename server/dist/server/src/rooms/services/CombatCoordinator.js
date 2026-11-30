@@ -1,7 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.CombatCoordinator = void 0;
-const SpireState_1 = require("../schema/SpireState");
 const Enemigos_1 = require("../../../../assets/cliente/compartido/Enemigos");
 const CombatEngine_1 = require("../../engine/CombatEngine");
 const RelicEngine_1 = require("../../engine/RelicEngine");
@@ -12,38 +11,29 @@ class CombatCoordinator {
         this.onEmitirSecuenciaVisual = onEmitirSecuenciaVisual;
     }
     iniciarCombate(tipoCombate = "COMBATE") {
+        this.state.combateFinalizando = false;
         this.state.faseActual = "COMBAT";
         this.state.turnoNumero = 1;
         this.state.esCombateElite = tipoCombate === "ELITE";
         this.state.esCombateJefe = tipoCombate === "JEFE";
         this.state.enemigos.clear();
-        const cantidadJugadores = Math.max(1, this.state.jugadores.size);
-        const idsEnemigos = (0, Enemigos_1.obtenerEncuentroAleatorio)(tipoCombate, this.state.pisoActual);
+        const idsEnemigos = (0, Enemigos_1.obtenerEncuentroAleatorio)(tipoCombate, this.state.ambientacionActual);
         idsEnemigos.forEach((enemigoId, index) => {
-            const info = Enemigos_1.ENEMIGOS_INFO[enemigoId];
-            if (!info)
-                return;
-            const enemigo = new SpireState_1.EnemyState();
-            enemigo.uid = `enemigo_${index}_${Date.now()}`;
-            enemigo.enemigoId = info.id;
-            enemigo.nombre = info.nombre;
-            enemigo.hpMax = info.hpBase * cantidadJugadores;
-            enemigo.hp = enemigo.hpMax;
-            enemigo.indicePatron = 0;
-            enemigo.intencionTipo = info.patron[0].tipo;
-            enemigo.intencionValor = info.patron[0].valor;
-            this.state.enemigos.push(enemigo);
+            const enemigo = CombatEngine_1.CombatEngine.crearInstanciaEnemigo(enemigoId, this.state, `enemigo_${index}_${Date.now()}`);
+            if (enemigo) {
+                this.state.enemigos.push(enemigo);
+            }
         });
         this.state.jugadores.forEach((j) => {
+            CombatEngine_1.CombatEngine.limpiarSeleccionesManoPendientes(j);
             if (j.hp > 0) {
                 CombatEngine_1.CombatEngine.prepararMazoCombate(j);
+                RelicEngine_1.RelicEngine.reiniciarContadoresCombate(j);
                 j.energia = j.energiaMax;
                 j.turnoTerminado = false;
             }
         });
-        // 1. Disparar AL_INICIAR_COMBATE antes del primer robo (permite que reliquias sumen energía, bloqueo o cartas extra)
         RelicEngine_1.RelicEngine.dispararParaTodos("AL_INICIAR_COMBATE", this.state);
-        // 2. Iniciar el Turno 1 conservando el bloqueo/energía ganados por reliquias de inicio de combate
         this.iniciarNuevoTurnoJugadores(true);
         this.despacharVisualesYRecompensas();
     }
@@ -56,16 +46,40 @@ class CombatCoordinator {
             this.despacharVisualesYRecompensas();
         }
     }
+    resolverSeleccionMano(sessionId, indicesMano) {
+        const jugador = this.state.jugadores.get(sessionId);
+        if (!jugador)
+            return;
+        if (jugador.seleccionManoPendienteTipo === "RETENER") {
+            const indicesRetener = CombatEngine_1.CombatEngine.resolverSeleccionRetencion(this.state, jugador, indicesMano);
+            if (indicesRetener !== null) {
+                this.finalizarTurnoJugadorConfirmado(jugador, indicesRetener);
+            }
+            return;
+        }
+        const resuelto = CombatEngine_1.CombatEngine.resolverSeleccionMano(this.state, jugador, indicesMano);
+        if (resuelto) {
+            this.despacharVisualesYRecompensas();
+        }
+    }
     terminarTurnoJugador(sessionId) {
         if (this.state.faseActual !== "COMBAT")
             return;
         const jugador = this.state.jugadores.get(sessionId);
         if (!jugador || jugador.hp <= 0 || jugador.turnoTerminado)
             return;
+        if (jugador.seleccionManoPendienteTipo)
+            return;
+        const retencion = jugador.estados.get("RETENCION") || 0;
+        if (retencion > 0 && CombatEngine_1.CombatEngine.iniciarSeleccionRetencionFinTurno(jugador, retencion)) {
+            return;
+        }
+        this.finalizarTurnoJugadorConfirmado(jugador);
+    }
+    finalizarTurnoJugadorConfirmado(jugador, indicesRetener) {
         jugador.turnoTerminado = true;
-        // Disparar reliquias AL_TERMINAR_TURNO y verificar si alguna mató al último enemigo
         RelicEngine_1.RelicEngine.dispararParaJugador("AL_TERMINAR_TURNO", this.state, jugador);
-        CombatEngine_1.CombatEngine.descartarMano(jugador);
+        CombatEngine_1.CombatEngine.descartarMano(jugador, this.state, indicesRetener);
         CombatEngine_1.CombatEngine.verificarVictoriaCombate(this.state);
         this.verificarFinTurnoJugadores();
         this.despacharVisualesYRecompensas();
@@ -80,13 +94,11 @@ class CombatCoordinator {
         });
         if (!todosTerminaron)
             return;
-        // Reducir estados de los jugadores al cierre de su fase de turno
         this.state.jugadores.forEach((j) => {
             if (j.hp > 0) {
                 CombatEngine_1.CombatEngine.reducirEstadosPorTurno(j);
             }
         });
-        // Ejecutar turno de los enemigos
         CombatEngine_1.CombatEngine.ejecutarTurnoEnemigos(this.state);
         if (this.state.faseActual !== "COMBAT") {
             return;
@@ -103,19 +115,54 @@ class CombatCoordinator {
                 return;
             }
             if (!esPrimerTurno) {
-                j.bloqueo = 0;
+                const mantenerBloqueo = j.estados.get("MANTENER_BLOQUEO") || 0;
+                if (mantenerBloqueo > 0) {
+                    if (mantenerBloqueo > 1) {
+                        j.estados.set("MANTENER_BLOQUEO", mantenerBloqueo - 1);
+                    }
+                    else {
+                        j.estados.delete("MANTENER_BLOQUEO");
+                    }
+                }
+                else {
+                    j.bloqueo = 0;
+                }
+                const intangible = j.estados.get("INTANGIBLE") || 0;
+                if (intangible > 1) {
+                    j.estados.set("INTANGIBLE", intangible - 1);
+                }
+                else if (intangible === 1) {
+                    j.estados.delete("INTANGIBLE");
+                }
                 j.energia = j.energiaMax;
             }
             j.turnoTerminado = false;
             j.cartasJugadasTurno = 0;
             j.ataquesJugadosTurno = 0;
+            j.cartasDescartadasTurno = 0;
+            j.descartoEnTurno = false;
+            RelicEngine_1.RelicEngine.actualizarContadoresInicioTurno(j, this.state.turnoNumero);
             CombatEngine_1.CombatEngine.procesarInicioTurno(j, this.state);
-            // Si murió por veneno al iniciar su turno, AccionProcesarMuerte ya marcó turnoTerminado = true
             if (j.hp <= 0)
                 return;
-            CombatEngine_1.CombatEngine.robarCartas(j, 5);
+            let roboExtra = 0;
+            if (!esPrimerTurno) {
+                roboExtra = j.estados.get("ROBAR_SIGUIENTE_TURNO") || 0;
+                if (roboExtra > 0) {
+                    j.estados.delete("ROBAR_SIGUIENTE_TURNO");
+                }
+            }
+            const cantRobar = esPrimerTurno
+                ? Math.min(10, Math.max(5, CombatEngine_1.CombatEngine.contarInnatasEnPila(j)))
+                : 5 + roboExtra;
+            CombatEngine_1.CombatEngine.robarCartas(j, cantRobar);
+            if (!esPrimerTurno) {
+                const cantTrade = j.estados.get("TRADE") || 0;
+                if (cantTrade > 0) {
+                    CombatEngine_1.CombatEngine.iniciarTradeInicioTurno(this.state, j, cantTrade);
+                }
+            }
         });
-        // Verificar si todos los jugadores murieron por veneno al inicio del turno
         CombatEngine_1.CombatEngine.verificarVictoriaCombate(this.state);
         if (this.state.faseActual !== "COMBAT")
             return;
@@ -128,6 +175,7 @@ class CombatCoordinator {
             this.onEmitirSecuenciaVisual(eventos);
         }
         if (this.state.faseActual === "REWARD") {
+            this.state.jugadores.forEach((j) => CombatEngine_1.CombatEngine.limpiarSeleccionesManoPendientes(j));
             this.onEntrarEnFaseRecompensa();
         }
     }

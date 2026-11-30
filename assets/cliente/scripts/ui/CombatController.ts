@@ -14,8 +14,10 @@ import {
 } from "../../compartido/GameTypes";
 import {
     esCartaGratisEsteTurno,
+    esCartaGratisHastaJugar,
     obtenerDataCarta,
-    obtenerEncantamientoCarta
+    obtenerEncantamientoCarta,
+    obtenerReduccionDanioCombateCarta
 } from "../../compartido/Cartas";
 import { CalculadoraCombate } from "../../compartido/CalculadoraCombate";
 import { NOMBRES_AMBIENTACION } from "../../compartido/Enemigos";
@@ -67,7 +69,6 @@ export class CombatController extends Component {
     private ultimasPosicionesCartasMano: Vec3[] = [];
     private ultimaPosCartaJugadaMundo: { indiceMano: number; pos: Vec3; timestamp: number } | null = null;
 
-    // Control de "slots fantasma" para revelar cada carta en el instante exacto en que aterriza
     private cartasOcultasAlFinalMano: number = 0;
     private cartasEnVueloRobo: number = 0;
     private lotesRoboPendientes: string[][] = [];
@@ -82,7 +83,6 @@ export class CombatController extends Component {
         this.secuenciador = new CombatSequencer(
             (id) => this.vistasEnemigos.get(id) || this.vistasAliados.get(id),
             () => {
-                // Red de seguridad: si no quedó ningún vuelo pendiente, asegurar toda la mano visible
                 if (this.cartasEnVueloRobo === 0 && this.lotesRoboPendientes.length === 0) {
                     this.cartasOcultasAlFinalMano = 0;
                 }
@@ -133,10 +133,8 @@ export class CombatController extends Component {
         const miId = NetworkManager.instance?.room?.sessionId;
 
         if (miId && this.vfxCartas && eventos && eventos.length > 0) {
-            // 1. Capturamos las posiciones actuales de la mano ANTES de que llegue el nuevo estado
             this.capturarPosicionesActualesMano();
 
-            // 2. Contamos cuántas cartas nuevas se van a robar en este lote para reservar sus slots
             let totalRobosEnLote = 0;
             for (const ev of eventos) {
                 if (ev.tipo === "CARTAS_ROBADAS" && ev.jugadorId === miId) {
@@ -217,7 +215,6 @@ export class CombatController extends Component {
                     const pos = this.obtenerPosicionCartaEnMano(item.indiceMano);
                     const delay = orden * 0.045;
 
-                    // Oculta la carta saliente de inmediato para que no se duplique durante el vuelo
                     if (mostrarSobreManoVieja) {
                         const nodo = this.nodosCartas[item.indiceMano];
                         if (nodo && nodo.isValid && nodo.active) {
@@ -250,7 +247,6 @@ export class CombatController extends Component {
                 if (this.estadoManoListoParaRobo) {
                     this.procesarLotesRoboPendientes();
                 } else {
-                    // Respaldo de seguridad por si el estado demorara en llegar
                     this.scheduleOnce(() => {
                         if (this.lotesRoboPendientes.length > 0) {
                             this.estadoManoListoParaRobo = true;
@@ -276,7 +272,6 @@ export class CombatController extends Component {
             return;
         }
 
-        // Forzamos el Layout para garantizar que cada slot tenga su worldPosition final exacta
         this.contenedorMano?.getComponent(Layout)?.updateLayout(true);
 
         const totalMano = miJugador.mano.length;
@@ -459,9 +454,13 @@ export class CombatController extends Component {
             }
 
             if (esYo) {
+                const esperandoSeleccion = Boolean(j.seleccionManoPendienteTipo);
                 if (this.btnTerminarTurno && this.labelBtnTerminarTurno) {
-                    this.btnTerminarTurno.interactable = !j.turnoTerminado && j.hp > 0;
-                    this.labelBtnTerminarTurno.string = j.turnoTerminado
+                    this.btnTerminarTurno.interactable =
+                        !j.turnoTerminado && j.hp > 0 && !esperandoSeleccion;
+                    this.labelBtnTerminarTurno.string = esperandoSeleccion
+                        ? "Elegí tus cartas..."
+                        : j.turnoTerminado
                         ? "Esperando aliados..."
                         : "Terminar Turno";
                 }
@@ -515,6 +514,7 @@ export class CombatController extends Component {
         }
 
         let totalAtaquesEnMano = 0;
+        let totalHabilidadesEnMano = 0;
         let todasSonAtaque = miJugador.mano.length > 0;
         for (let i = 0; i < miJugador.mano.length; i++) {
             const c = obtenerDataCarta(miJugador.mano[i]);
@@ -522,8 +522,13 @@ export class CombatController extends Component {
                 totalAtaquesEnMano++;
             } else {
                 todasSonAtaque = false;
+                if (c?.tipo === "HABILIDAD") {
+                    totalHabilidadesEnMano++;
+                }
             }
         }
+
+        const bloqueadoPorSeleccion = Boolean(miJugador.seleccionManoPendienteTipo);
 
         this.nodosCartas.forEach((nodo, i) => {
             if (i >= miJugador.mano.length) {
@@ -542,34 +547,51 @@ export class CombatController extends Component {
             const cardView = nodo.getComponent(CardView);
             const encantamiento = obtenerEncantamientoCarta(rawCartaId);
             const gratisEsteTurno = esCartaGratisEsteTurno(rawCartaId);
+            const gratisHastaJugar = esCartaGratisHastaJugar(rawCartaId);
 
             const costoReal = CalculadoraCombate.calcularCostoCarta(
                 data.costo,
                 data.reduccionCostoPorHpPerdido,
                 miJugador.hpPerdidoCombate || 0,
                 encantamiento,
-                gratisEsteTurno
+                gratisEsteTurno,
+                data.reduccionCostoPorDescarteTurno,
+                miJugador.cartasDescartadasTurno || 0,
+                gratisHastaJugar,
+                Boolean(data.esCostoX)
             );
 
-            const alcanzaEnergia = miJugador.energia >= costoReal;
+            const alcanzaEnergia = Boolean(data.esCostoX) || miJugador.energia >= costoReal;
             const alcanzaOro = !data.costoOro || miJugador.oro >= data.costoOro;
             const cumpleObjetivoAliado =
                 data.objetivoSeleccion !== "ALIADO" || hayOtroAliadoVivo;
             const cumpleRequisitoClash =
                 !data.requiereManoSoloAtaques || todasSonAtaque;
+            const cumplePilaRoboVacia =
+                !data.requierePilaRoboVacia || (miJugador.cantPilaRobo || 0) === 0;
+            const cumpleMinimoOtrasCartas =
+                !data.minimoOtrasCartasEnMano ||
+                miJugador.mano.length - 1 >= data.minimoOtrasCartasEnMano;
 
             const puedePagarse =
                 !miJugador.turnoTerminado &&
+                !bloqueadoPorSeleccion &&
                 !data.injugable &&
                 alcanzaEnergia &&
                 alcanzaOro &&
                 cumpleObjetivoAliado &&
-                cumpleRequisitoClash;
+                cumpleRequisitoClash &&
+                cumplePilaRoboVacia &&
+                cumpleMinimoOtrasCartas;
 
             const otrosAtaquesEnMano =
                 data.tipo === "ATAQUE"
                     ? Math.max(0, totalAtaquesEnMano - 1)
                     : totalAtaquesEnMano;
+            const otrasHabilidadesEnMano =
+                data.tipo === "HABILIDAD"
+                    ? Math.max(0, totalHabilidadesEnMano - 1)
+                    : totalHabilidadesEnMano;
 
             cardView?.configurar(
                 i,
@@ -592,14 +614,19 @@ export class CombatController extends Component {
                 {
                     bloqueoLanzador: miJugador.bloqueo,
                     ataquesEnMano: otrosAtaquesEnMano,
-                    hpPerdidoCombate: miJugador.hpPerdidoCombate || 0
+                    habilidadesEnMano: otrasHabilidadesEnMano,
+                    ataquesJugadosTurno: miJugador.ataquesJugadosTurno || 0,
+                    cartasDescartadasTurno: miJugador.cartasDescartadasTurno || 0,
+                    hpPerdidoCombate: miJugador.hpPerdidoCombate || 0,
+                    energiaActual: miJugador.energia,
+                    reduccionDanioCombate: obtenerReduccionDanioCombateCarta(rawCartaId)
                 },
                 encantamiento,
-                gratisEsteTurno
+                gratisEsteTurno,
+                gratisHastaJugar
             );
         });
 
-        // Recalcula el Layout en el acto para conocer la posición exacta de cada carta (incluida las ocultas)
         this.contenedorMano.getComponent(Layout)?.updateLayout(true);
         this.aplicarVisibilidadSlotsOcultos(miJugador.mano.length);
 

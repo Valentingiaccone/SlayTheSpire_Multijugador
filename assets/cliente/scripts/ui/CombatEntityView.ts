@@ -24,7 +24,12 @@ const { ccclass, property } = _decorator;
 const ORDEN_ESTADOS: EstadoId[] = [
     "FUERZA",
     "FUERZA_TEMPORAL",
+    "RECUPERAR_FUERZA",
     "DESTREZA",
+    "PRECISION_DAGAS",
+    "MANTENER_BLOQUEO",
+    "BLOQUEO_SIGUIENTE_TURNO",
+    "ENERGIA_SIGUIENTE_TURNO",
     "VULNERABLE",
     "DEBIL",
     "ESPINAS",
@@ -32,7 +37,29 @@ const ORDEN_ESTADOS: EstadoId[] = [
     "AVARICIA",
     "ARRIESGAR_GANAR",
     "SIN_ROBO",
-    "COMBUSTION"
+    "COMBUSTION",
+    "HERIR",
+    "ENFURECER",
+    "ESCUDO_COMPARTIDO",
+    "INVOCAR_LARRY_AL_DANIO",
+    "CAPARAZON",
+    "VUELO",
+    "QUEMAR",
+    "BLINDAJE",
+    "AGREGAR_DAGA",
+    "ROBAR_SIGUIENTE_TURNO",
+    "ENVENENAR_A_TODOS",
+    "RETENCION",
+    "ATACAR_AL_JUGAR",
+    "ESCUDO_AL_JUGAR",
+    "PESADILLA",
+    "DOBLE_DANIO_PROXIMO_TURNO",
+    "DOBLE_DANIO_TURNO",
+    "TRADE",
+    "INTANGIBLE",
+    "DETERIORO",
+    "DOBLE_HABILIDAD_TURNO",
+    "EXPLOSION_CORPORAL"
 ];
 
 @ccclass("CombatEntityView")
@@ -193,23 +220,27 @@ export class CombatEntityView extends Component {
         let colorTexto = new Color(255, 255, 255);
         const golpes = enemigo.intencionGolpes || 1;
 
-        if (enemigo.intencionTipo === "ATACAR" || enemigo.intencionTipo === "ATACAR_Y_BLOQUEAR") {
+        const esIntencionAtaque =
+            enemigo.intencionTipo === "ATACAR" ||
+            enemigo.intencionTipo === "ATACAR_Y_BLOQUEAR" ||
+            enemigo.intencionTipo === "ATACAR_Y_EFECTO";
+
+        if (esIntencionAtaque) {
             const danioReal = CalculadoraCombate.calcularDanioAtaque(
                 enemigo.intencionValor,
                 enemigo.estados,
                 estadosMiJugador
             );
             valorMostrar = danioReal;
-            textoValor =
-                golpes > 1 && enemigo.intencionTipo === "ATACAR"
-                    ? `${danioReal}x${golpes}`
-                    : `${danioReal}`;
+            textoValor = golpes > 1 ? `${danioReal}x${golpes}` : `${danioReal}`;
 
             if (danioReal > enemigo.intencionValor) {
                 colorTexto = new Color(255, 120, 120);
             } else if (danioReal < enemigo.intencionValor) {
                 colorTexto = new Color(140, 220, 255);
             }
+        } else if (enemigo.intencionTipo === "EFECTO" || enemigo.intencionTipo === "ESTUNEADO") {
+            textoValor = "";
         }
 
         const descripcion = info.construirDescripcion(

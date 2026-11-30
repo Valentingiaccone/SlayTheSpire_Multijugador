@@ -5,12 +5,16 @@ const colyseus_1 = require("colyseus");
 const SpireState_1 = require("./schema/SpireState");
 const GameTypes_1 = require("../../../assets/cliente/compartido/GameTypes");
 const Cartas_1 = require("../../../assets/cliente/compartido/Cartas");
+const Mapa_1 = require("../../../assets/cliente/compartido/Mapa");
 const MapService_1 = require("./services/MapService");
 const ChestService_1 = require("./services/ChestService");
 const RewardService_1 = require("./services/RewardService");
 const CampfireService_1 = require("./services/CampfireService");
 const ShopService_1 = require("./services/ShopService");
+const EventService_1 = require("./services/EventService");
 const CombatCoordinator_1 = require("./services/CombatCoordinator");
+const RelicEngine_1 = require("../engine/RelicEngine");
+const CombatEngine_1 = require("../engine/CombatEngine");
 class SpireRoom extends colyseus_1.Room {
     constructor() {
         super(...arguments);
@@ -19,6 +23,16 @@ class SpireRoom extends colyseus_1.Room {
     onCreate() {
         this.setState(new SpireState_1.SpireState());
         const avanzarAlMapa = () => {
+            if (this.state.esCombateJefe) {
+                this.state.esCombateJefe = false;
+                if (this.state.mapaActual < Mapa_1.CONFIG_MAPA.TOTAL_MAPAS) {
+                    this.mapService.avanzarAlSiguienteMapa();
+                }
+                else {
+                    this.state.faseActual = "VICTORY";
+                }
+                return;
+            }
             this.mapService.desbloquearSiguientesNodos();
             this.mapService.abrirFaseMapa();
         };
@@ -27,6 +41,7 @@ class SpireRoom extends colyseus_1.Room {
         this.rewardService = new RewardService_1.RewardService(this.state, avanzarAlMapa);
         this.campfireService = new CampfireService_1.CampfireService(this.state, avanzarAlMapa);
         this.shopService = new ShopService_1.ShopService(this.state, avanzarAlMapa);
+        this.eventService = new EventService_1.EventService(this.state, this.clock, avanzarAlMapa);
         this.combatCoordinator = new CombatCoordinator_1.CombatCoordinator(this.state, () => this.rewardService.prepararRecompensas(), (eventos) => this.broadcast(GameTypes_1.MENSAJES.SECUENCIA_COMBATE, eventos));
         this.registrarMensajes();
     }
@@ -46,6 +61,7 @@ class SpireRoom extends colyseus_1.Room {
         if (this.state.jugadores.size === 0) {
             this.mapService.cancelarCuentaRegresiva();
             this.chestService.cancelarCuentaRegresiva();
+            this.eventService.cancelarCuentaRegresiva();
             return;
         }
         switch (this.state.faseActual) {
@@ -70,6 +86,9 @@ class SpireRoom extends colyseus_1.Room {
                 break;
             case "SHOP":
                 this.shopService.verificarFinTienda();
+                break;
+            case "EVENT":
+                this.eventService.verificarFinEvento();
                 break;
         }
     }
@@ -103,6 +122,11 @@ class SpireRoom extends colyseus_1.Room {
                 return;
             this.combatCoordinator.jugarCarta(client.sessionId, data.indiceMano, data.objetivoId);
         });
+        this.onMessage(GameTypes_1.MENSAJES.RESOLVER_SELECCION_MANO, (client, data) => {
+            if (!Array.isArray(data?.indicesMano))
+                return;
+            this.combatCoordinator.resolverSeleccionMano(client.sessionId, data.indicesMano);
+        });
         this.onMessage(GameTypes_1.MENSAJES.ELEGIR_RECOMPENSA, (client, data) => {
             this.rewardService.elegirRecompensa(client.sessionId, data?.cartaId ?? null, Boolean(data?.tomarReliquia), Boolean(data?.tomarOro));
         });
@@ -135,7 +159,62 @@ class SpireRoom extends colyseus_1.Room {
         this.onMessage(GameTypes_1.MENSAJES.SALIR_TIENDA, (client) => {
             this.shopService.salirTienda(client.sessionId);
         });
-        // ================= ATAJOS DE DESARROLLO LOCAL (SOLO PARA TESTEO) =================
+        this.onMessage(GameTypes_1.MENSAJES.ACCION_EVENTO, (client, data) => {
+            this.eventService.procesarAccionIndividual(client.sessionId, data);
+        });
+        this.onMessage(GameTypes_1.MENSAJES.VOTAR_OPCION_EVENTO, (client, data) => {
+            if (typeof data?.indiceOpcion !== "number")
+                return;
+            this.eventService.registrarVotoComunitario(client.sessionId, data.indiceOpcion);
+        });
+        this.onMessage(GameTypes_1.MENSAJES.RESOLVER_ACCION_RELIQUIA, (client, data) => {
+            const jugador = this.state.jugadores.get(client.sessionId);
+            if (!jugador)
+                return;
+            RelicEngine_1.RelicEngine.resolverAccionPendiente(jugador, data || {});
+        });
+        this.onMessage(GameTypes_1.MENSAJES.REINICIAR_PARTIDA, (client) => {
+            if (!this.state.jugadores.has(client.sessionId))
+                return;
+            if (this.state.faseActual !== "VICTORY" && this.state.faseActual !== "DEFEAT")
+                return;
+            this.mapService.cancelarCuentaRegresiva();
+            this.chestService.cancelarCuentaRegresiva();
+            this.eventService.cancelarCuentaRegresiva();
+            this.state.mapaActual = 1;
+            this.state.pisoActual = 1;
+            this.state.turnoNumero = 1;
+            this.state.nodoActualId = "";
+            this.state.esCombateElite = false;
+            this.state.esCombateJefe = false;
+            this.state.combateFinalizando = false;
+            this.state.nodosMapa.clear();
+            this.state.enemigos.clear();
+            this.state.jugadores.forEach((j) => {
+                j.listo = false;
+                j.nodoVotadoId = "";
+                j.reliquiaCofreVotadaId = "";
+                j.fogataCompletada = false;
+                j.tiendaCompletada = false;
+                j.tiendaEliminacionUsada = false;
+                j.eventoCompletado = false;
+                j.eventoVotoOpcion = -1;
+                j.tiendaCartas.clear();
+                j.tiendaReliquias.clear();
+                j.eventoOpcionCartas.clear();
+                j.eventoOpcionReliquias.clear();
+                j.eventoOpcionMaldiciones.clear();
+                j.reliquias.clear();
+                j.contadoresReliquias.clear();
+                j.accionReliquiaPendienteTipo = "";
+                j.accionReliquiaPendienteParam = "";
+                j.accionReliquiaPendienteRestantes = 0;
+                j.colaAccionesReliquiaPendientes = [];
+                CombatEngine_1.CombatEngine.limpiarSeleccionesManoPendientes(j);
+                j.aplicarDatosPersonaje(j.personajeId);
+            });
+            this.state.faseActual = "LOBBY";
+        });
         this.onMessage("debug_comando", (client, data) => {
             const jugador = this.state.jugadores.get(client.sessionId);
             if (!jugador || !data?.accion)
@@ -156,8 +235,13 @@ class SpireRoom extends colyseus_1.Room {
                         this.state.enemigos.forEach((e) => {
                             e.hp = 0;
                         });
-                        this.rewardService.prepararRecompensas();
-                        this.state.faseActual = "REWARD";
+                        if (this.state.esCombateJefe && this.state.mapaActual >= Mapa_1.CONFIG_MAPA.TOTAL_MAPAS) {
+                            this.state.faseActual = "VICTORY";
+                        }
+                        else {
+                            this.rewardService.prepararRecompensas();
+                            this.state.faseActual = "REWARD";
+                        }
                     }
                     break;
                 case "BUFF_TEST":
@@ -165,33 +249,10 @@ class SpireRoom extends colyseus_1.Room {
                     jugador.oro += 100;
                     jugador.estados.set("FUERZA", (jugador.estados.get("FUERZA") || 0) + 10);
                     break;
+                case "IR_EVENTO":
+                    this.eventService.iniciarEventoAleatorio();
+                    break;
             }
-        });
-        this.onMessage(GameTypes_1.MENSAJES.REINICIAR_PARTIDA, (client) => {
-            if (!this.state.jugadores.has(client.sessionId))
-                return;
-            if (this.state.faseActual !== "VICTORY" && this.state.faseActual !== "DEFEAT")
-                return;
-            this.mapService.cancelarCuentaRegresiva();
-            this.chestService.cancelarCuentaRegresiva();
-            this.state.pisoActual = 1;
-            this.state.turnoNumero = 1;
-            this.state.nodoActualId = "";
-            this.state.nodosMapa.clear();
-            this.state.enemigos.clear();
-            this.state.jugadores.forEach((j) => {
-                j.listo = false;
-                j.nodoVotadoId = "";
-                j.reliquiaCofreVotadaId = "";
-                j.fogataCompletada = false;
-                j.tiendaCompletada = false;
-                j.tiendaEliminacionUsada = false;
-                j.tiendaCartas.clear();
-                j.tiendaReliquias.clear();
-                j.reliquias.clear();
-                j.aplicarDatosPersonaje(j.personajeId);
-            });
-            this.state.faseActual = "LOBBY";
         });
     }
     verificarInicioPartida() {
@@ -209,9 +270,15 @@ class SpireRoom extends colyseus_1.Room {
             j.mazoMaestro.clear();
             (0, Cartas_1.obtenerMazoInicial)(j.personajeId).forEach((id) => j.mazoMaestro.push(id));
             j.reliquias.clear();
+            j.contadoresReliquias.clear();
+            j.accionReliquiaPendienteTipo = "";
+            j.accionReliquiaPendienteParam = "";
+            j.accionReliquiaPendienteRestantes = 0;
+            j.colaAccionesReliquiaPendientes = [];
+            CombatEngine_1.CombatEngine.limpiarSeleccionesManoPendientes(j);
             const info = GameTypes_1.PERSONAJES_INFO[j.personajeId];
             if (info?.reliquiaInicial) {
-                j.reliquias.push(info.reliquiaInicial);
+                RelicEngine_1.RelicEngine.otorgarReliquia(this.state, j, info.reliquiaInicial, false);
             }
             j.nodoVotadoId = "";
         });
@@ -233,6 +300,9 @@ class SpireRoom extends colyseus_1.Room {
                 break;
             case "TIENDA":
                 this.shopService.iniciarEventoTienda();
+                break;
+            case "EVENTO":
+                this.eventService.iniciarEventoAleatorio();
                 break;
             case "COMBATE":
             default:

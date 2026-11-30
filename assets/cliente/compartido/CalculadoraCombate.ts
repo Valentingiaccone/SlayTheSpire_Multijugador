@@ -7,7 +7,12 @@ export interface IMapaEstadosLectura {
 export interface IContextoCalculoCarta {
     bloqueoLanzador?: number;
     ataquesEnMano?: number;
+    habilidadesEnMano?: number;
+    ataquesJugadosTurno?: number;
+    cartasDescartadasTurno?: number;
     hpPerdidoCombate?: number;
+    energiaActual?: number;
+    reduccionDanioCombate?: number;
 }
 
 export interface IResultadoDescripcionDinamica {
@@ -31,11 +36,22 @@ export class CalculadoraCombate {
         reduccionPorHpPerdido?: boolean,
         hpPerdidoCombate: number = 0,
         encantamiento?: EncantamientoId,
-        gratisEsteTurno: boolean = false
+        gratisEsteTurno: boolean = false,
+        reduccionPorDescarteTurno?: boolean,
+        cartasDescartadasTurno: number = 0,
+        gratisHastaJugar: boolean = false,
+        esCostoX: boolean = false
     ): number {
-        if (encantamiento === "GRATIS" || gratisEsteTurno) return 0;
-        if (!reduccionPorHpPerdido) return costoBase;
-        return Math.max(0, costoBase - Math.max(0, hpPerdidoCombate));
+        if (esCostoX) return 0;
+        if (encantamiento === "GRATIS" || gratisEsteTurno || gratisHastaJugar) return 0;
+        let costo = costoBase;
+        if (reduccionPorHpPerdido) {
+            costo -= Math.max(0, hpPerdidoCombate);
+        }
+        if (reduccionPorDescarteTurno) {
+            costo -= Math.max(0, cartasDescartadasTurno);
+        }
+        return Math.max(0, costo);
     }
 
     public static calcularDanioAtaque(
@@ -55,7 +71,25 @@ export class CalculadoraCombate {
             monto = Math.floor(monto * 1.5);
         }
 
-        return Math.max(0, monto);
+        if (this.leerEstado(estadosAtacante, "DOBLE_DANIO_TURNO") > 0) {
+            monto = monto * 2;
+        }
+
+        if (this.leerEstado(estadosDefensor, "VUELO") > 0) {
+            monto = Math.floor(monto * 0.5);
+        }
+
+        monto = Math.max(0, monto);
+
+        if (
+            monto >= 1 &&
+            (this.leerEstado(estadosDefensor, "CAPARAZON") > 0 ||
+                this.leerEstado(estadosDefensor, "INTANGIBLE") > 0)
+        ) {
+            monto = 1;
+        }
+
+        return monto;
     }
 
     public static calcularBloqueo(
@@ -79,6 +113,9 @@ export class CalculadoraCombate {
         const efectoBloqueo = efectos.find((e) => e.tipo === "BLOQUEO") as
             | Extract<DescriptorEfecto, { tipo: "BLOQUEO" }>
             | undefined;
+        const efectoRobarBloqueo = efectos.find((e) => e.tipo === "ROBAR_Y_SI_ES_TIPO") as
+            | Extract<DescriptorEfecto, { tipo: "ROBAR_Y_SI_ES_TIPO" }>
+            | undefined;
 
         let estadoDanio: "NORMAL" | "AUMENTADO" | "REDUCIDO" = "NORMAL";
         let estadoBloqueo: "NORMAL" | "AUMENTADO" | "REDUCIDO" = "NORMAL";
@@ -88,6 +125,10 @@ export class CalculadoraCombate {
             let base = efectoDanio.danioIgualABloqueo
                 ? contextoExtra?.bloqueoLanzador ?? 0
                 : efectoDanio.valor;
+
+            if (contextoExtra?.reduccionDanioCombate && !efectoDanio.danioIgualABloqueo) {
+                base = Math.max(0, base - contextoExtra.reduccionDanioCombate);
+            }
 
             if (efectoDanio.danioExtraPorAtaqueEnMano && contextoExtra?.ataquesEnMano !== undefined) {
                 base += contextoExtra.ataquesEnMano * efectoDanio.danioExtraPorAtaqueEnMano;
@@ -115,16 +156,30 @@ export class CalculadoraCombate {
             const sufijo =
                 calculado > referenciaOriginal ? "▲" : calculado < referenciaOriginal ? "▼" : "";
             texto = texto.replace(/\{D\}/g, `${calculado}${sufijo}`);
+
+            if (
+                efectoDanio.repeticionesDinamicas === "ATAQUES_JUGADOS_TURNO" &&
+                contextoExtra?.ataquesJugadosTurno !== undefined
+            ) {
+                texto += ` (${contextoExtra.ataquesJugadosTurno} jugado${
+                    contextoExtra.ataquesJugadosTurno === 1 ? "" : "s"
+                })`;
+            } else if (
+                efectoDanio.repeticionesDinamicas === "HABILIDADES_EN_MANO" &&
+                contextoExtra?.habilidadesEnMano !== undefined
+            ) {
+                texto += ` (${contextoExtra.habilidadesEnMano} en mano)`;
+            }
         }
 
-        if (efectoBloqueo) {
-            const base = efectoBloqueo.valor;
-            const calculado = this.calcularBloqueo(base, estadosLanzador);
+        const baseBloqueo = efectoBloqueo?.valor ?? efectoRobarBloqueo?.valorBloqueo;
+        if (baseBloqueo !== undefined) {
+            const calculado = this.calcularBloqueo(baseBloqueo, estadosLanzador);
 
-            if (calculado > base) estadoBloqueo = "AUMENTADO";
-            else if (calculado < base) estadoBloqueo = "REDUCIDO";
+            if (calculado > baseBloqueo) estadoBloqueo = "AUMENTADO";
+            else if (calculado < baseBloqueo) estadoBloqueo = "REDUCIDO";
 
-            const sufijo = calculado > base ? "▲" : calculado < base ? "▼" : "";
+            const sufijo = calculado > baseBloqueo ? "▲" : calculado < baseBloqueo ? "▼" : "";
             texto = texto.replace(/\{B\}/g, `${calculado}${sufijo}`);
         }
 

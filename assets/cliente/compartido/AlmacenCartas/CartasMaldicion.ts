@@ -55,5 +55,21 @@ export const CARTAS_MALDICION: ICartaData[] = [
         efectosFinTurnoEnMano: [
             { tipo: "APLICAR_ESTADO", estadoId: "DEBIL", valor: 1, objetivo: "PROPIO" }
         ]
+    },
+    {
+        id: "maldicion_quemadura",
+        nombre: "Quemadura",
+        costo: 0,
+        sprite: "maldicion_quemadura",
+        clase: "maldicion",
+        descripcion: "Injugable. Al final de tu turno en la mano, recibís 2 de daño.",
+        enPoolRecompensa: false,
+        enPoolEventos: false,
+        tipo: "MALDICION",
+        injugable: true,
+        efectos: [],
+        efectosFinTurnoEnMano: [
+            { tipo: "DANIO", valor: 2, objetivo: "PROPIO", fuente: "EFECTO_DIRECTO" }
+        ]
     }
 ];

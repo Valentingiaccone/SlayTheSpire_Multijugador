@@ -17,10 +17,10 @@ import {
     puedeEncantarseCarta,
     puedeMejorarseCarta
 } from "../../../assets/cliente/compartido/Cartas";
+import { TipoAccionReliquiaPendiente } from "../../../assets/cliente/compartido/GameTypes";
 import { CombatEngine } from "./CombatEngine";
 import { ActionQueue } from "./ActionQueue";
 import { EntidadCombate } from "./CombatEventBus";
-import { TipoAccionReliquiaPendiente } from "../../../assets/cliente/compartido/GameTypes";
 
 export interface IParametrosDisparoReliquia {
     objetivoId?: string;
@@ -31,7 +31,6 @@ export interface IParametrosDisparoReliquia {
 }
 
 export class RelicEngine {
-    // ================= ENTREGA CENTRALIZADA Y EFECTOS AL RECOGER =================
     public static otorgarReliquia(
         state: SpireState,
         jugador: PlayerState,
@@ -129,7 +128,6 @@ export class RelicEngine {
                           )
                         : [];
 
-                    // Se otorgan recursivamente para disparar sus propios efectos AL_RECOGER
                     for (const id of [...nuevasComunes, ...nuevasEpicas, ...nuevasLeg]) {
                         this.otorgarReliquia(state, jugador, id, true);
                     }
@@ -155,7 +153,6 @@ export class RelicEngine {
         }
     }
 
-    // ================= ACCIONES PENDIENTES (PASAPORTE / TACHO DE BASURA) =================
     private static encolarAccionPendiente(
         jugador: PlayerState,
         tipo: TipoAccionReliquiaPendiente,
@@ -230,7 +227,6 @@ export class RelicEngine {
         }
     }
 
-    // ================= CONSULTAS PASIVAS Y DE EVENTOS DE MAPA =================
     public static obtenerCartasExtraRecompensa(jugador: PlayerState): number {
         let extra = 0;
         jugador.reliquias.forEach((relId) => {
@@ -242,10 +238,6 @@ export class RelicEngine {
         return extra;
     }
 
-    /**
-     * Si algún jugador tiene cargas de Hacker (> 0), devuelve true y consume 1 carga
-     * de TODOS los jugadores que tengan la reliquia con cargas activas.
-     */
     public static consumirCargasCofreLegendario(state: SpireState): boolean {
         let activado = false;
         state.jugadores.forEach((j) => {
@@ -279,7 +271,6 @@ export class RelicEngine {
         });
     }
 
-    // ================= CONTADORES DE COMBATE =================
     public static reiniciarContadoresCombate(jugador: PlayerState): void {
         jugador.reliquias.forEach((relId) => {
             const cfg = CATALOGO_RELIQUIAS[relId]?.contadorConfig;
@@ -307,7 +298,6 @@ export class RelicEngine {
         });
     }
 
-    // ================= CONDICIONES Y DISPARO EN COMBATE =================
     public static evaluarCondicion(
         condicion: DescriptorCondicion,
         state: SpireState,
@@ -337,6 +327,8 @@ export class RelicEngine {
                 return state.esCombateJefe;
             case "CARTA_TIPO_ES":
                 return params.cartaJugada?.tipo === condicion.tipoCarta;
+            case "DESCARTO_EN_TURNO":
+                return portador.descartoEnTurno;
             case "TIENE_ESTADO": {
                 const min = condicion.minimo ?? 1;
                 if (condicion.objetivo === "ENEMIGO" && params.objetivoId) {
@@ -380,7 +372,6 @@ export class RelicEngine {
             const data = CATALOGO_RELIQUIAS[reliquiaId];
             if (!data || data.trigger !== trigger) return;
 
-            // Gestión genérica de reliquias con contador de cartas
             if (trigger === "AL_JUGAR_CARTA" && data.contadorConfig?.modo === "ACUMULAR_CARTAS") {
                 const filtro = data.contadorConfig.filtroTipoCarta;
                 if (filtro && params.cartaJugada?.tipo !== filtro) return;

@@ -188,6 +188,30 @@ export type EventoVisualCombate =
           reliquiaId: string;
       }
     | {
+          tipo: "CARTA_AGREGADA_PILA_ROBO";
+          jugadorId: string;
+          cartaId: string;
+          cantidad: number;
+      }
+    | {
+          tipo: "CARTA_AGREGADA_DESCARTE";
+          jugadorId: string;
+          cartaId: string;
+          cantidad: number;
+      }
+    | {
+          tipo: "CARTA_AGREGADA_MANO";
+          jugadorId: string;
+          cartaId: string;
+          cantidad: number;
+      }
+    | {
+          tipo: "CARTA_AGOTADA_DESCARTE";
+          jugadorId: string;
+          cartaId: string;
+          cantidad: number;
+      }
+    | {
           tipo: "ENTIDAD_MURIO";
           entidadId: string;
           esEnemigo: boolean;
@@ -211,6 +235,8 @@ export interface IJugadorCliente {
     oro: number;
     oroRecompensa: number;
     hpPerdidoCombate: number;
+    ataquesJugadosTurno: number;
+    cartasDescartadasTurno: number;
     turnoTerminado: boolean;
     nodoVotadoId: string;
     reliquiaCofreVotadaId: string;

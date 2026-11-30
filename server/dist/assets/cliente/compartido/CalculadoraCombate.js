@@ -11,55 +11,95 @@ class CalculadoraCombate {
         const val = estados[clave];
         return typeof val === "number" ? val : 0;
     }
-    /**
-     * Calcula el daño real de un ataque considerando FUERZA y DEBIL del atacante,
-     * más VULNERABLE del defensor (si se está apuntando a un objetivo o si el enemigo nos ataca).
-     */
-    static calcularDanioAtaque(danioBase, estadosAtacante, estadosDefensor) {
-        let monto = danioBase + this.leerEstado(estadosAtacante, "FUERZA");
+    static calcularCostoCarta(costoBase, reduccionPorHpPerdido, hpPerdidoCombate = 0, encantamiento, gratisEsteTurno = false, reduccionPorDescarteTurno, cartasDescartadasTurno = 0, gratisHastaJugar = false, esCostoX = false) {
+        if (esCostoX)
+            return 0;
+        if (encantamiento === "GRATIS" || gratisEsteTurno || gratisHastaJugar)
+            return 0;
+        let costo = costoBase;
+        if (reduccionPorHpPerdido) {
+            costo -= Math.max(0, hpPerdidoCombate);
+        }
+        if (reduccionPorDescarteTurno) {
+            costo -= Math.max(0, cartasDescartadasTurno);
+        }
+        return Math.max(0, costo);
+    }
+    static calcularDanioAtaque(danioBase, estadosAtacante, estadosDefensor, multiplicadorFuerza = 1) {
+        const fuerza = this.leerEstado(estadosAtacante, "FUERZA") * multiplicadorFuerza;
+        let monto = danioBase + fuerza;
         if (this.leerEstado(estadosAtacante, "DEBIL") > 0) {
             monto = Math.floor(monto * 0.75);
         }
         if (this.leerEstado(estadosDefensor, "VULNERABLE") > 0) {
             monto = Math.floor(monto * 1.5);
         }
-        return Math.max(0, monto);
+        if (this.leerEstado(estadosAtacante, "DOBLE_DANIO_TURNO") > 0) {
+            monto = monto * 2;
+        }
+        if (this.leerEstado(estadosDefensor, "VUELO") > 0) {
+            monto = Math.floor(monto * 0.5);
+        }
+        monto = Math.max(0, monto);
+        if (monto >= 1 &&
+            (this.leerEstado(estadosDefensor, "CAPARAZON") > 0 ||
+                this.leerEstado(estadosDefensor, "INTANGIBLE") > 0)) {
+            monto = 1;
+        }
+        return monto;
     }
-    /**
-     * Calcula el bloqueo real de una carta.
-     */
-    static calcularBloqueo(bloqueoBase, _estadosLanzador) {
-        return Math.max(0, bloqueoBase);
+    static calcularBloqueo(bloqueoBase, estadosLanzador) {
+        const destreza = this.leerEstado(estadosLanzador, "DESTREZA");
+        return Math.max(0, bloqueoBase + destreza);
     }
-    /**
-     * Reemplaza los marcadores {D} y {B} de la descripción de una carta con los valores en tiempo real.
-     */
-    static formatearDescripcionCarta(descripcionBase, efectos, estadosLanzador, estadosObjetivoApuntado) {
+    static formatearDescripcionCarta(descripcionBase, efectos, estadosLanzador, estadosObjetivoApuntado, contextoExtra) {
         const efectoDanio = efectos.find((e) => e.tipo === "DANIO");
         const efectoBloqueo = efectos.find((e) => e.tipo === "BLOQUEO");
+        const efectoRobarBloqueo = efectos.find((e) => e.tipo === "ROBAR_Y_SI_ES_TIPO");
         let estadoDanio = "NORMAL";
         let estadoBloqueo = "NORMAL";
         let texto = descripcionBase;
         if (efectoDanio) {
-            const base = efectoDanio.valor;
+            let base = efectoDanio.danioIgualABloqueo
+                ? contextoExtra?.bloqueoLanzador ?? 0
+                : efectoDanio.valor;
+            if (contextoExtra?.reduccionDanioCombate && !efectoDanio.danioIgualABloqueo) {
+                base = Math.max(0, base - contextoExtra.reduccionDanioCombate);
+            }
+            if (efectoDanio.danioExtraPorAtaqueEnMano && contextoExtra?.ataquesEnMano !== undefined) {
+                base += contextoExtra.ataquesEnMano * efectoDanio.danioExtraPorAtaqueEnMano;
+            }
+            if (efectoDanio.esDaga) {
+                base += this.leerEstado(estadosLanzador, "PRECISION_DAGAS");
+            }
+            const multFuerza = efectoDanio.multiplicadorFuerza ?? 1;
             const calculado = efectoDanio.fuente === "RELIQUIA"
                 ? base
-                : this.calcularDanioAtaque(base, estadosLanzador, estadosObjetivoApuntado);
-            if (calculado > base)
+                : this.calcularDanioAtaque(base, estadosLanzador, estadosObjetivoApuntado, multFuerza);
+            const referenciaOriginal = efectoDanio.danioIgualABloqueo ? 0 : efectoDanio.valor;
+            if (calculado > referenciaOriginal)
                 estadoDanio = "AUMENTADO";
-            else if (calculado < base)
+            else if (calculado < referenciaOriginal)
                 estadoDanio = "REDUCIDO";
-            const sufijo = calculado > base ? "▲" : calculado < base ? "▼" : "";
+            const sufijo = calculado > referenciaOriginal ? "▲" : calculado < referenciaOriginal ? "▼" : "";
             texto = texto.replace(/\{D\}/g, `${calculado}${sufijo}`);
+            if (efectoDanio.repeticionesDinamicas === "ATAQUES_JUGADOS_TURNO" &&
+                contextoExtra?.ataquesJugadosTurno !== undefined) {
+                texto += ` (${contextoExtra.ataquesJugadosTurno} jugado${contextoExtra.ataquesJugadosTurno === 1 ? "" : "s"})`;
+            }
+            else if (efectoDanio.repeticionesDinamicas === "HABILIDADES_EN_MANO" &&
+                contextoExtra?.habilidadesEnMano !== undefined) {
+                texto += ` (${contextoExtra.habilidadesEnMano} en mano)`;
+            }
         }
-        if (efectoBloqueo) {
-            const base = efectoBloqueo.valor;
-            const calculado = this.calcularBloqueo(base, estadosLanzador);
-            if (calculado > base)
+        const baseBloqueo = efectoBloqueo?.valor ?? efectoRobarBloqueo?.valorBloqueo;
+        if (baseBloqueo !== undefined) {
+            const calculado = this.calcularBloqueo(baseBloqueo, estadosLanzador);
+            if (calculado > baseBloqueo)
                 estadoBloqueo = "AUMENTADO";
-            else if (calculado < base)
+            else if (calculado < baseBloqueo)
                 estadoBloqueo = "REDUCIDO";
-            const sufijo = calculado > base ? "▲" : calculado < base ? "▼" : "";
+            const sufijo = calculado > baseBloqueo ? "▲" : calculado < baseBloqueo ? "▼" : "";
             texto = texto.replace(/\{B\}/g, `${calculado}${sufijo}`);
         }
         return { texto, estadoDanio, estadoBloqueo };

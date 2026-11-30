@@ -303,5 +303,218 @@ export const CARTAS_VENENO: ICartaData[] = [
                 { tipo: "APLICAR_ESTADO", estadoId: "DEBIL", valor: 2, objetivo: "TODOS_ENEMIGOS" }
             ]
         }
+    },
+    {
+        id: "gancho_de_talon",
+        nombre: "Gancho de talón",
+        costo: 1,
+        sprite: "gancho_de_talon",
+        clase: "veneno",
+        calidad: "EPICA",
+        tipo: "ATAQUE",
+        objetivoSeleccion: "ENEMIGO",
+        enPoolRecompensa: true,
+        descripcion: "Inflige {D} de daño. Si el enemigo tiene Débil, gana 1 de energía y roba 1 carta.",
+        efectos: [
+            { tipo: "DANIO", valor: 5, objetivo: "ENEMIGO" },
+            {
+                tipo: "CONDICIONAL",
+                condicion: { tipo: "TIENE_ESTADO", objetivo: "ENEMIGO", estadoId: "DEBIL", minimo: 1 },
+                efectosSiCumple: [
+                    { tipo: "GANAR_ENERGIA", valor: 1, objetivo: "PROPIO" },
+                    { tipo: "ROBAR_CARTA", valor: 1, objetivo: "PROPIO" }
+                ]
+            }
+        ],
+        mejora: {
+            descripcion: "Inflige {D} de daño. Si el enemigo tiene Débil, gana 1 de energía y roba 1 carta.",
+            efectos: [
+                { tipo: "DANIO", valor: 8, objetivo: "ENEMIGO" },
+                {
+                    tipo: "CONDICIONAL",
+                    condicion: { tipo: "TIENE_ESTADO", objetivo: "ENEMIGO", estadoId: "DEBIL", minimo: 1 },
+                    efectosSiCumple: [
+                        { tipo: "GANAR_ENERGIA", valor: 1, objetivo: "PROPIO" },
+                        { tipo: "ROBAR_CARTA", valor: 1, objetivo: "PROPIO" }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        id: "barrido_de_piernas",
+        nombre: "Barrido de piernas",
+        costo: 2,
+        sprite: "barrido_de_piernas",
+        clase: "veneno",
+        calidad: "EPICA",
+        tipo: "HABILIDAD",
+        objetivoSeleccion: "ENEMIGO",
+        enPoolRecompensa: true,
+        descripcion: "Aplica 2 de Débil a un enemigo y gana {B} de bloqueo.",
+        efectos: [
+            { tipo: "APLICAR_ESTADO", estadoId: "DEBIL", valor: 2, objetivo: "ENEMIGO" },
+            { tipo: "BLOQUEO", valor: 11, objetivo: "PROPIO" }
+        ],
+        mejora: {
+            descripcion: "Aplica 3 de Débil a un enemigo y gana {B} de bloqueo.",
+            efectos: [
+                { tipo: "APLICAR_ESTADO", estadoId: "DEBIL", valor: 3, objetivo: "ENEMIGO" },
+                { tipo: "BLOQUEO", valor: 14, objetivo: "PROPIO" }
+            ]
+        }
+    },
+    {
+        id: "esporas_venenosas",
+        nombre: "Esporas venenosas",
+        costo: 1,
+        sprite: "esporas_venenosas",
+        clase: "veneno",
+        calidad: "EPICA",
+        tipo: "PODER",
+        enPoolRecompensa: true,
+        descripcion: "Al inicio de tu turno, aplica 2 de Veneno a TODOS los enemigos.",
+        efectos: [
+            { tipo: "APLICAR_ESTADO", estadoId: "ENVENENAR_A_TODOS", valor: 2, objetivo: "PROPIO" }
+        ],
+        mejora: {
+            descripcion: "Al inicio de tu turno, aplica 3 de Veneno a TODOS los enemigos.",
+            efectos: [
+                { tipo: "APLICAR_ESTADO", estadoId: "ENVENENAR_A_TODOS", valor: 3, objetivo: "PROPIO" }
+            ]
+        }
+    },
+    {
+        id: "planes",
+        nombre: "Planes",
+        costo: 1,
+        sprite: "planes",
+        clase: "veneno",
+        calidad: "EPICA",
+        tipo: "PODER",
+        enPoolRecompensa: true,
+        descripcion: "Al final de tu turno, podés retener hasta 1 carta de tu mano.",
+        efectos: [
+            { tipo: "APLICAR_ESTADO", estadoId: "RETENCION", valor: 1, objetivo: "PROPIO" }
+        ],
+        mejora: {
+            descripcion: "Al final de tu turno, podés retener hasta 2 cartas de tu mano.",
+            efectos: [
+                { tipo: "APLICAR_ESTADO", estadoId: "RETENCION", valor: 2, objetivo: "PROPIO" }
+            ]
+        }
+    },
+
+    // ================= LEGENDARIAS =================
+    {
+        id: "movimiento_doble",
+        nombre: "Movimiento doble",
+        costo: 1,
+        sprite: "movimiento_doble",
+        clase: "veneno",
+        calidad: "LEGENDARIA",
+        tipo: "HABILIDAD",
+        enPoolRecompensa: true,
+        descripcion: "Este turno, tu próxima Habilidad se juega 2 veces.",
+        efectos: [
+            {
+                tipo: "APLICAR_ESTADO",
+                estadoId: "DOBLE_HABILIDAD_TURNO",
+                valor: 1,
+                objetivo: "PROPIO"
+            }
+        ],
+        mejora: {
+            descripcion: "Este turno, tus próximas 2 Habilidades se juegan 2 veces.",
+            efectos: [
+                {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "DOBLE_HABILIDAD_TURNO",
+                    valor: 2,
+                    objetivo: "PROPIO"
+                }
+            ]
+        }
+    },
+    {
+        id: "explosion_corporal",
+        nombre: "Explosión corporal",
+        costo: 2,
+        sprite: "explosion_corporal",
+        clase: "veneno",
+        calidad: "LEGENDARIA",
+        tipo: "HABILIDAD",
+        objetivoSeleccion: "ENEMIGO",
+        enPoolRecompensa: true,
+        descripcion: "Aplica 6 de Veneno. Al morir este enemigo, inflige daño directo a TODOS los demás enemigos igual a su HP máximo.",
+        efectos: [
+            { tipo: "APLICAR_ESTADO", estadoId: "VENENO", valor: 6, objetivo: "ENEMIGO" },
+            { tipo: "APLICAR_ESTADO", estadoId: "EXPLOSION_CORPORAL", valor: 1, objetivo: "ENEMIGO" }
+        ],
+        mejora: {
+            descripcion: "Aplica 9 de Veneno. Al morir este enemigo, inflige daño directo a TODOS los demás enemigos igual a su HP máximo.",
+            efectos: [
+                { tipo: "APLICAR_ESTADO", estadoId: "VENENO", valor: 9, objetivo: "ENEMIGO" },
+                {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "EXPLOSION_CORPORAL",
+                    valor: 1,
+                    objetivo: "ENEMIGO"
+                }
+            ]
+        }
+    },
+    {
+        id: "malicioso",
+        nombre: "Malicioso",
+        costo: 0,
+        esCostoX: true,
+        sprite: "malicioso",
+        clase: "veneno",
+        calidad: "LEGENDARIA",
+        tipo: "HABILIDAD",
+        objetivoSeleccion: "ENEMIGO",
+        agotar: true,
+        enPoolRecompensa: true,
+        descripcion: "Gasta toda tu energía. El enemigo pierde X de Fuerza y recibe X de Débil. Agotar.",
+        efectos: [
+            {
+                tipo: "APLICAR_ESTADO",
+                estadoId: "FUERZA",
+                valor: 0,
+                valorDinamico: "ENERGIA_X",
+                negativo: true,
+                objetivo: "ENEMIGO"
+            },
+            {
+                tipo: "APLICAR_ESTADO",
+                estadoId: "DEBIL",
+                valor: 0,
+                valorDinamico: "ENERGIA_X",
+                objetivo: "ENEMIGO"
+            }
+        ],
+        mejora: {
+            descripcion: "Gasta toda tu energía. El enemigo pierde X+1 de Fuerza y recibe X+1 de Débil. Agotar.",
+            efectos: [
+                {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "FUERZA",
+                    valor: 0,
+                    valorDinamico: "ENERGIA_X",
+                    bonoValorX: 1,
+                    negativo: true,
+                    objetivo: "ENEMIGO"
+                },
+                {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "DEBIL",
+                    valor: 0,
+                    valorDinamico: "ENERGIA_X",
+                    bonoValorX: 1,
+                    objetivo: "ENEMIGO"
+                }
+            ]
+        }
     }
 ];

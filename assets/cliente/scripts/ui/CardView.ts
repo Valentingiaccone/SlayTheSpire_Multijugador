@@ -90,7 +90,8 @@ export class CardView extends Component {
         permitirArrastre: boolean = true,
         contextoExtra?: IContextoCalculoCarta,
         encantamiento?: EncantamientoId,
-        gratisEsteTurno: boolean = false
+        gratisEsteTurno: boolean = false,
+        gratisHastaJugar: boolean = false
     ) {
         this.indiceMano = indice;
         this.onSolicitarJugar = onJugar;
@@ -117,13 +118,21 @@ export class CardView extends Component {
             data.reduccionCostoPorHpPerdido,
             contextoExtra?.hpPerdidoCombate || 0,
             encantamiento,
-            gratisEsteTurno
+            gratisEsteTurno,
+            data.reduccionCostoPorDescarteTurno,
+            contextoExtra?.cartasDescartadasTurno || 0,
+            gratisHastaJugar,
+            Boolean(data.esCostoX)
         );
 
         if (this.labelCosto) {
-            this.labelCosto.string = data.injugable ? "-" : `${costoMostrado}`;
+            this.labelCosto.string = data.injugable
+                ? "-"
+                : data.esCostoX
+                ? "X"
+                : `${costoMostrado}`;
             this.labelCosto.color =
-                costoMostrado < data.costo
+                !data.esCostoX && costoMostrado < data.costo
                     ? new Color(130, 255, 140)
                     : new Color(255, 255, 255);
         }
@@ -149,14 +158,15 @@ export class CardView extends Component {
         this.node.setScale(escala, escala, 1);
 
         if (cambioDeSprite) {
-            void SpriteManager.aplicarSprite(this.imagen, "cartas", data.sprite);
+            void SpriteManager.aplicarSprite(this.imagen, "cartas", data.sprite, "carta_vacia");
         }
     }
 
     public configurarModoEstatico(
         data: ICartaData,
         escala: number = 1,
-        encantamiento?: EncantamientoId
+        encantamiento?: EncantamientoId,
+        reduccionDanioCombate: number = 0
     ) {
         this.arrastrando = false;
         this.ultimoObjetivoHoverId = undefined;
@@ -170,8 +180,9 @@ export class CardView extends Component {
             undefined,
             undefined,
             false,
-            undefined,
+            reduccionDanioCombate > 0 ? { reduccionDanioCombate } : undefined,
             encantamiento,
+            false,
             false
         );
         this.node.setScale(escala, escala, 1);

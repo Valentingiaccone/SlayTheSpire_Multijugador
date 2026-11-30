@@ -72,6 +72,10 @@ export class NetworkManager extends Component {
         this.room?.send(MENSAJES.JUGAR_CARTA, { indiceMano, objetivoId });
     }
 
+    public resolverSeleccionMano(indicesMano: number[]) {
+        this.room?.send(MENSAJES.RESOLVER_SELECCION_MANO, { indicesMano });
+    }
+
     public elegirRecompensa(
         cartaId: string | null,
         tomarReliquia: boolean = false,
