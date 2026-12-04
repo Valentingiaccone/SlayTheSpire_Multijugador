@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "om_facil_quimica_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el símbolo químico del oro en la tabla periódica?",
+    "respuestaCorrecta": "Au",
+    "opcionesIncorrectas": [
+      "Ag",
+      "Or",
+      "Fe",
+      "Cu",
+      "Gd",
+      "Go",
+      "Pt",
+      "Al",
+      "Zn"
+    ]
+  },
+  {
+    "id": "quim_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la fórmula química del agua pura?",
+    "respuestaCorrecta": "H2O",
+    "opcionesIncorrectas": [
+      "HO2",
+      "H2O2",
+      "OH",
+      "H3O",
+      "CO2",
+      "H2S",
+      "O2H",
+      "NH3",
+      "CH4"
+    ]
+  },
+  {
+    "id": "quim_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué gas constituye la mayor parte de la atmósfera terrestre?",
+    "respuestaCorrecta": "Nitrógeno",
+    "opcionesIncorrectas": [
+      "Oxígeno",
+      "Dióxido de carbono",
+      "Argón",
+      "Hidrógeno",
+      "Helio",
+      "Metano",
+      "Ozono",
+      "Neón",
+      "Vapor de agua"
+    ]
+  },
+  {
+    "id": "quim_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el símbolo químico del hierro en la tabla periódica?",
+    "respuestaCorrecta": "Fe",
+    "opcionesIncorrectas": [
+      "Hi",
+      "Hr",
+      "Ir",
+      "Fr",
+      "He",
+      "Fl",
+      "Fi",
+      "Pb",
+      "Mn"
+    ]
+  },
+  {
+    "id": "quim_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué elemento químico es el más liviano y ocupa el primer lugar de la tabla periódica?",
+    "respuestaCorrecta": "Hidrógeno",
+    "opcionesIncorrectas": [
+      "Helio",
+      "Litio",
+      "Oxígeno",
+      "Carbono",
+      "Nitrógeno",
+      "Neón",
+      "Boro",
+      "Berilio",
+      "Sodio"
+    ]
+  },
+  {
+    "id": "quim_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se conoce comúnmente en la cocina al compuesto cloruro de sodio (NaCl)?",
+    "respuestaCorrecta": "Sal de mesa",
+    "opcionesIncorrectas": [
+      "Azúcar común",
+      "Bicarbonato de sodio",
+      "Vinagre",
+      "Agua oxigenada",
+      "Yeso",
+      "Cal viva",
+      "Amoníaco",
+      "Sosa cáustica",
+      "Talco"
+    ]
+  },
+  {
+    "id": "quim_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el único metal que se encuentra en estado líquido a temperatura ambiente (25 °C)?",
+    "respuestaCorrecta": "Mercurio",
+    "opcionesIncorrectas": [
+      "Plomo",
+      "Aluminio",
+      "Estaño",
+      "Plata",
+      "Zinc",
+      "Cobre",
+      "Sodio",
+      "Níquel",
+      "Cromo"
+    ]
+  },
+  {
+    "id": "quim_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué gas exhalan los seres humanos al respirar y utilizan las plantas durante la fotosíntesis?",
+    "respuestaCorrecta": "Dióxido de carbono",
+    "opcionesIncorrectas": [
+      "Monóxido de carbono",
+      "Nitrógeno",
+      "Hidrógeno",
+      "Helio",
+      "Metano",
+      "Ozono",
+      "Argón",
+      "Cloro",
+      "Amoníaco"
+    ]
+  },
+  {
+    "id": "quim_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el símbolo químico del oxígeno en la tabla periódica?",
+    "respuestaCorrecta": "O",
+    "opcionesIncorrectas": [
+      "Ox",
+      "Og",
+      "Os",
+      "O2",
+      "Oz",
+      "Oc",
+      "Or",
+      "Om",
+      "Oh"
+    ]
+  },
+  {
+    "id": "quim_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama la partícula subatómica con carga eléctrica negativa que rodea el núcleo del átomo?",
+    "respuestaCorrecta": "Electrón",
+    "opcionesIncorrectas": [
+      "Protón",
+      "Neutrón",
+      "Fotón",
+      "Positrón",
+      "Quark",
+      "Ion",
+      "Isótopo",
+      "Núcleo",
+      "Molécula"
+    ]
+  },
+  {
+    "id": "quim_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué elemento químico forma la estructura tanto del diamante como del grafito?",
+    "respuestaCorrecta": "Carbono",
+    "opcionesIncorrectas": [
+      "Silicio",
+      "Calcio",
+      "Hierro",
+      "Azufre",
+      "Fósforo",
+      "Aluminio",
+      "Titanio",
+      "Cromo",
+      "Magnesio"
+    ]
+  },
+  {
+    "id": "quim_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el símbolo químico de la plata en la tabla periódica?",
+    "respuestaCorrecta": "Ag",
+    "opcionesIncorrectas": [
+      "Pl",
+      "Pt",
+      "Pa",
+      "Au",
+      "Pb",
+      "Pd",
+      "Pr",
+      "Po",
+      "Al"
+    ]
+  },
+  {
+    "id": "quim_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué gas noble se utiliza habitualmente para inflar globos flotantes porque es más liviano que el aire y no es inflamable?",
+    "respuestaCorrecta": "Helio",
+    "opcionesIncorrectas": [
+      "Hidrógeno",
+      "Neón",
+      "Argón",
+      "Oxígeno",
+      "Nitrógeno",
+      "Kriptón",
+      "Xenón",
+      "Radón",
+      "Metano"
+    ]
+  },
+  {
+    "id": "quim_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se denomina el cambio de estado físico por el cual un líquido pasa a estado gaseoso?",
+    "respuestaCorrecta": "Vaporización",
+    "opcionesIncorrectas": [
+      "Condensación",
+      "Solidificación",
+      "Fusión",
+      "Sublimación",
+      "Deposición",
+      "Licuefacción",
+      "Cristalización",
+      "Ionización",
+      "Destilación"
+    ]
+  },
+  {
+    "id": "quim_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué químico ruso es reconocido como el creador de la primera versión ampliamente aceptada de la tabla periódica en el siglo XIX?",
+    "respuestaCorrecta": "Dmitri Mendeléyev",
+    "opcionesIncorrectas": [
+      "Antoine Lavoisier",
+      "John Dalton",
+      "Marie Curie",
+      "Robert Boyle",
+      "Niels Bohr",
+      "Ernest Rutherford",
+      "Alfred Nobel",
+      "Louis Pasteur",
+      "Linus Pauling"
+    ]
+  },
+  {
+    "id": "quim_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué ácido natural le da su característico sabor agrio al limón y a otros frutos cítricos?",
+    "respuestaCorrecta": "Ácido cítrico",
+    "opcionesIncorrectas": [
+      "Ácido acético",
+      "Ácido sulfúrico",
+      "Ácido clorhídrico",
+      "Ácido nítrico",
+      "Ácido láctico",
+      "Ácido fórmico",
+      "Ácido bórico",
+      "Ácido fosfórico",
+      "Ácido carbónico"
+    ]
+  },
+  {
+    "id": "quim_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el símbolo químico del sodio en la tabla periódica?",
+    "respuestaCorrecta": "Na",
+    "opcionesIncorrectas": [
+      "So",
+      "Sd",
+      "S",
+      "Si",
+      "Sn",
+      "Sb",
+      "Sr",
+      "Sc",
+      "Se"
+    ]
+  },
+  {
+    "id": "quim_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿De qué dos elementos químicos principales está compuesto el acero común?",
+    "respuestaCorrecta": "Hierro y carbono",
+    "opcionesIncorrectas": [
+      "Cobre y estaño",
+      "Cobre y zinc",
+      "Aluminio y magnesio",
+      "Hierro y plata",
+      "Plomo y estaño",
+      "Oro y cobre",
+      "Níquel y cromo",
+      "Titanio y silicio",
+      "Hierro y azufre"
+    ]
+  },
+  {
+    "id": "quim_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué capa gaseosa de la estratosfera protege a la Tierra absorbiendo gran parte de la radiación ultravioleta del Sol?",
+    "respuestaCorrecta": "Capa de ozono",
+    "opcionesIncorrectas": [
+      "Capa de metano",
+      "Capa de nitrógeno",
+      "Capa de helio",
+      "Capa de argón",
+      "Capa de hidrógeno",
+      "Capa de amoníaco",
+      "Capa de neón",
+      "Capa de cloro",
+      "Capa de monóxido"
+    ]
+  },
+  {
+    "id": "quim_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué elemento químico es esencial para la formación de huesos y dientes fuertes y abunda en los productos lácteos?",
+    "respuestaCorrecta": "Calcio",
+    "opcionesIncorrectas": [
+      "Sodio",
+      "Potasio",
+      "Hierro",
+      "Yodo",
+      "Cobre",
+      "Mercurio",
+      "Litio",
+      "Plomo",
+      "Aluminio"
+    ]
+  },
+  {
+    "id": "quim_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el proceso químico por el cual el hierro expuesto al oxígeno y la humedad forma herrumbre?",
+    "respuestaCorrecta": "Oxidación",
+    "opcionesIncorrectas": [
+      "Fermentación",
+      "Destilación",
+      "Sublimación",
+      "Fotosíntesis",
+      "Electrólisis",
+      "Condensación",
+      "Neutralización",
+      "Polimerización",
+      "Filtración"
+    ]
+  },
+  {
+    "id": "quim_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el símbolo químico del carbono en la tabla periódica?",
+    "respuestaCorrecta": "C",
+    "opcionesIncorrectas": [
+      "Ca",
+      "Cb",
+      "Cr",
+      "Co",
+      "Cu",
+      "Cl",
+      "Cd",
+      "Cs",
+      "Ce"
+    ]
+  },
+  {
+    "id": "quim_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué ácido le otorga al vinagre su olor y sabor característicos?",
+    "respuestaCorrecta": "Ácido acético",
+    "opcionesIncorrectas": [
+      "Ácido cítrico",
+      "Ácido clorhídrico",
+      "Ácido sulfúrico",
+      "Ácido láctico",
+      "Ácido nítrico",
+      "Ácido carbónico",
+      "Ácido fórmico",
+      "Ácido tartárico",
+      "Ácido oxálico"
+    ]
+  },
+  {
+    "id": "quim_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué gas presente en el aire es indispensable para mantener la combustión ordinaria de una vela?",
+    "respuestaCorrecta": "Oxígeno",
+    "opcionesIncorrectas": [
+      "Nitrógeno",
+      "Dióxido de carbono",
+      "Helio",
+      "Argón",
+      "Neón",
+      "Kriptón",
+      "Xenón",
+      "Vapor de agua",
+      "Radón"
+    ]
+  },
+  {
+    "id": "quim_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué metal tiene el símbolo Cu y se utiliza ampliamente en cables eléctricos por su excelente conductividad?",
+    "respuestaCorrecta": "Cobre",
+    "opcionesIncorrectas": [
+      "Cromo",
+      "Cobalto",
+      "Curio",
+      "Calcio",
+      "Carbono",
+      "Cadmio",
+      "Cesio",
+      "Cerio",
+      "Cloro"
+    ]
+  },
+  {
+    "id": "quim_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama la mezcla homogénea formada por un soluto disuelto por completo en un solvente, como sal en agua?",
+    "respuestaCorrecta": "Solución",
+    "opcionesIncorrectas": [
+      "Suspensión",
+      "Emulsión",
+      "Coloide",
+      "Precipitado",
+      "Sedimento",
+      "Compuesto puro",
+      "Polímero",
+      "Catalizador",
+      "Aerosol"
+    ]
+  },
+  {
+    "id": "quim_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué elemento químico halógeno se utiliza habitualmente para desinfectar el agua de las piscinas?",
+    "respuestaCorrecta": "Cloro",
+    "opcionesIncorrectas": [
+      "Mercurio",
+      "Azufre",
+      "Neón",
+      "Argón",
+      "Sodio metálico",
+      "Fósforo",
+      "Plomo",
+      "Hierro",
+      "Helio"
+    ]
+  },
+  {
+    "id": "quim_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la fórmula química del dióxido de carbono?",
+    "respuestaCorrecta": "CO2",
+    "opcionesIncorrectas": [
+      "CO",
+      "C2O",
+      "C2O2",
+      "CaO",
+      "CH4",
+      "H2CO3",
+      "O2C2",
+      "NO2",
+      "SO2"
+    ]
+  },
+  {
+    "id": "quim_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿De qué dos metales está compuesto principalmente el bronce tradicional?",
+    "respuestaCorrecta": "Cobre y estaño",
+    "opcionesIncorrectas": [
+      "Hierro y carbono",
+      "Cobre y zinc",
+      "Plata y oro",
+      "Aluminio y cobre",
+      "Plomo y zinc",
+      "Hierro y níquel",
+      "Estaño y plomo",
+      "Oro y platino",
+      "Níquel y cromo"
+    ]
+  },
+  {
+    "id": "quim_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el símbolo químico del potasio en la tabla periódica?",
+    "respuestaCorrecta": "K",
+    "opcionesIncorrectas": [
+      "P",
+      "Po",
+      "Pt",
+      "Pa",
+      "Pb",
+      "Pd",
+      "Pr",
+      "Pm",
+      "Pu"
+    ]
+  },
+  {
+    "id": "quim_prox_facil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos grados Celsius (°C) hierve el agua pura a presión atmosférica normal (1 atm)?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 40,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos grados Celsius (°C) se congela el agua pura a presión atmosférica normal (1 atm)?",
+    "respuestaCorrecta": 0,
+    "margenTolerancia": 20,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el valor de pH que representa una solución neutra a 25 °C?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 5,
+    "unidad": "pH"
+  },
+  {
+    "id": "quim_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos elementos químicos reconocidos oficialmente conforman la tabla periódica actual?",
+    "respuestaCorrecta": 118,
+    "margenTolerancia": 40,
+    "unidad": "elementos"
+  },
+  {
+    "id": "quim_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el valor máximo de la escala estándar de pH en soluciones acuosas diluidas?",
+    "respuestaCorrecta": 14,
+    "margenTolerancia": 7,
+    "unidad": "pH"
+  },
+  {
+    "id": "quim_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos enlaces covalentes puede formar habitualmente un átomo de carbono neutro en los compuestos orgánicos?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 4,
+    "unidad": "enlaces"
+  },
+  {
+    "id": "quim_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué porcentaje aproximado del volumen del aire seco corresponde al oxígeno?",
+    "respuestaCorrecta": 21,
+    "margenTolerancia": 15,
+    "unidad": "%"
+  },
+  {
+    "id": "quim_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué porcentaje aproximado del volumen del aire seco corresponde al nitrógeno?",
+    "respuestaCorrecta": 78,
+    "margenTolerancia": 25,
+    "unidad": "%"
+  },
+  {
+    "id": "quim_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos grupos (columnas verticales) tiene la tabla periódica moderna?",
+    "respuestaCorrecta": 18,
+    "margenTolerancia": 10,
+    "unidad": "grupos"
+  },
+  {
+    "id": "quim_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos períodos (filas horizontales) tiene la tabla periódica moderna?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 5,
+    "unidad": "períodos"
+  },
+  {
+    "id": "quim_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protones tiene un átomo de carbono (número atómico del carbono)?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 6,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protones tiene un átomo de oxígeno (número atómico del oxígeno)?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 6,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos quilates tiene el oro considerado químicamente puro?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 10,
+    "unidad": "quilates"
+  },
+  {
+    "id": "quim_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protones tiene un átomo de aluminio (número atómico del aluminio)?",
+    "respuestaCorrecta": 13,
+    "margenTolerancia": 8,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protones tiene un átomo de neón (número atómico del neón)?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 8,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos electrones de valencia busca completar un átomo según la regla del octeto?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 5,
+    "unidad": "electrones"
+  },
+  {
+    "id": "quim_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protones tiene un átomo de nitrógeno (número atómico del nitrógeno)?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 6,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos kelvin (K) equivale aproximadamente el punto de congelación del agua (0 °C), redondeado al entero?",
+    "respuestaCorrecta": 273,
+    "margenTolerancia": 100,
+    "unidad": "K"
+  },
+  {
+    "id": "quim_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos átomos en total componen una molécula de glucosa (C6H12O6)?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 12,
+    "unidad": "átomos"
+  },
+  {
+    "id": "quim_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos elementos conforman actualmente el grupo 18 de la tabla periódica (gases nobles, incluido el oganesón)?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 5,
+    "unidad": "elementos"
+  },
+  {
+    "id": "quim_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos kelvin (K) equivale aproximadamente el punto de ebullición del agua (100 °C), redondeado al entero?",
+    "respuestaCorrecta": 373,
+    "margenTolerancia": 100,
+    "unidad": "K"
+  },
+  {
+    "id": "quim_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protones tiene un átomo de sodio (número atómico del sodio)?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 8,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protones tiene un átomo de cloro (número atómico del cloro)?",
+    "respuestaCorrecta": 17,
+    "margenTolerancia": 10,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la masa molar aproximada del dióxido de carbono (CO2), redondeada al entero más cercano?",
+    "respuestaCorrecta": 44,
+    "margenTolerancia": 20,
+    "unidad": "g/mol"
+  },
+  {
+    "id": "quim_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protones tiene un átomo de calcio (número atómico del calcio)?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 12,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protones tiene un átomo de cobre (número atómico del cobre)?",
+    "respuestaCorrecta": 29,
+    "margenTolerancia": 15,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protones tiene un átomo de hierro (número atómico del hierro)?",
+    "respuestaCorrecta": 26,
+    "margenTolerancia": 15,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la masa molar aproximada del agua pura (H2O), redondeada al entero más cercano?",
+    "respuestaCorrecta": 18,
+    "margenTolerancia": 10,
+    "unidad": "g/mol"
+  },
+  {
+    "id": "quim_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos grados Celsius (°C) hierve aproximadamente el etanol (alcohol etílico) puro a presión atmosférica normal?",
+    "respuestaCorrecta": 78,
+    "margenTolerancia": 30,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año publicó Dmitri Mendeléyev su célebre tabla periódica de los elementos?",
+    "respuestaCorrecta": 1869,
+    "margenTolerancia": 60,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_om_normal_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el símbolo químico del mercurio en la tabla periódica?",
+    "respuestaCorrecta": "Hg",
+    "opcionesIncorrectas": [
+      "Me",
+      "Mr",
+      "Mc",
+      "Mg",
+      "Mn",
+      "Mo",
+      "Mt",
+      "Md",
+      "Ag"
+    ]
+  },
+  {
+    "id": "quim_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tipo de enlace químico se forma cuando dos átomos no metálicos comparten uno o más pares de electrones?",
+    "respuestaCorrecta": "Enlace covalente",
+    "opcionesIncorrectas": [
+      "Enlace iónico",
+      "Enlace metálico",
+      "Puente de hidrógeno",
+      "Fuerza de dispersión",
+      "Enlace nuclear",
+      "Interacción dipolo-dipolo",
+      "Enlace salino",
+      "Fuerza ion-dipolo",
+      "Enlace magnético"
+    ]
+  },
+  {
+    "id": "quim_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el grupo 17 de la tabla periódica, compuesto por elementos muy reactivos como flúor, cloro, bromo y yodo?",
+    "respuestaCorrecta": "Halógenos",
+    "opcionesIncorrectas": [
+      "Gases nobles",
+      "Metales alcalinos",
+      "Metales alcalinotérreos",
+      "Lantánidos",
+      "Actínidos",
+      "Metaloides",
+      "Calcógenos",
+      "Metales de transición",
+      "Pnictógenos"
+    ]
+  },
+  {
+    "id": "quim_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué ácido fuerte se produce naturalmente en el estómago humano para facilitar la digestión?",
+    "respuestaCorrecta": "Ácido clorhídrico",
+    "opcionesIncorrectas": [
+      "Ácido sulfúrico",
+      "Ácido nítrico",
+      "Ácido acético",
+      "Ácido cítrico",
+      "Ácido fosfórico",
+      "Ácido fluorhídrico",
+      "Ácido carbónico",
+      "Ácido bórico",
+      "Ácido fórmico"
+    ]
+  },
+  {
+    "id": "quim_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la fórmula química del bicarbonato de sodio, usado en repostería y como antiácido?",
+    "respuestaCorrecta": "NaHCO3",
+    "opcionesIncorrectas": [
+      "Na2CO3",
+      "NaOH",
+      "NaCl",
+      "Na2SO4",
+      "KHCO3",
+      "CaCO3",
+      "NaNO3",
+      "NaHSO4",
+      "NaClO"
+    ]
+  },
+  {
+    "id": "quim_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se denomina el cambio de estado directo por el cual un sólido pasa a gas sin pasar por el estado líquido, como ocurre con el hielo seco?",
+    "respuestaCorrecta": "Sublimación",
+    "opcionesIncorrectas": [
+      "Condensación",
+      "Vaporización",
+      "Fusión",
+      "Solidificación",
+      "Deposición",
+      "Licuefacción",
+      "Evaporación",
+      "Cristalización",
+      "Ebullición"
+    ]
+  },
+  {
+    "id": "quim_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué elemento químico es el más electronegativo de toda la tabla periódica?",
+    "respuestaCorrecta": "Flúor",
+    "opcionesIncorrectas": [
+      "Oxígeno",
+      "Cloro",
+      "Nitrógeno",
+      "Bromo",
+      "Azufre",
+      "Carbono",
+      "Helio",
+      "Yodo",
+      "Neón"
+    ]
+  },
+  {
+    "id": "quim_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el símbolo químico del plomo en la tabla periódica?",
+    "respuestaCorrecta": "Pb",
+    "opcionesIncorrectas": [
+      "Pl",
+      "Po",
+      "Pt",
+      "Pd",
+      "Pr",
+      "Pm",
+      "Pa",
+      "Pu",
+      "Sb"
+    ]
+  },
+  {
+    "id": "quim_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿De qué dos metales principales está compuesta la aleación conocida como latón?",
+    "respuestaCorrecta": "Cobre y zinc",
+    "opcionesIncorrectas": [
+      "Cobre y estaño",
+      "Hierro y carbono",
+      "Aluminio y magnesio",
+      "Plomo y estaño",
+      "Níquel y cromo",
+      "Oro y plata",
+      "Hierro y cromo",
+      "Cobre y níquel",
+      "Titanio y aluminio"
+    ]
+  },
+  {
+    "id": "quim_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la propiedad por la cual un mismo elemento químico, como el carbono en grafito y diamante, existe en distintas formas estructurales en el mismo estado físico?",
+    "respuestaCorrecta": "Alotropía",
+    "opcionesIncorrectas": [
+      "Isomería",
+      "Isotopía",
+      "Polimerización",
+      "Resonancia",
+      "Catálisis",
+      "Eflorescencia",
+      "Hibridación",
+      "Ionización",
+      "Electrólisis"
+    ]
+  },
+  {
+    "id": "quim_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué químico francés del siglo XVIII es considerado el padre de la química moderna por establecer la ley de conservación de la masa?",
+    "respuestaCorrecta": "Antoine Lavoisier",
+    "opcionesIncorrectas": [
+      "John Dalton",
+      "Robert Boyle",
+      "Dmitri Mendeléyev",
+      "Amedeo Avogadro",
+      "Joseph Priestley",
+      "Henry Cavendish",
+      "Louis Pasteur",
+      "Jöns Jacob Berzelius",
+      "Michael Faraday"
+    ]
+  },
+  {
+    "id": "quim_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el único elemento no metálico que se encuentra en estado líquido a temperatura ambiente (25 °C)?",
+    "respuestaCorrecta": "Bromo",
+    "opcionesIncorrectas": [
+      "Mercurio",
+      "Yodo",
+      "Cloro",
+      "Flúor",
+      "Azufre",
+      "Fósforo",
+      "Selenio",
+      "Arsénico",
+      "Galio"
+    ]
+  },
+  {
+    "id": "quim_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué gas noble es el más abundante en la atmósfera terrestre, representando cerca del 0,93% del aire seco?",
+    "respuestaCorrecta": "Argón",
+    "opcionesIncorrectas": [
+      "Helio",
+      "Neón",
+      "Kriptón",
+      "Xenón",
+      "Radón",
+      "Oganesón",
+      "Nitrógeno",
+      "Ozono",
+      "Hidrógeno"
+    ]
+  },
+  {
+    "id": "quim_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la fórmula química del amoníaco?",
+    "respuestaCorrecta": "NH3",
+    "opcionesIncorrectas": [
+      "NH4",
+      "N2H4",
+      "HNO3",
+      "NO2",
+      "N2O",
+      "NH2",
+      "NO3",
+      "CH3NH2",
+      "NH4OH"
+    ]
+  },
+  {
+    "id": "quim_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tipo de hidrocarburo saturado está formado únicamente por carbono e hidrógeno unidos solo por enlaces simples, como el metano o el propano?",
+    "respuestaCorrecta": "Alcano",
+    "opcionesIncorrectas": [
+      "Alqueno",
+      "Alquino",
+      "Alcohol",
+      "Aldehído",
+      "Cetona",
+      "Éster",
+      "Amina",
+      "Ácido carboxílico",
+      "Éter"
+    ]
+  },
+  {
+    "id": "quim_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llaman los átomos de un mismo elemento químico que tienen igual número de protones pero distinto número de neutrones?",
+    "respuestaCorrecta": "Isótopos",
+    "opcionesIncorrectas": [
+      "Isómeros",
+      "Iones",
+      "Alótropos",
+      "Aniones",
+      "Cationes",
+      "Isóbaros",
+      "Polímeros",
+      "Radicales",
+      "Monómeros"
+    ]
+  },
+  {
+    "id": "quim_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se denomina una sustancia que acelera la velocidad de una reacción química sin consumirse en el proceso global?",
+    "respuestaCorrecta": "Catalizador",
+    "opcionesIncorrectas": [
+      "Inhibidor",
+      "Solvente",
+      "Reactivo limitante",
+      "Indicador",
+      "Electrolito",
+      "Amortiguador",
+      "Oxidante",
+      "Reductor",
+      "Precipitado"
+    ]
+  },
+  {
+    "id": "quim_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el nombre químico del compuesto CaCO3, principal componente de la piedra caliza, el mármol y la cáscara de huevo?",
+    "respuestaCorrecta": "Carbonato de calcio",
+    "opcionesIncorrectas": [
+      "Bicarbonato de calcio",
+      "Hidróxido de calcio",
+      "Óxido de calcio",
+      "Sulfato de calcio",
+      "Cloruro de calcio",
+      "Carburo de calcio",
+      "Nitrato de calcio",
+      "Fosfato de calcio",
+      "Silicato de calcio"
+    ]
+  },
+  {
+    "id": "quim_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué elemento metálico de símbolo W se utilizó clásicamente en los filamentos de las bombillas incandescentes por tener el punto de fusión más alto entre los metales?",
+    "respuestaCorrecta": "Tungsteno (wolframio)",
+    "opcionesIncorrectas": [
+      "Titanio",
+      "Platino",
+      "Cromo",
+      "Molibdeno",
+      "Níquel",
+      "Cobalto",
+      "Vanadio",
+      "Tantalio",
+      "Osmio"
+    ]
+  },
+  {
+    "id": "quim_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué científica pionera descubrió los elementos radiactivos polonio y radio y recibió el Premio Nobel de Química en 1911?",
+    "respuestaCorrecta": "Marie Curie",
+    "opcionesIncorrectas": [
+      "Rosalind Franklin",
+      "Lise Meitner",
+      "Dorothy Hodgkin",
+      "Ada Yonath",
+      "Irène Joliot-Curie",
+      "Ida Noddack",
+      "Marguerite Perey",
+      "Emmy Noether",
+      "Jennifer Doudna"
+    ]
+  },
+  {
+    "id": "quim_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tipo de reacción química ocurre cuando un ácido reacciona con una base para producir una sal y agua?",
+    "respuestaCorrecta": "Neutralización",
+    "opcionesIncorrectas": [
+      "Combustión",
+      "Saponificación",
+      "Fermentación",
+      "Polimerización",
+      "Hidrogenación",
+      "Electrólisis",
+      "Esterificación",
+      "Descomposición térmica",
+      "Cracking"
+    ]
+  },
+  {
+    "id": "quim_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el nombre común del hidróxido de sodio (NaOH), base fuerte empleada en jabones y destapadores de cañerías?",
+    "respuestaCorrecta": "Sosa cáustica",
+    "opcionesIncorrectas": [
+      "Cal apagada",
+      "Amoníaco doméstico",
+      "Salitre",
+      "Bórax",
+      "Agua regia",
+      "Yeso blanco",
+      "Ácido muriático",
+      "Bicarbonato",
+      "Potasa cáustica"
+    ]
+  },
+  {
+    "id": "quim_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué grupo funcional orgánico caracteriza a los alcoholes como el etanol y el metanol?",
+    "respuestaCorrecta": "Grupo hidroxilo (-OH)",
+    "opcionesIncorrectas": [
+      "Grupo carboxilo (-COOH)",
+      "Grupo amino (-NH2)",
+      "Grupo carbonilo (>C=O)",
+      "Grupo nitro (-NO2)",
+      "Grupo nitrilo (-CN)",
+      "Grupo tiol (-SH)",
+      "Grupo éster (-COO-)",
+      "Grupo fosfato (-PO4)",
+      "Grupo amida (-CONH2)"
+    ]
+  },
+  {
+    "id": "quim_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el elemento químico más abundante en la corteza terrestre por masa?",
+    "respuestaCorrecta": "Oxígeno",
+    "opcionesIncorrectas": [
+      "Silicio",
+      "Aluminio",
+      "Hierro",
+      "Calcio",
+      "Sodio",
+      "Carbono",
+      "Nitrógeno",
+      "Magnesio",
+      "Hidrógeno"
+    ]
+  },
+  {
+    "id": "quim_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué isótopo radiactivo del carbono se emplea en arqueología para datar restos orgánicos antiguos?",
+    "respuestaCorrecta": "Carbono-14",
+    "opcionesIncorrectas": [
+      "Carbono-12",
+      "Carbono-13",
+      "Carbono-11",
+      "Carbono-15",
+      "Carbono-16",
+      "Carbono-10",
+      "Carbono-18",
+      "Carbono-20",
+      "Carbono-8"
+    ]
+  },
+  {
+    "id": "quim_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se denomina un átomo o molécula que ha ganado uno o más electrones y adquiere carga eléctrica negativa?",
+    "respuestaCorrecta": "Anión",
+    "opcionesIncorrectas": [
+      "Catión",
+      "Isótopo",
+      "Positrón",
+      "Radical neutro",
+      "Alótropo",
+      "Protón",
+      "Dipolo",
+      "Zwitterión",
+      "Isómero"
+    ]
+  },
+  {
+    "id": "quim_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué elemento químico no metálico, presente en la pirita y en emanaciones volcánicas, se distingue por su color amarillo intenso en estado puro?",
+    "respuestaCorrecta": "Azufre",
+    "opcionesIncorrectas": [
+      "Fósforo",
+      "Selenio",
+      "Cloro",
+      "Silicio",
+      "Boro",
+      "Arsénico",
+      "Yodo",
+      "Carbono",
+      "Telurio"
+    ]
+  },
+  {
+    "id": "quim_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la fórmula química del ácido sulfúrico?",
+    "respuestaCorrecta": "H2SO4",
+    "opcionesIncorrectas": [
+      "H2SO3",
+      "H2S",
+      "HCl",
+      "HNO3",
+      "H3PO4",
+      "H2CO3",
+      "SO2",
+      "HClO4",
+      "Na2SO4"
+    ]
+  },
+  {
+    "id": "quim_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué metal se agrega en al menos un 10,5% al acero para volverlo acero inoxidable y resistente a la corrosión?",
+    "respuestaCorrecta": "Cromo",
+    "opcionesIncorrectas": [
+      "Plomo",
+      "Estaño",
+      "Cobre",
+      "Aluminio",
+      "Zinc",
+      "Plata",
+      "Magnesio",
+      "Calcio",
+      "Sodio"
+    ]
+  },
+  {
+    "id": "quim_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la reacción química mediante la cual una grasa o aceite reacciona con una base fuerte para producir jabón y glicerina?",
+    "respuestaCorrecta": "Saponificación",
+    "opcionesIncorrectas": [
+      "Esterificación",
+      "Neutralización",
+      "Fermentación",
+      "Destilación",
+      "Hidrogenación",
+      "Vulcanización",
+      "Polimerización",
+      "Sublimación",
+      "Calcinación"
+    ]
+  },
+  {
+    "id": "quim_prox_normal_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número atómico del oro (Au) en la tabla periódica?",
+    "respuestaCorrecta": 79,
+    "margenTolerancia": 25,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número atómico de la plata (Ag) en la tabla periódica?",
+    "respuestaCorrecta": 47,
+    "margenTolerancia": 20,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número atómico del uranio (U) en la tabla periódica?",
+    "respuestaCorrecta": 92,
+    "margenTolerancia": 25,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número atómico del mercurio (Hg) en la tabla periódica?",
+    "respuestaCorrecta": 80,
+    "margenTolerancia": 25,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número atómico del plomo (Pb) en la tabla periódica?",
+    "respuestaCorrecta": 82,
+    "margenTolerancia": 25,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el hierro puro a presión normal?",
+    "respuestaCorrecta": 1538,
+    "margenTolerancia": 500,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el oro puro a presión normal?",
+    "respuestaCorrecta": 1064,
+    "margenTolerancia": 350,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el aluminio puro a presión normal?",
+    "respuestaCorrecta": 660,
+    "margenTolerancia": 250,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos átomos de carbono contiene una molécula de octano?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 6,
+    "unidad": "átomos"
+  },
+  {
+    "id": "quim_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos átomos de carbono conforman el anillo aromático de una molécula de benceno?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 5,
+    "unidad": "átomos"
+  },
+  {
+    "id": "quim_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la masa molar aproximada del cloruro de sodio (NaCl), redondeada al entero más cercano?",
+    "respuestaCorrecta": 58,
+    "margenTolerancia": 25,
+    "unidad": "g/mol"
+  },
+  {
+    "id": "quim_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la masa molar aproximada del ácido sulfúrico (H2SO4), redondeada al entero más cercano?",
+    "respuestaCorrecta": 98,
+    "margenTolerancia": 35,
+    "unidad": "g/mol"
+  },
+  {
+    "id": "quim_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la masa molar aproximada de la glucosa (C6H12O6), redondeada al entero más cercano?",
+    "respuestaCorrecta": 180,
+    "margenTolerancia": 60,
+    "unidad": "g/mol"
+  },
+  {
+    "id": "quim_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos elementos conforman la serie de los lantánidos en la tabla periódica (del lantano al lutecio inclusive)?",
+    "respuestaCorrecta": 15,
+    "margenTolerancia": 8,
+    "unidad": "elementos"
+  },
+  {
+    "id": "quim_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos electrones puede alojar como máximo un subnivel de orbitales tipo 'p'?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 5,
+    "unidad": "electrones"
+  },
+  {
+    "id": "quim_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos electrones puede alojar como máximo un subnivel de orbitales tipo 'd'?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 6,
+    "unidad": "electrones"
+  },
+  {
+    "id": "quim_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos electrones de valencia posee un átomo neutro de cualquier halógeno (grupo 17)?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 5,
+    "unidad": "electrones"
+  },
+  {
+    "id": "quim_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos grados Celsius (°C) hierve aproximadamente el mercurio puro a presión normal?",
+    "respuestaCorrecta": 357,
+    "margenTolerancia": 140,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos años dura aproximadamente el período de semidesintegración (vida media) del carbono-14?",
+    "respuestaCorrecta": 5730,
+    "margenTolerancia": 2000,
+    "unidad": "años"
+  },
+  {
+    "id": "quim_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos átomos de carbono conforman la célebre molécula esférica de buckminsterfullereno (buckybola)?",
+    "respuestaCorrecta": 60,
+    "margenTolerancia": 25,
+    "unidad": "átomos"
+  },
+  {
+    "id": "quim_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número atómico del silicio (Si), elemento esencial en la fabricación de microchips?",
+    "respuestaCorrecta": 14,
+    "margenTolerancia": 8,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el ángulo de enlace, en grados (°), de una molécula lineal de dióxido de carbono (CO2)?",
+    "respuestaCorrecta": 180,
+    "margenTolerancia": 60,
+    "unidad": "grados"
+  },
+  {
+    "id": "quim_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año sintetizó Friedrich Wöhler la urea en el laboratorio, hito que inauguró la química orgánica moderna?",
+    "respuestaCorrecta": 1828,
+    "margenTolerancia": 50,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la densidad aproximada del oro puro a temperatura ambiente en gramos por centímetro cúbico (g/cm³), redondeada al entero?",
+    "respuestaCorrecta": 19,
+    "margenTolerancia": 8,
+    "unidad": "g/cm³"
+  },
+  {
+    "id": "quim_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año descubrieron Marie y Pierre Curie los elementos radiactivos polonio y radio?",
+    "respuestaCorrecta": 1898,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año descubrió Joseph John Thomson el electrón mediante experimentos con rayos catódicos?",
+    "respuestaCorrecta": 1897,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año publicó John Dalton su teoría atómica moderna en la obra 'A New System of Chemical Philosophy'?",
+    "respuestaCorrecta": 1808,
+    "margenTolerancia": 50,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año recibió Linus Pauling el Premio Nobel de Química por sus estudios sobre el enlace químico?",
+    "respuestaCorrecta": 1954,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año publicó Antoine Lavoisier su célebre 'Tratado elemental de química'?",
+    "respuestaCorrecta": 1789,
+    "margenTolerancia": 50,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué exponente (potencia de 10) aparece en el número de Avogadro (6,022 × 10^X partículas por mol)?",
+    "respuestaCorrecta": 23,
+    "margenTolerancia": 10,
+    "unidad": "exponente"
+  },
+  {
+    "id": "quim_om_dificil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el símbolo químico del antimonio en la tabla periódica, derivado de su nombre latino 'stibium'?",
+    "respuestaCorrecta": "Sb",
+    "opcionesIncorrectas": [
+      "An",
+      "At",
+      "Am",
+      "Sn",
+      "Sr",
+      "Sc",
+      "Sm",
+      "Sg",
+      "Se"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué proceso industrial, desarrollado a comienzos del siglo XX, permite sintetizar amoníaco a gran escala a partir de nitrógeno atmosférico e hidrógeno?",
+    "respuestaCorrecta": "Proceso Haber-Bosch",
+    "opcionesIncorrectas": [
+      "Proceso Solvay",
+      "Proceso Ostwald",
+      "Proceso Hall-Héroult",
+      "Proceso de contacto",
+      "Proceso Bessemer",
+      "Proceso Fischer-Tropsch",
+      "Proceso Bayer",
+      "Proceso Claus",
+      "Proceso Deacon"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué mezcla altamente corrosiva de ácido nítrico concentrado y ácido clorhídrico concentrado (en proporción 1:3) puede disolver metales nobles como el oro y el platino?",
+    "respuestaCorrecta": "Agua regia",
+    "opcionesIncorrectas": [
+      "Solución piraña",
+      "Óleum",
+      "Ácido mágico",
+      "Agua fuerte",
+      "Agua pesada",
+      "Vitriolo azul",
+      "Ácido muriático",
+      "Solución de Fehling",
+      "Reactivo de Tollens"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el elemento químico natural más denso conocido en condiciones estándar de presión y temperatura?",
+    "respuestaCorrecta": "Osmio",
+    "opcionesIncorrectas": [
+      "Iridio",
+      "Platino",
+      "Oro",
+      "Tungsteno",
+      "Uranio",
+      "Renio",
+      "Mercurio",
+      "Plomo",
+      "Tantalio"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se denomina en química el fenómeno por el cual dos compuestos poseen exactamente la misma fórmula molecular pero distinta disposición de sus átomos?",
+    "respuestaCorrecta": "Isomería",
+    "opcionesIncorrectas": [
+      "Alotropía",
+      "Isotopía",
+      "Polimorfismo",
+      "Azeotropía",
+      "Aromaticidad",
+      "Solvólisis",
+      "Estequiometría",
+      "Eflorescencia",
+      "Higroscopía"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué elemento sintético y superpesado del grupo 18 ocupa el último lugar de la tabla periódica actual?",
+    "respuestaCorrecta": "Oganesón",
+    "opcionesIncorrectas": [
+      "Teneso",
+      "Livermorio",
+      "Moscovio",
+      "Flerovio",
+      "Nihonio",
+      "Copernicio",
+      "Roentgenio",
+      "Darmstadtio",
+      "Meitnerio"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué principio químico establece que si un sistema en equilibrio dinámico sufre una perturbación externa, desplazará su equilibrio para contrarrestarla?",
+    "respuestaCorrecta": "Principio de Le Chatelier",
+    "opcionesIncorrectas": [
+      "Principio de exclusión de Pauli",
+      "Regla de Hund",
+      "Ley de Hess",
+      "Ley de Raoult",
+      "Principio de Aufbau",
+      "Ley de Henry",
+      "Regla de Markovnikov",
+      "Ley de Dalton",
+      "Ecuación de Nernst"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué elemento químico fue el primero producido artificialmente en laboratorio (en 1937) y es el elemento más liviano sin ningún isótopo estable?",
+    "respuestaCorrecta": "Tecnecio",
+    "opcionesIncorrectas": [
+      "Prometio",
+      "Astato",
+      "Francio",
+      "Polonio",
+      "Neptunio",
+      "Plutonio",
+      "Radón",
+      "Actinio",
+      "Rutenio"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el nombre sistemático IUPAC del compuesto orgánico conocido comúnmente como ácido fórmico (HCOOH)?",
+    "respuestaCorrecta": "Ácido metanoico",
+    "opcionesIncorrectas": [
+      "Ácido etanoico",
+      "Ácido propanoico",
+      "Ácido butanoico",
+      "Ácido pentanoico",
+      "Ácido benzoico",
+      "Ácido oxálico",
+      "Ácido malónico",
+      "Ácido acrílico",
+      "Ácido láctico"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué químico alemán propuso en 1865 la estructura cíclica hexagonal con enlaces alternados para explicar la fórmula del benceno?",
+    "respuestaCorrecta": "August Kekulé",
+    "opcionesIncorrectas": [
+      "Emil Fischer",
+      "Adolf von Baeyer",
+      "Friedrich Wöhler",
+      "Justus von Liebig",
+      "Victor Grignard",
+      "Otto Diels",
+      "Kurt Alder",
+      "Hermann Kolbe",
+      "Robert Woodward"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué tipo de hibridación orbital presentan los átomos de carbono en una molécula de etino o acetileno (C2H2), que posee un triple enlace carbono-carbono?",
+    "respuestaCorrecta": "sp",
+    "opcionesIncorrectas": [
+      "sp2",
+      "sp3",
+      "sp3d",
+      "sp3d2",
+      "sd3",
+      "dsp2",
+      "d2sp3",
+      "sp2d",
+      "p3"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué indicador ácido-base clásico vira de incoloro en medio ácido o neutro a un intenso color rosa fucsia en medio básico (pH superior a 8,2)?",
+    "respuestaCorrecta": "Fenolftaleína",
+    "opcionesIncorrectas": [
+      "Azul de bromotimol",
+      "Naranja de metilo",
+      "Rojo de metilo",
+      "Verde de bromocresol",
+      "Azul de metileno",
+      "Alizarina",
+      "Rojo Congo",
+      "Violeta de genciana",
+      "Amarillo de metilo"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué isótopo estable del hidrógeno tiene un protón y un neutrón en su núcleo y constituye el llamado 'agua pesada' (D2O)?",
+    "respuestaCorrecta": "Deuterio",
+    "opcionesIncorrectas": [
+      "Protio",
+      "Tritio",
+      "Helio-3",
+      "Hidruro",
+      "Hidronio",
+      "Positronio",
+      "Muonio",
+      "Helio-4",
+      "Hidrógeno-4"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué químico sueco introdujo en el siglo XIX el sistema moderno de símbolos químicos con letras latinas y descubrió elementos como el silicio, el selenio y el torio?",
+    "respuestaCorrecta": "Jöns Jacob Berzelius",
+    "opcionesIncorrectas": [
+      "Svante Arrhenius",
+      "Carl Wilhelm Scheele",
+      "Alfred Nobel",
+      "Humphry Davy",
+      "Michael Faraday",
+      "Joseph Louis Gay-Lussac",
+      "Stanislao Cannizzaro",
+      "Robert Bunsen",
+      "Wilhelm Ostwald"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el nombre químico del mineral pirita, conocido popularmente como 'oro de los tontos' y de fórmula FeS2?",
+    "respuestaCorrecta": "Disulfuro de hierro",
+    "opcionesIncorrectas": [
+      "Sulfato de hierro",
+      "Óxido férrico",
+      "Carbonato de hierro",
+      "Sulfito de hierro",
+      "Cloruro férrico",
+      "Carburo de hierro",
+      "Silicato de hierro",
+      "Nitrato de hierro",
+      "Hidróxido férrico"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se denomina la familia de elementos del grupo 16 de la tabla periódica (oxígeno, azufre, selenio, telurio y polonio)?",
+    "respuestaCorrecta": "Calcógenos",
+    "opcionesIncorrectas": [
+      "Pnictógenos",
+      "Halógenos",
+      "Térreos",
+      "Carbonoideos",
+      "Alcalinotérreos",
+      "Lantánidos",
+      "Actínidos",
+      "Gases nobles",
+      "Metales de acuñación"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué célebre reacción pericíclica une un dieno conjugado con un dienófilo para formar un anillo ciclohexeno y obtuvo el Nobel de Química de 1950?",
+    "respuestaCorrecta": "Reacción de Diels-Alder",
+    "opcionesIncorrectas": [
+      "Reacción de Grignard",
+      "Reacción de Wittig",
+      "Síntesis de Williamson",
+      "Reacción de Friedel-Crafts",
+      "Reacción de Cannizzaro",
+      "Condensación aldólica",
+      "Acoplamiento de Suzuki",
+      "Reacción de Sandmeyer",
+      "Transposición de Hofmann"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué elemento metálico de símbolo Sn debe su abreviatura al término latino 'stannum'?",
+    "respuestaCorrecta": "Estaño",
+    "opcionesIncorrectas": [
+      "Antimonio",
+      "Estroncio",
+      "Escandio",
+      "Selenio",
+      "Samario",
+      "Silicio",
+      "Seaborgio",
+      "Sodio",
+      "Azufre"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué ley termoquímica afirma que la variación total de entalpía de una reacción es independiente del número de etapas intermedias en que ocurra?",
+    "respuestaCorrecta": "Ley de Hess",
+    "opcionesIncorrectas": [
+      "Ley de Boyle",
+      "Ley de Charles",
+      "Ley de Henry",
+      "Ley de Raoult",
+      "Ley de Faraday",
+      "Ley de Beer-Lambert",
+      "Ley de Graham",
+      "Ley de Proust",
+      "Ley de Avogadro"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué polímero fluorado sintético, de unidad repetitiva (C2F4)n, es mundialmente conocido por el nombre comercial Teflón?",
+    "respuestaCorrecta": "Politetrafluoroetileno",
+    "opcionesIncorrectas": [
+      "Polietileno",
+      "Policloruro de vinilo",
+      "Polipropileno",
+      "Poliestireno",
+      "Policarbonato",
+      "Poliuretano",
+      "Polimetilmetacrilato",
+      "Tereftalato de polietileno",
+      "Poliamida 6,6"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál de las siguientes moléculas es el ejemplo clásico de geometría molecular piramidal trigonal según la teoría RPECV (VSEPR)?",
+    "respuestaCorrecta": "Amoníaco (NH3)",
+    "opcionesIncorrectas": [
+      "Metano (CH4)",
+      "Dióxido de carbono (CO2)",
+      "Trifluoruro de boro (BF3)",
+      "Hexafluoruro de azufre (SF6)",
+      "Agua (H2O)",
+      "Pentacloruro de fósforo (PCl5)",
+      "Benceno (C6H6)",
+      "Ácido cianhídrico (HCN)",
+      "Tetracloruro de carbono (CCl4)"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué elemento químico radiactivo, el más pesado de los metales alcalinos, fue descubierto en 1939 por la química francesa Marguerite Perey?",
+    "respuestaCorrecta": "Francio",
+    "opcionesIncorrectas": [
+      "Cesio",
+      "Rubidio",
+      "Radio",
+      "Actinio",
+      "Polonio",
+      "Astato",
+      "Galio",
+      "Lutecio",
+      "Torio"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué científico británico descubrió en 1766 el 'aire inflamable', el gas que hoy conocemos como hidrógeno?",
+    "respuestaCorrecta": "Henry Cavendish",
+    "opcionesIncorrectas": [
+      "Joseph Priestley",
+      "Carl Wilhelm Scheele",
+      "Humphry Davy",
+      "Robert Boyle",
+      "John Dalton",
+      "Michael Faraday",
+      "William Ramsay",
+      "Joseph Black",
+      "Antoine Lavoisier"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama la reacción química no enzimática entre aminoácidos y azúcares reductores que dora y aromatiza la carne asada y el pan horneado?",
+    "respuestaCorrecta": "Reacción de Maillard",
+    "opcionesIncorrectas": [
+      "Caramelización",
+      "Reacción de Fehling",
+      "Fermentación maloláctica",
+      "Reacción de Millon",
+      "Hidrólisis ácida",
+      "Reacción de Biuret",
+      "Esterificación de Fischer",
+      "Reacción de Cannizzaro",
+      "Descarboxilación oxidativa"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué químico escocés recibió el Premio Nobel de Química en 1904 por descubrir la mayoría de los gases nobles del aire (argón, neón, kriptón y xenón)?",
+    "respuestaCorrecta": "William Ramsay",
+    "opcionesIncorrectas": [
+      "Lord Rayleigh",
+      "Humphry Davy",
+      "Frederick Soddy",
+      "Ernest Rutherford",
+      "Henry Moseley",
+      "Robert Bunsen",
+      "Gustav Kirchhoff",
+      "Francis Aston",
+      "Joseph Priestley"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama la mezcla líquida que hierve a temperatura constante manteniendo igual composición en fase líquida y vapor, impidiendo separarla por destilación simple?",
+    "respuestaCorrecta": "Azeótropo",
+    "opcionesIncorrectas": [
+      "Eutéctico",
+      "Coloide",
+      "Emulsión",
+      "Alótropo",
+      "Enantiómero",
+      "Zwitterión",
+      "Racemato",
+      "Amalgama",
+      "Clatrato"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se denomina la propiedad geométrica de una molécula cuya imagen especular no puede superponerse sobre sí misma, dando origen a pares de enantiómeros?",
+    "respuestaCorrecta": "Quiralidad",
+    "opcionesIncorrectas": [
+      "Aromaticidad",
+      "Tautomería",
+      "Alotropía",
+      "Resonancia",
+      "Polarizabilidad",
+      "Paramagnetismo",
+      "Hibridación",
+      "Anisotropía",
+      "Isomorfismo"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el nombre químico del compuesto KMnO4, un potente agente oxidante de intenso color violeta utilizado en titulaciones redox?",
+    "respuestaCorrecta": "Permanganato de potasio",
+    "opcionesIncorrectas": [
+      "Dicromato de potasio",
+      "Cromato de potasio",
+      "Manganato de potasio",
+      "Perclorato de potasio",
+      "Yoduro de potasio",
+      "Nitrato de potasio",
+      "Cianuro de potasio",
+      "Clorato de potasio",
+      "Ferricianuro de potasio"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué científico inglés ordenó en 1913 la tabla periódica según el número atómico en lugar de la masa atómica mediante espectroscopía de rayos X?",
+    "respuestaCorrecta": "Henry Moseley",
+    "opcionesIncorrectas": [
+      "Ernest Rutherford",
+      "Niels Bohr",
+      "John Newlands",
+      "Lothar Meyer",
+      "Johann Döbereiner",
+      "Glenn Seaborg",
+      "James Chadwick",
+      "William Crookes",
+      "Francis Aston"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué clase de compuestos organometálicos de fórmula general R-Mg-X son fundamentales en síntesis orgánica para formar nuevos enlaces carbono-carbono?",
+    "respuestaCorrecta": "Reactivos de Grignard",
+    "opcionesIncorrectas": [
+      "Reactivos de Tollens",
+      "Reactivos de Fehling",
+      "Reactivos de Benedict",
+      "Reactivos de Gilman",
+      "Complejos de Wilkinson",
+      "Sales de diazonio",
+      "Iluros de fósforo",
+      "Reactivos de Schwartz",
+      "Catalizadores de Ziegler-Natta"
+    ]
+  },
+  {
+    "id": "quim_prox_dificil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el tungsteno (wolframio), el metal puro con mayor punto de fusión?",
+    "respuestaCorrecta": 3422,
+    "margenTolerancia": 900,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el platino puro a presión normal?",
+    "respuestaCorrecta": 1768,
+    "margenTolerancia": 500,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el titanio puro a presión normal?",
+    "respuestaCorrecta": 1668,
+    "margenTolerancia": 500,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos kelvin (K) hierve aproximadamente el nitrógeno líquido a presión atmosférica normal, redondeado al entero?",
+    "respuestaCorrecta": 77,
+    "margenTolerancia": 35,
+    "unidad": "K"
+  },
+  {
+    "id": "quim_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos isómeros estructurales (constitucionales) distintos existen para el alcano octano (C8H18)?",
+    "respuestaCorrecta": 18,
+    "margenTolerancia": 10,
+    "unidad": "isómeros"
+  },
+  {
+    "id": "quim_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número atómico del platino (Pt) en la tabla periódica?",
+    "respuestaCorrecta": 78,
+    "margenTolerancia": 20,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número atómico del plutonio (Pu) en la tabla periódica?",
+    "respuestaCorrecta": 94,
+    "margenTolerancia": 20,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número atómico del radio (Ra) en la tabla periódica?",
+    "respuestaCorrecta": 88,
+    "margenTolerancia": 20,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número atómico del tungsteno o wolframio (W) en la tabla periódica?",
+    "respuestaCorrecta": 74,
+    "margenTolerancia": 20,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos milímetros de mercurio (mmHg o torr) equivale exactamente 1 atmósfera estándar de presión?",
+    "respuestaCorrecta": 760,
+    "margenTolerancia": 250,
+    "unidad": "mmHg"
+  },
+  {
+    "id": "quim_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número máximo de electrones que puede alojar el cuarto nivel energético principal (n = 4) de un átomo?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 14,
+    "unidad": "electrones"
+  },
+  {
+    "id": "quim_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos elementos químicos de la tabla periódica (sin contar el oganesón sintético) se encuentran en estado gaseoso a 25 °C y 1 atm?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 6,
+    "unidad": "elementos"
+  },
+  {
+    "id": "quim_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos electrones puede alojar como máximo un subnivel de orbitales tipo 'f'?",
+    "respuestaCorrecta": 14,
+    "margenTolerancia": 7,
+    "unidad": "electrones"
+  },
+  {
+    "id": "quim_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos átomos de carbono contiene una molécula de aspirina (ácido acetilsalicílico)?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 6,
+    "unidad": "átomos"
+  },
+  {
+    "id": "quim_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la masa molar aproximada de la cafeína (C8H10N4O2), redondeada al entero más cercano?",
+    "respuestaCorrecta": 194,
+    "margenTolerancia": 65,
+    "unidad": "g/mol"
+  },
+  {
+    "id": "quim_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la masa molar aproximada de la sacarosa o azúcar común (C12H22O11), redondeada al entero más cercano?",
+    "respuestaCorrecta": 342,
+    "margenTolerancia": 100,
+    "unidad": "g/mol"
+  },
+  {
+    "id": "quim_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la masa molar aproximada del carbonato de calcio (CaCO3), redondeada al entero más cercano?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 35,
+    "unidad": "g/mol"
+  },
+  {
+    "id": "quim_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el ángulo de enlace, en grados (°), entre dos enlaces adyacentes en una molécula octaédrica simétrica como el hexafluoruro de azufre (SF6)?",
+    "respuestaCorrecta": 90,
+    "margenTolerancia": 35,
+    "unidad": "grados"
+  },
+  {
+    "id": "quim_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el cloruro de sodio puro (sal de mesa, NaCl) a presión normal?",
+    "respuestaCorrecta": 801,
+    "margenTolerancia": 250,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos átomos de carbono posee una molécula de colesterol?",
+    "respuestaCorrecta": 27,
+    "margenTolerancia": 12,
+    "unidad": "átomos"
+  },
+  {
+    "id": "quim_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año introdujo el químico danés Søren Sørensen el concepto y la escala de pH?",
+    "respuestaCorrecta": 1909,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año aisló por primera vez Humphry Davy el sodio y el potasio metálicos mediante electrólisis?",
+    "respuestaCorrecta": 1807,
+    "margenTolerancia": 45,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año aisló Joseph Priestley el oxígeno ('aire desflogisticado') calentando óxido de mercurio?",
+    "respuestaCorrecta": 1774,
+    "margenTolerancia": 45,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año publicó Amedeo Avogadro su célebre hipótesis sobre volúmenes iguales de gases y número de moléculas?",
+    "respuestaCorrecta": 1811,
+    "margenTolerancia": 45,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año descubrieron Harold Kroto, Richard Smalley y Robert Curl el buckminsterfullereno (C60)?",
+    "respuestaCorrecta": 1985,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año aprobó oficialmente la IUPAC los nombres de los últimos cuatro elementos del período 7 (nihonio, moscovio, teneso y oganesón)?",
+    "respuestaCorrecta": 2016,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año anunciaron Lord Rayleigh y William Ramsay el descubrimiento del argón, el primer gas noble aislado en la Tierra?",
+    "respuestaCorrecta": 1894,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "quim_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos isótopos estables posee el estaño (Sn), el récord máximo entre todos los elementos químicos?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 6,
+    "unidad": "isótopos"
+  },
+  {
+    "id": "quim_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la masa atómica relativa aproximada del uranio natural, redondeada al número entero más cercano?",
+    "respuestaCorrecta": 238,
+    "margenTolerancia": 60,
+    "unidad": "u"
+  },
+  {
+    "id": "quim_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos kelvin (K) hierve aproximadamente el helio líquido a presión atmosférica normal, redondeado al entero?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 5,
+    "unidad": "K"
+  }
+]

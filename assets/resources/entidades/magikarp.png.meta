@@ -2,7 +2,7 @@
   "ver": "1.0.27",
   "importer": "image",
   "imported": true,
-  "uuid": "e19e9f8e-c192-43ac-aeb4-c0dbfa35d786",
+  "uuid": "4ce3e64e-0c62-4778-ae19-dad965aec15e",
   "files": [
     ".json",
     ".png"
@@ -10,14 +10,14 @@
   "subMetas": {
     "6c48a": {
       "importer": "texture",
-      "uuid": "e19e9f8e-c192-43ac-aeb4-c0dbfa35d786@6c48a",
-      "displayName": "reliquia_cocoroch",
+      "uuid": "4ce3e64e-0c62-4778-ae19-dad965aec15e@6c48a",
+      "displayName": "magikarp",
       "id": "6c48a",
       "name": "texture",
       "userData": {
         "wrapModeS": "clamp-to-edge",
         "wrapModeT": "clamp-to-edge",
-        "imageUuidOrDatabaseUri": "e19e9f8e-c192-43ac-aeb4-c0dbfa35d786",
+        "imageUuidOrDatabaseUri": "4ce3e64e-0c62-4778-ae19-dad965aec15e",
         "isUuid": true,
         "visible": false,
         "minfilter": "linear",
@@ -34,22 +34,22 @@
     },
     "f9941": {
       "importer": "sprite-frame",
-      "uuid": "e19e9f8e-c192-43ac-aeb4-c0dbfa35d786@f9941",
-      "displayName": "reliquia_cocoroch",
+      "uuid": "4ce3e64e-0c62-4778-ae19-dad965aec15e@f9941",
+      "displayName": "magikarp",
       "id": "f9941",
       "name": "spriteFrame",
       "userData": {
         "trimType": "auto",
         "trimThreshold": 1,
         "rotated": false,
-        "offsetX": 0,
-        "offsetY": 0,
-        "trimX": 0,
-        "trimY": 0,
-        "width": 512,
-        "height": 512,
-        "rawWidth": 512,
-        "rawHeight": 512,
+        "offsetX": 36,
+        "offsetY": 0.5,
+        "trimX": 113,
+        "trimY": 7,
+        "width": 646,
+        "height": 723,
+        "rawWidth": 800,
+        "rawHeight": 738,
         "borderTop": 0,
         "borderBottom": 0,
         "borderLeft": 0,
@@ -61,17 +61,17 @@
         "meshType": 0,
         "vertices": {
           "rawPosition": [
-            -256,
-            -256,
+            -323,
+            -361.5,
             0,
-            256,
-            -256,
+            323,
+            -361.5,
             0,
-            -256,
-            256,
+            -323,
+            361.5,
             0,
-            256,
-            256,
+            323,
+            361.5,
             0
           ],
           "indexes": [
@@ -83,38 +83,38 @@
             3
           ],
           "uv": [
-            0,
-            512,
-            512,
-            512,
-            0,
-            0,
-            512,
-            0
+            113,
+            731,
+            759,
+            731,
+            113,
+            8,
+            759,
+            8
           ],
           "nuv": [
-            0,
-            0,
-            1,
-            0,
-            0,
-            1,
-            1,
-            1
+            0.14125,
+            0.01084010840108401,
+            0.94875,
+            0.01084010840108401,
+            0.14125,
+            0.9905149051490515,
+            0.94875,
+            0.9905149051490515
           ],
           "minPos": [
-            -256,
-            -256,
+            -323,
+            -361.5,
             0
           ],
           "maxPos": [
-            256,
-            256,
+            323,
+            361.5,
             0
           ]
         },
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "e19e9f8e-c192-43ac-aeb4-c0dbfa35d786@6c48a",
+        "imageUuidOrDatabaseUri": "4ce3e64e-0c62-4778-ae19-dad965aec15e@6c48a",
         "atlasUuid": ""
       },
       "ver": "1.0.12",
@@ -127,8 +127,8 @@
   },
   "userData": {
     "type": "sprite-frame",
-    "hasAlpha": false,
+    "hasAlpha": true,
     "fixAlphaTransparencyArtifacts": false,
-    "redirect": "e19e9f8e-c192-43ac-aeb4-c0dbfa35d786@6c48a"
+    "redirect": "4ce3e64e-0c62-4778-ae19-dad965aec15e@6c48a"
   }
 }

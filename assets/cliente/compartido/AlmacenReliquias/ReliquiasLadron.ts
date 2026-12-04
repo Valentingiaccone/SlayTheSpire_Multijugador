@@ -16,18 +16,6 @@ export const RELIQUIAS_LADRON: IReliquiaData[] = [
         efectos: [{ tipo: "GANAR_ORO", valor: 35 }]
     },
     {
-        id: "carta_dorada",
-        nombre: "Carta dorada",
-        descripcion: "Cada 3 cartas que jugás en un mismo turno, gana 2 de oro.",
-        icono: "reliquia_carta_dorada",
-        clase: "ladron",
-        calidad: "COMUN",
-        enPoolRecompensa: true,
-        trigger: "AL_JUGAR_CARTA",
-        contadorConfig: { modo: "ACUMULAR_CARTAS", meta: 3, reiniciarCadaTurno: true },
-        efectos: [{ tipo: "GANAR_ORO", valor: 2 }]
-    },
-    {
         id: "sangre_dorada",
         nombre: "Sangre dorada",
         descripcion: "Por cada 1 HP que pierdas, gana 2 de oro.",
@@ -50,17 +38,6 @@ export const RELIQUIAS_LADRON: IReliquiaData[] = [
         trigger: "PASIVA",
         modificadorPasivo: { tipo: "PROBABILIDAD_DOBLE_ORO", probabilidad: 5 },
         efectos: []
-    },
-    {
-        id: "experiencia_dorada",
-        nombre: "Experiencia dorada",
-        descripcion: "Cuando un enemigo muere, gana 7 de oro.",
-        icono: "reliquia_experiencia_dorada",
-        clase: "ladron",
-        calidad: "COMUN",
-        enPoolRecompensa: true,
-        trigger: "AL_MORIR_ENEMIGO",
-        efectos: [{ tipo: "GANAR_ORO", valor: 7 }]
     },
 
     // ================= ÉPICAS =================

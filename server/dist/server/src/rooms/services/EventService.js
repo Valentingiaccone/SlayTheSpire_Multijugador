@@ -51,7 +51,7 @@ class EventService {
                 const pideReliquia = op.efectos.some((e) => e.tipo === "GANAR_RELIQUIA");
                 const pideMaldicion = op.efectos.some((e) => e.tipo === "GANAR_MALDICION");
                 j.eventoOpcionCartas.push(pideCarta
-                    ? cartasPreSorteadas[idx % Math.max(1, cartasPreSorteadas.length)] || "golpe_combate"
+                    ? cartasPreSorteadas[idx % Math.max(1, cartasPreSorteadas.length)] || "golpe_fuerte"
                     : "");
                 if (evento.modo === "COMUNITARIO") {
                     j.eventoOpcionReliquias.push(reliquiasComunitariasPorOpcion[idx] || "");

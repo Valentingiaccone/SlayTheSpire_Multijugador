@@ -12,7 +12,12 @@ import {
     Prefab,
     instantiate
 } from "cc";
-import { IEnemigoCliente, IJugadorCliente, IMapaEstadosCliente } from "../../compartido/GameTypes";
+import {
+    IEnemigoCliente,
+    IJugadorCliente,
+    IMapaEstadosCliente,
+    SubfaseCombate
+} from "../../compartido/GameTypes";
 import { EstadoId } from "../../compartido/CondicionesYEfectos";
 import { CalculadoraCombate } from "../../compartido/CalculadoraCombate";
 import { SpriteSheetAnimator } from "../visual/SpriteSheetAnimator";
@@ -32,6 +37,13 @@ const ORDEN_ESTADOS: EstadoId[] = [
     "ENERGIA_SIGUIENTE_TURNO",
     "VULNERABLE",
     "DEBIL",
+    "FRAGIL",
+    "PRECISION",
+    "PREGUNTA_DORADA",
+    "OPCIONES_EXTRA",
+    "MANO_DE_FUEGO",
+    "FURIA",
+    "RESBALADIZO",
     "ESPINAS",
     "VENENO",
     "AVARICIA",
@@ -155,7 +167,8 @@ export class CombatEntityView extends Component {
     public sincronizarAliado(
         jugador: IJugadorCliente,
         esYo: boolean,
-        bloquearHpYBloqueo: boolean
+        bloquearHpYBloqueo: boolean,
+        subfaseCombate?: SubfaseCombate
     ): void {
         this.entidadId = jugador.sessionId;
         this.esEnemigo = false;
@@ -186,18 +199,25 @@ export class CombatEntityView extends Component {
 
         if (this.labelEstadoTurno) {
             this.labelEstadoTurno.node.active = true;
-            this.labelEstadoTurno.string =
-                this.hpMostrado <= 0
-                    ? "CAÍDO"
-                    : jugador.turnoTerminado
-                    ? "Turno Listo"
-                    : "Jugando";
-            this.labelEstadoTurno.color =
-                this.hpMostrado <= 0
-                    ? new Color(255, 110, 110)
-                    : jugador.turnoTerminado
+            const enPreguntaTrivia =
+                subfaseCombate === "PREGUNTA_PROXIMIDAD" || subfaseCombate === "PREGUNTA_DEFENSA";
+
+            if (this.hpMostrado <= 0) {
+                this.labelEstadoTurno.string = "CAÍDO";
+                this.labelEstadoTurno.color = new Color(255, 110, 110);
+            } else if (enPreguntaTrivia) {
+                this.labelEstadoTurno.string = jugador.respondioTrivia
+                    ? "Respondió ✓"
+                    : "Pensando...";
+                this.labelEstadoTurno.color = jugador.respondioTrivia
+                    ? new Color(150, 255, 150)
+                    : new Color(255, 235, 140);
+            } else {
+                this.labelEstadoTurno.string = jugador.turnoTerminado ? "Listo ✓" : "Jugando";
+                this.labelEstadoTurno.color = jugador.turnoTerminado
                     ? new Color(150, 255, 150)
                     : new Color(255, 255, 255);
+            }
         }
     }
 
@@ -296,7 +316,16 @@ export class CombatEntityView extends Component {
             const info = INFO_VISUAL_ESTADOS[id];
             vista.node.active = true;
 
-            const textoVal = id === "SIN_ROBO" ? "" : `${valor}`;
+            const textoVal =
+                id === "SIN_ROBO"
+                    ? ""
+                    : id === "PRECISION"
+                    ? `${valor}%`
+                    : id === "OPCIONES_EXTRA"
+                    ? `+${valor}`
+                    : id === "PREGUNTA_DORADA" && valor === 1
+                    ? ""
+                    : `${valor}`;
             const colorVal = valor < 0 ? new Color(255, 120, 120) : new Color(255, 255, 255);
 
             vista.configurar(

@@ -83,7 +83,7 @@ export const INFO_VISUAL_ESTADOS: Record<EstadoId, IInfoVisualEstado> = {
         nombre: "Combustión",
         sprite: "combustion",
         construirDescripcion: (v) =>
-            `Al terminar el turno pierde 1 HP e inflige ${v} de daño a todos los enemigos.`
+            `Al inicio de tu turno perdés ${v} de HP e infligís ${v * 15} de daño al enemigo.`
     },
     MANTENER_BLOQUEO: {
         nombre: "Bloqueo Duradero",
@@ -146,7 +146,7 @@ export const INFO_VISUAL_ESTADOS: Record<EstadoId, IInfoVisualEstado> = {
         nombre: "Quemar",
         sprite: "quemar",
         construirDescripcion: (v) =>
-            `Cada vez que ataca a un jugador, coloca ${v} maldición${v === 1 ? "" : "es"} Quemadura en su mano (o en su descarte si está llena).`
+            `Por cada golpe individual al fallar la defensa, mezcla ${v} maldición${v === 1 ? "" : "es"} Quemadura en la pila de robo del jugador.`
     },
     BLINDAJE: {
         nombre: "Blindaje",
@@ -238,6 +238,48 @@ export const INFO_VISUAL_ESTADOS: Record<EstadoId, IInfoVisualEstado> = {
             `Al morir, inflige daño directo a todos los demás enemigos igual a ${
                 v === 1 ? "su HP máximo" : `${v} veces su HP máximo`
             }.`
+    },
+    FRAGIL: {
+        nombre: "Frágil",
+        sprite: "fragil",
+        construirDescripcion: (v) =>
+            `El bloqueo ganado se reduce un 25% durante ${v} turno${v === 1 ? "" : "s"}.`
+    },
+    PRECISION: {
+        nombre: "Precisión",
+        sprite: "precision",
+        construirDescripcion: (v) =>
+            `Tras el ataque de proximidad, los jugadores con precisión ≤ ${v}% reciben daño bloqueable igual al 10% de su HP máximo.`
+    },
+    PREGUNTA_DORADA: {
+        nombre: "Pregunta Dorada",
+        sprite: "pregunta_dorada",
+        construirDescripcion: (v) =>
+            `En preguntas de opción múltiple: +${v * 10} de oro al acertar, -${v * 7} de oro al fallar.`
+    },
+    OPCIONES_EXTRA: {
+        nombre: "Opciones Extra",
+        sprite: "opciones_extra",
+        construirDescripcion: (v) =>
+            `Suma +${v} opci${v === 1 ? "ón" : "ones"} extra a sus preguntas de defensa (máximo 10 totales).`
+    },
+    MANO_DE_FUEGO: {
+        nombre: "Mano de Fuego",
+        sprite: "mano_de_fuego",
+        construirDescripcion: (v) =>
+            `Cada vez que jugás una carta, recibís ${v} de daño bloqueable. Dura todo el combate.`
+    },
+    FURIA: {
+        nombre: "Furia",
+        sprite: "furia",
+        construirDescripcion: (v) =>
+            `Cada vez que recibe daño al HP de un ataque (carta o proximidad), gana +${v} de Fuerza temporal hasta el final de su siguiente turno.`
+    },
+    RESBALADIZO: {
+        nombre: "Resbaladizo",
+        sprite: "resbaladizo",
+        construirDescripcion: (v) =>
+            `Reduce cualquier daño recibido a 1 y baja en 1 carga por cada golpe recibido (${v} restante${v === 1 ? "" : "s"}).`
     }
 };
 

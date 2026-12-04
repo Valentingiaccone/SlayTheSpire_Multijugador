@@ -49,14 +49,22 @@ for (const base of TODAS_LAS_CARTAS_BASE) {
     if (exports.CATALOGO_CARTAS[base.id]) {
         console.error(`[Cartas] ¡ID duplicado detectado!: "${base.id}"`);
     }
+    const esInicial = Boolean(base.esInicial);
+    const enPoolRecompensaFinal = esInicial ? false : base.enPoolRecompensa;
     const calidadFinal = base.calidad ||
-        (base.tipo === "MALDICION" ? "MALDICION" : base.enPoolRecompensa ? "COMUN" : "BASICA");
+        (base.tipo === "MALDICION"
+            ? "MALDICION"
+            : enPoolRecompensaFinal
+                ? "COMUN"
+                : "BASICA");
     const precioBase = base.precioTienda ?? PRECIOS_POR_CALIDAD[calidadFinal];
     const esSoloMulti = Boolean(base.soloMultijugador || base.objetivoSeleccion === "ALIADO");
     const tieneMejora = Boolean(base.mejora);
     const idMejorada = tieneMejora ? `${base.id}+` : undefined;
     const cartaNormal = {
         ...base,
+        esInicial,
+        enPoolRecompensa: enPoolRecompensaFinal,
         calidad: calidadFinal,
         soloMultijugador: esSoloMulti,
         precioTienda: precioBase,
@@ -78,6 +86,7 @@ for (const base of TODAS_LAS_CARTAS_BASE) {
             descripcion: base.mejora.descripcion,
             efectos: base.mejora.efectos,
             efectosAlDescartar: base.mejora.efectosAlDescartar ?? base.efectosAlDescartar,
+            esInicial,
             calidad: calidadFinal,
             soloMultijugador: esSoloMulti,
             enPoolRecompensa: false,
@@ -253,12 +262,13 @@ function generarCartaPorCalidad(personajeId, calidad, cantidadJugadores = 2) {
     const clasesPermitidas = infoPersonaje ? [...infoPersonaje.clases] : ["combate"];
     const esJuegoSolitario = cantidadJugadores <= 1;
     let candidatas = Object.values(exports.CATALOGO_CARTAS).filter((c) => c.enPoolRecompensa &&
+        !c.esInicial &&
         !c.esMejorada &&
         c.calidad === calidad &&
         clasesPermitidas.includes(c.clase) &&
         (!esJuegoSolitario || !c.soloMultijugador));
     if (candidatas.length === 0) {
-        candidatas = Object.values(exports.CATALOGO_CARTAS).filter((c) => c.enPoolRecompensa && !c.esMejorada && c.calidad === calidad);
+        candidatas = Object.values(exports.CATALOGO_CARTAS).filter((c) => c.enPoolRecompensa && !c.esInicial && !c.esMejorada && c.calidad === calidad);
     }
     if (candidatas.length === 0)
         return undefined;
@@ -293,15 +303,23 @@ function generarOpcionesRecompensa(personajeId, cantidad = 3, contexto = "COMBAT
     const infoPersonaje = GameTypes_1.PERSONAJES_INFO[personajeId];
     const clasesPermitidas = infoPersonaje ? [...infoPersonaje.clases] : ["combate"];
     const esJuegoSolitario = cantidadJugadores <= 1;
-    const candidatasValidas = Object.values(exports.CATALOGO_CARTAS).filter((carta) => {
-        if (!carta.enPoolRecompensa || carta.esMejorada || carta.tipo === "MALDICION")
+    let candidatasValidas = Object.values(exports.CATALOGO_CARTAS).filter((carta) => {
+        if (!carta.enPoolRecompensa || carta.esInicial || carta.esMejorada || carta.tipo === "MALDICION") {
             return false;
+        }
         if (!clasesPermitidas.includes(carta.clase))
             return false;
         if (esJuegoSolitario && carta.soloMultijugador)
             return false;
         return true;
     });
+    if (candidatasValidas.length === 0) {
+        candidatasValidas = Object.values(exports.CATALOGO_CARTAS).filter((carta) => carta.enPoolRecompensa &&
+            !carta.esInicial &&
+            !carta.esMejorada &&
+            carta.tipo !== "MALDICION" &&
+            (!esJuegoSolitario || !carta.soloMultijugador));
+    }
     if (candidatasValidas.length === 0)
         return [];
     const elegidas = [];

@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "bio_om_facil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el proceso mediante el cual las plantas utilizan la luz solar para transformar agua y dióxido de carbono en nutrientes y liberar oxígeno?",
+    "respuestaCorrecta": "Fotosíntesis",
+    "opcionesIncorrectas": [
+      "Respiración celular",
+      "Fermentación",
+      "Transpiración",
+      "Polinización",
+      "Germinación",
+      "Quimiosíntesis",
+      "Ósmosis",
+      "Combustión",
+      "Metamorfosis"
+    ]
+  },
+  {
+    "id": "bio_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué pigmento de color verde presente en las hojas de las plantas absorbe la energía de la luz solar para realizar la fotosíntesis?",
+    "respuestaCorrecta": "Clorofila",
+    "opcionesIncorrectas": [
+      "Melanina",
+      "Hemoglobina",
+      "Caroteno",
+      "Queratina",
+      "Colágeno",
+      "Xantofila",
+      "Antocianina",
+      "Bilirrubina",
+      "Celulosa"
+    ]
+  },
+  {
+    "id": "bio_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué orgánulo celular es conocido popularmente como la 'central energética' de la célula porque produce la mayor parte del ATP?",
+    "respuestaCorrecta": "Mitocondria",
+    "opcionesIncorrectas": [
+      "Ribosoma",
+      "Lisosoma",
+      "Aparato de Golgi",
+      "Vacuola",
+      "Núcleo celular",
+      "Retículo endoplasmático",
+      "Peroxisoma",
+      "Centrosoma",
+      "Cloroplasto"
+    ]
+  },
+  {
+    "id": "bio_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el órgano más grande del cuerpo humano tanto en superficie como en peso total?",
+    "respuestaCorrecta": "La piel",
+    "opcionesIncorrectas": [
+      "El hígado",
+      "El cerebro",
+      "Los pulmones",
+      "El intestino grueso",
+      "El estómago",
+      "El corazón",
+      "Los riñones",
+      "El bazo",
+      "El páncreas"
+    ]
+  },
+  {
+    "id": "bio_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué órgano muscular se encarga de bombear continuamente la sangre a través de todo el sistema circulatorio?",
+    "respuestaCorrecta": "El corazón",
+    "opcionesIncorrectas": [
+      "El hígado",
+      "El pulmón",
+      "El riñón",
+      "El estómago",
+      "El bazo",
+      "El páncreas",
+      "La vesícula biliar",
+      "El timo",
+      "La tiroides"
+    ]
+  },
+  {
+    "id": "bio_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el hueso más largo y resistente del esqueleto humano, ubicado en el muslo?",
+    "respuestaCorrecta": "Fémur",
+    "opcionesIncorrectas": [
+      "Húmero",
+      "Tibia",
+      "Peroné",
+      "Radio",
+      "Cúbito",
+      "Esternón",
+      "Clavícula",
+      "Pelvis",
+      "Cráneo"
+    ]
+  },
+  {
+    "id": "bio_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué células de la sangre son las principales responsables de transportar oxígeno desde los pulmones hacia los tejidos del cuerpo?",
+    "respuestaCorrecta": "Glóbulos rojos",
+    "opcionesIncorrectas": [
+      "Glóbulos blancos",
+      "Plaquetas",
+      "Neuronas",
+      "Condrocitos",
+      "Osteocitos",
+      "Adipocitos",
+      "Miocitos",
+      "Células madre",
+      "Linfocitos T"
+    ]
+  },
+  {
+    "id": "bio_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué órgano del cuerpo humano produce la insulina, hormona fundamental para regular los niveles de glucosa en la sangre?",
+    "respuestaCorrecta": "Páncreas",
+    "opcionesIncorrectas": [
+      "Hígado",
+      "Estómago",
+      "Riñón",
+      "Bazo",
+      "Vesícula biliar",
+      "Corazón",
+      "Pulmón",
+      "Tiroides",
+      "Hipófisis"
+    ]
+  },
+  {
+    "id": "bio_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el animal más grande que existe actualmente en la Tierra?",
+    "respuestaCorrecta": "Ballena azul",
+    "opcionesIncorrectas": [
+      "Elefante africano",
+      "Tiburón ballena",
+      "Jirafa",
+      "Orca",
+      "Cachalote",
+      "Calamar gigante",
+      "Rinoceronte blanco",
+      "Hipopótamo",
+      "Oso polar"
+    ]
+  },
+  {
+    "id": "bio_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el animal terrestre más rápido del mundo en carreras de velocidad cortas?",
+    "respuestaCorrecta": "Guepardo",
+    "opcionesIncorrectas": [
+      "León",
+      "Antílope berrendo",
+      "Caballo pura sangre",
+      "Galgo",
+      "Tigre",
+      "Ciervo",
+      "Avestruz",
+      "Lobo gris",
+      "Canguro rojo"
+    ]
+  },
+  {
+    "id": "bio_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el único grupo de mamíferos capaz de realizar un vuelo activo y sostenido?",
+    "respuestaCorrecta": "Murciélagos",
+    "opcionesIncorrectas": [
+      "Ardillas voladoras",
+      "Colugos",
+      "Petauros del azúcar",
+      "Pingüinos",
+      "Avestruces",
+      "Ornitorrincos",
+      "Lémures",
+      "Delfines",
+      "Koalas"
+    ]
+  },
+  {
+    "id": "bio_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué clase de animales vertebrados pertenecen las ranas, los sapos y las salamandras?",
+    "respuestaCorrecta": "Anfibios",
+    "opcionesIncorrectas": [
+      "Reptiles",
+      "Mamíferos",
+      "Peces óseos",
+      "Aves",
+      "Arácnidos",
+      "Moluscos",
+      "Insectos",
+      "Crustáceos",
+      "Equinodermos"
+    ]
+  },
+  {
+    "id": "bio_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se denomina a los animales cuya dieta se basa exclusivamente en plantas y materia vegetal?",
+    "respuestaCorrecta": "Herbívoros",
+    "opcionesIncorrectas": [
+      "Carnívoros",
+      "Omnívoros",
+      "Insectívoros",
+      "Carroñeros",
+      "Parásitos",
+      "Piscívoros",
+      "Hematófagos",
+      "Detritívoros",
+      "Planctívoros"
+    ]
+  },
+  {
+    "id": "bio_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué mamífero semiacuático de Australia es célebre por tener pico similar al de un pato y poner huevos?",
+    "respuestaCorrecta": "Ornitorrinco",
+    "opcionesIncorrectas": [
+      "Canguro",
+      "Koala",
+      "Wombat",
+      "Demonio de Tasmania",
+      "Zarigüeya",
+      "Armadillo",
+      "Perezoso",
+      "Tapir",
+      "Lémur"
+    ]
+  },
+  {
+    "id": "bio_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el proceso biológico de transformación radical por el cual una oruga se convierte en mariposa?",
+    "respuestaCorrecta": "Metamorfosis",
+    "opcionesIncorrectas": [
+      "Hibernación",
+      "Migración",
+      "Fotosíntesis",
+      "Camuflaje",
+      "Simbiosis",
+      "Polinización",
+      "Mimetismo",
+      "Estivación",
+      "Germinación"
+    ]
+  },
+  {
+    "id": "bio_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué células especializadas constituyen la unidad básica del sistema nervioso y transmiten impulsos eléctricos?",
+    "respuestaCorrecta": "Neuronas",
+    "opcionesIncorrectas": [
+      "Eritrocitos",
+      "Plaquetas",
+      "Osteoblastos",
+      "Hepatocitos",
+      "Nefronas",
+      "Fibroblastos",
+      "Miocitos",
+      "Alvéolos",
+      "Queratinocitos"
+    ]
+  },
+  {
+    "id": "bio_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la función principal de los riñones en el organismo humano?",
+    "respuestaCorrecta": "Filtrar la sangre y producir orina",
+    "opcionesIncorrectas": [
+      "Bombear sangre hacia las arterias",
+      "Digerir grasas mediante la bilis",
+      "Intercambiar oxígeno con el aire",
+      "Almacenar recuerdos a largo plazo",
+      "Producir saliva para la masticación",
+      "Controlar el equilibrio del oído interno",
+      "Sintetizar queratina para el cabello",
+      "Triturar los alimentos ingeridos",
+      "Absorber la luz solar para producir energía"
+    ]
+  },
+  {
+    "id": "bio_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué siglas corresponden al ácido desoxirribonucleico, molécula con forma de doble hélice que almacena la información genética?",
+    "respuestaCorrecta": "ADN",
+    "opcionesIncorrectas": [
+      "ARN",
+      "ATP",
+      "ADP",
+      "NAD",
+      "FAD",
+      "AMP",
+      "TSH",
+      "LDL",
+      "HDL"
+    ]
+  },
+  {
+    "id": "bio_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué naturalista británico formuló la teoría de la evolución por selección natural en su célebre libro El origen de las especies?",
+    "respuestaCorrecta": "Charles Darwin",
+    "opcionesIncorrectas": [
+      "Gregor Mendel",
+      "Louis Pasteur",
+      "Alexander Fleming",
+      "Carl Linneo",
+      "Jean-Baptiste Lamarck",
+      "Robert Hooke",
+      "Rosalind Franklin",
+      "Galileo Galilei",
+      "Isaac Newton"
+    ]
+  },
+  {
+    "id": "bio_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué científico escocés descubrió la penicilina, el primer antibiótico ampliamente utilizado en medicina?",
+    "respuestaCorrecta": "Alexander Fleming",
+    "opcionesIncorrectas": [
+      "Louis Pasteur",
+      "Robert Koch",
+      "Edward Jenner",
+      "Jonas Salk",
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Marie Curie",
+      "Joseph Lister",
+      "Antonie van Leeuwenhoek"
+    ]
+  },
+  {
+    "id": "bio_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué reino biológico pertenecen las levaduras, los mohos y los champiñones?",
+    "respuestaCorrecta": "Hongos (Fungi)",
+    "opcionesIncorrectas": [
+      "Plantas (Plantae)",
+      "Animales (Animalia)",
+      "Bacterias (Bacteria)",
+      "Protistas (Protista)",
+      "Arqueas (Archaea)",
+      "Algas verdes",
+      "Helechos",
+      "Musgos",
+      "Cianobacterias"
+    ]
+  },
+  {
+    "id": "bio_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué órgano del cuerpo humano fabrica la bilis, sustancia que ayuda a emulsionar y digerir las grasas?",
+    "respuestaCorrecta": "Hígado",
+    "opcionesIncorrectas": [
+      "Vesícula biliar",
+      "Páncreas",
+      "Estómago",
+      "Bazo",
+      "Riñón",
+      "Intestino grueso",
+      "Esófago",
+      "Apéndice",
+      "Tiroides"
+    ]
+  },
+  {
+    "id": "bio_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué parte de una planta terrestre cumple como funciones principales fijarla al suelo y absorber agua y minerales?",
+    "respuestaCorrecta": "La raíz",
+    "opcionesIncorrectas": [
+      "El tallo",
+      "La hoja",
+      "La flor",
+      "El fruto",
+      "El pétalo",
+      "El estambre",
+      "La corteza",
+      "La semilla",
+      "El cáliz"
+    ]
+  },
+  {
+    "id": "bio_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se denomina la transferencia de polen desde los órganos masculinos hasta los femeninos de las flores para permitir la fecundación?",
+    "respuestaCorrecta": "Polinización",
+    "opcionesIncorrectas": [
+      "Fotosíntesis",
+      "Germinación",
+      "Transpiración",
+      "Fermentación",
+      "Ósmosis",
+      "Estivación",
+      "Fototropismo",
+      "Putrefacción",
+      "Erosión"
+    ]
+  },
+  {
+    "id": "bio_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué bioma terrestre se caracteriza por temperaturas extremadamente bajas, suelo permanentemente congelado (permafrost) y ausencia de árboles altos?",
+    "respuestaCorrecta": "Tundra",
+    "opcionesIncorrectas": [
+      "Sabana",
+      "Selva tropical",
+      "Desierto cálido",
+      "Taiga",
+      "Estepa templada",
+      "Manglar",
+      "Bosque mediterráneo",
+      "Pradera",
+      "Arrecife de coral"
+    ]
+  },
+  {
+    "id": "bio_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué gran felino vive en grupos sociales llamados manadas y presenta una melena característica en los machos adultos?",
+    "respuestaCorrecta": "León",
+    "opcionesIncorrectas": [
+      "Tigre",
+      "Jaguar",
+      "Leopardo",
+      "Puma",
+      "Guepardo",
+      "Lince ibérico",
+      "Leopardo de las nieves",
+      "Ocelote",
+      "Caracal"
+    ]
+  },
+  {
+    "id": "bio_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué clase de artrópodos pertenecen las arañas, los escorpiones y las garrapatas?",
+    "respuestaCorrecta": "Arácnidos",
+    "opcionesIncorrectas": [
+      "Insectos",
+      "Crustáceos",
+      "Miriápodos",
+      "Moluscos",
+      "Anélidos",
+      "Anfibios",
+      "Reptiles",
+      "Equinodermos",
+      "Cnidarios"
+    ]
+  },
+  {
+    "id": "bio_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué vitamina produce principalmente la piel humana al exponerse de manera moderada a la luz del sol?",
+    "respuestaCorrecta": "Vitamina D",
+    "opcionesIncorrectas": [
+      "Vitamina C",
+      "Vitamina A",
+      "Vitamina B12",
+      "Vitamina K",
+      "Vitamina E",
+      "Vitamina B1",
+      "Vitamina B6",
+      "Ácido fólico",
+      "Niacina"
+    ]
+  },
+  {
+    "id": "bio_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué célebre dinosaurio carnívoro del Cretácico tardío se destacaba por su enorme cráneo, potente mordida y brazos delanteros muy cortos?",
+    "respuestaCorrecta": "Tyrannosaurus rex",
+    "opcionesIncorrectas": [
+      "Triceratops",
+      "Stegosaurus",
+      "Brachiosaurus",
+      "Diplodocus",
+      "Ankylosaurus",
+      "Parasaurolophus",
+      "Pteranodon",
+      "Iguanodon",
+      "Brontosaurus"
+    ]
+  },
+  {
+    "id": "bio_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Contra qué tipo de microorganismos actúan específicamente los medicamentos antibióticos?",
+    "respuestaCorrecta": "Bacterias",
+    "opcionesIncorrectas": [
+      "Virus",
+      "Hongos",
+      "Priones",
+      "Ácaros",
+      "Amebas",
+      "Tenias",
+      "Piojos",
+      "Algas unicelulares",
+      "Mosquitos"
+    ]
+  },
+  {
+    "id": "prox_facil_biologia_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos huesos tiene aproximadamente el esqueleto humano adulto?",
+    "respuestaCorrecta": 206,
+    "margenTolerancia": 100,
+    "unidad": "huesos"
+  },
+  {
+    "id": "bio_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos dientes permanentes tiene en total una dentadura humana adulta completa, incluyendo las cuatro muelas del juicio?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 12,
+    "unidad": "dientes"
+  },
+  {
+    "id": "bio_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos cromosomas tiene en total una célula somática humana normal?",
+    "respuestaCorrecta": 46,
+    "margenTolerancia": 18,
+    "unidad": "cromosomas"
+  },
+  {
+    "id": "bio_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la temperatura corporal normal promedio de un ser humano sano, expresada en grados Celsius?",
+    "respuestaCorrecta": 37,
+    "margenTolerancia": 5,
+    "unidad": "°C"
+  },
+  {
+    "id": "bio_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas semanas dura aproximadamente un embarazo humano a término?",
+    "respuestaCorrecta": 40,
+    "margenTolerancia": 12,
+    "unidad": "semanas"
+  },
+  {
+    "id": "bio_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas patas tiene una araña adulta?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "patas"
+  },
+  {
+    "id": "bio_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas patas tiene un insecto adulto, como una hormiga, una mosca o una abeja?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 4,
+    "unidad": "patas"
+  },
+  {
+    "id": "bio_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué porcentaje aproximado del peso corporal de un ser humano adulto corresponde a agua?",
+    "respuestaCorrecta": 60,
+    "margenTolerancia": 20,
+    "unidad": "%"
+  },
+  {
+    "id": "bio_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas costillas tiene en total un ser humano adulto, sumando ambos lados de la caja torácica?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 10,
+    "unidad": "costillas"
+  },
+  {
+    "id": "bio_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos litros de sangre contiene aproximadamente el cuerpo de un ser humano adulto promedio?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "litros"
+  },
+  {
+    "id": "bio_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos latidos por minuto tiene aproximadamente el corazón de una persona adulta sana en reposo?",
+    "respuestaCorrecta": 70,
+    "margenTolerancia": 25,
+    "unidad": "latidos/min"
+  },
+  {
+    "id": "bio_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la velocidad máxima aproximada que puede alcanzar un guepardo en plena carrera, en kilómetros por hora?",
+    "respuestaCorrecta": 115,
+    "margenTolerancia": 35,
+    "unidad": "km/h"
+  },
+  {
+    "id": "bio_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos metros de longitud pueden alcanzar los ejemplares más grandes de ballena azul?",
+    "respuestaCorrecta": 30,
+    "margenTolerancia": 12,
+    "unidad": "metros"
+  },
+  {
+    "id": "bio_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos metros de altura alcanza aproximadamente una jirafa adulta promedio?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "metros"
+  },
+  {
+    "id": "bio_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos meses dura aproximadamente el período de gestación de un elefante africano?",
+    "respuestaCorrecta": 22,
+    "margenTolerancia": 8,
+    "unidad": "meses"
+  },
+  {
+    "id": "bio_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas horas al día suele dormir aproximadamente un koala para conservar energía?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 6,
+    "unidad": "horas"
+  },
+  {
+    "id": "bio_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué velocidad máxima aproximada puede alcanzar un avestruz corriendo, en kilómetros por hora?",
+    "respuestaCorrecta": 70,
+    "margenTolerancia": 25,
+    "unidad": "km/h"
+  },
+  {
+    "id": "bio_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos dientes de leche tiene en total un niño pequeño antes de comenzar a reemplazarlos por los permanentes?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 8,
+    "unidad": "dientes"
+  },
+  {
+    "id": "bio_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos metros de largo mide aproximadamente el intestino delgado de un ser humano adulto?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "metros"
+  },
+  {
+    "id": "bio_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué porcentaje aproximado del aire de la atmósfera terrestre corresponde al gas oxígeno?",
+    "respuestaCorrecta": 21,
+    "margenTolerancia": 10,
+    "unidad": "%"
+  },
+  {
+    "id": "bio_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Hace cuántos millones de años aproximadamente se extinguieron los dinosaurios no avianos al final del período Cretácico?",
+    "respuestaCorrecta": 66,
+    "margenTolerancia": 25,
+    "unidad": "millones de años"
+  },
+  {
+    "id": "bio_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos gramos pesa aproximadamente el cerebro de un ser humano adulto promedio?",
+    "respuestaCorrecta": 1400,
+    "margenTolerancia": 500,
+    "unidad": "gramos"
+  },
+  {
+    "id": "bio_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos días dura aproximadamente la incubación de un huevo de gallina hasta la eclosión del pollito?",
+    "respuestaCorrecta": 21,
+    "margenTolerancia": 8,
+    "unidad": "días"
+  },
+  {
+    "id": "bio_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos días dura aproximadamente la gestación de una perra doméstica?",
+    "respuestaCorrecta": 63,
+    "margenTolerancia": 20,
+    "unidad": "días"
+  },
+  {
+    "id": "bio_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué porcentaje aproximado de la superficie de la Tierra está cubierto por agua?",
+    "respuestaCorrecta": 71,
+    "margenTolerancia": 20,
+    "unidad": "%"
+  },
+  {
+    "id": "bio_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas vértebras cervicales tiene el largo cuello de una jirafa, exactamente la misma cantidad que un ser humano?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 4,
+    "unidad": "vértebras"
+  },
+  {
+    "id": "bio_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos músculos esqueléticos tiene aproximadamente el cuerpo humano?",
+    "respuestaCorrecta": 650,
+    "margenTolerancia": 250,
+    "unidad": "músculos"
+  },
+  {
+    "id": "bio_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año publicó Charles Darwin su influyente libro El origen de las especies?",
+    "respuestaCorrecta": 1859,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año nació la oveja Dolly, el primer mamífero clonado a partir de una célula adulta?",
+    "respuestaCorrecta": 1996,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos metros de altura alcanza aproximadamente Hyperion, la secuoya roja considerada el árbol vivo más alto del mundo?",
+    "respuestaCorrecta": 116,
+    "margenTolerancia": 40,
+    "unidad": "metros"
+  },
+  {
+    "id": "bio_om_normal_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué científico y fraile agustino es considerado el padre de la genética moderna por sus experimentos con plantas de guisantes?",
+    "respuestaCorrecta": "Gregor Mendel",
+    "opcionesIncorrectas": [
+      "Charles Darwin",
+      "Francis Crick",
+      "James Watson",
+      "Thomas Hunt Morgan",
+      "Louis Pasteur",
+      "Carl Linneo",
+      "Jean-Baptiste Lamarck",
+      "Rosalind Franklin",
+      "Robert Hooke"
+    ]
+  },
+  {
+    "id": "bio_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué orgánulo celular se encarga de sintetizar proteínas leyendo las instrucciones del ARN mensajero?",
+    "respuestaCorrecta": "Ribosoma",
+    "opcionesIncorrectas": [
+      "Lisosoma",
+      "Mitocondria",
+      "Peroxisoma",
+      "Aparato de Golgi",
+      "Vacuola",
+      "Cloroplasto",
+      "Centrosoma",
+      "Nucléolo",
+      "Flagelo"
+    ]
+  },
+  {
+    "id": "bio_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la proteína rica en hierro presente en los glóbulos rojos que permite fijar y transportar el oxígeno por la sangre?",
+    "respuestaCorrecta": "Hemoglobina",
+    "opcionesIncorrectas": [
+      "Mioglobina",
+      "Insulina",
+      "Queratina",
+      "Colágeno",
+      "Fibrina",
+      "Albúmina",
+      "Elastina",
+      "Melanina",
+      "Actina"
+    ]
+  },
+  {
+    "id": "bio_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la arteria más grande del cuerpo humano, que nace directamente en el ventrículo izquierdo del corazón?",
+    "respuestaCorrecta": "Aorta",
+    "opcionesIncorrectas": [
+      "Vena cava superior",
+      "Arteria pulmonar",
+      "Arteria carótida",
+      "Vena yugular",
+      "Arteria femoral",
+      "Arteria coronaria",
+      "Vena porta",
+      "Arteria subclavia",
+      "Arteria renal"
+    ]
+  },
+  {
+    "id": "bio_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el tipo de división celular que genera gametos (óvulos y espermatozoides) con la mitad del número de cromosomas?",
+    "respuestaCorrecta": "Meiosis",
+    "opcionesIncorrectas": [
+      "Mitosis",
+      "Fisión binaria",
+      "Gemación",
+      "Esporulación",
+      "Endocitosis",
+      "Apoptosis",
+      "Ósmosis",
+      "Traducción",
+      "Transcripción"
+    ]
+  },
+  {
+    "id": "bio_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llaman los poros microscópicos en la epidermis de las hojas que regulan el intercambio de gases y la transpiración vegetal?",
+    "respuestaCorrecta": "Estomas",
+    "opcionesIncorrectas": [
+      "Xilemas",
+      "Floemas",
+      "Tricomas",
+      "Lenticelas",
+      "Rizomas",
+      "Estambres",
+      "Sépalos",
+      "Vacuolas",
+      "Tilacoides"
+    ]
+  },
+  {
+    "id": "bio_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tejido vascular de las plantas conduce principalmente agua y sales minerales desde las raíces hacia los tallos y las hojas?",
+    "respuestaCorrecta": "Xilema",
+    "opcionesIncorrectas": [
+      "Floema",
+      "Parénquima",
+      "Epidermis",
+      "Meristemo",
+      "Esclerénquima",
+      "Colénquima",
+      "Cámbium",
+      "Peridermis",
+      "Estoma"
+    ]
+  },
+  {
+    "id": "bio_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el hueso más pequeño del cuerpo humano, situado en la cadena osicular del oído medio?",
+    "respuestaCorrecta": "Estribo",
+    "opcionesIncorrectas": [
+      "Yunque",
+      "Martillo",
+      "Falange distal",
+      "Hueso nasal",
+      "Vómer",
+      "Cóccix",
+      "Rótula",
+      "Hioides",
+      "Pisiforme"
+    ]
+  },
+  {
+    "id": "bio_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué región del encéfalo se encarga principalmente de coordinar el equilibrio, la postura y la precisión de los movimientos voluntarios?",
+    "respuestaCorrecta": "Cerebelo",
+    "opcionesIncorrectas": [
+      "Hipotálamo",
+      "Hipocampo",
+      "Bulbo raquídeo",
+      "Amígdala cerebral",
+      "Tálamo",
+      "Cuerpo calloso",
+      "Glándula pineal",
+      "Puente de Varolio",
+      "Lóbulo occipital"
+    ]
+  },
+  {
+    "id": "bio_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "En la molécula de ARN, ¿qué base nitrogenada sustituye a la timina presente en el ADN?",
+    "respuestaCorrecta": "Uracilo",
+    "opcionesIncorrectas": [
+      "Adenina",
+      "Guanina",
+      "Citosina",
+      "Ribosa",
+      "Desoxirribosa",
+      "Inosina",
+      "Xantina",
+      "Hipoxantina",
+      "Alanina"
+    ]
+  },
+  {
+    "id": "bio_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el ave más rápida del planeta cuando se lanza en picada para atrapar a sus presas?",
+    "respuestaCorrecta": "Halcón peregrino",
+    "opcionesIncorrectas": [
+      "Águila real",
+      "Vencejo común",
+      "Albatros viajero",
+      "Colibrí abeja",
+      "Avestruz",
+      "Búho nival",
+      "Cóndor andino",
+      "Gavilán común",
+      "Gaviota argéntea"
+    ]
+  },
+  {
+    "id": "bio_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se denomina la interacción ecológica entre dos especies diferentes en la que ambas obtienen un beneficio mutuo, como las abejas y las flores?",
+    "respuestaCorrecta": "Mutualismo",
+    "opcionesIncorrectas": [
+      "Parasitismo",
+      "Comensalismo",
+      "Amensalismo",
+      "Depredación",
+      "Competencia",
+      "Carroñerismo",
+      "Canibalismo",
+      "Alelopatía",
+      "Inquilinismo"
+    ]
+  },
+  {
+    "id": "bio_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué naturalista sueco desarrolló el sistema moderno de nomenclatura binomial (género y especie) para clasificar a los seres vivos?",
+    "respuestaCorrecta": "Carl Linneo",
+    "opcionesIncorrectas": [
+      "Charles Darwin",
+      "Georges Cuvier",
+      "Alexander von Humboldt",
+      "Jean-Baptiste Lamarck",
+      "Gregor Mendel",
+      "Ernst Haeckel",
+      "Aristóteles",
+      "Alfred Russel Wallace",
+      "Louis Pasteur"
+    ]
+  },
+  {
+    "id": "bio_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué hormona, liberada principalmente por la médula suprarrenal, prepara al cuerpo para la respuesta aguda de 'lucha o huida'?",
+    "respuestaCorrecta": "Adrenalina",
+    "opcionesIncorrectas": [
+      "Insulina",
+      "Melatonina",
+      "Oxitocina",
+      "Prolactina",
+      "Tiroxina",
+      "Estrógeno",
+      "Glucagón",
+      "Aldosterona",
+      "Calcitonina"
+    ]
+  },
+  {
+    "id": "bio_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué pequeña glándula endocrina del encéfalo secreta la melatonina para regular los ciclos circadianos de sueño y vigilia?",
+    "respuestaCorrecta": "Glándula pineal",
+    "opcionesIncorrectas": [
+      "Tiroides",
+      "Glándula suprarrenal",
+      "Páncreas",
+      "Paratiroides",
+      "Timo",
+      "Ovario",
+      "Glándula salival",
+      "Glándula lagrimal",
+      "Neurohipófisis"
+    ]
+  },
+  {
+    "id": "bio_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué científico francés refutó la generación espontánea, impulsó la teoría germinal de las enfermedades y desarrolló la vacuna contra la rabia?",
+    "respuestaCorrecta": "Louis Pasteur",
+    "opcionesIncorrectas": [
+      "Robert Koch",
+      "Alexander Fleming",
+      "Edward Jenner",
+      "Jonas Salk",
+      "Antonie van Leeuwenhoek",
+      "Joseph Lister",
+      "Ignaz Semmelweis",
+      "Paul Ehrlich",
+      "Albert Sabin"
+    ]
+  },
+  {
+    "id": "bio_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué estructura formada principalmente por una bicapa lipídica delimita a toda célula viva y regula el paso selectivo de sustancias?",
+    "respuestaCorrecta": "Membrana plasmática",
+    "opcionesIncorrectas": [
+      "Pared nuclear",
+      "Retículo liso",
+      "Aparato de Golgi",
+      "Citoesqueleto",
+      "Matriz mitocondrial",
+      "Lisosoma",
+      "Ribosoma",
+      "Peroxisoma",
+      "Nucleoplasma"
+    ]
+  },
+  {
+    "id": "bio_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué orgánulo celular contiene enzimas hidrolíticas encargadas de digerir desechos celulares, orgánulos envejecidos y partículas extrañas?",
+    "respuestaCorrecta": "Lisosoma",
+    "opcionesIncorrectas": [
+      "Ribosoma",
+      "Mitocondria",
+      "Cloroplasto",
+      "Centrosoma",
+      "Nucléolo",
+      "Aparato de Golgi",
+      "Cilio",
+      "Retículo rugoso",
+      "Plástido"
+    ]
+  },
+  {
+    "id": "bio_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llaman los diminutos sacos de aire al final de los bronquiolos pulmonares donde ocurre el intercambio de oxígeno y dióxido de carbono con la sangre?",
+    "respuestaCorrecta": "Alvéolos",
+    "opcionesIncorrectas": [
+      "Nefronas",
+      "Vellosidades intestinales",
+      "Glomérulos",
+      "Ganglios",
+      "Tráqueas",
+      "Pleuras",
+      "Senos paranasales",
+      "Capilares linfáticos",
+      "Bronquios principales"
+    ]
+  },
+  {
+    "id": "bio_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la unidad estructural y funcional microscópica del riñón responsable de filtrar la sangre y formar la orina?",
+    "respuestaCorrecta": "Nefrona",
+    "opcionesIncorrectas": [
+      "Neurona",
+      "Alvéolo",
+      "Hepatocito",
+      "Sarcómero",
+      "Osteona",
+      "Acino",
+      "Islote de Langerhans",
+      "Vellosidad",
+      "Ganglio"
+    ]
+  },
+  {
+    "id": "bio_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué mamífero marino depredador es en realidad el representante más grande de la familia de los delfines oceánicos (Delphinidae)?",
+    "respuestaCorrecta": "Orca",
+    "opcionesIncorrectas": [
+      "Cachalote",
+      "Beluga",
+      "Narval",
+      "Ballena jorobada",
+      "Ballena azul",
+      "Rorcual común",
+      "Manatí",
+      "Dugongo",
+      "Marsopa común"
+    ]
+  },
+  {
+    "id": "bio_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál de estos peces posee un esqueleto formado por cartílago en lugar de hueso y carece de vejiga natatoria?",
+    "respuestaCorrecta": "Tiburón",
+    "opcionesIncorrectas": [
+      "Salmón",
+      "Atún rojo",
+      "Trucha",
+      "Bacalao",
+      "Pez payaso",
+      "Caballito de mar",
+      "Piraña",
+      "Pez espada",
+      "Anguila europea"
+    ]
+  },
+  {
+    "id": "bio_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué célebre fósil emplumado del Jurásico es uno de los ejemplos más famosos de transición evolutiva entre dinosaurios terópodos y aves?",
+    "respuestaCorrecta": "Archaeopteryx",
+    "opcionesIncorrectas": [
+      "Velociraptor",
+      "Pteranodon",
+      "Triceratops",
+      "Dimetrodon",
+      "Stegosaurus",
+      "Plesiosaurus",
+      "Trilobite",
+      "Ammonite",
+      "Megalodon"
+    ]
+  },
+  {
+    "id": "bio_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué química y cristalógrafa británica obtuvo la célebre 'Fotografía 51' por difracción de rayos X, clave para revelar la doble hélice del ADN?",
+    "respuestaCorrecta": "Rosalind Franklin",
+    "opcionesIncorrectas": [
+      "Marie Curie",
+      "Barbara McClintock",
+      "Jane Goodall",
+      "Rachel Carson",
+      "Rita Levi-Montalcini",
+      "Jennifer Doudna",
+      "Emmanuelle Charpentier",
+      "Lynn Margulis",
+      "Dorothy Hodgkin"
+    ]
+  },
+  {
+    "id": "bio_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué enfermedad infecciosa humana se convirtió en la primera erradicada por completo a nivel mundial gracias a una campaña global de vacunación?",
+    "respuestaCorrecta": "Viruela",
+    "opcionesIncorrectas": [
+      "Sarampión",
+      "Poliomielitis",
+      "Rabia",
+      "Tuberculosis",
+      "Malaria",
+      "Cólera",
+      "Tétanos",
+      "Fiebre amarilla",
+      "Difteria"
+    ]
+  },
+  {
+    "id": "bio_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué enfermedad infecciosa es transmitida a los seres humanos principalmente por la picadura de mosquitos hembra del género Anopheles?",
+    "respuestaCorrecta": "Malaria",
+    "opcionesIncorrectas": [
+      "Dengue",
+      "Fiebre amarilla",
+      "Zika",
+      "Chikungunya",
+      "Enfermedad de Chagas",
+      "Rabia",
+      "Cólera",
+      "Tuberculosis",
+      "Tifus"
+    ]
+  },
+  {
+    "id": "bio_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué polisacárido estructural constituye el componente principal de la pared celular de las plantas?",
+    "respuestaCorrecta": "Celulosa",
+    "opcionesIncorrectas": [
+      "Quitina",
+      "Glucógeno",
+      "Almidón",
+      "Queratina",
+      "Colágeno",
+      "Peptidoglicano",
+      "Sacarosa",
+      "Lactosa",
+      "Insulina"
+    ]
+  },
+  {
+    "id": "bio_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el extenso bioma de bosques de coníferas del hemisferio norte, también conocido como bosque boreal?",
+    "respuestaCorrecta": "Taiga",
+    "opcionesIncorrectas": [
+      "Tundra",
+      "Sabana",
+      "Estepa",
+      "Manglar",
+      "Selva húmeda",
+      "Desierto polar",
+      "Chaparral",
+      "Pradera templada",
+      "Bosque nuboso"
+    ]
+  },
+  {
+    "id": "bio_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué músculo con forma de cúpula situado debajo de los pulmones se contrae al inspirar para ampliar la cavidad torácica?",
+    "respuestaCorrecta": "Diafragma",
+    "opcionesIncorrectas": [
+      "Esternocleidomastoideo",
+      "Trapecio",
+      "Pectoral mayor",
+      "Deltoides",
+      "Bíceps braquial",
+      "Cuádriceps",
+      "Sartorio",
+      "Masetero",
+      "Sóleo"
+    ]
+  },
+  {
+    "id": "bio_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se denomina la adaptación evolutiva por la cual una especie inofensiva imita la apariencia de otra peligrosa o tóxica para ahuyentar depredadores?",
+    "respuestaCorrecta": "Mimetismo",
+    "opcionesIncorrectas": [
+      "Hibernación",
+      "Estivación",
+      "Simbiosis",
+      "Endemismo",
+      "Especiación",
+      "Fosilización",
+      "Polimorfismo",
+      "Migración",
+      "Autotomía"
+    ]
+  },
+  {
+    "id": "bio_prox_normal_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año publicaron James Watson y Francis Crick su célebre artículo proponiendo la estructura de doble hélice del ADN?",
+    "respuestaCorrecta": 1953,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año descubrió Alexander Fleming la penicilina en su laboratorio de Londres?",
+    "respuestaCorrecta": 1928,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos corazones tiene un pulpo?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "corazones"
+  },
+  {
+    "id": "bio_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la velocidad aproximada en picada que alcanza habitualmente un halcón peregrino al cazar, expresada en kilómetros por hora?",
+    "respuestaCorrecta": 320,
+    "margenTolerancia": 100,
+    "unidad": "km/h"
+  },
+  {
+    "id": "bio_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos huesos forman en conjunto el cráneo y la cara humana adulta (sin contar los seis huesecillos del oído medio)?",
+    "respuestaCorrecta": 22,
+    "margenTolerancia": 10,
+    "unidad": "huesos"
+  },
+  {
+    "id": "bio_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos huesos tiene una sola mano humana adulta, sumando carpo, metacarpo y falanges?",
+    "respuestaCorrecta": 27,
+    "margenTolerancia": 10,
+    "unidad": "huesos"
+  },
+  {
+    "id": "bio_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos pares de nervios craneales emergen directamente del encéfalo humano?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "pares"
+  },
+  {
+    "id": "bio_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos aminoácidos estándar distintos utiliza el código genético universal para construir las proteínas humanas?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 8,
+    "unidad": "aminoácidos"
+  },
+  {
+    "id": "bio_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos días vive en promedio un glóbulo rojo (eritrocito) humano en el torrente sanguíneo?",
+    "respuestaCorrecta": 120,
+    "margenTolerancia": 45,
+    "unidad": "días"
+  },
+  {
+    "id": "bio_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas veces aproximadamente late el corazón de una persona adulta en un solo día, expresado en miles de latidos?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 35,
+    "unidad": "mil latidos"
+  },
+  {
+    "id": "bio_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos compartimentos gástricos conforman el estómago de una vaca rumiante?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "compartimentos"
+  },
+  {
+    "id": "bio_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos centímetros de longitud mide aproximadamente la lengua prensil de una jirafa adulta?",
+    "respuestaCorrecta": 45,
+    "margenTolerancia": 15,
+    "unidad": "cm"
+  },
+  {
+    "id": "bio_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos días dura aproximadamente la gestación de un ratón doméstico (Mus musculus)?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 8,
+    "unidad": "días"
+  },
+  {
+    "id": "bio_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos kilogramos pesa aproximadamente el corazón de una ballena azul adulta?",
+    "respuestaCorrecta": 180,
+    "margenTolerancia": 70,
+    "unidad": "kg"
+  },
+  {
+    "id": "bio_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos huevos aproximadamente puede poner una abeja reina en un solo día durante la temporada de máxima actividad?",
+    "respuestaCorrecta": 1500,
+    "margenTolerancia": 600,
+    "unidad": "huevos"
+  },
+  {
+    "id": "bio_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas especies vivientes de pingüinos se reconocen aproximadamente en todo el mundo?",
+    "respuestaCorrecta": 18,
+    "margenTolerancia": 7,
+    "unidad": "especies"
+  },
+  {
+    "id": "bio_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos minutos puede contener la respiración bajo el agua un cachalote durante una inmersión profunda prolongada?",
+    "respuestaCorrecta": 90,
+    "margenTolerancia": 30,
+    "unidad": "minutos"
+  },
+  {
+    "id": "bio_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se anunció oficialmente la finalización del Proyecto Genoma Humano?",
+    "respuestaCorrecta": 2003,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año realizó el médico británico Edward Jenner su célebre experimento pionero de vacunación contra la viruela?",
+    "respuestaCorrecta": 1796,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año declaró oficialmente la Organización Mundial de la Salud la erradicación global de la viruela?",
+    "respuestaCorrecta": 1980,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Hace cuántos millones de años aproximadamente aparecieron los primeros dinosaurios durante el período Triásico?",
+    "respuestaCorrecta": 230,
+    "margenTolerancia": 60,
+    "unidad": "millones de años"
+  },
+  {
+    "id": "bio_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Hace cuántos miles de años aproximadamente surgieron los primeros representantes fósiles conocidos de Homo sapiens en África?",
+    "respuestaCorrecta": 300,
+    "margenTolerancia": 100,
+    "unidad": "miles de años"
+  },
+  {
+    "id": "bio_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos centímetros mide aproximadamente el esófago de un ser humano adulto?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 10,
+    "unidad": "cm"
+  },
+  {
+    "id": "bio_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos años aproximadamente tiene el pino longevo 'Matusalén' de California, uno de los árboles individuales más antiguos verificados del mundo?",
+    "respuestaCorrecta": 4850,
+    "margenTolerancia": 1500,
+    "unidad": "años"
+  },
+  {
+    "id": "bio_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la velocidad máxima aproximada en kilómetros por hora que se suele atribuir al pez vela, uno de los peces más rápidos del océano?",
+    "respuestaCorrecta": 110,
+    "margenTolerancia": 35,
+    "unidad": "km/h"
+  },
+  {
+    "id": "bio_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos milímetros mide aproximadamente el ave más pequeña del mundo, el colibrí zunzuncito de Cuba, desde la punta del pico hasta la cola?",
+    "respuestaCorrecta": 55,
+    "margenTolerancia": 20,
+    "unidad": "mm"
+  },
+  {
+    "id": "bio_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos centímetros de longitud mide aproximadamente el intestino grueso de un ser humano adulto?",
+    "respuestaCorrecta": 150,
+    "margenTolerancia": 50,
+    "unidad": "cm"
+  },
+  {
+    "id": "bio_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año publicó Robert Hooke su libro Micrographia, donde observó láminas de corcho y acuñó el término 'célula'?",
+    "respuestaCorrecta": 1665,
+    "margenTolerancia": 50,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año presentó Gregor Mendel sus célebres experimentos sobre las leyes de la herencia ante la Sociedad de Historia Natural de Brno?",
+    "respuestaCorrecta": 1865,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué porcentaje aproximado de las especies terrestres conocidas del planeta habita en las selvas tropicales?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 20,
+    "unidad": "%"
+  },
+  {
+    "id": "bio_om_dificil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué enzima es la principal encargada de sintetizar nuevas cadenas de ADN copiando una hebra molde durante la replicación celular?",
+    "respuestaCorrecta": "ADN polimerasa",
+    "opcionesIncorrectas": [
+      "Helicasa",
+      "Topoisomerasa",
+      "ADN ligasa",
+      "Primasa",
+      "Telomerasa",
+      "Transcriptasa inversa",
+      "ARN polimerasa",
+      "Endonucleasa de restricción",
+      "Ribonucleasa"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué ruta metabólica central ocurre en la matriz mitocondrial y oxida grupos acetilo para generar NADH, FADH2 y dióxido de carbono?",
+    "respuestaCorrecta": "Ciclo de Krebs",
+    "opcionesIncorrectas": [
+      "Glucólisis",
+      "Ciclo de Calvin",
+      "Ciclo de la urea",
+      "Fermentación láctica",
+      "Beta-oxidación peroxisomal",
+      "Vía de las pentosas fosfato",
+      "Gluconeogénesis",
+      "Fotofosforilación",
+      "Glucogenólisis"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué enzima vegetal, considerada la proteína más abundante de la biosfera terrestre, fija el dióxido de carbono atmosférico en el ciclo de Calvin?",
+    "respuestaCorrecta": "RuBisCO",
+    "opcionesIncorrectas": [
+      "ATP sintasa",
+      "Nitrogenasa",
+      "Clorofilasa",
+      "Pectinasa",
+      "Celulasa",
+      "Catalasa",
+      "Peroxidasa",
+      "Amilasa",
+      "Hexoquinasa"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué sistema de edición genética de alta precisión fue adaptado a partir de un mecanismo natural de defensa inmunitaria de bacterias contra virus?",
+    "respuestaCorrecta": "CRISPR-Cas9",
+    "opcionesIncorrectas": [
+      "PCR en tiempo real",
+      "Electroforesis en gel",
+      "Secuenciación Sanger",
+      "Southern blot",
+      "Western blot",
+      "Citometría de flujo",
+      "Clonación por transferencia nuclear",
+      "Cromatografía líquida",
+      "Microscopía confocal"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué genetista estadounidense descubrió los elementos genéticos móviles o transposones en el maíz y ganó el Premio Nobel de Medicina en 1983?",
+    "respuestaCorrecta": "Barbara McClintock",
+    "opcionesIncorrectas": [
+      "Rosalind Franklin",
+      "Rita Levi-Montalcini",
+      "Elizabeth Blackburn",
+      "Carol Greider",
+      "Christiane Nüsslein-Volhard",
+      "Tu Youyou",
+      "Katalin Karikó",
+      "Lynn Margulis",
+      "Jennifer Doudna"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué bióloga estadounidense impulsó y consolidó la teoría endosimbiótica sobre el origen evolutivo de mitocondrias y cloroplastos a partir de bacterias ancestrales?",
+    "respuestaCorrecta": "Lynn Margulis",
+    "opcionesIncorrectas": [
+      "Barbara McClintock",
+      "Rosalind Franklin",
+      "Rachel Carson",
+      "Jane Goodall",
+      "Dian Fossey",
+      "Mary Anning",
+      "Nettie Stevens",
+      "Ada Yonath",
+      "May-Britt Moser"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se denominan las secuencias repetitivas de ADN no codificante ubicadas en los extremos de los cromosomas eucariotas que los protegen del deterioro?",
+    "respuestaCorrecta": "Telómeros",
+    "opcionesIncorrectas": [
+      "Centrómeros",
+      "Intrones",
+      "Exones",
+      "Operones",
+      "Plásmidos",
+      "Codones",
+      "Histonas",
+      "Nucleosomas",
+      "Cromátidas"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "En los genes eucariotas, ¿cómo se llaman las regiones no codificantes que se eliminan del ARN mensajero precursor durante el proceso de corte y empalme (splicing)?",
+    "respuestaCorrecta": "Intrones",
+    "opcionesIncorrectas": [
+      "Exones",
+      "Codones",
+      "Anticodones",
+      "Telómeros",
+      "Promotores",
+      "Operadores",
+      "Plásmidos",
+      "Ribozimas",
+      "Potenciadores"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué tipo de glóbulos blancos se diferencia en células plasmáticas especializadas en producir y secretar anticuerpos?",
+    "respuestaCorrecta": "Linfocitos B",
+    "opcionesIncorrectas": [
+      "Linfocitos T citotóxicos",
+      "Neutrófilos",
+      "Basófilos",
+      "Eosinófilos",
+      "Macrófagos",
+      "Células NK",
+      "Mastocitos",
+      "Monocitos",
+      "Células dendríticas"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué estructura del sistema límbico cerebral desempeña un papel esencial en la consolidación de nuevos recuerdos a largo plazo y la navegación espacial?",
+    "respuestaCorrecta": "Hipocampo",
+    "opcionesIncorrectas": [
+      "Cerebelo",
+      "Bulbo raquídeo",
+      "Cuerpo estriado",
+      "Glándula pineal",
+      "Quiasma óptico",
+      "Puente de Varolio",
+      "Médula espinal",
+      "Sustancia negra",
+      "Giro precentral"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué vaina aislante rica en lípidos envuelve muchos axones neuronales para acelerar la conducción saltatoria del impulso nervioso?",
+    "respuestaCorrecta": "Mielina",
+    "opcionesIncorrectas": [
+      "Queratina",
+      "Melanina",
+      "Elastina",
+      "Actina",
+      "Miosina",
+      "Colágeno",
+      "Fibrina",
+      "Heparina",
+      "Pepsina"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué microorganismos unicelulares sin núcleo celular, muchos de ellos extremófilos, constituyen un dominio biológico distinto al de las bacterias?",
+    "respuestaCorrecta": "Arqueas",
+    "opcionesIncorrectas": [
+      "Protistas",
+      "Cianobacterias",
+      "Mixomicetos",
+      "Esporozoos",
+      "Ciliados",
+      "Diatomeas",
+      "Dinoflagelados",
+      "Levaduras",
+      "Priones"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se denominan los agentes infecciosos compuestos únicamente por proteínas mal plegadas, sin ADN ni ARN, responsables de encefalopatías espongiformes?",
+    "respuestaCorrecta": "Priones",
+    "opcionesIncorrectas": [
+      "Viroides",
+      "Bacteriófagos",
+      "Retrovirus",
+      "Esporas",
+      "Plásmidos",
+      "Protozoos",
+      "Bacilos",
+      "Micoplasmas",
+      "Endotoxinas"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llaman los virus especializados en infectar y replicarse exclusivamente dentro de células bacterianas?",
+    "respuestaCorrecta": "Bacteriófagos",
+    "opcionesIncorrectas": [
+      "Retrovirus",
+      "Priones",
+      "Viroides",
+      "Plásmidos",
+      "Espiroquetas",
+      "Arbovirus",
+      "Coronavirus",
+      "Adenovirus",
+      "Rickettsias"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué filo de animales microscópicos llamados 'osos de agua' puede entrar en criptobiosis y sobrevivir al vacío del espacio y a dosis extremas de radiación?",
+    "respuestaCorrecta": "Tardígrados",
+    "opcionesIncorrectas": [
+      "Rotíferos",
+      "Nematodos",
+      "Cnidarios",
+      "Briozoos",
+      "Platelmintos",
+      "Anélidos",
+      "Equinodermos",
+      "Braquiópodos",
+      "Poríferos"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué anfibio mexicano endémico de los canales de Xochimilco conserva rasgos larvarios toda su vida (neotenia) y regenera extremidades y tejidos con asombrosa eficacia?",
+    "respuestaCorrecta": "Ajolote",
+    "opcionesIncorrectas": [
+      "Tritón crestado",
+      "Rana dardo dorada",
+      "Salamandra gigante china",
+      "Proteo europeo",
+      "Sapo de caña",
+      "Cecilia tropical",
+      "Rana de cristal",
+      "Rana toro",
+      "Gallipato"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué pez de aletas lobuladas, que se creía extinto desde el final del Cretácico, fue redescubierto vivo frente a las costas de Sudáfrica en el siglo XX?",
+    "respuestaCorrecta": "Celacanto",
+    "opcionesIncorrectas": [
+      "Pez remo",
+      "Pez pulmón africano",
+      "Lamprea marina",
+      "Mixino",
+      "Esturión beluga",
+      "Tiburón duende",
+      "Quimera abisal",
+      "Pez piedra",
+      "Pez linterna"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué polisacárido nitrogenado conforma el exoesqueleto resistente de los artrópodos y también la pared celular de los hongos?",
+    "respuestaCorrecta": "Quitina",
+    "opcionesIncorrectas": [
+      "Celulosa",
+      "Queratina",
+      "Colágeno",
+      "Almidón",
+      "Glucógeno",
+      "Lignina",
+      "Pectina",
+      "Elastina",
+      "Mucina"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué válvula cardíaca separa la aurícula izquierda del ventrículo izquierdo en el corazón humano?",
+    "respuestaCorrecta": "Válvula mitral",
+    "opcionesIncorrectas": [
+      "Válvula tricúspide",
+      "Válvula aórtica",
+      "Válvula pulmonar",
+      "Válvula de Eustaquio",
+      "Válvula ileocecal",
+      "Válvula pilórica",
+      "Válvula de Tebesio",
+      "Válvula venosa safena",
+      "Esfínter de Oddi"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se denominan las células fotorreceptoras de la retina humana especializadas en la visión con escasa iluminación (visión nocturna) sin percibir color?",
+    "respuestaCorrecta": "Bastones",
+    "opcionesIncorrectas": [
+      "Conos",
+      "Células ganglionares",
+      "Células bipolares",
+      "Células horizontales",
+      "Células amacrinas",
+      "Astrocitos",
+      "Oligodendrocitos",
+      "Células de Schwann",
+      "Células de Purkinje"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama la unidad funcional contráctil que se repite a lo largo de una miofibrilla del músculo estriado entre dos discos o líneas Z?",
+    "respuestaCorrecta": "Sarcómero",
+    "opcionesIncorrectas": [
+      "Nefrona",
+      "Osteona",
+      "Neurona",
+      "Acino",
+      "Glomérulo",
+      "Alvéolo",
+      "Sinapsis",
+      "Placa motora",
+      "Centrómero"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué gran evento evolutivo al comienzo del Paleozoico produjo la rápida aparición en el registro fósil de la mayoría de los grandes filos animales actuales?",
+    "respuestaCorrecta": "Explosión cámbrica",
+    "opcionesIncorrectas": [
+      "Extinción del Pérmico-Triásico",
+      "Gran Oxidación",
+      "Radiación del Eoceno",
+      "Glaciación criogénica",
+      "Extinción del Cretácico-Paleógeno",
+      "Gran Intercambio Biótico Americano",
+      "Revolución neolítica",
+      "Evento anóxico jurásico",
+      "Transición devónica"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué naturalista británico formuló de manera independiente la teoría de la evolución por selección natural casi a la par de Darwin, motivando su presentación conjunta en 1858?",
+    "respuestaCorrecta": "Alfred Russel Wallace",
+    "opcionesIncorrectas": [
+      "Thomas Henry Huxley",
+      "Jean-Baptiste Lamarck",
+      "Georges Cuvier",
+      "Charles Lyell",
+      "Ernst Haeckel",
+      "Gregor Mendel",
+      "Richard Owen",
+      "Carl Linneo",
+      "Erasmus Darwin"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué tipo específico de células dentro de los islotes de Langerhans del páncreas sintetiza y secreta la hormona insulina?",
+    "respuestaCorrecta": "Células beta",
+    "opcionesIncorrectas": [
+      "Células alfa",
+      "Células delta",
+      "Células gamma",
+      "Células de Kupffer",
+      "Células de Leydig",
+      "Células de Sertoli",
+      "Células parietales",
+      "Células principales",
+      "Células de Schwann"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué bacteria de forma helicoidal, estudiada por Barry Marshall y Robin Warren, es la principal causa de las úlceras pépticas gástricas?",
+    "respuestaCorrecta": "Helicobacter pylori",
+    "opcionesIncorrectas": [
+      "Escherichia coli",
+      "Staphylococcus aureus",
+      "Mycobacterium tuberculosis",
+      "Vibrio cholerae",
+      "Treponema pallidum",
+      "Clostridium botulinum",
+      "Salmonella enterica",
+      "Bacillus anthracis",
+      "Streptococcus pneumoniae"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué vía metabólica fotosintética utilizan muchos cactus y plantas crasuláceas abriendo sus estomas durante la noche para minimizar la pérdida de agua?",
+    "respuestaCorrecta": "Metabolismo CAM",
+    "opcionesIncorrectas": [
+      "Metabolismo C3",
+      "Metabolismo C4",
+      "Quimiosíntesis sulfúrica",
+      "Fermentación alcohólica",
+      "Respiración anaerobia",
+      "Fotorrespiración directa",
+      "Ciclo del glioxilato",
+      "Fijación simbiótica de nitrógeno",
+      "Hidrólisis alcalina"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué orden exclusivo de mamíferos ovíparos pertenecen únicamente el ornitorrinco y las distintas especies de equidnas?",
+    "respuestaCorrecta": "Monotremas",
+    "opcionesIncorrectas": [
+      "Marsupiales",
+      "Cetáceos",
+      "Quirópteros",
+      "Primates",
+      "Edentados",
+      "Carnívoros",
+      "Proboscídeos",
+      "Sirénidos",
+      "Lagomorfos"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el único hueso del cuerpo humano que no se articula directamente con ningún otro hueso, ubicado en la parte anterior del cuello?",
+    "respuestaCorrecta": "Hioides",
+    "opcionesIncorrectas": [
+      "Estribo",
+      "Vómer",
+      "Cóccix",
+      "Rótula",
+      "Clavícula",
+      "Esternón",
+      "Escápula",
+      "Atlas",
+      "Pisiforme"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué naturalista y óptico neerlandés del siglo XVII perfeccionó microscopios de lente simple y fue el primero en observar bacterias y protozoos, llamándolos 'animálculos'?",
+    "respuestaCorrecta": "Antonie van Leeuwenhoek",
+    "opcionesIncorrectas": [
+      "Robert Hooke",
+      "Louis Pasteur",
+      "Robert Koch",
+      "Galileo Galilei",
+      "Francesco Redi",
+      "Lazzaro Spallanzani",
+      "Matthias Schleiden",
+      "Theodor Schwann",
+      "Rudolf Virchow"
+    ]
+  },
+  {
+    "id": "bio_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué par de científicas recibió el Premio Nobel de Química en 2020 por el desarrollo del método de edición genómica CRISPR-Cas9?",
+    "respuestaCorrecta": "Emmanuelle Charpentier y Jennifer Doudna",
+    "opcionesIncorrectas": [
+      "Katalin Karikó y Drew Weissman",
+      "Elizabeth Blackburn y Carol Greider",
+      "May-Britt Moser y Edvard Moser",
+      "Rosalind Franklin y Barbara McClintock",
+      "Tu Youyou y Rita Levi-Montalcini",
+      "Ada Yonath y Venkatraman Ramakrishnan",
+      "Frances Arnold y George Smith",
+      "Linda Buck y Richard Axel",
+      "Françoise Barré-Sinoussi y Luc Montagnier"
+    ]
+  },
+  {
+    "id": "bio_prox_dificil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos millones de pares de bases componen aproximadamente el genoma haploide humano?",
+    "respuestaCorrecta": 3100,
+    "margenTolerancia": 900,
+    "unidad": "millones de pb"
+  },
+  {
+    "id": "bio_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos genes codificadores de proteínas se estima actualmente que posee aproximadamente el genoma humano?",
+    "respuestaCorrecta": 20000,
+    "margenTolerancia": 7000,
+    "unidad": "genes"
+  },
+  {
+    "id": "bio_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos codones distintos existen en total en el código genético estándar (combinaciones posibles de tres nucleótidos)?",
+    "respuestaCorrecta": 64,
+    "margenTolerancia": 20,
+    "unidad": "codones"
+  },
+  {
+    "id": "bio_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos cromosomas tiene en total una célula somática normal de un chimpancé (Pan troglodytes)?",
+    "respuestaCorrecta": 48,
+    "margenTolerancia": 12,
+    "unidad": "cromosomas"
+  },
+  {
+    "id": "bio_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos cromosomas tiene en total una célula somática de la mosca de la fruta (Drosophila melanogaster), organismo modelo clásico en genética?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "cromosomas"
+  },
+  {
+    "id": "bio_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas moléculas netas de ATP se obtienen aproximadamente por cada molécula de glucosa en la respiración celular aerobia completa (estimación bioquímica moderna)?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 10,
+    "unidad": "moléculas de ATP"
+  },
+  {
+    "id": "bio_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Hace cuántos millones de años ocurrió aproximadamente la extinción masiva del Pérmico-Triásico, la mayor crisis biológica registrada en la Tierra?",
+    "respuestaCorrecta": 252,
+    "margenTolerancia": 60,
+    "unidad": "millones de años"
+  },
+  {
+    "id": "bio_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Hace cuántos millones de años comenzó aproximadamente la Explosión Cámbrica?",
+    "respuestaCorrecta": 541,
+    "margenTolerancia": 120,
+    "unidad": "millones de años"
+  },
+  {
+    "id": "bio_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Hace cuántos millones de años aproximadamente surgieron las primeras formas de vida microbiana en la Tierra según las evidencias geológicas y fósiles más aceptadas?",
+    "respuestaCorrecta": 3800,
+    "margenTolerancia": 900,
+    "unidad": "millones de años"
+  },
+  {
+    "id": "bio_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año describió Karl Landsteiner el sistema de grupos sanguíneos humanos ABO?",
+    "respuestaCorrecta": 1901,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año aislaron y descubrieron Frederick Banting y Charles Best la insulina para el tratamiento de la diabetes?",
+    "respuestaCorrecta": 1921,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año publicó Carl Linneo la primera edición de Systema Naturae, obra fundacional de la taxonomía moderna?",
+    "respuestaCorrecta": 1735,
+    "margenTolerancia": 45,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año fue redescubierto vivo un ejemplar de celacanto frente a las costas de Sudáfrica, tras creerse extinto durante millones de años?",
+    "respuestaCorrecta": 1938,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año ideó el bioquímico Kary Mullis la reacción en cadena de la polimerasa (PCR) para amplificar fragmentos de ADN?",
+    "respuestaCorrecta": 1983,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año publicó el equipo de Emmanuelle Charpentier y Jennifer Doudna el artículo seminal sobre la edición genética programable con CRISPR-Cas9?",
+    "respuestaCorrecta": 2012,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año identificó el médico alemán Robert Koch el bacilo causante de la tuberculosis (Mycobacterium tuberculosis)?",
+    "respuestaCorrecta": 1882,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año realizó el cirujano Christiaan Barnard en Sudáfrica el primer trasplante de corazón humano exitoso?",
+    "respuestaCorrecta": 1967,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "bio_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos miles de millones de neuronas contiene aproximadamente el encéfalo humano adulto según los conteos modernos de Suzana Herculano-Houzel?",
+    "respuestaCorrecta": 86,
+    "margenTolerancia": 30,
+    "unidad": "mil millones"
+  },
+  {
+    "id": "bio_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos pares de nervios espinales (raquídeos) salen a lo largo de la médula espinal humana?",
+    "respuestaCorrecta": 31,
+    "margenTolerancia": 10,
+    "unidad": "pares"
+  },
+  {
+    "id": "bio_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos milímetros de mercurio (mmHg) corresponde al valor clásico de referencia para la presión arterial sistólica normal en reposo de un adulto sano?",
+    "respuestaCorrecta": 120,
+    "margenTolerancia": 30,
+    "unidad": "mmHg"
+  },
+  {
+    "id": "bio_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos millones de alvéolos pulmonares aproximadamente tiene en total un ser humano adulto sano sumando ambos pulmones?",
+    "respuestaCorrecta": 480,
+    "margenTolerancia": 180,
+    "unidad": "millones"
+  },
+  {
+    "id": "bio_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos metros por segundo puede alcanzar la velocidad de conducción de un impulso nervioso en las fibras mielinizadas más rápidas del cuerpo humano?",
+    "respuestaCorrecta": 120,
+    "margenTolerancia": 40,
+    "unidad": "m/s"
+  },
+  {
+    "id": "bio_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos años aproximadamente se estimó que vivió el ejemplar más longevo estudiado del tiburón de Groenlandia, el vertebrado de mayor longevidad conocida?",
+    "respuestaCorrecta": 400,
+    "margenTolerancia": 150,
+    "unidad": "años"
+  },
+  {
+    "id": "bio_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos años de edad se determinó que tenía 'Ming', la almeja de Islandia (Arctica islandica) que estableció el récord del animal solitario más longevo verificado?",
+    "respuestaCorrecta": 507,
+    "margenTolerancia": 150,
+    "unidad": "años"
+  },
+  {
+    "id": "bio_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos latidos por minuto puede alcanzar aproximadamente el corazón de un colibrí durante el vuelo activo?",
+    "respuestaCorrecta": 1200,
+    "margenTolerancia": 400,
+    "unidad": "latidos/min"
+  },
+  {
+    "id": "bio_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos metros de profundidad alcanzó el récord registrado de inmersión de una ballena picuda de Cuvier, la mayor marca entre los mamíferos marinos?",
+    "respuestaCorrecta": 2992,
+    "margenTolerancia": 900,
+    "unidad": "metros"
+  },
+  {
+    "id": "bio_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos kilómetros recorre aproximadamente cada año en su migración de ida y vuelta entre polos el charrán ártico (Sterna paradisaea)?",
+    "respuestaCorrecta": 70000,
+    "margenTolerancia": 25000,
+    "unidad": "km"
+  },
+  {
+    "id": "bio_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos centímetros de diámetro puede alcanzar aproximadamente Rafflesia arnoldii, considerada la flor individual más grande del mundo?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 35,
+    "unidad": "cm"
+  },
+  {
+    "id": "bio_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos minutos tarda aproximadamente en duplicarse una población de la bacteria Escherichia coli en condiciones óptimas de laboratorio?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 10,
+    "unidad": "minutos"
+  },
+  {
+    "id": "bio_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BIOLOGIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año descubrió Carl Woese, junto con George Fox, que las arqueas constituyen un linaje microbiano independiente de las bacterias?",
+    "respuestaCorrecta": 1977,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  }
+]

@@ -16,25 +16,25 @@ export const RELIQUIAS_NEUTRALES: IReliquiaData[] = [
     {
         id: "lluvia_espinas",
         nombre: "Lluvia de Espinas",
-        descripcion: "Al inicio del combate, gana 3 de Espinas (devuelve daño al ser atacado).",
+        descripcion: "Al inicio del combate, gana 5 de Espinas (devuelve daño al ser atacado).",
         icono: "reliquia_espinas",
         clase: "neutral",
         calidad: "COMUN",
         enPoolRecompensa: true,
         trigger: "AL_INICIAR_COMBATE",
-        efectos: [{ tipo: "APLICAR_ESTADO", valor: 3, objetivo: "PROPIO", estadoId: "ESPINAS" }]
+        efectos: [{ tipo: "APLICAR_ESTADO", valor: 5, objetivo: "PROPIO", estadoId: "ESPINAS" }]
     },
     {
         id: "mancuernas",
         nombre: "Mancuernas",
-        descripcion: "Si terminás tu turno sin haber jugado ataques, ganás +2 de Fuerza por el resto del combate.",
+        descripcion: "Al obtener 85% o más de aproximación en una pregunta, ganás +1 de Fuerza.",
         icono: "reliquia_mancuernas",
         clase: "neutral",
         calidad: "COMUN",
         enPoolRecompensa: true,
-        trigger: "AL_TERMINAR_TURNO",
-        condicion: { tipo: "ATAQUES_TURNO_IGUAL", cantidad: 0 },
-        efectos: [{ tipo: "APLICAR_ESTADO", valor: 2, objetivo: "PROPIO", estadoId: "FUERZA" }]
+        trigger: "AL_RESPONDER_PROXIMIDAD",
+        condicion: { tipo: "PORCENTAJE_PROXIMIDAD_MINIMO", minimo: 85 },
+        efectos: [{ tipo: "APLICAR_ESTADO", valor: 1, objetivo: "PROPIO", estadoId: "FUERZA" }]
     },
     {
         id: "pala",
@@ -86,16 +86,16 @@ export const RELIQUIAS_NEUTRALES: IReliquiaData[] = [
     },
     {
         id: "oso_en_punto",
-        nombre: "Las oso en punto",
-        descripcion: "En el turno 8, inflige 50 de daño a todos los enemigos.",
+        nombre: "Oso en punto",
+        descripcion: "En el turno 8, elimina todas las opciones incorrectas de la pregunta de defensa.",
         icono: "reliquia_oso_en_punto",
         clase: "neutral",
         calidad: "COMUN",
         enPoolRecompensa: true,
-        trigger: "AL_INICIAR_TURNO",
+        trigger: "AL_INICIAR_PREGUNTA_DEFENSA",
         contadorConfig: { modo: "TURNO_OBJETIVO", meta: 8 },
         condicion: { tipo: "TURNO_EXACTO", turno: 8 },
-        efectos: [{ tipo: "DANIO", valor: 50, objetivo: "TODOS_ENEMIGOS", fuente: "RELIQUIA" }]
+        efectos: [{ tipo: "ELIMINAR_OPCIONES_INCORRECTAS_DEFENSA", cantidad: 10 }]
     },
     {
         id: "sanacion",
@@ -179,20 +179,6 @@ export const RELIQUIAS_NEUTRALES: IReliquiaData[] = [
         efectos: [{ tipo: "GANAR_ORO", valor: 35 }]
     },
     {
-        id: "autopsia",
-        nombre: "Autopsia",
-        descripcion: "Cuando un enemigo muere, hace 2 de daño a todos los enemigos y les aplica 1 de Débil.",
-        icono: "reliquia_autopsia",
-        clase: "neutral",
-        calidad: "COMUN",
-        enPoolRecompensa: true,
-        trigger: "AL_MORIR_ENEMIGO",
-        efectos: [
-            { tipo: "DANIO", valor: 2, objetivo: "TODOS_ENEMIGOS", fuente: "RELIQUIA" },
-            { tipo: "APLICAR_ESTADO", estadoId: "DEBIL", valor: 1, objetivo: "TODOS_ENEMIGOS" }
-        ]
-    },
-    {
         id: "celular_de_maya",
         nombre: "Celular de Maya",
         descripcion: "Al inicio de tu turno, gana 2 de bloqueo.",
@@ -251,23 +237,22 @@ export const RELIQUIAS_NEUTRALES: IReliquiaData[] = [
         modificadorPasivo: { tipo: "CURAR_AL_ENTRAR_FOGATA_POR_MAZO", cadaCuantasCartas: 5, hpPorTramo: 3 }
     },
     {
-        id: "experiencia",
-        nombre: "Experiencia",
-        descripcion: "Cuando un enemigo muere, gana 1 de energía y roba 1 carta.",
-        icono: "reliquia_experiencia",
+        id: "autopsia",
+        nombre: "Autopsia",
+        descripcion: "Al final del combate, mejora un Ataque aleatorio de tu mazo maestro.",
+        icono: "reliquia_autopsia",
         clase: "neutral",
         calidad: "EPICA",
         enPoolRecompensa: true,
-        trigger: "AL_MORIR_ENEMIGO",
+        trigger: "AL_FINALIZAR_COMBATE",
         efectos: [
-            { tipo: "GANAR_ENERGIA", valor: 1, objetivo: "PROPIO" },
-            { tipo: "ROBAR_CARTA", valor: 1, objetivo: "PROPIO" }
+            { tipo: "MEJORAR_CARTA_MAZO_MAESTRO_AZAR", cantidad: 1, filtroTipo: "ATAQUE" }
         ]
     },
     {
         id: "ingenio",
         nombre: "Ingenio",
-        descripcion: "Al jugar 3 Habilidades en un mismo turno, hace 5 de daño a todos los enemigos.",
+        descripcion: "Al jugar 2 Habilidades en un mismo turno, inflige 6 de daño al enemigo.",
         icono: "reliquia_ingenio",
         clase: "neutral",
         calidad: "EPICA",
@@ -275,11 +260,11 @@ export const RELIQUIAS_NEUTRALES: IReliquiaData[] = [
         trigger: "AL_JUGAR_CARTA",
         contadorConfig: {
             modo: "ACUMULAR_CARTAS",
-            meta: 3,
+            meta: 2,
             filtroTipoCarta: "HABILIDAD",
             reiniciarCadaTurno: true
         },
-        efectos: [{ tipo: "DANIO", valor: 5, objetivo: "TODOS_ENEMIGOS", fuente: "RELIQUIA" }]
+        efectos: [{ tipo: "DANIO", valor: 6, objetivo: "TODOS_ENEMIGOS", fuente: "RELIQUIA" }]
     },
     {
         id: "hacker",
@@ -321,7 +306,7 @@ export const RELIQUIAS_NEUTRALES: IReliquiaData[] = [
     {
         id: "espada_plateada",
         nombre: "Espada plateada",
-        descripcion: "Al jugar 3 Ataques en un mismo turno, gana 4 de bloqueo.",
+        descripcion: "Al jugar 2 Ataques en un mismo turno, gana 5 de bloqueo.",
         icono: "reliquia_espada_plateada",
         clase: "neutral",
         calidad: "EPICA",
@@ -329,11 +314,11 @@ export const RELIQUIAS_NEUTRALES: IReliquiaData[] = [
         trigger: "AL_JUGAR_CARTA",
         contadorConfig: {
             modo: "ACUMULAR_CARTAS",
-            meta: 3,
+            meta: 2,
             filtroTipoCarta: "ATAQUE",
             reiniciarCadaTurno: true
         },
-        efectos: [{ tipo: "BLOQUEO", valor: 4, objetivo: "PROPIO" }]
+        efectos: [{ tipo: "BLOQUEO", valor: 5, objetivo: "PROPIO" }]
     },
     {
         id: "tarta_de_calabaza",

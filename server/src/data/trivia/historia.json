@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "hist_om_facil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué navegante europeo llegó a América al mando de la Niña, la Pinta y la Santa María, patrocinado por los Reyes Católicos?",
+    "respuestaCorrecta": "Cristóbal Colón",
+    "opcionesIncorrectas": [
+      "Fernando de Magallanes",
+      "Vasco da Gama",
+      "Américo Vespucio",
+      "Hernán Cortés",
+      "Francisco Pizarro",
+      "Juan Sebastián Elcano",
+      "Bartolomé Díaz",
+      "Pedro Álvares Cabral",
+      "James Cook"
+    ]
+  },
+  {
+    "id": "hist_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué antiguo país se construyeron las grandes pirámides de Guiza?",
+    "respuestaCorrecta": "Egipto",
+    "opcionesIncorrectas": [
+      "Grecia",
+      "Roma",
+      "Mesopotamia",
+      "Persia",
+      "China",
+      "India",
+      "Perú",
+      "México",
+      "Cartago"
+    ]
+  },
+  {
+    "id": "hist_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué civilización mesoamericana fundó la ciudad de Tenochtitlán en el valle de México?",
+    "respuestaCorrecta": "Los aztecas",
+    "opcionesIncorrectas": [
+      "Los incas",
+      "Los mayas",
+      "Los olmecas",
+      "Los toltecas",
+      "Los zapotecas",
+      "Los mapuches",
+      "Los guaraníes",
+      "Los muiscas",
+      "Los moches"
+    ]
+  },
+  {
+    "id": "hist_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué famoso líder militar y político romano fue asesinado por senadores durante los idus de marzo?",
+    "respuestaCorrecta": "Julio César",
+    "opcionesIncorrectas": [
+      "Augusto",
+      "Nerón",
+      "Marco Antonio",
+      "Trajano",
+      "Constantino",
+      "Calígula",
+      "Pompeyo",
+      "Adriano",
+      "Escipión el Africano"
+    ]
+  },
+  {
+    "id": "hist_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué ciudad europea se produjo la toma de la Bastilla, símbolo del inicio de la Revolución Francesa?",
+    "respuestaCorrecta": "París",
+    "opcionesIncorrectas": [
+      "Londres",
+      "Madrid",
+      "Roma",
+      "Berlín",
+      "Viena",
+      "Bruselas",
+      "Lisboa",
+      "Ámsterdam",
+      "Ginebra"
+    ]
+  },
+  {
+    "id": "hist_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué emperador francés fue derrotado definitivamente en la batalla de Waterloo?",
+    "respuestaCorrecta": "Napoleón Bonaparte",
+    "opcionesIncorrectas": [
+      "Luis XIV",
+      "Luis XVI",
+      "Carlomagno",
+      "Carlos V",
+      "Julio César",
+      "Alejandro Magno",
+      "Federico el Grande",
+      "Pedro el Grande",
+      "Otto von Bismarck"
+    ]
+  },
+  {
+    "id": "hist_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué inventor alemán revolucionó la difusión del conocimiento al crear la imprenta de tipos móviles en Europa?",
+    "respuestaCorrecta": "Johannes Gutenberg",
+    "opcionesIncorrectas": [
+      "Leonardo da Vinci",
+      "Galileo Galilei",
+      "Isaac Newton",
+      "James Watt",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Louis Pasteur",
+      "Nicolás Copérnico"
+    ]
+  },
+  {
+    "id": "hist_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál era el nombre del lujoso transatlántico británico que se hundió en su viaje inaugural tras chocar contra un iceberg?",
+    "respuestaCorrecta": "RMS Titanic",
+    "opcionesIncorrectas": [
+      "RMS Lusitania",
+      "RMS Olympic",
+      "HMHS Britannic",
+      "RMS Queen Mary",
+      "SS Andrea Doria",
+      "RMS Carpathia",
+      "SS Normandie",
+      "HMS Victory",
+      "Mayflower"
+    ]
+  },
+  {
+    "id": "hist_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué famoso muro dividió la capital de Alemania durante casi tres décadas en la Guerra Fría?",
+    "respuestaCorrecta": "El Muro de Berlín",
+    "opcionesIncorrectas": [
+      "El Muro de Adriano",
+      "La Gran Muralla China",
+      "El Muro de los Lamentos",
+      "El Muro de Antonino",
+      "La Línea Maginot",
+      "La Muralla de Constantinopla",
+      "El Muro de Aureliano",
+      "La Muralla de Ávila",
+      "La Línea Sigfrido"
+    ]
+  },
+  {
+    "id": "hist_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué civilización andina construyó la ciudadela de Machu Picchu?",
+    "respuestaCorrecta": "El Imperio inca",
+    "opcionesIncorrectas": [
+      "El Imperio azteca",
+      "La civilización maya",
+      "La cultura nazca",
+      "La cultura chavín",
+      "La cultura olmeca",
+      "El Imperio persa",
+      "La cultura tolteca",
+      "La cultura tiahuanaco",
+      "La cultura moche"
+    ]
+  },
+  {
+    "id": "hist_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Quién fue el primer presidente de los Estados Unidos?",
+    "respuestaCorrecta": "George Washington",
+    "opcionesIncorrectas": [
+      "Thomas Jefferson",
+      "Abraham Lincoln",
+      "Benjamin Franklin",
+      "John Adams",
+      "Theodore Roosevelt",
+      "Franklin D. Roosevelt",
+      "John F. Kennedy",
+      "James Madison",
+      "Andrew Jackson"
+    ]
+  },
+  {
+    "id": "hist_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué reina del Antiguo Egipto fue célebre por sus alianzas políticas con Julio César y Marco Antonio?",
+    "respuestaCorrecta": "Cleopatra VII",
+    "opcionesIncorrectas": [
+      "Nefertiti",
+      "Hatshepsut",
+      "Nefertari",
+      "Isabel I de Castilla",
+      "María Antonieta",
+      "Catalina la Grande",
+      "Victoria de Inglaterra",
+      "Boudica",
+      "Zenobia"
+    ]
+  },
+  {
+    "id": "hist_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Quién fue el primer ser humano en caminar sobre la superficie de la Luna?",
+    "respuestaCorrecta": "Neil Armstrong",
+    "opcionesIncorrectas": [
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "Michael Collins",
+      "Alan Shepard",
+      "John Glenn",
+      "Valentina Tereshkova",
+      "Jim Lovell",
+      "Charles Conrad",
+      "Alexéi Leónov"
+    ]
+  },
+  {
+    "id": "hist_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué país sufrió los bombardeos atómicos de Hiroshima y Nagasaki al final de la Segunda Guerra Mundial?",
+    "respuestaCorrecta": "Japón",
+    "opcionesIncorrectas": [
+      "Alemania",
+      "Italia",
+      "China",
+      "Corea",
+      "Rusia",
+      "Vietnam",
+      "Filipinas",
+      "Polonia",
+      "Francia"
+    ]
+  },
+  {
+    "id": "hist_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué famoso libertador sudamericano cruzó la cordillera de los Andes para liberar Chile y luego Perú?",
+    "respuestaCorrecta": "José de San Martín",
+    "opcionesIncorrectas": [
+      "Simón Bolívar",
+      "Manuel Belgrano",
+      "Bernardo O'Higgins",
+      "Miguel Hidalgo",
+      "Antonio José de Sucre",
+      "José Gervasio Artigas",
+      "Francisco de Miranda",
+      "Mariano Moreno",
+      "José María Morelos"
+    ]
+  },
+  {
+    "id": "hist_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué ciudad de la Antigua Grecia se celebraban los Juegos Olímpicos de la Antigüedad?",
+    "respuestaCorrecta": "Olimpia",
+    "opcionesIncorrectas": [
+      "Atenas",
+      "Esparta",
+      "Corinto",
+      "Tebas",
+      "Delfos",
+      "Troya",
+      "Micenas",
+      "Rodas",
+      "Siracusa"
+    ]
+  },
+  {
+    "id": "hist_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué joven campesina francesa lideró tropas durante la Guerra de los Cien Años y luego fue quemada en la hoguera?",
+    "respuestaCorrecta": "Juana de Arco",
+    "opcionesIncorrectas": [
+      "María Antonieta",
+      "Catalina de Médici",
+      "Leonor de Aquitania",
+      "Isabel I de Inglaterra",
+      "María Estuardo",
+      "Ana Bolena",
+      "Olympe de Gouges",
+      "Lucrecia Borgia",
+      "Boudica"
+    ]
+  },
+  {
+    "id": "hist_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué enfermedad pandémica devastó Europa en el siglo XIV y fue conocida como la Muerte Negra?",
+    "respuestaCorrecta": "La peste bubónica",
+    "opcionesIncorrectas": [
+      "La viruela",
+      "El cólera",
+      "La gripe española",
+      "La tuberculosis",
+      "El tifus",
+      "La fiebre amarilla",
+      "La lepra",
+      "La malaria",
+      "El sarampión"
+    ]
+  },
+  {
+    "id": "hist_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué presidente estadounidense impulsó la abolición de la esclavitud mediante la Proclamación de Emancipación durante la Guerra de Secesión?",
+    "respuestaCorrecta": "Abraham Lincoln",
+    "opcionesIncorrectas": [
+      "George Washington",
+      "Thomas Jefferson",
+      "Ulysses S. Grant",
+      "Theodore Roosevelt",
+      "Franklin D. Roosevelt",
+      "Woodrow Wilson",
+      "John F. Kennedy",
+      "Harry S. Truman",
+      "Lyndon B. Johnson"
+    ]
+  },
+  {
+    "id": "hist_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué imperio de la Antigüedad construyó el Coliseo en su capital?",
+    "respuestaCorrecta": "El Imperio romano",
+    "opcionesIncorrectas": [
+      "El Imperio griego",
+      "El Imperio persa",
+      "El Imperio otomano",
+      "El Imperio bizantino",
+      "El Imperio babilónico",
+      "El Imperio egipcio",
+      "El Imperio cartaginés",
+      "El Imperio asirio",
+      "El Imperio macedonio"
+    ]
+  },
+  {
+    "id": "hist_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué líder pacifista impulsó la independencia de la India mediante la resistencia no violenta?",
+    "respuestaCorrecta": "Mahatma Gandhi",
+    "opcionesIncorrectas": [
+      "Nelson Mandela",
+      "Martin Luther King Jr.",
+      "Jawaharlal Nehru",
+      "Dalái Lama",
+      "Ho Chi Minh",
+      "Mao Zedong",
+      "Sun Yat-sen",
+      "Simón Bolívar",
+      "Desmond Tutu"
+    ]
+  },
+  {
+    "id": "hist_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué cosmonauta soviético se convirtió en el primer ser humano en viajar al espacio exterior?",
+    "respuestaCorrecta": "Yuri Gagarin",
+    "opcionesIncorrectas": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Alan Shepard",
+      "John Glenn",
+      "Valentina Tereshkova",
+      "Alexéi Leónov",
+      "Guerman Titov",
+      "Michael Collins",
+      "Serguéi Koroliov"
+    ]
+  },
+  {
+    "id": "hist_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué navegantes y guerreros escandinavos realizaron expediciones marítimas por Europa entre los siglos VIII y XI?",
+    "respuestaCorrecta": "Los vikingos",
+    "opcionesIncorrectas": [
+      "Los espartanos",
+      "Los samuráis",
+      "Los cruzados",
+      "Los hunos",
+      "Los mongoles",
+      "Los celtas",
+      "Los fenicios",
+      "Los visigodos",
+      "Los jenízaros"
+    ]
+  },
+  {
+    "id": "hist_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué líder sudafricano luchó contra el sistema del apartheid, pasó casi tres décadas en prisión y luego fue elegido presidente?",
+    "respuestaCorrecta": "Nelson Mandela",
+    "opcionesIncorrectas": [
+      "Mahatma Gandhi",
+      "Martin Luther King Jr.",
+      "Desmond Tutu",
+      "Haile Selassie",
+      "Kwame Nkrumah",
+      "Patrice Lumumba",
+      "Malcolm X",
+      "Kofi Annan",
+      "Barack Obama"
+    ]
+  },
+  {
+    "id": "hist_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué célebre rey y conquistador macedonio creó uno de los mayores imperios de la Antigüedad desde Grecia hasta la India?",
+    "respuestaCorrecta": "Alejandro Magno",
+    "opcionesIncorrectas": [
+      "Julio César",
+      "Aníbal Barca",
+      "Ciro el Grande",
+      "Darío I",
+      "Leónidas I",
+      "Gengis Kan",
+      "Atila",
+      "Jerjes I",
+      "Filipo II"
+    ]
+  },
+  {
+    "id": "hist_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tipo de escritura empleaban los antiguos egipcios en sus templos y monumentos sagrados?",
+    "respuestaCorrecta": "Jeroglíficos",
+    "opcionesIncorrectas": [
+      "Escritura cuneiforme",
+      "Alfabeto griego",
+      "Runas nórdicas",
+      "Alfabeto fenicio",
+      "Escritura maya",
+      "Alfabeto latino",
+      "Alfabeto cirílico",
+      "Escritura kanji",
+      "Escritura lineal B"
+    ]
+  },
+  {
+    "id": "hist_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué artista y polímata del Renacimiento pintó la Mona Lisa y diseñó bocetos de máquinas voladoras?",
+    "respuestaCorrecta": "Leonardo da Vinci",
+    "opcionesIncorrectas": [
+      "Miguel Ángel",
+      "Rafael Sanzio",
+      "Donatello",
+      "Sandro Botticelli",
+      "Tiziano",
+      "Alberto Durero",
+      "Caravaggio",
+      "Rembrandt",
+      "Galileo Galilei"
+    ]
+  },
+  {
+    "id": "hist_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué conflicto bélico de mediados del siglo XX enfrentó a los Aliados contra las Potencias del Eje?",
+    "respuestaCorrecta": "La Segunda Guerra Mundial",
+    "opcionesIncorrectas": [
+      "La Primera Guerra Mundial",
+      "La Guerra Fría",
+      "La Guerra de Corea",
+      "La Guerra de Vietnam",
+      "La Guerra de los Cien Años",
+      "La Guerra de Secesión",
+      "La Guerra de los Treinta Años",
+      "Las Guerras Napoleónicas",
+      "La Guerra de Crimea"
+    ]
+  },
+  {
+    "id": "hist_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué nación europea lideró el inicio de la Revolución Industrial en el siglo XVIII?",
+    "respuestaCorrecta": "Gran Bretaña",
+    "opcionesIncorrectas": [
+      "Francia",
+      "Alemania",
+      "España",
+      "Italia",
+      "Rusia",
+      "Países Bajos",
+      "Portugal",
+      "Austria",
+      "Suecia"
+    ]
+  },
+  {
+    "id": "hist_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué ciudad romana quedó sepultada bajo cenizas volcánicas tras una devastadora erupción del monte Vesubio?",
+    "respuestaCorrecta": "Pompeya",
+    "opcionesIncorrectas": [
+      "Roma",
+      "Venecia",
+      "Florencia",
+      "Nápoles",
+      "Milán",
+      "Siracusa",
+      "Cartago",
+      "Pisa",
+      "Verona"
+    ]
+  },
+  {
+    "id": "hist_prox_facil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año llegó Cristóbal Colón por primera vez a América?",
+    "respuestaCorrecta": 1492,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año comenzó la Segunda Guerra Mundial con la invasión alemana de Polonia?",
+    "respuestaCorrecta": 1939,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año terminó la Segunda Guerra Mundial?",
+    "respuestaCorrecta": 1945,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año comenzó la Primera Guerra Mundial?",
+    "respuestaCorrecta": 1914,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año estalló la Revolución Francesa con la toma de la Bastilla?",
+    "respuestaCorrecta": 1789,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se firmó la Declaración de Independencia de los Estados Unidos?",
+    "respuestaCorrecta": 1776,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año cayó el Muro de Berlín?",
+    "respuestaCorrecta": 1989,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se hundió el transatlántico Titanic?",
+    "respuestaCorrecta": 1912,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se declaró la Independencia de las Provincias Unidas del Río de la Plata (Argentina) en Tucumán?",
+    "respuestaCorrecta": 1816,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año tuvo lugar la Revolución de Mayo en Buenos Aires?",
+    "respuestaCorrecta": 1810,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año cayó el Imperio romano de Occidente?",
+    "respuestaCorrecta": 476,
+    "margenTolerancia": 80,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se disolvió oficialmente la Unión Soviética (URSS)?",
+    "respuestaCorrecta": 1991,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se celebraron los primeros Juegos Olímpicos de la era moderna en Atenas?",
+    "respuestaCorrecta": 1896,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se lanzó el Sputnik 1, el primer satélite artificial de la historia?",
+    "respuestaCorrecta": 1957,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año ocurrió el crac de la Bolsa de Nueva York que dio inicio a la Gran Depresión?",
+    "respuestaCorrecta": 1929,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año lograron los hermanos Wright el primer vuelo controlado y con motor de la historia?",
+    "respuestaCorrecta": 1903,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas colonias británicas originales declararon su independencia para fundar los Estados Unidos?",
+    "respuestaCorrecta": 13,
+    "margenTolerancia": 6,
+    "unidad": "colonias"
+  },
+  {
+    "id": "hist_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas maravillas integraban la lista clásica de las Maravillas del Mundo Antiguo?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 4,
+    "unidad": "maravillas"
+  },
+  {
+    "id": "hist_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año cayó Tenochtitlán en manos de los conquistadores comandados por Hernán Cortés?",
+    "respuestaCorrecta": 1521,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año ocurrió la Revolución Rusa que derrocó al régimen zarista?",
+    "respuestaCorrecta": 1917,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año ocurrió el atentado contra las Torres Gemelas en Nueva York?",
+    "respuestaCorrecta": 2001,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se inauguró la Torre Eiffel para la Exposición Universal de París?",
+    "respuestaCorrecta": 1889,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año descubrió Howard Carter la tumba del faraón Tutankamón en el Valle de los Reyes?",
+    "respuestaCorrecta": 1922,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año declaró Brasil su independencia de Portugal con el Grito de Ipiranga?",
+    "respuestaCorrecta": 1822,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos años tenía Alejandro Magno cuando murió en Babilonia?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 12,
+    "unidad": "años"
+  },
+  {
+    "id": "hist_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año cayó Constantinopla en poder del Imperio otomano, hito asociado al fin de la Edad Media?",
+    "respuestaCorrecta": 1453,
+    "margenTolerancia": 50,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año comenzó la Guerra de Secesión (Guerra Civil) de los Estados Unidos?",
+    "respuestaCorrecta": 1861,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos años duró la Guerra de los Cien Años entre Francia e Inglaterra?",
+    "respuestaCorrecta": 116,
+    "margenTolerancia": 25,
+    "unidad": "años"
+  },
+  {
+    "id": "hist_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año fue asesinado el presidente estadounidense John F. Kennedy en Dallas?",
+    "respuestaCorrecta": 1963,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos años permaneció Nelson Mandela en prisión antes de ser liberado en 1990?",
+    "respuestaCorrecta": 27,
+    "margenTolerancia": 10,
+    "unidad": "años"
+  },
+  {
+    "id": "hist_om_normal_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué rey de Babilonia promulgó uno de los códigos de leyes escritos más antiguos y completos que se conservan?",
+    "respuestaCorrecta": "Hammurabi",
+    "opcionesIncorrectas": [
+      "Nabucodonosor II",
+      "Sargón de Acad",
+      "Ciro el Grande",
+      "Darío I",
+      "Asurbanipal",
+      "Gilgamesh",
+      "Salomón",
+      "Ramsés II",
+      "Jerjes I"
+    ]
+  },
+  {
+    "id": "hist_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué pieza arqueológica hallada en Egipto permitió a Jean-François Champollion descifrar la escritura jeroglífica?",
+    "respuestaCorrecta": "La Piedra de Rosetta",
+    "opcionesIncorrectas": [
+      "La Estela de Hammurabi",
+      "La Piedra del Sol",
+      "La Inscripción de Behistún",
+      "La Paleta de Narmer",
+      "La Estela de Merenptah",
+      "El Cilindro de Ciro",
+      "La Piedra de Palermo",
+      "El Obelisco Negro",
+      "Los Rollos del Mar Muerto"
+    ]
+  },
+  {
+    "id": "hist_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué general cartaginés cruzó los Alpes con elefantes de guerra para enfrentar a Roma en la Segunda Guerra Púnica?",
+    "respuestaCorrecta": "Aníbal Barca",
+    "opcionesIncorrectas": [
+      "Amílcar Barca",
+      "Asdrúbal Barca",
+      "Escipión el Africano",
+      "Pirro de Epiro",
+      "Espartaco",
+      "Vercingétorix",
+      "Mitrídates VI",
+      "Jerjes I",
+      "Alejandro Magno"
+    ]
+  },
+  {
+    "id": "hist_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué emperador romano promulgó el Edicto de Milán, que estableció la libertad de culto para los cristianos en el Imperio?",
+    "respuestaCorrecta": "Constantino I",
+    "opcionesIncorrectas": [
+      "Teodosio I",
+      "Diocleciano",
+      "Augusto",
+      "Trajano",
+      "Marco Aurelio",
+      "Justiniano I",
+      "Nerón",
+      "Adriano",
+      "Vespasiano"
+    ]
+  },
+  {
+    "id": "hist_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llamó el célebre documento firmado en Inglaterra por el rey Juan sin Tierra que limitó el poder real?",
+    "respuestaCorrecta": "La Carta Magna",
+    "opcionesIncorrectas": [
+      "La Carta de Derechos",
+      "El Tratado de Westfalia",
+      "El Edicto de Nantes",
+      "La Bula de Oro",
+      "La Paz de Augsburgo",
+      "La Ley de las Doce Tablas",
+      "El Código Napoleónico",
+      "El Estatuto de Westminster",
+      "El Compromiso de Caspe"
+    ]
+  },
+  {
+    "id": "hist_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué conquistador fundó el Imperio mongol al unificar las tribus nómadas de las estepas asiáticas?",
+    "respuestaCorrecta": "Gengis Kan",
+    "opcionesIncorrectas": [
+      "Kublai Kan",
+      "Tamerlán",
+      "Atila",
+      "Ogodei Kan",
+      "Batu Kan",
+      "Hulagu Kan",
+      "Babur",
+      "Qin Shi Huang",
+      "Solimán el Magnífico"
+    ]
+  },
+  {
+    "id": "hist_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué teólogo alemán desencadenó la Reforma Protestante al publicar sus célebres 95 tesis en Wittenberg?",
+    "respuestaCorrecta": "Martín Lutero",
+    "opcionesIncorrectas": [
+      "Juan Calvino",
+      "Ulrico Zuinglio",
+      "Erasmo de Róterdam",
+      "Jan Hus",
+      "Enrique VIII",
+      "Tomás Moro",
+      "Ignacio de Loyola",
+      "John Wycliffe",
+      "Girolamo Savonarola"
+    ]
+  },
+  {
+    "id": "hist_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tratado repartió las tierras recién exploradas fuera de Europa entre las coronas de España y Portugal mediante un meridiano?",
+    "respuestaCorrecta": "El Tratado de Tordesillas",
+    "opcionesIncorrectas": [
+      "El Tratado de Utrecht",
+      "El Tratado de Versalles",
+      "El Tratado de Zaragoza",
+      "La Paz de Westfalia",
+      "El Tratado de Alcáçovas",
+      "El Tratado de París",
+      "El Tratado de Madrid",
+      "El Tratado de San Ildefonso",
+      "El Tratado de Fontainebleau"
+    ]
+  },
+  {
+    "id": "hist_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué expedición marítima completó la primera circunnavegación del planeta entre 1519 y 1522?",
+    "respuestaCorrecta": "La expedición de Magallanes y Elcano",
+    "opcionesIncorrectas": [
+      "La expedición de Cristóbal Colón",
+      "La expedición de Vasco da Gama",
+      "La expedición de Francis Drake",
+      "La expedición de James Cook",
+      "La expedición de Américo Vespucio",
+      "La expedición de Hernán Cortés",
+      "La expedición de Pedro Álvares Cabral",
+      "La expedición de Zheng He",
+      "La expedición de Bartolomé Díaz"
+    ]
+  },
+  {
+    "id": "hist_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué soberano del Imperio de Malí en el siglo XIV es recordado por su legendaria riqueza y su fastuosa peregrinación a La Meca?",
+    "respuestaCorrecta": "Mansa Musa",
+    "opcionesIncorrectas": [
+      "Sundiata Keita",
+      "Askia Mohamed",
+      "Shaka Zulú",
+      "Haile Selassie",
+      "Saladino",
+      "Solimán el Magnífico",
+      "Ramsés II",
+      "Menelik II",
+      "Akbar el Grande"
+    ]
+  },
+  {
+    "id": "hist_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué emperador unificó China por primera vez y ordenó construir el célebre Ejército de Terracota?",
+    "respuestaCorrecta": "Qin Shi Huang",
+    "opcionesIncorrectas": [
+      "Kublai Kan",
+      "Emperador Wu de Han",
+      "Emperador Yongle",
+      "Sun Tzu",
+      "Confucio",
+      "Lao-Tse",
+      "Emperador Kangxi",
+      "Emperador Qianlong",
+      "Mao Zedong"
+    ]
+  },
+  {
+    "id": "hist_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué sultán otomano del siglo XVI fue apodado \"el Magnífico\" en Europa y \"el Legislador\" en su propio imperio?",
+    "respuestaCorrecta": "Solimán I",
+    "opcionesIncorrectas": [
+      "Mehmed II",
+      "Osmán I",
+      "Selim I",
+      "Bayaceto I",
+      "Murad II",
+      "Saladino",
+      "Harún al-Rashid",
+      "Ciro el Grande",
+      "Sha Jahan"
+    ]
+  },
+  {
+    "id": "hist_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué gobernante del Imperio inca fue capturado y ejecutado por las huestes de Francisco Pizarro en Cajamarca?",
+    "respuestaCorrecta": "Atahualpa",
+    "opcionesIncorrectas": [
+      "Huáscar",
+      "Pachacútec",
+      "Manco Cápac",
+      "Túpac Amaru II",
+      "Moctezuma II",
+      "Cuauhtémoc",
+      "Lautaro",
+      "Caupolicán",
+      "Huayna Cápac"
+    ]
+  },
+  {
+    "id": "hist_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué ciudad fue asesinado el archiduque Francisco Fernando, detonante directo de la Primera Guerra Mundial?",
+    "respuestaCorrecta": "Sarajevo",
+    "opcionesIncorrectas": [
+      "Viena",
+      "Belgrado",
+      "Budapest",
+      "Praga",
+      "Berlín",
+      "Múnich",
+      "Varsovia",
+      "Estambul",
+      "Sofía"
+    ]
+  },
+  {
+    "id": "hist_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tratado puso fin oficialmente al estado de guerra entre Alemania y las Potencias Aliadas tras la Primera Guerra Mundial?",
+    "respuestaCorrecta": "El Tratado de Versalles",
+    "opcionesIncorrectas": [
+      "El Tratado de Brest-Litovsk",
+      "El Tratado de Trianón",
+      "El Tratado de Sèvres",
+      "El Tratado de Saint-Germain",
+      "La Paz de Westfalia",
+      "El Tratado de Utrecht",
+      "El Congreso de Viena",
+      "El Tratado de París",
+      "Los Acuerdos de Múnich"
+    ]
+  },
+  {
+    "id": "hist_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Quién fue el principal líder revolucionario bolchevique y primer dirigente del Estado soviético tras la Revolución de Octubre?",
+    "respuestaCorrecta": "Vladímir Lenin",
+    "opcionesIncorrectas": [
+      "Iósif Stalin",
+      "León Trotski",
+      "Nikita Jrushchov",
+      "Mijaíl Gorbachov",
+      "Leonid Brézhnev",
+      "Alexándr Kérenski",
+      "Nicolás II",
+      "Borís Yeltsin",
+      "Karl Marx"
+    ]
+  },
+  {
+    "id": "hist_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué batalla en territorio soviético marcó el gran punto de inflexión del frente oriental durante la Segunda Guerra Mundial?",
+    "respuestaCorrecta": "La batalla de Stalingrado",
+    "opcionesIncorrectas": [
+      "La batalla de Normandía",
+      "La batalla de Midway",
+      "La batalla de El Alamein",
+      "La batalla de Inglaterra",
+      "La batalla de las Ardenas",
+      "La batalla de Dunkerque",
+      "La batalla de Verdún",
+      "La batalla del Somme",
+      "La batalla de Berlín"
+    ]
+  },
+  {
+    "id": "hist_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué país caribeño protagonizó la primera revolución triunfante liderada por personas esclavizadas y se independizó de Francia en 1804?",
+    "respuestaCorrecta": "Haití",
+    "opcionesIncorrectas": [
+      "Cuba",
+      "Jamaica",
+      "República Dominicana",
+      "Puerto Rico",
+      "Barbados",
+      "Trinidad y Tobago",
+      "Martinica",
+      "Guadalupe",
+      "Bahamas"
+    ]
+  },
+  {
+    "id": "hist_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué batalla librada en diciembre de 1824 selló definitivamente la independencia sudamericana frente al Imperio español?",
+    "respuestaCorrecta": "La batalla de Ayacucho",
+    "opcionesIncorrectas": [
+      "La batalla de Maipú",
+      "La batalla de Carabobo",
+      "La batalla de Boyacá",
+      "La batalla de Chacabuco",
+      "La batalla de Pichincha",
+      "La batalla de Junín",
+      "La batalla de Tucumán",
+      "La batalla de San Lorenzo",
+      "La batalla de Caseros"
+    ]
+  },
+  {
+    "id": "hist_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué país latinoamericano fue el epicentro de la Crisis de los Misiles que llevó al mundo al borde de una guerra nuclear?",
+    "respuestaCorrecta": "Cuba",
+    "opcionesIncorrectas": [
+      "México",
+      "Nicaragua",
+      "Venezuela",
+      "Chile",
+      "Argentina",
+      "Colombia",
+      "Guatemala",
+      "Panamá",
+      "Brasil"
+    ]
+  },
+  {
+    "id": "hist_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué proceso histórico de 1868 puso fin al shogunato Tokugawa y aceleró la modernización de Japón?",
+    "respuestaCorrecta": "La Restauración Meiji",
+    "opcionesIncorrectas": [
+      "El período Edo",
+      "El período Sengoku",
+      "La Rebelión Bóxer",
+      "La Revolución Cultural",
+      "El shogunato Kamakura",
+      "El período Heian",
+      "La Reforma Taika",
+      "La Era Showa",
+      "El Tratado de Kanagawa"
+    ]
+  },
+  {
+    "id": "hist_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué emperador del Imperio mogol mandó erigir el Taj Mahal en memoria de su esposa Mumtaz Mahal?",
+    "respuestaCorrecta": "Sha Jahan",
+    "opcionesIncorrectas": [
+      "Akbar el Grande",
+      "Babur",
+      "Aurangzeb",
+      "Jahangir",
+      "Humayun",
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Solimán el Magnífico",
+      "Ciro el Grande"
+    ]
+  },
+  {
+    "id": "hist_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué emperador bizantino recopiló el derecho romano en el Corpus Iuris Civilis y ordenó reconstruir Santa Sofía?",
+    "respuestaCorrecta": "Justiniano I",
+    "opcionesIncorrectas": [
+      "Constantino I",
+      "Teodosio I",
+      "Heraclio",
+      "Basilio II",
+      "Alejo I Comneno",
+      "Constantino XI",
+      "Carlomagno",
+      "León III",
+      "Diocleciano"
+    ]
+  },
+  {
+    "id": "hist_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué cosmonauta soviética se convirtió en la primera mujer en viajar al espacio exterior?",
+    "respuestaCorrecta": "Valentina Tereshkova",
+    "opcionesIncorrectas": [
+      "Sally Ride",
+      "Svetlana Savítskaya",
+      "Mae Jemison",
+      "Christa McAuliffe",
+      "Peggy Whitson",
+      "Eileen Collins",
+      "Yelena Kondakova",
+      "Marie Curie",
+      "Amelia Earhart"
+    ]
+  },
+  {
+    "id": "hist_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué programa económico impulsó Estados Unidos tras la Segunda Guerra Mundial para reconstruir Europa Occidental?",
+    "respuestaCorrecta": "El Plan Marshall",
+    "opcionesIncorrectas": [
+      "El New Deal",
+      "La Doctrina Monroe",
+      "La Doctrina Truman",
+      "El Pacto de Varsovia",
+      "Los Acuerdos de Bretton Woods",
+      "El Plan Dawes",
+      "La Alianza para el Progreso",
+      "El Plan Schuman",
+      "El Tratado de Roma"
+    ]
+  },
+  {
+    "id": "hist_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué mercader y viajero veneciano relató sus viajes por Asia y la corte de Kublai Kan en el siglo XIII?",
+    "respuestaCorrecta": "Marco Polo",
+    "opcionesIncorrectas": [
+      "Ibn Battuta",
+      "Cristóbal Colón",
+      "Vasco da Gama",
+      "Américo Vespucio",
+      "Zheng He",
+      "Leif Erikson",
+      "Fernando de Magallanes",
+      "Bartolomé Díaz",
+      "Giovanni da Verrazzano"
+    ]
+  },
+  {
+    "id": "hist_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué devastador conflicto europeo del siglo XVII, iniciado en Bohemia, concluyó con la Paz de Westfalia?",
+    "respuestaCorrecta": "La Guerra de los Treinta Años",
+    "opcionesIncorrectas": [
+      "La Guerra de los Cien Años",
+      "La Guerra de los Siete Años",
+      "La Guerra de Sucesión Española",
+      "Las Guerras de Religión de Francia",
+      "La Guerra de las Dos Rosas",
+      "La Guerra de Crimea",
+      "La Gran Guerra del Norte",
+      "La Guerra Civil Inglesa",
+      "Las Guerras Napoleónicas"
+    ]
+  },
+  {
+    "id": "hist_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué estadista británico fue primer ministro del Reino Unido durante la mayor parte de la Segunda Guerra Mundial?",
+    "respuestaCorrecta": "Winston Churchill",
+    "opcionesIncorrectas": [
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "David Lloyd George",
+      "Margaret Thatcher",
+      "Anthony Eden",
+      "Harold Macmillan",
+      "Benjamin Disraeli",
+      "Arthur Wellesley",
+      "Edward Heath"
+    ]
+  },
+  {
+    "id": "hist_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué alianza militar liderada por la Unión Soviética se creó durante la Guerra Fría como contrapeso a la OTAN?",
+    "respuestaCorrecta": "El Pacto de Varsovia",
+    "opcionesIncorrectas": [
+      "La Triple Entente",
+      "La Triple Alianza",
+      "La Sociedad de las Naciones",
+      "El Comecon",
+      "La Santa Alianza",
+      "El Eje Roma-Berlín-Tokio",
+      "La Liga Hanseática",
+      "La Conferencia de Yalta",
+      "La Comintern"
+    ]
+  },
+  {
+    "id": "hist_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué civilización medieval del sudeste asiático construyó el colosal complejo religioso de Angkor Wat?",
+    "respuestaCorrecta": "El Imperio jemer",
+    "opcionesIncorrectas": [
+      "El Imperio mogol",
+      "La dinastía Ming",
+      "El Imperio maurya",
+      "El Reino de Siam",
+      "El Imperio majapahit",
+      "La dinastía Tang",
+      "El Imperio persa",
+      "El Reino de Champa",
+      "La civilización del valle del Indo"
+    ]
+  },
+  {
+    "id": "prox_normal_historia_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año pisó el ser humano la Luna por primera vez con la misión Apolo 11?",
+    "respuestaCorrecta": 1969,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año antes de Cristo (a.C.) fue asesinado Julio César en el Senado romano?",
+    "respuestaCorrecta": 44,
+    "margenTolerancia": 30,
+    "unidad": "año a.C."
+  },
+  {
+    "id": "hist_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año ocurrió la erupción del Vesubio que sepultó Pompeya y Herculano?",
+    "respuestaCorrecta": 79,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se firmó la Carta Magna en Inglaterra?",
+    "respuestaCorrecta": 1215,
+    "margenTolerancia": 60,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año publicó Martín Lutero sus 95 tesis en Wittenberg?",
+    "respuestaCorrecta": 1517,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año fue derrotado Napoleón Bonaparte en la batalla de Waterloo?",
+    "respuestaCorrecta": 1815,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se firmó el Tratado de Versalles al finalizar la Primera Guerra Mundial?",
+    "respuestaCorrecta": 1919,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año ocurrió la Crisis de los Misiles en Cuba durante la Guerra Fría?",
+    "respuestaCorrecta": 1962,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año comenzó la Guerra Civil Española?",
+    "respuestaCorrecta": 1936,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se proclamó la República Popular China bajo el liderazgo de Mao Zedong?",
+    "respuestaCorrecta": 1949,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se firmó el Tratado de Tordesillas entre España y Portugal?",
+    "respuestaCorrecta": 1494,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año comenzó la construcción del Muro de Berlín?",
+    "respuestaCorrecta": 1961,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año terminó la Guerra de Vietnam con la caída de Saigón?",
+    "respuestaCorrecta": 1975,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año estalló la Revolución Mexicana contra el régimen de Porfirio Díaz?",
+    "respuestaCorrecta": 1910,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año triunfó la Revolución Cubana con la entrada de Fidel Castro en La Habana?",
+    "respuestaCorrecta": 1959,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año fue coronado Carlomagno como emperador en Roma por el papa León III?",
+    "respuestaCorrecta": 800,
+    "margenTolerancia": 80,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año antes de Cristo (a.C.) se sitúa tradicionalmente la fundación de Roma?",
+    "respuestaCorrecta": 753,
+    "margenTolerancia": 120,
+    "unidad": "año a.C."
+  },
+  {
+    "id": "hist_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se firmó la Paz de Westfalia que puso fin a la Guerra de los Treinta Años?",
+    "respuestaCorrecta": 1648,
+    "margenTolerancia": 45,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año comenzó la Guerra de Corea?",
+    "respuestaCorrecta": 1950,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se proclamó la creación del Estado de Israel?",
+    "respuestaCorrecta": 1948,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año abolió Brasil definitivamente la esclavitud mediante la Ley Áurea?",
+    "respuestaCorrecta": 1888,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se inauguró oficialmente el Canal de Suez en Egipto?",
+    "respuestaCorrecta": 1869,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año ocurrió el accidente nuclear de Chernóbil en la Unión Soviética?",
+    "respuestaCorrecta": 1986,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se firmó el Tratado de Maastricht, que estableció formalmente la Unión Europea?",
+    "respuestaCorrecta": 1992,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se libró la Guerra de las Malvinas entre Argentina y el Reino Unido?",
+    "respuestaCorrecta": 1982,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos años gobernó la dinastía Romanov en Rusia desde su ascenso al trono hasta su caída?",
+    "respuestaCorrecta": 304,
+    "margenTolerancia": 75,
+    "unidad": "años"
+  },
+  {
+    "id": "hist_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos años completos duró el reinado de la reina Victoria del Reino Unido?",
+    "respuestaCorrecta": 63,
+    "margenTolerancia": 18,
+    "unidad": "años"
+  },
+  {
+    "id": "hist_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos años completos duró el reinado de Isabel II del Reino Unido?",
+    "respuestaCorrecta": 70,
+    "margenTolerancia": 18,
+    "unidad": "años"
+  },
+  {
+    "id": "hist_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos artículos componen la Declaración Universal de los Derechos Humanos aprobada por la ONU?",
+    "respuestaCorrecta": 30,
+    "margenTolerancia": 12,
+    "unidad": "artículos"
+  },
+  {
+    "id": "hist_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año viajó Valentina Tereshkova al espacio a bordo de la nave Vostok 6?",
+    "respuestaCorrecta": 1963,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_om_dificil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué batalla de 1066 permitió a Guillermo el Conquistador apoderarse del trono de Inglaterra?",
+    "respuestaCorrecta": "La batalla de Hastings",
+    "opcionesIncorrectas": [
+      "La batalla de Stamford Bridge",
+      "La batalla de Agincourt",
+      "La batalla de Crécy",
+      "La batalla de Bosworth",
+      "La batalla de Bannockburn",
+      "La batalla de Poitiers",
+      "La batalla de Naseby",
+      "La batalla de Towton",
+      "La batalla de Culloden"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué tratado del siglo XVII, parte de la Paz de Westfalia, reconoció oficialmente la independencia de las Provincias Unidas respecto de España?",
+    "respuestaCorrecta": "La Paz de Münster",
+    "opcionesIncorrectas": [
+      "La Paz de los Pirineos",
+      "El Tratado de Utrecht",
+      "El Tratado de Ryswick",
+      "La Paz de Nimega",
+      "El Tratado de Rastatt",
+      "La Paz de Augsburgo",
+      "El Tratado de Cateau-Cambrésis",
+      "El Tratado de Tordesillas",
+      "La Paz de Aquisgrán"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué almirante chino de la dinastía Ming comandó siete grandes expediciones marítimas por el océano Índico en el siglo XV?",
+    "respuestaCorrecta": "Zheng He",
+    "opcionesIncorrectas": [
+      "Sun Tzu",
+      "Yi Sun-sin",
+      "Kublai Kan",
+      "Emperador Yongle",
+      "Qi Jiguang",
+      "Koxinga",
+      "Takeda Shingen",
+      "Oda Nobunaga",
+      "Yue Fei"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué tratado firmado en 1918 retiró formalmente a la Rusia soviética de la Primera Guerra Mundial?",
+    "respuestaCorrecta": "El Tratado de Brest-Litovsk",
+    "opcionesIncorrectas": [
+      "El Tratado de Versalles",
+      "El Tratado de Rapallo",
+      "El Tratado de Trianón",
+      "El Tratado de Sèvres",
+      "El Tratado de Lausana",
+      "El Tratado de Portsmouth",
+      "El Pacto Ribbentrop-Mólotov",
+      "El Tratado de Saint-Germain",
+      "El Tratado de Neuilly"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué dinastía helenística gobernó Egipto desde la muerte de Alejandro Magno hasta el fin del reinado de Cleopatra VII?",
+    "respuestaCorrecta": "La dinastía ptolemaica",
+    "opcionesIncorrectas": [
+      "La dinastía seléucida",
+      "La dinastía aqueménida",
+      "La dinastía antigónida",
+      "La dinastía mameluca",
+      "La dinastía fatimí",
+      "La dinastía ayubí",
+      "La dinastía sasánida",
+      "La dinastía ramésida",
+      "La dinastía julio-claudia"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué emperador maurya de la India del siglo III a.C. abrazó el budismo tras la sangrienta campaña de Kalinga y mandó grabar sus edictos en pilares de piedra?",
+    "respuestaCorrecta": "Ashoka",
+    "opcionesIncorrectas": [
+      "Chandragupta Maurya",
+      "Akbar el Grande",
+      "Kanishka",
+      "Harsha",
+      "Samudragupta",
+      "Babur",
+      "Poros",
+      "Aurangzeb",
+      "Bindusara"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué comandante militar bereber cruzó el estrecho de Gibraltar en el año 711 iniciando la conquista musulmana de la península ibérica?",
+    "respuestaCorrecta": "Táriq ibn Ziyad",
+    "opcionesIncorrectas": [
+      "Abderramán I",
+      "Almanzor",
+      "Musa ibn Nusair",
+      "Saladino",
+      "Boabdil",
+      "Yusuf ibn Tasufin",
+      "Abderramán III",
+      "Muawiya I",
+      "Harún al-Rashid"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué célebre batalla naval de 1571 enfrentó a la Liga Santa cristiana contra la flota del Imperio otomano en el mar Jónico?",
+    "respuestaCorrecta": "La batalla de Lepanto",
+    "opcionesIncorrectas": [
+      "La batalla de Trafalgar",
+      "La batalla de Accio",
+      "La batalla de Salamina",
+      "La batalla de Préveza",
+      "La batalla de Tsushima",
+      "La batalla de Jutlandia",
+      "La batalla de Navarino",
+      "La batalla de Abukir",
+      "La batalla de Gravelinas"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué pacto secreto de 1916 repartió las futuras esferas de influencia británica y francesa en Oriente Medio ante la caída del Imperio otomano?",
+    "respuestaCorrecta": "El Acuerdo Sykes-Picot",
+    "opcionesIncorrectas": [
+      "La Declaración Balfour",
+      "El Tratado de Sèvres",
+      "El Tratado de Lausana",
+      "Los Acuerdos de Camp David",
+      "Los Acuerdos de Oslo",
+      "La Conferencia de San Remo",
+      "El Pacto de Bagdad",
+      "La Conferencia de El Cairo",
+      "El Tratado de San Stefano"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué antiguo reino africano, ubicado en las actuales Etiopía y Eritrea, adoptó oficialmente el cristianismo en el siglo IV bajo el rey Ezana?",
+    "respuestaCorrecta": "El Reino de Aksum",
+    "opcionesIncorrectas": [
+      "El Imperio de Malí",
+      "El Imperio songhai",
+      "El Imperio de Ghana",
+      "El Reino de Kush",
+      "El Reino de Benín",
+      "El Gran Zimbabue",
+      "El Imperio Kanem-Bornu",
+      "El Reino del Congo",
+      "El Reino de Dahomey"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué batalla del año 331 a.C. derrotó definitivamente Alejandro Magno al rey persa Darío III?",
+    "respuestaCorrecta": "La batalla de Gaugamela",
+    "opcionesIncorrectas": [
+      "La batalla de Issos",
+      "La batalla del Gránico",
+      "La batalla del Hidaspes",
+      "La batalla de Maratón",
+      "La batalla de las Termópilas",
+      "La batalla de Platea",
+      "La batalla de Queronea",
+      "La batalla de Cunaxa",
+      "La batalla de Salamina"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué cuerpo legal civil promulgado en Francia en 1804 influyó decisivamente en la legislación de Europa y América Latina?",
+    "respuestaCorrecta": "El Código Napoleónico",
+    "opcionesIncorrectas": [
+      "El Código de Justiniano",
+      "Las Siete Partidas",
+      "La Carta Magna",
+      "La Ley Sálica",
+      "Las Leyes de Indias",
+      "El Código de Hammurabi",
+      "La Declaración de Pillnitz",
+      "El Edicto de Nantes",
+      "El Código General Prusiano"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué batalla naval de 1805 enfrentó a la flota británica del almirante Horatio Nelson contra la escuadra combinada franco-española?",
+    "respuestaCorrecta": "La batalla de Trafalgar",
+    "opcionesIncorrectas": [
+      "La batalla de Austerlitz",
+      "La batalla de Waterloo",
+      "La batalla del Nilo",
+      "La batalla de Copenhague",
+      "La batalla de Lepanto",
+      "La batalla de Borodinó",
+      "La batalla de Leipzig",
+      "La batalla de Jena",
+      "La batalla de Marengo"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué señor feudal japonés fundó el shogunato que gobernó el país durante más de dos siglos tras vencer en Sekigahara en el año 1600?",
+    "respuestaCorrecta": "Tokugawa Ieyasu",
+    "opcionesIncorrectas": [
+      "Oda Nobunaga",
+      "Toyotomi Hideyoshi",
+      "Minamoto no Yoritomo",
+      "Takeda Shingen",
+      "Uesugi Kenshin",
+      "Date Masamune",
+      "Saigō Takamori",
+      "Miyamoto Musashi",
+      "Ashikaga Takauji"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué tratado puso fin a la guerra entre Estados Unidos y México, mediante el cual México cedió más de la mitad de su territorio?",
+    "respuestaCorrecta": "El Tratado de Guadalupe Hidalgo",
+    "opcionesIncorrectas": [
+      "El Tratado de Adams-Onís",
+      "El Tratado de Córdoba",
+      "La Compra de Gadsden",
+      "El Tratado de Velasco",
+      "El Tratado de París",
+      "El Tratado de Gante",
+      "El Plan de Iguala",
+      "El Tratado de Versalles",
+      "El Tratado Hay-Bunau-Varilla"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué célebre viajero y jurista marroquí del siglo XIV recorrió más de cien mil kilómetros por África, Oriente Medio, India y China?",
+    "respuestaCorrecta": "Ibn Battuta",
+    "opcionesIncorrectas": [
+      "Ibn Jaldún",
+      "Al-Idrisi",
+      "Avicena",
+      "Averroes",
+      "Marco Polo",
+      "Zheng He",
+      "Mansa Musa",
+      "Al-Juarismi",
+      "León el Africano"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué batalla de 1866 durante la Guerra de la Triple Alianza es considerada la más sangrienta de la historia sudamericana?",
+    "respuestaCorrecta": "La batalla de Tuyutí",
+    "opcionesIncorrectas": [
+      "La batalla de Curupaytí",
+      "La batalla de Riachuelo",
+      "La batalla de Cerro Corá",
+      "La batalla de Ayacucho",
+      "La batalla de Maipú",
+      "La batalla de Caseros",
+      "La batalla de Pavón",
+      "La batalla de Yungay",
+      "La batalla de Boquerón"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué reina guerrera de los icenos encabezó una gran rebelión contra el dominio romano en Britania hacia el año 60 d.C.?",
+    "respuestaCorrecta": "Boudica",
+    "opcionesIncorrectas": [
+      "Zenobia",
+      "Cleopatra VII",
+      "Cartimandua",
+      "Teodora",
+      "Leonor de Aquitania",
+      "Juana de Arco",
+      "Isabel I de Inglaterra",
+      "Tomiris",
+      "Artemisia I"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué conferencia celebrada entre 1884 y 1885 fijó las reglas para el reparto colonial de África entre las potencias europeas?",
+    "respuestaCorrecta": "La Conferencia de Berlín",
+    "opcionesIncorrectas": [
+      "El Congreso de Viena",
+      "La Conferencia de Yalta",
+      "La Conferencia de Potsdam",
+      "La Conferencia de Bandung",
+      "El Congreso de París",
+      "La Conferencia de Algeciras",
+      "La Conferencia de La Haya",
+      "El Congreso de Aquisgrán",
+      "La Conferencia de Bretton Woods"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué edicto firmado por el rey Enrique IV de Francia en 1598 concedió tolerancia religiosa limitada a los protestantes hugonotes?",
+    "respuestaCorrecta": "El Edicto de Nantes",
+    "opcionesIncorrectas": [
+      "El Edicto de Milán",
+      "El Edicto de Worms",
+      "El Edicto de Fontainebleau",
+      "La Paz de Augsburgo",
+      "El Edicto de Tesalónica",
+      "El Edicto de Restitución",
+      "La Bula de Oro",
+      "El Concordato de Worms",
+      "La Pragmática Sanción"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué imperio de África Occidental sucedió al Imperio de Malí y convirtió a Tombuctú en un gran polo comercial e intelectual bajo Askia Mohamed?",
+    "respuestaCorrecta": "El Imperio songhai",
+    "opcionesIncorrectas": [
+      "El Imperio de Ghana",
+      "El Reino de Aksum",
+      "El Imperio Kanem-Bornu",
+      "El Imperio ashanti",
+      "El Reino de Benín",
+      "El Reino zulú",
+      "El Imperio oyo",
+      "El Califato de Sokoto",
+      "El Reino de Kush"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué guerra civil y revuelta mesiánica del siglo XIX en China, liderada por Hong Xiuquan, causó decenas de millones de muertos?",
+    "respuestaCorrecta": "La Rebelión Taiping",
+    "opcionesIncorrectas": [
+      "La Rebelión Bóxer",
+      "La Rebelión de los Turbantes Amarillos",
+      "La Rebelión de An Lushan",
+      "La Rebelión de los Turbantes Rojos",
+      "La Revolución de Xinhai",
+      "La Rebelión Nian",
+      "La Rebelión del Loto Blanco",
+      "La Primera Guerra del Opio",
+      "La Larga Marcha"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué batalla del año 216 a.C. logró Aníbal Barca una célebre victoria envolvente contra las legiones romanas?",
+    "respuestaCorrecta": "La batalla de Cannas",
+    "opcionesIncorrectas": [
+      "La batalla de Zama",
+      "La batalla del Lago Trasimeno",
+      "La batalla del Trebia",
+      "La batalla de Farsalia",
+      "La batalla de Alesia",
+      "La batalla de Filipos",
+      "La batalla de Accio",
+      "La batalla de Carras",
+      "La batalla de Adrianópolis"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué soberana gobernó como la única mujer emperatriz reinante por derecho propio en la historia imperial china?",
+    "respuestaCorrecta": "Wu Zetian",
+    "opcionesIncorrectas": [
+      "Emperatriz viuda Cixí",
+      "Emperatriz Lü Zhi",
+      "Hua Mulan",
+      "Yang Guifei",
+      "Emperatriz Xiao",
+      "Soong Ching-ling",
+      "Seondeok de Silla",
+      "Himiko",
+      "Catalina la Grande"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué tratado de 1713 puso fin a la Guerra de Sucesión Española y cedió Gibraltar y Menorca a Gran Bretaña?",
+    "respuestaCorrecta": "El Tratado de Utrecht",
+    "opcionesIncorrectas": [
+      "La Paz de Westfalia",
+      "La Paz de los Pirineos",
+      "El Tratado de Tordesillas",
+      "El Tratado de París",
+      "El Tratado de Fontainebleau",
+      "El Tratado de Amiens",
+      "El Tratado de Rastatt",
+      "El Tratado de Madrid",
+      "El Tratado de San Ildefonso"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué estadista prusiano impulsó la unificación alemana en 1871 y se convirtió en el primer canciller del Imperio alemán?",
+    "respuestaCorrecta": "Otto von Bismarck",
+    "opcionesIncorrectas": [
+      "Guillermo II",
+      "Federico el Grande",
+      "Klemens von Metternich",
+      "Helmuth von Moltke",
+      "Paul von Hindenburg",
+      "Gustav Stresemann",
+      "Konrad Adenauer",
+      "Albrecht von Wallenstein",
+      "Carlos V"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué decisiva batalla naval de 1905 consolidó a Japón como potencia moderna al aniquilar casi por completo a la flota báltica rusa?",
+    "respuestaCorrecta": "La batalla de Tsushima",
+    "opcionesIncorrectas": [
+      "La batalla de Midway",
+      "La batalla de Port Arthur",
+      "La batalla de Mukden",
+      "La batalla de Jutlandia",
+      "La batalla del Mar del Coral",
+      "La batalla del Golfo de Leyte",
+      "La batalla de Okinawa",
+      "La batalla de Gallípoli",
+      "La batalla de Nankín"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué líder militar y mayordomo de palacio franco detuvo el avance omeya en la batalla de Poitiers (Tours) en el año 732?",
+    "respuestaCorrecta": "Carlos Martel",
+    "opcionesIncorrectas": [
+      "Carlomagno",
+      "Pipino el Breve",
+      "Clodoveo I",
+      "Luis el Piadoso",
+      "Hugo Capeto",
+      "Felipe II Augusto",
+      "Roberto el Fuerte",
+      "Otón I",
+      "Alfonso II de Asturias"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué gran asamblea diplomática de potencias europeas redibujó las fronteras del continente tras la derrota de Napoleón?",
+    "respuestaCorrecta": "El Congreso de Viena",
+    "opcionesIncorrectas": [
+      "La Conferencia de Berlín",
+      "La Conferencia de París",
+      "El Congreso de Aquisgrán",
+      "La Conferencia de Yalta",
+      "La Dieta de Worms",
+      "El Concilio de Trento",
+      "La Conferencia de Potsdam",
+      "El Congreso de Verona",
+      "El Tratado de Tilsit"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué tratado firmado en 1883 puso fin a la Guerra del Pacífico entre Chile y Perú?",
+    "respuestaCorrecta": "El Tratado de Ancón",
+    "opcionesIncorrectas": [
+      "El Tratado de Guadalupe Hidalgo",
+      "El Tratado de Petrópolis",
+      "El Tratado de Madrid",
+      "El Tratado de Lima",
+      "El Tratado de Valparaíso",
+      "El Tratado de Tordesillas",
+      "El Pacto de Tregua",
+      "El Tratado de San Nicolás",
+      "El Tratado de Paz de Buenos Aires"
+    ]
+  },
+  {
+    "id": "hist_prox_dificil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año antes de Cristo (a.C.) se libró la batalla de las Termópilas entre griegos y persas?",
+    "respuestaCorrecta": 480,
+    "margenTolerancia": 60,
+    "unidad": "año a.C."
+  },
+  {
+    "id": "hist_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año antes de Cristo (a.C.) murió Alejandro Magno en Babilonia?",
+    "respuestaCorrecta": 323,
+    "margenTolerancia": 50,
+    "unidad": "año a.C."
+  },
+  {
+    "id": "hist_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año antes de Cristo (a.C.) fue destruida Cartago al finalizar la Tercera Guerra Púnica?",
+    "respuestaCorrecta": 146,
+    "margenTolerancia": 50,
+    "unidad": "año a.C."
+  },
+  {
+    "id": "hist_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año promulgó el emperador Constantino el Edicto de Milán?",
+    "respuestaCorrecta": 313,
+    "margenTolerancia": 50,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año ocurrió la Hégira de Mahoma de La Meca a Medina, inicio del calendario islámico?",
+    "respuestaCorrecta": 622,
+    "margenTolerancia": 60,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se produjo el Gran Cisma de Oriente y Occidente entre las iglesias católica y ortodoxa?",
+    "respuestaCorrecta": 1054,
+    "margenTolerancia": 60,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año convocó el papa Urbano II la Primera Cruzada en el Concilio de Clermont?",
+    "respuestaCorrecta": 1095,
+    "margenTolerancia": 50,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año fue proclamado Gengis Kan gran kan de todos los mongoles?",
+    "respuestaCorrecta": 1206,
+    "margenTolerancia": 50,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se sitúa tradicionalmente la fundación de la ciudad azteca de Tenochtitlán?",
+    "respuestaCorrecta": 1325,
+    "margenTolerancia": 60,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año llegó el navegante portugués Vasco da Gama por primera vez a la India bordeando África?",
+    "respuestaCorrecta": 1498,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año fue derrotada la Armada Invencible enviada por Felipe II contra Inglaterra?",
+    "respuestaCorrecta": 1588,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año fundaron los colonos ingleses Jamestown, su primer asentamiento permanente en Norteamérica?",
+    "respuestaCorrecta": 1607,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año ocurrió el Gran Incendio de Londres que devastó gran parte de la ciudad medieval?",
+    "respuestaCorrecta": 1666,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año entró en vigor el Acta de Unión que unificó los reinos de Inglaterra y Escocia en Gran Bretaña?",
+    "respuestaCorrecta": 1707,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año llegó la Primera Flota británica a Australia para fundar la primera colonia europea en Sídney?",
+    "respuestaCorrecta": 1788,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año anunció Jean-François Champollion el desciframiento definitivo de la Piedra de Rosetta?",
+    "respuestaCorrecta": 1822,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año publicaron Karl Marx y Friedrich Engels el Manifiesto del Partido Comunista?",
+    "respuestaCorrecta": 1848,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año compró Estados Unidos el territorio de Alaska al Imperio ruso?",
+    "respuestaCorrecta": 1867,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año comenzó la Guerra del Pacífico entre Chile, Perú y Bolivia?",
+    "respuestaCorrecta": 1879,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año estalló la Revolución de Xinhai que puso fin a la dinastía Qing en China?",
+    "respuestaCorrecta": 1911,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se proclamó la República de Turquía bajo el liderazgo de Mustafa Kemal Atatürk?",
+    "respuestaCorrecta": 1923,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se celebró la Conferencia de Bandung, hito fundacional del movimiento de países no alineados?",
+    "respuestaCorrecta": 1955,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se produjo el golpe de Estado en Chile que derrocó al presidente Salvador Allende?",
+    "respuestaCorrecta": 1973,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se inauguró la línea ferroviaria Stockton-Darlington en Inglaterra, primera línea pública de trenes a vapor?",
+    "respuestaCorrecta": 1825,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año ocurrió el motín del té de Boston (Boston Tea Party) en las Trece Colonias?",
+    "respuestaCorrecta": 1773,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas leyes componen la numeración clásica grabada en la estela del Código de Hammurabi?",
+    "respuestaCorrecta": 282,
+    "margenTolerancia": 70,
+    "unidad": "leyes"
+  },
+  {
+    "id": "hist_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos años completos duró el reinado de Luis XIV de Francia, conocido como el Rey Sol?",
+    "respuestaCorrecta": 72,
+    "margenTolerancia": 18,
+    "unidad": "años"
+  },
+  {
+    "id": "hist_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos días duró el asedio final del Imperio otomano contra Constantinopla hasta la caída de la ciudad?",
+    "respuestaCorrecta": 53,
+    "margenTolerancia": 18,
+    "unidad": "días"
+  },
+  {
+    "id": "hist_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos delegados firmaron originalmente la Declaración de Independencia de los Estados Unidos?",
+    "respuestaCorrecta": 56,
+    "margenTolerancia": 18,
+    "unidad": "firmantes"
+  },
+  {
+    "id": "hist_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos años gobernó la dinastía Ming en China desde su fundación hasta su caída?",
+    "respuestaCorrecta": 276,
+    "margenTolerancia": 70,
+    "unidad": "años"
+  }
+]

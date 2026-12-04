@@ -78,14 +78,16 @@ export const TODAS_LAS_AMBIENTACIONES: AmbientacionId[] = [
 
 // ================= VARIABLES DE BALANCEO =================
 export const CONFIG_ENEMIGOS = {
-    ESPACIO_MAXIMO_COMBATE: 10,
-    ESPACIO_MINIMO_ENEMIGO_PRINCIPAL: 3,
-    MAX_ENEMIGOS_SIMULTANEOS_EN_PANTALLA: 10,
+    MAX_ENEMIGOS_SIMULTANEOS_EN_PANTALLA: 1,
     /** Cantidad de primeras filas (pisos) de cada mapa donde los enemigos tienen vida reducida */
     PISOS_INICIALES_REDUCCION_VIDA: 3,
     /** Porcentaje de reducción de vida para esos pisos iniciales (0.10 = -10%) */
     PORCENTAJE_REDUCCION_VIDA_INICIAL: 0.1
 };
+
+export function esIntencionDeAtaque(tipo: TipoIntencion): boolean {
+    return tipo === "ATACAR" || tipo === "ATACAR_Y_BLOQUEAR" || tipo === "ATACAR_Y_EFECTO";
+}
 
 export interface IConfigEscaladoMapa {
     porcentajeVidaExtra: number;
@@ -139,7 +141,6 @@ export interface IEnemigoInfo {
     nombre: string;
     ambientacion: AmbientacionId;
     categoria: CategoriaEnemigo;
-    espacio: number;
     hpMin: number;
     hpMax: number;
     /** Estados pasivos con los que el enemigo inicia el combate */
@@ -165,38 +166,12 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "Robot pequeño",
         ambientacion: "BRAWL_STARS",
         categoria: "NORMAL",
-        espacio: 2,
-        hpMin: 14,
-        hpMax: 16,
+        hpMin: 100,
+        hpMax: 100,
         patron: [
-            { tipo: "ATACAR", valorMin: 3, valorMax: 4 },
-            {
-                tipo: "ATACAR_Y_EFECTO",
-                valorMin: 4,
-                valorMax: 5,
-                efecto: { estadoId: "DEBIL", objetivo: "TODOS_JUGADORES", valorMin: 1, valorMax: 1 }
-            },
-            { tipo: "ATACAR", valorMin: 6, valorMax: 7 }
-        ]
-    },
-    robot: {
-        id: "robot",
-        nombre: "Robot",
-        ambientacion: "BRAWL_STARS",
-        categoria: "NORMAL",
-        espacio: 4,
-        hpMin: 41,
-        hpMax: 46,
-        patron: [
-            { tipo: "ATACAR", valorMin: 3, valorMax: 3 },
-            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 3, valorMax: 3, bloqueoMin: 5, bloqueoMax: 6 },
-            {
-                tipo: "ATACAR_Y_EFECTO",
-                valorMin: 3,
-                valorMax: 3,
-                efecto: { estadoId: "FUERZA", objetivo: "PROPIO", valorMin: 2, valorMax: 2 }
-            },
-            { tipo: "ATACAR", valorMin: 2, valorMax: 2, golpes: 2 }
+            { tipo: "ATACAR", valorMin: 7, valorMax: 9 },
+            { tipo: "ATACAR", valorMin: 9, valorMax: 11 },
+            { tipo: "ATACAR", valorMin: 11, valorMax: 13 }
         ]
     },
     robot_pistola: {
@@ -204,39 +179,46 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "Robot pistola",
         ambientacion: "BRAWL_STARS",
         categoria: "NORMAL",
-        espacio: 4,
-        hpMin: 30,
-        hpMax: 34,
+        hpMin: 150,
+        hpMax: 150,
+        estadosIniciales: { PRECISION: 20 },
         patron: [
-            { tipo: "ATACAR", valorMin: 3, valorMax: 4 },
-            { tipo: "ATACAR", valorMin: 5, valorMax: 6 },
+            { tipo: "ATACAR", valorMin: 6, valorMax: 7 },
+            { tipo: "ATACAR", valorMin: 10, valorMax: 12 },
             {
-                tipo: "ATACAR_Y_EFECTO",
-                valorMin: 3,
-                valorMax: 3,
+                tipo: "EFECTO",
                 efecto: {
-                    estadoId: "VULNERABLE",
-                    objetivo: "TODOS_JUGADORES",
-                    valorMin: 1,
-                    valorMax: 1
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "PRECISION",
+                    objetivo: "PROPIO",
+                    valorMin: 5,
+                    valorMax: 5
                 }
             },
-            { tipo: "ATACAR", valorMin: 8, valorMax: 9 }
+            { tipo: "ATACAR", valorMin: 14, valorMax: 15 }
         ]
     },
-    cactus: {
-        id: "cactus",
-        nombre: "Cactus",
+    robot_puno: {
+        id: "robot_puno",
+        nombre: "Robot puño",
         ambientacion: "BRAWL_STARS",
         categoria: "NORMAL",
-        espacio: 4,
-        hpMin: 31,
-        hpMax: 34,
+        hpMin: 200,
+        hpMax: 200,
         patron: [
-            { tipo: "GANAR_ESPINAS", valorMin: 1, valorMax: 1 },
-            { tipo: "GANAR_ESPINAS", valorMin: 1, valorMax: 1 },
-            { tipo: "GANAR_ESPINAS", valorMin: 1, valorMax: 2 },
-            { tipo: "ATACAR", valorMin: 6, valorMax: 6 }
+            { tipo: "ATACAR", valorMin: 4, valorMax: 5 },
+            {
+                tipo: "EFECTO",
+                efecto: {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "FUERZA",
+                    objetivo: "PROPIO",
+                    valorMin: 3,
+                    valorMax: 3
+                }
+            },
+            { tipo: "ATACAR", valorMin: 2, valorMax: 2, golpes: 2 },
+            { tipo: "ATACAR", valorMin: 4, valorMax: 5 }
         ]
     },
     robot_dorado: {
@@ -244,19 +226,24 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "👹 Robot dorado",
         ambientacion: "BRAWL_STARS",
         categoria: "ELITE",
-        espacio: 7,
-        hpMin: 96,
-        hpMax: 102,
+        hpMin: 110,
+        hpMax: 120,
         patron: [
-            { tipo: "ATACAR", valorMin: 7, valorMax: 8 },
-            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 5, valorMax: 5, bloqueoMin: 10, bloqueoMax: 12 },
+            { tipo: "ATACAR", valorMin: 8, valorMax: 10 },
             {
                 tipo: "ATACAR_Y_EFECTO",
                 valorMin: 6,
-                valorMax: 7,
-                efecto: { estadoId: "FUERZA", objetivo: "PROPIO", valorMin: 2, valorMax: 2 }
+                valorMax: 8,
+                efecto: {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "FUERZA",
+                    objetivo: "PROPIO",
+                    valorMin: 2,
+                    valorMax: 2
+                }
             },
-            { tipo: "ATACAR", valorMin: 5, valorMax: 5, golpes: 2 }
+            { tipo: "BLOQUEAR", valorMin: 10, valorMax: 12 },
+            { tipo: "ATACAR", valorMin: 3, valorMax: 3, golpes: 2 }
         ]
     },
     robot_jefe: {
@@ -264,20 +251,31 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "💀 Robot jefe",
         ambientacion: "BRAWL_STARS",
         categoria: "JEFE",
-        espacio: 10,
-        hpMin: 150,
-        hpMax: 160,
-        estadosIniciales: { HERIR: 1 },
+        hpMin: 140,
+        hpMax: 150,
         patron: [
-            { tipo: "BLOQUEAR", valorMin: 11, valorMax: 13 },
-            { tipo: "ATACAR", valorMin: 14, valorMax: 15 },
-            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 9, valorMax: 10, bloqueoMin: 13, bloqueoMax: 14 },
-            { tipo: "ATACAR", valorMin: 4, valorMax: 5, golpes: 2 },
-            { tipo: "ATACAR", valorMin: 13, valorMax: 14 },
-            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 9, valorMax: 9, bloqueoMin: 12, bloqueoMax: 14 },
             {
                 tipo: "EFECTO",
-                efecto: { estadoId: "HERIR", objetivo: "PROPIO", valorMin: 1, valorMax: 1 }
+                efecto: {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "OPCIONES_EXTRA",
+                    objetivo: "PROPIO",
+                    valorMin: 1,
+                    valorMax: 1
+                }
+            },
+            { tipo: "ATACAR", valorMin: 10, valorMax: 14 },
+            {
+                tipo: "ATACAR_Y_EFECTO",
+                valorMin: 10,
+                valorMax: 14,
+                efecto: {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "FUERZA",
+                    objetivo: "PROPIO",
+                    valorMin: 3,
+                    valorMax: 3
+                }
             }
         ]
     },
@@ -285,96 +283,28 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
     // =========================================================================
     // MUNDO 2: CLASH ROYALE
     // =========================================================================
-    larry: {
-        id: "larry",
-        nombre: "Larry",
-        ambientacion: "CLASH_ROYALE",
-        categoria: "NORMAL",
-        espacio: 1,
-        hpMin: 3,
-        hpMax: 5,
-        patron: [
-            { tipo: "ATACAR", valorMin: 1, valorMax: 2 },
-            { tipo: "GANAR_FUERZA", valorMin: 1, valorMax: 2 }
-        ]
-    },
-    espiritu_fuego: {
-        id: "espiritu_fuego",
-        nombre: "Espíritu de fuego",
-        ambientacion: "CLASH_ROYALE",
-        categoria: "NORMAL",
-        espacio: 1,
-        hpMin: 2,
-        hpMax: 4,
-        patron: [
-            {
-                tipo: "EFECTO",
-                efecto: {
-                    tipo: "AGREGAR_CARTA_JUGADORES",
-                    cartaId: "maldicion_quemadura",
-                    destino: "DESCARTE",
-                    cantidad: 1
-                }
-            },
-            { tipo: "ATACAR", valorMin: 1, valorMax: 2 }
-        ]
-    },
-    espiritu_hielo: {
-        id: "espiritu_hielo",
-        nombre: "Espíritu de hielo",
-        ambientacion: "CLASH_ROYALE",
-        categoria: "NORMAL",
-        espacio: 1,
-        hpMin: 1,
-        hpMax: 3,
-        patron: [
-            { tipo: "APLICAR_VULNERABLE", valorMin: 1, valorMax: 1 },
-            { tipo: "APLICAR_DEBIL", valorMin: 1, valorMax: 1 }
-        ]
-    },
-    espiritu_electrico: {
-        id: "espiritu_electrico",
-        nombre: "Espíritu eléctrico",
-        ambientacion: "CLASH_ROYALE",
-        categoria: "NORMAL",
-        espacio: 1,
-        hpMin: 1,
-        hpMax: 3,
-        patron: [
-            { tipo: "ATACAR", valorMin: 1, valorMax: 1 },
-            {
-                tipo: "EFECTO",
-                efecto: {
-                    tipo: "AGOTAR_DESCARTE_AZAR_JUGADORES",
-                    cantidad: 1
-                }
-            }
-        ]
-    },
-    espiritu_sanador: {
-        id: "espiritu_sanador",
-        nombre: "Espíritu sanador",
-        ambientacion: "CLASH_ROYALE",
-        categoria: "NORMAL",
-        espacio: 1,
-        hpMin: 2,
-        hpMax: 4,
-        patron: [
-            { tipo: "CURAR_ALIADOS", valorMin: 2, valorMax: 4 }
-        ]
-    },
     arqueras: {
         id: "arqueras",
         nombre: "Arqueras",
         ambientacion: "CLASH_ROYALE",
         categoria: "NORMAL",
-        espacio: 3,
-        hpMin: 23,
-        hpMax: 26,
-        estadosIniciales: { ENFURECER: 1 },
+        hpMin: 55,
+        hpMax: 65,
+        estadosIniciales: { PRECISION: 33 },
         patron: [
-            { tipo: "ATACAR", valorMin: 3, valorMax: 4 },
-            { tipo: "ATACAR", valorMin: 4, valorMax: 5 }
+            { tipo: "ATACAR", valorMin: 4, valorMax: 6 },
+            { tipo: "ATACAR", valorMin: 5, valorMax: 7 },
+            { tipo: "ATACAR", valorMin: 6, valorMax: 8 },
+            {
+                tipo: "EFECTO",
+                efecto: {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "PRECISION",
+                    objetivo: "PROPIO",
+                    valorMin: 7,
+                    valorMax: 7
+                }
+            }
         ]
     },
     caballero: {
@@ -382,14 +312,12 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "Caballero",
         ambientacion: "CLASH_ROYALE",
         categoria: "NORMAL",
-        espacio: 4,
-        hpMin: 32,
-        hpMax: 36,
-        estadosIniciales: { ESCUDO_COMPARTIDO: 3 },
+        hpMin: 30,
+        hpMax: 40,
         patron: [
-            { tipo: "ATACAR", valorMin: 3, valorMax: 3 },
-            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 3, valorMax: 4, bloqueoMin: 3, bloqueoMax: 3 },
-            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 5, valorMax: 6, bloqueoMin: 3, bloqueoMax: 3 }
+            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 5, valorMax: 6, bloqueoMin: 7, bloqueoMax: 8 },
+            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 6, valorMax: 7, bloqueoMin: 9, bloqueoMax: 10 },
+            { tipo: "BLOQUEAR", valorMin: 9, valorMax: 10 }
         ]
     },
     horno: {
@@ -397,15 +325,34 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "Horno",
         ambientacion: "CLASH_ROYALE",
         categoria: "NORMAL",
-        espacio: 5,
-        hpMin: 44,
-        hpMax: 48,
+        hpMin: 50,
+        hpMax: 60,
         patron: [
-            { tipo: "INVOCAR", valorMin: 1, valorMax: 2, invocarEnemigoId: "espiritu_fuego" },
-            { tipo: "INVOCAR", valorMin: 1, valorMax: 2, invocarEnemigoId: "espiritu_hielo" },
-            { tipo: "INVOCAR", valorMin: 1, valorMax: 2, invocarEnemigoId: "espiritu_sanador" },
-            { tipo: "INVOCAR", valorMin: 1, valorMax: 2, invocarEnemigoId: "espiritu_electrico" },
-            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 7, valorMax: 8, bloqueoMin: 7, bloqueoMax: 8 }
+            {
+                tipo: "ATACAR_Y_EFECTO",
+                valorMin: 4,
+                valorMax: 6,
+                efecto: {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "MANO_DE_FUEGO",
+                    objetivo: "TODOS_JUGADORES",
+                    valorMin: 2,
+                    valorMax: 2
+                }
+            },
+            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 7, valorMax: 9, bloqueoMin: 7, bloqueoMax: 8 },
+            {
+                tipo: "ATACAR_Y_EFECTO",
+                valorMin: 10,
+                valorMax: 11,
+                efecto: {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "MANO_DE_FUEGO",
+                    objetivo: "TODOS_JUGADORES",
+                    valorMin: 3,
+                    valorMax: 3
+                }
+            }
         ]
     },
     bruja: {
@@ -413,17 +360,14 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "👹 Bruja",
         ambientacion: "CLASH_ROYALE",
         categoria: "ELITE",
-        espacio: 6,
-        hpMin: 75,
-        hpMax: 85,
-        estadosIniciales: { INVOCAR_LARRY_AL_DANIO: 1 },
+        hpMin: 90,
+        hpMax: 100,
+        estadosIniciales: { FURIA: 1 },
         patron: [
-            { tipo: "INVOCAR", valorMin: 2, valorMax: 3, invocarEnemigoId: "larry" },
-            { tipo: "ATACAR", valorMin: 3, valorMax: 3, golpes: 2 },
-            { tipo: "BLOQUEAR", valorMin: 15, valorMax: 15 },
-            { tipo: "INVOCAR", valorMin: 4, valorMax: 5, invocarEnemigoId: "larry" },
-            { tipo: "GANAR_FUERZA", valorMin: 2, valorMax: 2 },
-            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 5, valorMax: 5 }
+            { tipo: "ATACAR", valorMin: 10, valorMax: 10 },
+            { tipo: "ATACAR", valorMin: 2, valorMax: 2, golpes: 2 },
+            { tipo: "ATACAR", valorMin: 2, valorMax: 2, golpes: 4 },
+            { tipo: "ATACAR", valorMin: 1, valorMax: 1, golpes: 6 }
         ]
     },
     pekka: {
@@ -431,15 +375,23 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "💀 P.E.K.K.A",
         ambientacion: "CLASH_ROYALE",
         categoria: "JEFE",
-        espacio: 10,
-        hpMin: 250,
-        hpMax: 265,
-        estadosIniciales: { CAPARAZON: { valor: 3, escalarPorJugadores: true } },
+        hpMin: 130,
+        hpMax: 140,
+        estadosIniciales: { OPCIONES_EXTRA: 2 },
         patron: [
-            { tipo: "BLOQUEAR", valorMin: 14, valorMax: 16 },
-            { tipo: "GANAR_FUERZA", valorMin: 4, valorMax: 6 },
-            { tipo: "BLOQUEAR", valorMin: 14, valorMax: 16 },
-            { tipo: "ATACAR", valorMin: 20, valorMax: 20 }
+            { tipo: "BLOQUEAR", valorMin: 10, valorMax: 12 },
+            { tipo: "BLOQUEAR", valorMin: 13, valorMax: 14 },
+            {
+                tipo: "EFECTO",
+                efecto: {
+                    tipo: "APLICAR_ESTADO",
+                    estadoId: "FUERZA",
+                    objetivo: "PROPIO",
+                    valorMin: 4,
+                    valorMax: 4
+                }
+            },
+            { tipo: "ATACAR", valorMin: 24, valorMax: 24 }
         ]
     },
 
@@ -451,23 +403,15 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "Torchic",
         ambientacion: "POKEMON",
         categoria: "NORMAL",
-        espacio: 4,
-        hpMin: 30,
-        hpMax: 34,
-        estadosIniciales: { VUELO: { valor: 4, escalarPorJugadores: true } },
+        hpMin: 10,
+        hpMax: 20,
+        estadosIniciales: {
+            RESBALADIZO: { valor: 6, escalarPorJugadores: true }
+        },
         patron: [
-            { tipo: "ATACAR", valorMin: 3, valorMax: 4 },
-            {
-                tipo: "EFECTO",
-                efecto: {
-                    tipo: "APLICAR_ESTADO",
-                    estadoId: "FUERZA",
-                    objetivo: "PROPIO",
-                    valorMin: 1,
-                    valorMax: 2
-                }
-            },
-            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 5, valorMax: 5, bloqueoMin: 6, bloqueoMax: 6 }
+            { tipo: "ATACAR", valorMin: 4, valorMax: 6 },
+            { tipo: "ATACAR", valorMin: 4, valorMax: 6 },
+            { tipo: "ATACAR", valorMin: 8, valorMax: 10 }
         ]
     },
     flareon: {
@@ -475,23 +419,14 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "Flareon",
         ambientacion: "POKEMON",
         categoria: "NORMAL",
-        espacio: 6,
-        hpMin: 36,
-        hpMax: 40,
-        estadosIniciales: { QUEMAR: 1 },
+        hpMin: 50,
+        hpMax: 60,
+        estadosIniciales: { QUEMAR: 2 },
         patron: [
-            { tipo: "ATACAR", valorMin: 1, valorMax: 1, golpes: 2 },
-            {
-                tipo: "EFECTO",
-                efecto: {
-                    tipo: "APLICAR_ESTADO",
-                    estadoId: "FUERZA",
-                    objetivo: "PROPIO",
-                    valorMin: 1,
-                    valorMax: 1
-                }
-            },
-            { tipo: "ATACAR", valorMin: 3, valorMax: 4 }
+            { tipo: "ATACAR", valorMin: 4, valorMax: 6 },
+            { tipo: "ATACAR", valorMin: 2, valorMax: 2, golpes: 2 },
+            { tipo: "ATACAR", valorMin: 1, valorMax: 1, golpes: 4 },
+            { tipo: "ATACAR", valorMin: 8, valorMax: 10 }
         ]
     },
     magikarp: {
@@ -499,34 +434,15 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "Magikarp",
         ambientacion: "POKEMON",
         categoria: "NORMAL",
-        espacio: 5,
-        hpMin: 29,
-        hpMax: 33,
-        estadosIniciales: { BLINDAJE: 7 },
+        hpMin: 20,
+        hpMax: 30,
+        estadosIniciales: {
+            BLINDAJE: { valor: 12, escalarPorJugadores: true }
+        },
         patron: [
-            { tipo: "BLOQUEAR", valorMin: 3, valorMax: 5 },
-            {
-                tipo: "EFECTO",
-                efecto: {
-                    tipo: "APLICAR_ESTADO",
-                    estadoId: "FUERZA",
-                    objetivo: "PROPIO",
-                    valorMin: 1,
-                    valorMax: 1
-                }
-            },
-            {
-                tipo: "ATACAR_Y_EFECTO",
-                valorMin: 7,
-                valorMax: 7,
-                efecto: {
-                    tipo: "APLICAR_ESTADO",
-                    estadoId: "FUERZA",
-                    objetivo: "PROPIO",
-                    valorMin: 1,
-                    valorMax: 1
-                }
-            }
+            { tipo: "ATACAR", valorMin: 5, valorMax: 5 },
+            { tipo: "ATACAR", valorMin: 7, valorMax: 7 },
+            { tipo: "ATACAR", valorMin: 9, valorMax: 9 }
         ]
     },
     cinderace: {
@@ -534,39 +450,21 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "👹 Cinderace",
         ambientacion: "POKEMON",
         categoria: "ELITE",
-        espacio: 10,
-        hpMin: 78,
-        hpMax: 84,
-        patron: [
-            { tipo: "ATACAR", valorMin: 13, valorMax: 13 }
-        ]
+        hpMin: 95,
+        hpMax: 105,
+        patron: [{ tipo: "ATACAR", valorMin: 15, valorMax: 15 }]
     },
     charizard: {
         id: "charizard",
         nombre: "💀 Charizard",
         ambientacion: "POKEMON",
         categoria: "JEFE",
-        espacio: 10,
-        hpMin: 180,
-        hpMax: 190,
+        hpMin: 120,
+        hpMax: 130,
+        estadosIniciales: { QUEMAR: 4 },
         patron: [
-            {
-                tipo: "EFECTO",
-                efectos: [
-                    {
-                        tipo: "AGREGAR_CARTA_JUGADORES",
-                        cartaId: "maldicion_quemadura",
-                        destino: "PILA_ROBO",
-                        cantidad: 4
-                    },
-                    {
-                        tipo: "AGREGAR_CARTA_JUGADORES",
-                        cartaId: "maldicion_quemadura",
-                        destino: "DESCARTE",
-                        cantidad: 4
-                    }
-                ]
-            },
+            { tipo: "ATACAR", valorMin: 12, valorMax: 12 },
+            { tipo: "ATACAR", valorMin: 4, valorMax: 4, golpes: 3 },
             { tipo: "ATACAR", valorMin: 3, valorMax: 3, golpes: 4 },
             {
                 tipo: "EFECTO",
@@ -574,23 +472,11 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
                     tipo: "APLICAR_ESTADO",
                     estadoId: "FUERZA",
                     objetivo: "PROPIO",
-                    valorMin: 2,
-                    valorMax: 2
+                    valorMin: 1,
+                    valorMax: 1
                 }
             },
-            { tipo: "ATACAR_Y_BLOQUEAR", valorMin: 11, valorMax: 13, bloqueoMin: 14, bloqueoMax: 16 },
-            {
-                tipo: "ATACAR_Y_EFECTO",
-                valorMin: 7,
-                valorMax: 8,
-                efecto: {
-                    tipo: "APLICAR_ESTADO",
-                    estadoId: "VULNERABLE",
-                    objetivo: "TODOS_JUGADORES",
-                    valorMin: 4,
-                    valorMax: 4
-                }
-            }
+            { tipo: "BLOQUEAR", valorMin: 7, valorMax: 10 }
         ]
     }
 };
@@ -726,10 +612,10 @@ export function resolverIntencionPatron(
 }
 
 /**
- * Genera un encuentro llenando hasta 10 de espacio con enemigos de la ambientación actual.
- * - COMBATE: garantiza mínimo 1 enemigo de espacio >= 3 y rellena el espacio restante con enemigos normales.
- * - ELITE: solo usa enemigos de categoría ELITE de esa ambientación (sin rellenar con normales).
- * - JEFE: coloca al jefe de esa ambientación.
+ * Genera un encuentro de 1 solo enemigo de la ambientación actual (regla de enemigo único por combate).
+ * - COMBATE: elige 1 enemigo NORMAL.
+ * - ELITE: elige 1 enemigo de categoría ELITE.
+ * - JEFE: elige al jefe de esa ambientación.
  */
 export function obtenerEncuentroAleatorio(
     tipoCombate: "COMBATE" | "ELITE" | "JEFE",
@@ -742,59 +628,8 @@ export function obtenerEncuentroAleatorio(
         (e) => e.ambientacion === ambientacion && e.categoria === categoriaBuscada
     );
 
-    if (poolMundo.length === 0) return ["robot"];
+    if (poolMundo.length === 0) return ["robot_puno"];
 
-    let espacioRestante = CONFIG_ENEMIGOS.ESPACIO_MAXIMO_COMBATE;
-    const resultado: string[] = [];
-
-    if (tipoCombate === "COMBATE") {
-        // 1. Asegurar al menos un enemigo de espacio >= 3
-        const principales = poolMundo.filter(
-            (e) =>
-                e.espacio >= CONFIG_ENEMIGOS.ESPACIO_MINIMO_ENEMIGO_PRINCIPAL &&
-                e.espacio <= espacioRestante
-        );
-
-        if (principales.length > 0) {
-            const primero = principales[Math.floor(Math.random() * principales.length)];
-            resultado.push(primero.id);
-            espacioRestante -= primero.espacio;
-        }
-
-        // 2. Rellenar el espacio restante aleatoriamente con enemigos normales que quepan
-        while (
-            espacioRestante > 0 &&
-            resultado.length < CONFIG_ENEMIGOS.MAX_ENEMIGOS_SIMULTANEOS_EN_PANTALLA
-        ) {
-            const candidatos = poolMundo.filter((e) => e.espacio <= espacioRestante);
-            if (candidatos.length === 0) break;
-
-            const elegido = candidatos[Math.floor(Math.random() * candidatos.length)];
-            resultado.push(elegido.id);
-            espacioRestante -= elegido.espacio;
-        }
-
-        return resultado;
-    }
-
-    // ELITE o JEFE: rellenar únicamente con candidatos de su propia categoría sin repetir el mismo élite
-    const usados = new Set<string>();
-    while (espacioRestante > 0) {
-        const candidatos = poolMundo.filter(
-            (e) => e.espacio <= espacioRestante && !usados.has(e.id)
-        );
-        if (candidatos.length === 0) break;
-
-        const elegido = candidatos[Math.floor(Math.random() * candidatos.length)];
-        resultado.push(elegido.id);
-        usados.add(elegido.id);
-        espacioRestante -= elegido.espacio;
-    }
-
-    if (resultado.length === 0) {
-        const fallback = poolMundo[Math.floor(Math.random() * poolMundo.length)];
-        resultado.push(fallback.id);
-    }
-
-    return resultado;
+    const elegido = poolMundo[Math.floor(Math.random() * poolMundo.length)];
+    return [elegido.id];
 }

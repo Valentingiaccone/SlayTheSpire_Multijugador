@@ -196,6 +196,28 @@ export class CombatSequencer {
                 break;
             }
 
+            case "OPCIONES_DEFENSA_ELIMINADAS": {
+                const lanzador = this.buscarVistaEntidad(ev.jugadorId);
+                if (lanzador) {
+                    const cant = ev.opcionesIds.length;
+                    lanzador.mostrarTextoFlotante(
+                        `✖ -${cant} opci${cant === 1 ? "ón" : "ones"}`,
+                        new Color(255, 225, 95)
+                    );
+                    await this.esperar(140);
+                }
+                break;
+            }
+
+            case "ATAQUE_ESQUIVADO": {
+                const objetivo = this.buscarVistaEntidad(ev.objetivoId);
+                if (objetivo) {
+                    objetivo.mostrarTextoFlotante("✓ ¡ESQUIVADO!", new Color(130, 255, 175));
+                    await this.esperar(130);
+                }
+                break;
+            }
+
             case "ENTIDAD_MURIO": {
                 const entidad = this.buscarVistaEntidad(ev.entidadId);
                 if (entidad) {

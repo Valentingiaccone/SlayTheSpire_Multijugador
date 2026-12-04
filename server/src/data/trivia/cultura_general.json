@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "cul_om_facil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué pintor renacentista italiano creó el famoso retrato conocido como la Mona Lisa (La Gioconda)?",
+    "respuestaCorrecta": "Leonardo da Vinci",
+    "opcionesIncorrectas": [
+      "Miguel Ángel",
+      "Rafael Sanzio",
+      "Sandro Botticelli",
+      "Donatello",
+      "Tiziano",
+      "Caravaggio",
+      "Pablo Picasso",
+      "Vincent van Gogh",
+      "Salvador Dalí"
+    ]
+  },
+  {
+    "id": "cul_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué artista neerlandés pintó la célebre obra 'La noche estrellada'?",
+    "respuestaCorrecta": "Vincent van Gogh",
+    "opcionesIncorrectas": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Claude Monet",
+      "Pablo Picasso",
+      "Paul Gauguin",
+      "Edvard Munch",
+      "Pierre-Auguste Renoir",
+      "Salvador Dalí",
+      "Paul Cézanne"
+    ]
+  },
+  {
+    "id": "cul_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué escritor español creó la novela 'Don Quijote de la Mancha'?",
+    "respuestaCorrecta": "Miguel de Cervantes",
+    "opcionesIncorrectas": [
+      "Lope de Vega",
+      "Francisco de Quevedo",
+      "Luis de Góngora",
+      "Federico García Lorca",
+      "Benito Pérez Galdós",
+      "Pedro Calderón de la Barca",
+      "Gabriel García Márquez",
+      "Jorge Luis Borges",
+      "Julio Cortázar"
+    ]
+  },
+  {
+    "id": "cul_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Quién escribió la famosa tragedia teatral 'Romeo y Julieta'?",
+    "respuestaCorrecta": "William Shakespeare",
+    "opcionesIncorrectas": [
+      "Charles Dickens",
+      "Oscar Wilde",
+      "Christopher Marlowe",
+      "Jane Austen",
+      "Víctor Hugo",
+      "Miguel de Cervantes",
+      "Edgar Allan Poe",
+      "Molière",
+      "Johann Wolfgang von Goethe"
+    ]
+  },
+  {
+    "id": "cul_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué película dirigida por James Cameron narra la historia de amor de Jack y Rose a bordo de un famoso transatlántico?",
+    "respuestaCorrecta": "Titanic",
+    "opcionesIncorrectas": [
+      "Avatar",
+      "El Padrino",
+      "Forrest Gump",
+      "Gladiador",
+      "Lo que el viento se llevó",
+      "Casablanca",
+      "Jurassic Park",
+      "El Señor de los Anillos",
+      "Pearl Harbor"
+    ]
+  },
+  {
+    "id": "cul_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el premio cinematográfico anual más famoso de Hollywood, representado por una estatuilla dorada?",
+    "respuestaCorrecta": "Premio Óscar",
+    "opcionesIncorrectas": [
+      "Globo de Oro",
+      "Premio BAFTA",
+      "Palma de Oro",
+      "León de Oro",
+      "Premio Emmy",
+      "Premio Grammy",
+      "Premio Tony",
+      "Premio Goya",
+      "Oso de Oro"
+    ]
+  },
+  {
+    "id": "cul_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué instrumento musical de cuerda frotada es el más pequeño y agudo de la familia tradicional de una orquesta sinfónica?",
+    "respuestaCorrecta": "Violín",
+    "opcionesIncorrectas": [
+      "Viola",
+      "Violonchelo",
+      "Contrabajo",
+      "Arpa",
+      "Guitarra",
+      "Mandolina",
+      "Ukelele",
+      "Laúd",
+      "Banjo"
+    ]
+  },
+  {
+    "id": "cul_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué banda británica de rock oriunda de Liverpool estuvo integrada por John Lennon, Paul McCartney, George Harrison y Ringo Starr?",
+    "respuestaCorrecta": "The Beatles",
+    "opcionesIncorrectas": [
+      "The Rolling Stones",
+      "Queen",
+      "Pink Floyd",
+      "Led Zeppelin",
+      "The Who",
+      "Oasis",
+      "Radiohead",
+      "Coldplay",
+      "Deep Purple"
+    ]
+  },
+  {
+    "id": "cul_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué ciudad europea se encuentra la emblemática Torre Eiffel, construida por el ingeniero Gustave Eiffel?",
+    "respuestaCorrecta": "París",
+    "opcionesIncorrectas": [
+      "Londres",
+      "Roma",
+      "Madrid",
+      "Berlín",
+      "Bruselas",
+      "Viena",
+      "Praga",
+      "Ámsterdam",
+      "Lisboa"
+    ]
+  },
+  {
+    "id": "cul_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué famoso monumento funerario de mármol blanco, considerado una de las nuevas maravillas del mundo, se encuentra en Agra, India?",
+    "respuestaCorrecta": "Taj Mahal",
+    "opcionesIncorrectas": [
+      "Angkor Wat",
+      "Petra",
+      "Coliseo romano",
+      "La Alhambra",
+      "Machu Picchu",
+      "Partenón",
+      "Santa Sofía",
+      "Gran Muralla China",
+      "Chichén Itzá"
+    ]
+  },
+  {
+    "id": "cul_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿De qué país es originario el sushi, plato tradicional preparado a base de arroz avinagrado acompañado habitualmente de pescado o vegetales?",
+    "respuestaCorrecta": "Japón",
+    "opcionesIncorrectas": [
+      "China",
+      "Corea del Sur",
+      "Tailandia",
+      "Vietnam",
+      "Filipinas",
+      "Indonesia",
+      "India",
+      "Malasia",
+      "Taiwán"
+    ]
+  },
+  {
+    "id": "cul_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el ingrediente principal con el que se elabora el guacamole tradicional de la gastronomía mexicana?",
+    "respuestaCorrecta": "Palta (aguacate)",
+    "opcionesIncorrectas": [
+      "Tomate",
+      "Maíz",
+      "Poroto negro",
+      "Papa",
+      "Calabaza",
+      "Pepino",
+      "Mango",
+      "Pimiento verde",
+      "Garbanzo"
+    ]
+  },
+  {
+    "id": "cul_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "En la mitología griega, ¿quién es el rey de los dioses del Olimpo y señor del rayo y el trueno?",
+    "respuestaCorrecta": "Zeus",
+    "opcionesIncorrectas": [
+      "Poseidón",
+      "Hades",
+      "Apolo",
+      "Ares",
+      "Hermes",
+      "Hefesto",
+      "Dioniso",
+      "Cronos",
+      "Atlas"
+    ]
+  },
+  {
+    "id": "cul_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "En la mitología nórdica, ¿cómo se llama el dios del trueno que blande el martillo Mjölnir?",
+    "respuestaCorrecta": "Thor",
+    "opcionesIncorrectas": [
+      "Odín",
+      "Loki",
+      "Balder",
+      "Heimdall",
+      "Tyr",
+      "Freyr",
+      "Vidar",
+      "Bragi",
+      "Fenrir"
+    ]
+  },
+  {
+    "id": "cul_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "En la mitología egipcia, ¿qué dios con cabeza de chacal era el guardián de las tumbas y protector del embalsamamiento?",
+    "respuestaCorrecta": "Anubis",
+    "opcionesIncorrectas": [
+      "Ra",
+      "Osiris",
+      "Horus",
+      "Seth",
+      "Tot",
+      "Sobek",
+      "Amón",
+      "Ptah",
+      "Apis"
+    ]
+  },
+  {
+    "id": "cul_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué idioma es el oficial de Brasil, siendo además el país con mayor cantidad de hablantes de esta lengua en el mundo?",
+    "respuestaCorrecta": "Portugués",
+    "opcionesIncorrectas": [
+      "Español",
+      "Italiano",
+      "Francés",
+      "Inglés",
+      "Guaraní",
+      "Alemán",
+      "Neerlandés",
+      "Catalán",
+      "Gallego"
+    ]
+  },
+  {
+    "id": "cul_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el idioma con mayor cantidad de hablantes nativos en el mundo?",
+    "respuestaCorrecta": "Chino mandarín",
+    "opcionesIncorrectas": [
+      "Español",
+      "Inglés",
+      "Hindi",
+      "Árabe",
+      "Portugués",
+      "Ruso",
+      "Francés",
+      "Japonés",
+      "Bengalí"
+    ]
+  },
+  {
+    "id": "cul_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué empresa tecnológica fundada por Steve Jobs, Steve Wozniak y Ronald Wayne creó el iPhone y la computadora Macintosh?",
+    "respuestaCorrecta": "Apple",
+    "opcionesIncorrectas": [
+      "Microsoft",
+      "Samsung",
+      "Google",
+      "Sony",
+      "IBM",
+      "Nokia",
+      "Motorola",
+      "Hewlett-Packard",
+      "Dell"
+    ]
+  },
+  {
+    "id": "cul_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué plataforma de videos en línea, propiedad de Google, es la más popular del mundo para ver y subir contenidos audiovisuales?",
+    "respuestaCorrecta": "YouTube",
+    "opcionesIncorrectas": [
+      "Vimeo",
+      "Twitch",
+      "TikTok",
+      "Dailymotion",
+      "Netflix",
+      "Instagram",
+      "Facebook",
+      "X",
+      "Reddit"
+    ]
+  },
+  {
+    "id": "cul_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué clásico juego de mesa de compraventa de propiedades incluye casillas icónicas como la Salida y la Cárcel?",
+    "respuestaCorrecta": "Monopoly",
+    "opcionesIncorrectas": [
+      "Clue",
+      "Risk",
+      "Catan",
+      "Scrabble",
+      "Ajedrez",
+      "Damas",
+      "Ludo",
+      "Juego de la Oca",
+      "Stratego"
+    ]
+  },
+  {
+    "id": "cul_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué famoso juego de mesa consiste en formar palabras cruzadas sobre un tablero usando fichas con letras que otorgan distintos puntajes?",
+    "respuestaCorrecta": "Scrabble",
+    "opcionesIncorrectas": [
+      "Monopoly",
+      "Dominó",
+      "Boggle",
+      "Pictionary",
+      "Tabú",
+      "Trivial Pursuit",
+      "Catan",
+      "Rummikub",
+      "Cranium"
+    ]
+  },
+  {
+    "id": "cul_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué empresa multinacional de indumentaria deportiva tiene como logotipo el famoso 'Swoosh' (una tilde curva) y el lema 'Just Do It'?",
+    "respuestaCorrecta": "Nike",
+    "opcionesIncorrectas": [
+      "Adidas",
+      "Puma",
+      "Reebok",
+      "Under Armour",
+      "New Balance",
+      "Umbro",
+      "Fila",
+      "Asics",
+      "Converse"
+    ]
+  },
+  {
+    "id": "cul_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tradicional marca estadounidense de bebidas gaseosas es reconocida mundialmente por su botella contorneada y su etiqueta roja con tipografía blanca cursiva?",
+    "respuestaCorrecta": "Coca-Cola",
+    "opcionesIncorrectas": [
+      "Pepsi",
+      "Fanta",
+      "Sprite",
+      "Dr Pepper",
+      "7 Up",
+      "Schweppes",
+      "Mirinda",
+      "Red Bull",
+      "Gatorade"
+    ]
+  },
+  {
+    "id": "cul_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el único mes del calendario gregoriano que tiene 28 días en los años comunes y 29 días en los años bisiestos?",
+    "respuestaCorrecta": "Febrero",
+    "opcionesIncorrectas": [
+      "Enero",
+      "Marzo",
+      "Abril",
+      "Mayo",
+      "Junio",
+      "Julio",
+      "Agosto",
+      "Septiembre",
+      "Noviembre"
+    ]
+  },
+  {
+    "id": "cul_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se denomina un período de tiempo equivalente exactamente a diez años?",
+    "respuestaCorrecta": "Década",
+    "opcionesIncorrectas": [
+      "Lustro",
+      "Siglo",
+      "Milenio",
+      "Bienio",
+      "Trienio",
+      "Quinquenio",
+      "Cuatrienio",
+      "Sexenio",
+      "Era"
+    ]
+  },
+  {
+    "id": "cul_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué deporte de raqueta se disputa en los cuatro torneos de Grand Slam: Abierto de Australia, Roland Garros, Wimbledon y Abierto de Estados Unidos?",
+    "respuestaCorrecta": "Tenis",
+    "opcionesIncorrectas": [
+      "Bádminton",
+      "Pádel",
+      "Squash",
+      "Tenis de mesa",
+      "Frontón",
+      "Críquet",
+      "Golf",
+      "Polo",
+      "Lacrosse"
+    ]
+  },
+  {
+    "id": "cul_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué legendario basquetbolista estadounidense ganó seis campeonatos de la NBA con los Chicago Bulls luciendo el famoso número 23?",
+    "respuestaCorrecta": "Michael Jordan",
+    "opcionesIncorrectas": [
+      "LeBron James",
+      "Kobe Bryant",
+      "Magic Johnson",
+      "Larry Bird",
+      "Shaquille O'Neal",
+      "Kareem Abdul-Jabbar",
+      "Stephen Curry",
+      "Tim Duncan",
+      "Wilt Chamberlain"
+    ]
+  },
+  {
+    "id": "cul_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué país tuvieron su origen los Juegos Olímpicos de la Antigüedad, celebrados en honor a Zeus?",
+    "respuestaCorrecta": "Grecia",
+    "opcionesIncorrectas": [
+      "Italia",
+      "Egipto",
+      "Turquía",
+      "Persia",
+      "China",
+      "España",
+      "Francia",
+      "Inglaterra",
+      "Chipre"
+    ]
+  },
+  {
+    "id": "cul_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el ratón icónico creado por Walt Disney y Ub Iwerks en 1928 que se convirtió en la mascota oficial de The Walt Disney Company?",
+    "respuestaCorrecta": "Mickey Mouse",
+    "opcionesIncorrectas": [
+      "Bugs Bunny",
+      "Jerry",
+      "Pato Donald",
+      "Goofy",
+      "Tom",
+      "Speedy Gonzales",
+      "Stuart Little",
+      "Pinky",
+      "Remy"
+    ]
+  },
+  {
+    "id": "cul_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué personaje literario creado por Arthur Conan Doyle es famoso por su capacidad deductiva y por vivir en el 221B de Baker Street, en Londres?",
+    "respuestaCorrecta": "Sherlock Holmes",
+    "opcionesIncorrectas": [
+      "Hércules Poirot",
+      "Auguste Dupin",
+      "Arsenio Lupin",
+      "Philip Marlowe",
+      "Miss Marple",
+      "Padre Brown",
+      "Doctor Watson",
+      "James Bond",
+      "Sam Spade"
+    ]
+  },
+  {
+    "id": "cul_prox_facil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas casillas en total tiene un tablero estándar de ajedrez (8 filas por 8 columnas)?",
+    "respuestaCorrecta": 64,
+    "margenTolerancia": 20,
+    "unidad": "casillas"
+  },
+  {
+    "id": "cul_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas piezas tiene cada jugador al comenzar una partida estándar de ajedrez?",
+    "respuestaCorrecta": 16,
+    "margenTolerancia": 8,
+    "unidad": "piezas"
+  },
+  {
+    "id": "cul_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas cartas tiene una baraja francesa estándar (de póker) sin contar los comodines?",
+    "respuestaCorrecta": 52,
+    "margenTolerancia": 18,
+    "unidad": "cartas"
+  },
+  {
+    "id": "cul_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas cuerdas tiene una guitarra acústica o clásica estándar?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 4,
+    "unidad": "cuerdas"
+  },
+  {
+    "id": "cul_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas teclas en total (sumando blancas y negras) tiene un piano moderno estándar?",
+    "respuestaCorrecta": 88,
+    "margenTolerancia": 30,
+    "unidad": "teclas"
+  },
+  {
+    "id": "cul_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos minutos exactos tiene un día completo de 24 horas?",
+    "respuestaCorrecta": 1440,
+    "margenTolerancia": 450,
+    "unidad": "minutos"
+  },
+  {
+    "id": "cul_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos segundos exactos equivalen a una hora?",
+    "respuestaCorrecta": 3600,
+    "margenTolerancia": 1200,
+    "unidad": "segundos"
+  },
+  {
+    "id": "cul_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En cuántos días apuesta Phileas Fogg que puede recorrer el globo en la célebre novela de aventuras de Julio Verne?",
+    "respuestaCorrecta": 80,
+    "margenTolerancia": 25,
+    "unidad": "días"
+  },
+  {
+    "id": "cul_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos minutos reglamentarios dura un partido estándar de la NBA (sin contar prórrogas ni pausas)?",
+    "respuestaCorrecta": 48,
+    "margenTolerancia": 15,
+    "unidad": "minutos"
+  },
+  {
+    "id": "cul_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos hoyos completos tiene un recorrido tradicional estándar de golf?",
+    "respuestaCorrecta": 18,
+    "margenTolerancia": 8,
+    "unidad": "hoyos"
+  },
+  {
+    "id": "cul_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos kilómetros (redondeados al entero más cercano) mide oficialmente una carrera de maratón?",
+    "respuestaCorrecta": 42,
+    "margenTolerancia": 15,
+    "unidad": "kilómetros"
+  },
+  {
+    "id": "cul_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos se necesitan como mínimo para ganar un set estándar de voleibol (del primero al cuarto set)?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 10,
+    "unidad": "puntos"
+  },
+  {
+    "id": "cul_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año fue inaugurada la Torre Eiffel en París para la Exposición Universal?",
+    "respuestaCorrecta": 1889,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año fue inaugurado oficialmente el Canal de Panamá al tránsito marítimo?",
+    "respuestaCorrecta": 1914,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó en cines la exitosa película 'Titanic', dirigida por James Cameron?",
+    "respuestaCorrecta": 1997,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó la clásica película animada de Disney 'El Rey León'?",
+    "respuestaCorrecta": 1994,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó la primera película de la saga 'Star Wars' (Episodio IV: Una nueva esperanza)?",
+    "respuestaCorrecta": 1977,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó 'Toy Story', el primer largometraje animado completamente por computadora de Pixar?",
+    "respuestaCorrecta": 1995,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos libros principales conforman la saga original de novelas de 'Harry Potter' escrita por J. K. Rowling?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 4,
+    "unidad": "libros"
+  },
+  {
+    "id": "cul_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se publicó la primera parte de 'Don Quijote de la Mancha' de Miguel de Cervantes?",
+    "respuestaCorrecta": 1605,
+    "margenTolerancia": 50,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos trabajos tuvo que completar el héroe griego Heracles (Hércules) al servicio del rey Euristeo?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 6,
+    "unidad": "trabajos"
+  },
+  {
+    "id": "cul_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "Según la mitología griega clásica, ¿cuántos años duró el asedio de la Guerra de Troya?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 5,
+    "unidad": "años"
+  },
+  {
+    "id": "cul_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas letras tiene actualmente el abecedario oficial del idioma español según la Real Academia Española?",
+    "respuestaCorrecta": 27,
+    "margenTolerancia": 8,
+    "unidad": "letras"
+  },
+  {
+    "id": "cul_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas letras tiene el alfabeto inglés estándar?",
+    "respuestaCorrecta": 26,
+    "margenTolerancia": 8,
+    "unidad": "letras"
+  },
+  {
+    "id": "cul_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año fue lanzada la red social Facebook por Mark Zuckerberg y sus compañeros de Harvard?",
+    "respuestaCorrecta": 2004,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año presentó Apple el primer modelo de iPhone al público?",
+    "respuestaCorrecta": 2007,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año fue fundada la compañía estadounidense de entretenimiento The Walt Disney Company (originalmente Disney Brothers Cartoon Studio)?",
+    "respuestaCorrecta": 1923,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año fundaron los hermanos Richard y Maurice McDonald el primer restaurante McDonald's en San Bernardino, California?",
+    "respuestaCorrecta": 1940,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se fundó YouTube, la plataforma de videos más popular de internet?",
+    "respuestaCorrecta": 2005,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó en cines la clásica película de aventuras 'Parque Jurásico' (Jurassic Park), dirigida por Steven Spielberg?",
+    "respuestaCorrecta": 1993,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_om_normal_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué película surcoreana dirigida por Bong Joon-ho se convirtió en 2020 en la primera cinta de habla no inglesa en ganar el Óscar a Mejor Película?",
+    "respuestaCorrecta": "Parásitos",
+    "opcionesIncorrectas": [
+      "El viaje de Chihiro",
+      "Roma",
+      "La vida es bella",
+      "El tigre y el dragón",
+      "Cinema Paradiso",
+      "Oldboy",
+      "Amélie",
+      "El secreto de sus ojos",
+      "Drive My Car"
+    ]
+  },
+  {
+    "id": "cul_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué cineasta estadounidense dirigió clásicos del cine como 'El Padrino', 'El Padrino II' y 'Apocalypse Now'?",
+    "respuestaCorrecta": "Francis Ford Coppola",
+    "opcionesIncorrectas": [
+      "Martin Scorsese",
+      "Steven Spielberg",
+      "Stanley Kubrick",
+      "Alfred Hitchcock",
+      "Quentin Tarantino",
+      "Brian De Palma",
+      "Ridley Scott",
+      "Sergio Leone",
+      "George Lucas"
+    ]
+  },
+  {
+    "id": "cul_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué actriz estadounidense ganó el Óscar a Mejor Actriz por 'La La Land' y volvió a ganarlo por 'Pobres criaturas'?",
+    "respuestaCorrecta": "Emma Stone",
+    "opcionesIncorrectas": [
+      "Natalie Portman",
+      "Jennifer Lawrence",
+      "Meryl Streep",
+      "Cate Blanchett",
+      "Margot Robbie",
+      "Scarlett Johansson",
+      "Anne Hathaway",
+      "Brie Larson",
+      "Saoirse Ronan"
+    ]
+  },
+  {
+    "id": "cul_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué compositor alemán escribió la célebre 'Sinfonía n.º 9', cuyo movimiento final incluye la 'Oda a la Alegría', cuando ya padecía sordera casi total?",
+    "respuestaCorrecta": "Ludwig van Beethoven",
+    "opcionesIncorrectas": [
+      "Wolfgang Amadeus Mozart",
+      "Johann Sebastian Bach",
+      "Frédéric Chopin",
+      "Franz Schubert",
+      "Antonio Vivaldi",
+      "Piotr Ilich Chaikovski",
+      "Johannes Brahms",
+      "Richard Wagner",
+      "Joseph Haydn"
+    ]
+  },
+  {
+    "id": "cul_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el célebre álbum de Pink Floyd de 1973 cuya portada muestra un prisma descomponiendo un haz de luz blanca en los colores del arcoíris?",
+    "respuestaCorrecta": "The Dark Side of the Moon",
+    "opcionesIncorrectas": [
+      "The Wall",
+      "Wish You Were Here",
+      "Animals",
+      "Abbey Road",
+      "Rumours",
+      "Led Zeppelin IV",
+      "Back in Black",
+      "Hotel California",
+      "Nevermind"
+    ]
+  },
+  {
+    "id": "cul_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué célebre ópera compuesta por Georges Bizet transcurre en Sevilla y presenta la famosa habanera 'L'amour est un oiseau rebelle'?",
+    "respuestaCorrecta": "Carmen",
+    "opcionesIncorrectas": [
+      "La traviata",
+      "La flauta mágica",
+      "El barbero de Sevilla",
+      "Tosca",
+      "Madama Butterfly",
+      "Turandot",
+      "Rigoletto",
+      "Aida",
+      "Don Giovanni"
+    ]
+  },
+  {
+    "id": "cul_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué escritor colombiano, ganador del Premio Nobel de Literatura en 1982, escribió 'Cien años de soledad'?",
+    "respuestaCorrecta": "Gabriel García Márquez",
+    "opcionesIncorrectas": [
+      "Mario Vargas Llosa",
+      "Julio Cortázar",
+      "Jorge Luis Borges",
+      "Carlos Fuentes",
+      "Isabel Allende",
+      "Pablo Neruda",
+      "Octavio Paz",
+      "Juan Rulfo",
+      "Ernesto Sabato"
+    ]
+  },
+  {
+    "id": "cul_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué autor británico escribió las célebres novelas distópicas '1984' y 'Rebelión en la granja'?",
+    "respuestaCorrecta": "George Orwell",
+    "opcionesIncorrectas": [
+      "Aldous Huxley",
+      "Ray Bradbury",
+      "H. G. Wells",
+      "J. R. R. Tolkien",
+      "C. S. Lewis",
+      "Anthony Burgess",
+      "William Golding",
+      "Philip K. Dick",
+      "Arthur C. Clarke"
+    ]
+  },
+  {
+    "id": "cul_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué novelista inglesa escribió clásicos de la literatura como 'Orgullo y prejuicio' y 'Sensatez y sentimientos'?",
+    "respuestaCorrecta": "Jane Austen",
+    "opcionesIncorrectas": [
+      "Charlotte Brontë",
+      "Emily Brontë",
+      "Mary Shelley",
+      "Virginia Woolf",
+      "Agatha Christie",
+      "George Eliot",
+      "Louisa May Alcott",
+      "Beatrix Potter",
+      "Daphne du Maurier"
+    ]
+  },
+  {
+    "id": "cul_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué pintor español creó el monumental cuadro antibélico 'Guernica' tras el bombardeo de esa localidad vasca?",
+    "respuestaCorrecta": "Pablo Picasso",
+    "opcionesIncorrectas": [
+      "Salvador Dalí",
+      "Joan Miró",
+      "Francisco de Goya",
+      "Diego Velázquez",
+      "El Greco",
+      "Bartolomé Esteban Murillo",
+      "Juan Gris",
+      "Joaquín Sorolla",
+      "Antoni Tàpies"
+    ]
+  },
+  {
+    "id": "cul_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué artista noruego pintó la célebre obra expresionista 'El grito' en 1893?",
+    "respuestaCorrecta": "Edvard Munch",
+    "opcionesIncorrectas": [
+      "Gustav Klimt",
+      "Egon Schiele",
+      "Vasili Kandinski",
+      "Paul Klee",
+      "Marc Chagall",
+      "Henri Matisse",
+      "René Magritte",
+      "Amedeo Modigliani",
+      "Frida Kahlo"
+    ]
+  },
+  {
+    "id": "cul_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué escultor francés creó la famosa escultura de bronce 'El pensador'?",
+    "respuestaCorrecta": "Auguste Rodin",
+    "opcionesIncorrectas": [
+      "Miguel Ángel",
+      "Gian Lorenzo Bernini",
+      "Antonio Canova",
+      "Donatello",
+      "Constantin Brâncuși",
+      "Alberto Giacometti",
+      "Henry Moore",
+      "Edgar Degas",
+      "Camille Claudel"
+    ]
+  },
+  {
+    "id": "cul_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué arquitecto catalán diseñó la Basílica de la Sagrada Familia y el Parque Güell en Barcelona?",
+    "respuestaCorrecta": "Antoni Gaudí",
+    "opcionesIncorrectas": [
+      "Santiago Calatrava",
+      "Le Corbusier",
+      "Frank Lloyd Wright",
+      "Norman Foster",
+      "Frank Gehry",
+      "Oscar Niemeyer",
+      "Rafael Moneo",
+      "Lluís Domènech i Montaner",
+      "Renzo Piano"
+    ]
+  },
+  {
+    "id": "cul_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué ciudad de Grecia se alza el Partenón, el antiguo templo dórico dedicado a la diosa Atenea?",
+    "respuestaCorrecta": "Atenas",
+    "opcionesIncorrectas": [
+      "Esparta",
+      "Tesalónica",
+      "Corinto",
+      "Delfos",
+      "Rodas",
+      "Olimpia",
+      "Micenas",
+      "Heraclión",
+      "Tebas"
+    ]
+  },
+  {
+    "id": "cul_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el famoso edificio con forma de velas blancas inaugurado en 1973 en la bahía de Sídney y diseñado por Jørn Utzon?",
+    "respuestaCorrecta": "Ópera de Sídney",
+    "opcionesIncorrectas": [
+      "Museo Guggenheim Bilbao",
+      "Burj Khalifa",
+      "Torre CN",
+      "Auditorio de Tenerife",
+      "Puente de la Bahía",
+      "Palacio de Cristal",
+      "Centro Pompidou",
+      "Museo del Futuro",
+      "Teatro Colón"
+    ]
+  },
+  {
+    "id": "cul_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿De qué país es originaria la paella tradicional, plato elaborado con arroz y azafrán nacido en la región de Valencia?",
+    "respuestaCorrecta": "España",
+    "opcionesIncorrectas": [
+      "Italia",
+      "Portugal",
+      "Francia",
+      "Grecia",
+      "Marruecos",
+      "México",
+      "Perú",
+      "Turquía",
+      "Argentina"
+    ]
+  },
+  {
+    "id": "cul_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué queso italiano fresco y cremoso es el ingrediente lácteo tradicional insustituible para preparar la crema del tiramisú?",
+    "respuestaCorrecta": "Mascarpone",
+    "opcionesIncorrectas": [
+      "Ricotta",
+      "Mozzarella",
+      "Parmigiano-Reggiano",
+      "Gorgonzola",
+      "Provolone",
+      "Pecorino",
+      "Burrata",
+      "Fontina",
+      "Taleggio"
+    ]
+  },
+  {
+    "id": "cul_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué especia, considerada una de las más costosas del mundo por peso, se obtiene de los estigmas secos de la flor 'Crocus sativus'?",
+    "respuestaCorrecta": "Azafrán",
+    "opcionesIncorrectas": [
+      "Cardamomo",
+      "Vainilla",
+      "Cúrcuma",
+      "Clavo de olor",
+      "Canela",
+      "Nuez moscada",
+      "Anís estrellado",
+      "Comino",
+      "Pimentón"
+    ]
+  },
+  {
+    "id": "cul_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "En la mitología griega, ¿cómo se llama la criatura con cuerpo de hombre y cabeza de toro que habitaba en el laberinto de Creta?",
+    "respuestaCorrecta": "Minotauro",
+    "opcionesIncorrectas": [
+      "Centauro",
+      "Cíclope",
+      "Quimera",
+      "Cerbero",
+      "Medusa",
+      "Esfinge",
+      "Hidra de Lerna",
+      "Sátiro",
+      "Grifo"
+    ]
+  },
+  {
+    "id": "cul_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "En la mitología nórdica, ¿cómo se llama el inmenso fresno sagrado que sostiene la estructura del cosmos?",
+    "respuestaCorrecta": "Yggdrasil",
+    "opcionesIncorrectas": [
+      "Valhalla",
+      "Asgard",
+      "Bifröst",
+      "Midgard",
+      "Ragnarök",
+      "Jötunheim",
+      "Niflheim",
+      "Vanaheim",
+      "Helheim"
+    ]
+  },
+  {
+    "id": "cul_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "En la mitología romana, ¿cómo se llama el dios de la guerra equivalente al Ares de los griegos?",
+    "respuestaCorrecta": "Marte",
+    "opcionesIncorrectas": [
+      "Júpiter",
+      "Neptuno",
+      "Plutón",
+      "Mercurio",
+      "Vulcano",
+      "Apolo",
+      "Baco",
+      "Saturno",
+      "Jano"
+    ]
+  },
+  {
+    "id": "cul_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué lengua artificial auxiliar fue creada en 1887 por el oftalmólogo polaco L. L. Zamenhof con el objetivo de servir como idioma internacional neutral?",
+    "respuestaCorrecta": "Esperanto",
+    "opcionesIncorrectas": [
+      "Interlingua",
+      "Volapük",
+      "Ido",
+      "Klingon",
+      "Quenya",
+      "Latín",
+      "Sánscrito",
+      "Dothraki",
+      "Toki Pona"
+    ]
+  },
+  {
+    "id": "cul_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué país sudamericano tiene como idiomas oficiales a nivel nacional tanto el español como el guaraní?",
+    "respuestaCorrecta": "Paraguay",
+    "opcionesIncorrectas": [
+      "Bolivia",
+      "Perú",
+      "Uruguay",
+      "Ecuador",
+      "Colombia",
+      "Chile",
+      "Venezuela",
+      "Argentina",
+      "Surinam"
+    ]
+  },
+  {
+    "id": "cul_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué científico británico de la computación inventó la World Wide Web (WWW) en 1989 mientras trabajaba en el CERN?",
+    "respuestaCorrecta": "Tim Berners-Lee",
+    "opcionesIncorrectas": [
+      "Alan Turing",
+      "Vint Cerf",
+      "Linus Torvalds",
+      "Bill Gates",
+      "Dennis Ritchie",
+      "Steve Wozniak",
+      "Gordon Moore",
+      "Ken Thompson",
+      "Larry Page"
+    ]
+  },
+  {
+    "id": "cul_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué lenguaje de marcado estándar se utiliza para definir la estructura de las páginas web?",
+    "respuestaCorrecta": "HTML",
+    "opcionesIncorrectas": [
+      "CSS",
+      "SQL",
+      "Python",
+      "Java",
+      "HTTP",
+      "JSON",
+      "C++",
+      "PHP",
+      "Bash"
+    ]
+  },
+  {
+    "id": "cul_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "En el ajedrez, ¿cómo se llama la única jugada especial en la que se mueven dos piezas propias (el rey y una torre) en un mismo turno?",
+    "respuestaCorrecta": "Enroque",
+    "opcionesIncorrectas": [
+      "Captura al paso",
+      "Coronación",
+      "Jaque descubierto",
+      "Gambito",
+      "Fianchetto",
+      "Ahogado",
+      "Zugzwang",
+      "Tenedor",
+      "Clavada"
+    ]
+  },
+  {
+    "id": "cul_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué popular juego de mesa moderno creado por Klaus Teuber en 1995 consiste en colonizar una isla hexagonal intercambiando recursos como madera, ladrillo, lana, trigo y mineral?",
+    "respuestaCorrecta": "Catan",
+    "opcionesIncorrectas": [
+      "Carcassonne",
+      "Ticket to Ride",
+      "Risk",
+      "Pandemic",
+      "Azul",
+      "Dixit",
+      "7 Wonders",
+      "Splendor",
+      "Terraforming Mars"
+    ]
+  },
+  {
+    "id": "cul_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué país europeo fue fundada la famosa empresa de juguetes de bloques encastrables LEGO?",
+    "respuestaCorrecta": "Dinamarca",
+    "opcionesIncorrectas": [
+      "Suecia",
+      "Noruega",
+      "Alemania",
+      "Suiza",
+      "Países Bajos",
+      "Finlandia",
+      "Austria",
+      "Bélgica",
+      "Reino Unido"
+    ]
+  },
+  {
+    "id": "cul_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué famosa empresa japonesa de videojuegos y entretenimiento fue fundada originalmente en Kioto en 1889 como fabricante de naipes hanafuda?",
+    "respuestaCorrecta": "Nintendo",
+    "opcionesIncorrectas": [
+      "Sony",
+      "Sega",
+      "Capcom",
+      "Konami",
+      "Bandai",
+      "Square Enix",
+      "Atari",
+      "Namco",
+      "Fujitsu"
+    ]
+  },
+  {
+    "id": "cul_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "En el código Morse internacional, ¿qué secuencia de puntos y rayas representa la señal universal de socorro 'SOS'?",
+    "respuestaCorrecta": "Tres puntos, tres rayas, tres puntos",
+    "opcionesIncorrectas": [
+      "Tres rayas, tres puntos, tres rayas",
+      "Dos puntos, dos rayas, dos puntos",
+      "Un punto, una raya, un punto",
+      "Tres puntos, dos rayas, tres puntos",
+      "Cuatro puntos, cuatro rayas, cuatro puntos",
+      "Dos rayas, tres puntos, dos rayas",
+      "Punto, raya, punto, raya",
+      "Tres puntos, una raya, tres puntos",
+      "Dos puntos, tres rayas, dos puntos"
+    ]
+  },
+  {
+    "id": "cul_prox_normal_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se celebró la primera ceremonia de entrega de los Premios Óscar en Hollywood?",
+    "respuestaCorrecta": 1929,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos premios Óscar ganó 'Titanic' (1997), empatando el récord histórico junto con 'Ben-Hur' y 'El Señor de los Anillos: El retorno del Rey'?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 4,
+    "unidad": "premios"
+  },
+  {
+    "id": "cul_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó la película 'El Padrino', dirigida por Francis Ford Coppola?",
+    "respuestaCorrecta": 1972,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó la película de ciencia ficción 'Matrix', dirigida por las hermanas Wachowski?",
+    "respuestaCorrecta": 1999,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año lanzó Michael Jackson 'Thriller', el álbum más vendido de la historia de la música?",
+    "respuestaCorrecta": 1982,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se publicó 'Abbey Road', el penúltimo álbum de estudio lanzado por The Beatles?",
+    "respuestaCorrecta": 1969,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas teclas negras tiene un piano moderno estándar de 88 teclas?",
+    "respuestaCorrecta": 36,
+    "margenTolerancia": 12,
+    "unidad": "teclas"
+  },
+  {
+    "id": "cul_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se celebró el histórico concierto benéfico 'Live Aid' simultáneamente en Londres y Filadelfia, recordado especialmente por la actuación de Queen?",
+    "respuestaCorrecta": 1985,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se publicó por primera vez la novela 'Cien años de soledad' de Gabriel García Márquez?",
+    "respuestaCorrecta": 1967,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se publicó por primera vez la célebre novela 'El Principito' de Antoine de Saint-Exupéry?",
+    "respuestaCorrecta": 1943,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se publicó la novela distópica '1984' de George Orwell?",
+    "respuestaCorrecta": 1949,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se publicó por primera vez la novela 'Frankenstein o el moderno Prometeo' de Mary Shelley?",
+    "respuestaCorrecta": 1818,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año pintó Vincent van Gogh 'La noche estrellada' durante su estancia en Saint-Rémy-de-Provence?",
+    "respuestaCorrecta": 1889,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año pintó Salvador Dalí su famosa obra surrealista 'La persistencia de la memoria'?",
+    "respuestaCorrecta": 1931,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la altura total aproximada en metros del rascacielos Burj Khalifa de Dubái, el edificio más alto del mundo?",
+    "respuestaCorrecta": 828,
+    "margenTolerancia": 220,
+    "unidad": "metros"
+  },
+  {
+    "id": "cul_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año comenzó la construcción de la Basílica de la Sagrada Familia en Barcelona?",
+    "respuestaCorrecta": 1882,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la altura aproximada en metros de la Estatua de la Libertad en Nueva York desde la base del pedestal hasta la punta de la antorcha?",
+    "respuestaCorrecta": 93,
+    "margenTolerancia": 28,
+    "unidad": "metros"
+  },
+  {
+    "id": "cul_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la temperatura de ebullición del agua pura en grados Fahrenheit al nivel del mar?",
+    "respuestaCorrecta": 212,
+    "margenTolerancia": 50,
+    "unidad": "grados Fahrenheit"
+  },
+  {
+    "id": "cul_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos mililitros contiene una botella estándar internacional de vino?",
+    "respuestaCorrecta": 750,
+    "margenTolerancia": 200,
+    "unidad": "mililitros"
+  },
+  {
+    "id": "cul_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "Según la mitología griega clásica, ¿cuántos dioses principales conformaban el consejo de los Olímpicos?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "dioses"
+  },
+  {
+    "id": "cul_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas musas inspiradoras de las artes y las ciencias existían en la mitología griega clásica, hijas de Zeus y Mnemósine?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "musas"
+  },
+  {
+    "id": "cul_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas letras tiene el alfabeto griego clásico y moderno estándar?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 7,
+    "unidad": "letras"
+  },
+  {
+    "id": "cul_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos idiomas oficiales utiliza la Organización de las Naciones Unidas (ONU)?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "idiomas"
+  },
+  {
+    "id": "cul_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año fue fundada la empresa tecnológica Google por Larry Page y Sergey Brin?",
+    "respuestaCorrecta": 1998,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año fundaron Bill Gates y Paul Allen la empresa Microsoft?",
+    "respuestaCorrecta": 1975,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas fichas en total trae un juego clásico estándar de dominó doble seis?",
+    "respuestaCorrecta": 28,
+    "margenTolerancia": 10,
+    "unidad": "fichas"
+  },
+  {
+    "id": "cul_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas casillas en total recorre el perímetro del tablero clásico estándar de Monopoly (incluyendo las cuatro esquinas)?",
+    "respuestaCorrecta": 40,
+    "margenTolerancia": 12,
+    "unidad": "casillas"
+  },
+  {
+    "id": "cul_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año creó el farmacéutico John Pemberton la fórmula original de Coca-Cola en Atlanta?",
+    "respuestaCorrecta": 1886,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se comercializó por primera vez la muñeca Barbie, creada por Ruth Handler para Mattel?",
+    "respuestaCorrecta": 1959,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se entregaron por primera vez los Premios Nobel en Estocolmo y Oslo?",
+    "respuestaCorrecta": 1901,
+    "margenTolerancia": 22,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_om_dificil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué director sueco, figura clave del cine de autor europeo, dirigió películas emblemáticas como 'El séptimo sello', 'Fresas salvajes' y 'Persona'?",
+    "respuestaCorrecta": "Ingmar Bergman",
+    "opcionesIncorrectas": [
+      "Federico Fellini",
+      "Andrei Tarkovski",
+      "Akira Kurosawa",
+      "Jean-Luc Godard",
+      "François Truffaut",
+      "Luis Buñuel",
+      "Michelangelo Antonioni",
+      "Vittorio De Sica",
+      "Carl Theodor Dreyer"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál fue la primera película de la historia en ganar los cinco premios Óscar principales ('Big Five': Película, Dirección, Actor, Actriz y Guion)?",
+    "respuestaCorrecta": "Sucedió una noche (It Happened One Night)",
+    "opcionesIncorrectas": [
+      "Lo que el viento se llevó",
+      "Casablanca",
+      "El ciudadano (Citizen Kane)",
+      "Atrapado sin salida",
+      "El silencio de los inocentes",
+      "Ben-Hur",
+      "Eva al desnudo",
+      "El Padrino",
+      "Rebeca"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué actriz estadounidense ostenta el récord histórico de mayor cantidad de premios Óscar ganados en categorías de actuación, con cuatro estatuillas a Mejor Actriz?",
+    "respuestaCorrecta": "Katharine Hepburn",
+    "opcionesIncorrectas": [
+      "Meryl Streep",
+      "Ingrid Bergman",
+      "Bette Davis",
+      "Frances McDormand",
+      "Audrey Hepburn",
+      "Elizabeth Taylor",
+      "Jane Fonda",
+      "Jodie Foster",
+      "Cate Blanchett"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué compositor ruso del siglo XX estrenó en París en 1913 el ballet 'La consagración de la primavera', provocando uno de los mayores escándalos en la historia de la música clásica?",
+    "respuestaCorrecta": "Ígor Stravinski",
+    "opcionesIncorrectas": [
+      "Serguéi Prokófiev",
+      "Dmitri Shostakóvich",
+      "Piotr Ilich Chaikovski",
+      "Serguéi Rajmáninov",
+      "Nikolái Rimski-Kórsakov",
+      "Modest Músorgski",
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Béla Bartók"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué fabricante italiano de instrumentos musicales inventó el pianoforte (precursor directo del piano moderno) hacia el año 1700 en Florencia?",
+    "respuestaCorrecta": "Bartolomeo Cristofori",
+    "opcionesIncorrectas": [
+      "Antonio Stradivari",
+      "Giuseppe Guarneri",
+      "Adolphe Sax",
+      "Nicolò Amati",
+      "Theobald Boehm",
+      "Gottfried Silbermann",
+      "Sébastien Érard",
+      "Henri Herz",
+      "C. F. Martin"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué trompetista y compositor estadounidense lideró la grabación de 'Kind of Blue' (1959), considerado el álbum más vendido e influyente de la historia del jazz?",
+    "respuestaCorrecta": "Miles Davis",
+    "opcionesIncorrectas": [
+      "John Coltrane",
+      "Louis Armstrong",
+      "Dizzy Gillespie",
+      "Charlie Parker",
+      "Chet Baker",
+      "Duke Ellington",
+      "Thelonious Monk",
+      "Dave Brubeck",
+      "Herbie Hancock"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué escritor irlandés es el autor de 'Ulises', novela modernista de 1922 que narra un solo día en la vida de Leopold Bloom en Dublín?",
+    "respuestaCorrecta": "James Joyce",
+    "opcionesIncorrectas": [
+      "Samuel Beckett",
+      "Oscar Wilde",
+      "William Butler Yeats",
+      "Jonathan Swift",
+      "Bram Stoker",
+      "Virginia Woolf",
+      "Seamus Heaney",
+      "T. S. Eliot",
+      "Flann O'Brien"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué escritora japonesa de la corte imperial del período Heian escribió hacia el año 1000 'La historia de Genji', considerada con frecuencia la primera novela moderna de la historia?",
+    "respuestaCorrecta": "Murasaki Shikibu",
+    "opcionesIncorrectas": [
+      "Sei Shōnagon",
+      "Ono no Komachi",
+      "Izumi Shikibu",
+      "Matsuo Bashō",
+      "Yukio Mishima",
+      "Yasunari Kawabata",
+      "Natsume Sōseki",
+      "Banana Yoshimoto",
+      "Akiko Yosano"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el verdadero nombre del escritor y filósofo francés conocido por el seudónimo 'Voltaire', autor de 'Cándido'?",
+    "respuestaCorrecta": "François-Marie Arouet",
+    "opcionesIncorrectas": [
+      "Jean-Baptiste Poquelin",
+      "Charles-Louis de Secondat",
+      "Denis Diderot",
+      "Jean-Jacques Rousseau",
+      "Henri Beyle",
+      "Honoré de Balzac",
+      "Émile Zola",
+      "Guy de Maupassant",
+      "Pierre-Augustin Caron"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué pintor neerlandés de los siglos XV y XVI creó el célebre tríptico fantástico y alegórico 'El jardín de las delicias', conservado en el Museo del Prado?",
+    "respuestaCorrecta": "El Bosco (Hieronymus Bosch)",
+    "opcionesIncorrectas": [
+      "Pieter Bruegel el Viejo",
+      "Jan van Eyck",
+      "Alberto Durero",
+      "Rogier van der Weyden",
+      "Hans Holbein el Joven",
+      "Lucas Cranach el Viejo",
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Peter Paul Rubens"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué artista japonés del período Edo creó la célebre xilografía 'La gran ola de Kanagawa', perteneciente a la serie 'Treinta y seis vistas del monte Fuji'?",
+    "respuestaCorrecta": "Katsushika Hokusai",
+    "opcionesIncorrectas": [
+      "Utagawa Hiroshige",
+      "Kitagawa Utamaro",
+      "Tōshūsai Sharaku",
+      "Utagawa Kuniyoshi",
+      "Tsukioka Yoshitoshi",
+      "Ogata Kōrin",
+      "Sesshū Tōyō",
+      "Suzuki Harunobu",
+      "Hasui Kawase"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué técnica pictórica renacentista, cuyo nombre en italiano significa 'ahumado' y fue perfeccionada por Leonardo da Vinci, consiste en difuminar contornos y transiciones entre luz y sombra?",
+    "respuestaCorrecta": "Sfumato",
+    "opcionesIncorrectas": [
+      "Claroscuro",
+      "Tenebrismo",
+      "Trampantojo",
+      "Impasto",
+      "Puntillismo",
+      "Fresco",
+      "Grisalla",
+      "Esgrafiado",
+      "Aguafuerte"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué arquitecto renacentista italiano diseñó la colosal cúpula de ladrillo de la Catedral de Santa María del Fiore en Florencia?",
+    "respuestaCorrecta": "Filippo Brunelleschi",
+    "opcionesIncorrectas": [
+      "Donato Bramante",
+      "Leon Battista Alberti",
+      "Andrea Palladio",
+      "Miguel Ángel",
+      "Gian Lorenzo Bernini",
+      "Francesco Borromini",
+      "Giotto di Bondone",
+      "Giorgio Vasari",
+      "Lorenzo Ghiberti"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué arquitecto brasileño, referente del modernismo latinoamericano, diseñó los principales edificios cívicos de Brasilia, como la Catedral Metropolitana y el Congreso Nacional?",
+    "respuestaCorrecta": "Oscar Niemeyer",
+    "opcionesIncorrectas": [
+      "Lúcio Costa",
+      "Roberto Burle Marx",
+      "Paulo Mendes da Rocha",
+      "Luis Barragán",
+      "Le Corbusier",
+      "Clorindo Testa",
+      "César Pelli",
+      "Rogelio Salmona",
+      "Lina Bo Bardi"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el famoso complejo monumental de templos en Camboya, construido originalmente en el siglo XII como templo hindú dedicado a Visnú y hoy el mayor recinto religioso del mundo?",
+    "respuestaCorrecta": "Angkor Wat",
+    "opcionesIncorrectas": [
+      "Borobudur",
+      "Bagan",
+      "Prambanan",
+      "Hampi",
+      "Ellora",
+      "Ajanta",
+      "Khajuraho",
+      "Sukhothai",
+      "Ayutthaya"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué término japonés, identificado científicamente en 1908 por el químico Kikunae Ikeda, designa al quinto sabor básico asociado al glutamato?",
+    "respuestaCorrecta": "Umami",
+    "opcionesIncorrectas": [
+      "Dashi",
+      "Koji",
+      "Miso",
+      "Sabi",
+      "Wabi",
+      "Shio",
+      "Tare",
+      "Matcha",
+      "Mirin"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué fruta tropical del sudeste asiático, famosa por su cáscara espinosa y su olor extremadamente intenso, es conocida popularmente como 'el rey de las frutas'?",
+    "respuestaCorrecta": "Durián",
+    "opcionesIncorrectas": [
+      "Yaca (jackfruit)",
+      "Mangostán",
+      "Rambután",
+      "Lichi",
+      "Pitahaya",
+      "Carambola",
+      "Longan",
+      "Salak",
+      "Chirimoya"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Con qué tipo de leche se elabora obligatoriamente el auténtico queso azul Roquefort según su Denominación de Origen Protegida francesa?",
+    "respuestaCorrecta": "Leche de oveja",
+    "opcionesIncorrectas": [
+      "Leche de vaca",
+      "Leche de cabra",
+      "Leche de búfala",
+      "Leche de yegua",
+      "Leche de camella",
+      "Leche de yak",
+      "Leche de reno",
+      "Leche de burra",
+      "Leche de llama"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "En la mitología mesopotámica, ¿cómo se llama el legendario rey de Uruk protagonista del poema épico más antiguo conservado de la humanidad?",
+    "respuestaCorrecta": "Gilgamesh",
+    "opcionesIncorrectas": [
+      "Enkidu",
+      "Marduk",
+      "Hammurabi",
+      "Sargón",
+      "Shamash",
+      "Enlil",
+      "Nabucodonosor",
+      "Tiamat",
+      "Anu"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "En la mitología mexica (azteca), ¿qué deidad asociada al viento, la sabiduría y el aprendizaje es representada como una 'serpiente emplumada'?",
+    "respuestaCorrecta": "Quetzalcóatl",
+    "opcionesIncorrectas": [
+      "Huitzilopochtli",
+      "Tezcatlipoca",
+      "Tláloc",
+      "Coatlicue",
+      "Xipe Tótec",
+      "Tonatiuh",
+      "Mictlantecuhtli",
+      "Xochiquétzal",
+      "Chalchiuhtlicue"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "En la mitología griega, ¿cómo se llamaba el barquero encargado de trasladar las almas de los difuntos a través del río Aqueronte o Estigia hacia el Hades a cambio de un óbolo?",
+    "respuestaCorrecta": "Caronte",
+    "opcionesIncorrectas": [
+      "Tánatos",
+      "Orfeo",
+      "Minos",
+      "Radamantis",
+      "Éaco",
+      "Hipnos",
+      "Morfeo",
+      "Sísifo",
+      "Tántalo"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué alfabeto coreano, diseñado por eruditos bajo el rey Sejong el Grande en el siglo XV, se caracteriza porque la forma de sus consonantes imita la posición de los órganos del habla?",
+    "respuestaCorrecta": "Hangul",
+    "opcionesIncorrectas": [
+      "Hiragana",
+      "Katakana",
+      "Kanji",
+      "Devanagari",
+      "Cirílico",
+      "Glagolítico",
+      "Cuneiforme",
+      "Lineal B",
+      "Georgiano"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué lengua europea hablada en el norte de España y el suroeste de Francia es considerada una 'lengua aislada', sin parentesco demostrado con la familia indoeuropea ni con ninguna otra lengua viva?",
+    "respuestaCorrecta": "Euskera (vasco)",
+    "opcionesIncorrectas": [
+      "Húngaro",
+      "Finés",
+      "Estonio",
+      "Catalán",
+      "Gallego",
+      "Maltés",
+      "Albanés",
+      "Bretón",
+      "Irlandés"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué matemática británica del siglo XIX escribió notas sobre la Máquina Analítica de Charles Babbage que incluyen lo que se reconoce históricamente como el primer algoritmo diseñado para ser procesado por una máquina?",
+    "respuestaCorrecta": "Ada Lovelace",
+    "opcionesIncorrectas": [
+      "Grace Hopper",
+      "Margaret Hamilton",
+      "Hedy Lamarr",
+      "Katherine Johnson",
+      "Emmy Noether",
+      "Sophie Germain",
+      "Mary Somerville",
+      "Radia Perlman",
+      "Frances Allen"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué ingeniero de software finlandés-estadounidense creó en 1991 el núcleo del sistema operativo Linux y posteriormente el sistema de control de versiones Git?",
+    "respuestaCorrecta": "Linus Torvalds",
+    "opcionesIncorrectas": [
+      "Richard Stallman",
+      "Ken Thompson",
+      "Dennis Ritchie",
+      "Guido van Rossum",
+      "Bjarne Stroustrup",
+      "James Gosling",
+      "Brian Kernighan",
+      "Brendan Eich",
+      "Anders Hejlsberg"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué ajedrecista austriaco-estadounidense se convirtió en 1886 en el primer campeón mundial oficial de ajedrez al derrotar a Johannes Zukertort?",
+    "respuestaCorrecta": "Wilhelm Steinitz",
+    "opcionesIncorrectas": [
+      "Emanuel Lasker",
+      "José Raúl Capablanca",
+      "Alexander Alekhine",
+      "Paul Morphy",
+      "Mijaíl Botvínnik",
+      "Bobby Fischer",
+      "Garri Kaspárov",
+      "Anatoli Kárpov",
+      "Adolf Anderssen"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el milenario juego de mesa estratégico originario de China que se juega con piedras blancas y negras sobre las intersecciones de una cuadrícula estándar de 19x19?",
+    "respuestaCorrecta": "Go",
+    "opcionesIncorrectas": [
+      "Shogi",
+      "Xiangqi",
+      "Mahjong",
+      "Backgammon",
+      "Mancala",
+      "Othello",
+      "Damas chinas",
+      "Senet",
+      "Hnefatafl"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué empresa estadounidense, creadora en 1963 del célebre sistema estandarizado de identificación cromática usado en diseño e imprenta, anuncia cada año su 'Color del Año'?",
+    "respuestaCorrecta": "Pantone",
+    "opcionesIncorrectas": [
+      "CMYK",
+      "RAL",
+      "NCS",
+      "Adobe",
+      "Kodak",
+      "Xerox",
+      "Munsell",
+      "Crayola",
+      "Faber-Castell"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué significan originalmente las siglas de la marca sueca de muebles IKEA, fundada por Ingvar Kamprad?",
+    "respuestaCorrecta": "Ingvar Kamprad Elmtaryd Agunnaryd",
+    "opcionesIncorrectas": [
+      "Industria Kópenhamn Estocolmo Arquitectura",
+      "Innovación, Calidad, Estilo y Ahorro",
+      "Ingvar Kamprad Estocolmo Almacenes",
+      "Internacional Kitchen Equipment Association",
+      "Ingvar Kamprad Europa Accesorios",
+      "Interiorismo Escandinavo Kalmar Almacén",
+      "Ingvar Kamprad Eksjö Arquitectura",
+      "Industria Escandinava de Diseño y Hogar",
+      "Ingvar Kamprad Enskede Artículos"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se denomina el sistema internacional estandarizado de 13 dígitos utilizado mundialmente desde 2007 para identificar de forma única cada edición de un libro publicado?",
+    "respuestaCorrecta": "ISBN",
+    "opcionesIncorrectas": [
+      "ISSN",
+      "ISRC",
+      "DOI",
+      "EAN",
+      "UPC",
+      "ISMN",
+      "ORCID",
+      "ASCII",
+      "SWIFT"
+    ]
+  },
+  {
+    "id": "cul_prox_dificil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año realizaron los hermanos Auguste y Louis Lumière la primera proyección pública y de pago de su cinematógrafo en París?",
+    "respuestaCorrecta": 1895,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó 'El ciudadano' (Citizen Kane), la célebre ópera prima dirigida y protagonizada por Orson Welles?",
+    "respuestaCorrecta": 1941,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos premios Óscar competitivos ganó Walt Disney a lo largo de su carrera, manteniendo el récord histórico individual?",
+    "respuestaCorrecta": 22,
+    "margenTolerancia": 6,
+    "unidad": "premios"
+  },
+  {
+    "id": "cul_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó la 'Novena Sinfonía' de Ludwig van Beethoven en el Teatro de la Puerta de Carintia en Viena?",
+    "respuestaCorrecta": 1824,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas obras numeradas abarca el catálogo Köchel tradicional de Wolfgang Amadeus Mozart hasta su célebre Réquiem (K. 626)?",
+    "respuestaCorrecta": 626,
+    "margenTolerancia": 160,
+    "unidad": "obras"
+  },
+  {
+    "id": "cul_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la frecuencia estándar internacional en hercios (Hz) a la que se afina la nota 'La central' (A4) en la música occidental moderna según la norma ISO 16?",
+    "respuestaCorrecta": 440,
+    "margenTolerancia": 100,
+    "unidad": "hercios"
+  },
+  {
+    "id": "cul_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se publicó en Londres el 'First Folio', la primera edición recopilatoria de las obras teatrales de William Shakespeare?",
+    "respuestaCorrecta": 1623,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos cantos en total conforman 'La Divina Comedia' de Dante Alighieri (sumando Infierno, Purgatorio y Paraíso)?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 25,
+    "unidad": "cantos"
+  },
+  {
+    "id": "cul_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se publicó por primera vez la célebre novela 'Moby-Dick' de Herman Melville?",
+    "respuestaCorrecta": 1851,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año publicó Franz Kafka por primera vez su célebre relato 'La metamorfosis'?",
+    "respuestaCorrecta": 1915,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año fue robada la Mona Lisa del Museo del Louvre por el empleado italiano Vincenzo Peruggia?",
+    "respuestaCorrecta": 1911,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año fundó Walter Gropius la influyente escuela de arquitectura, diseño y arte 'Bauhaus' en Weimar, Alemania?",
+    "respuestaCorrecta": 1919,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se inauguró el Museo Guggenheim de Bilbao, diseñado por el arquitecto Frank Gehry?",
+    "respuestaCorrecta": 1997,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se inauguró oficialmente el edificio actual del Teatro Colón de Buenos Aires?",
+    "respuestaCorrecta": 1908,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año comenzó la construcción de la Catedral de Notre-Dame de París?",
+    "respuestaCorrecta": 1163,
+    "margenTolerancia": 60,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos metros mide la longitud del vano principal (distancia entre las dos torres principales) del puente Golden Gate en San Francisco?",
+    "respuestaCorrecta": 1280,
+    "margenTolerancia": 350,
+    "unidad": "metros"
+  },
+  {
+    "id": "cul_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se publicó por primera vez la famosa 'Guía Michelin' en Francia, originalmente pensada para automovilistas?",
+    "respuestaCorrecta": 1900,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué graduación alcohólica mínima en porcentaje de volumen debe tener un whisky escocés (Scotch Whisky) embotellado según la normativa legal del Reino Unido?",
+    "respuestaCorrecta": 40,
+    "margenTolerancia": 10,
+    "unidad": "por ciento"
+  },
+  {
+    "id": "cul_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos cantos (o libros) componen el poema épico 'La Odisea' atribuido a Homero?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 7,
+    "unidad": "cantos"
+  },
+  {
+    "id": "cul_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "Según la mitología del antiguo Egipto, ¿cuántos jueces (deidades asesoras de Maat) integraban el tribunal ante el cual el difunto declaraba su inocencia en el Juicio de Osiris?",
+    "respuestaCorrecta": 42,
+    "margenTolerancia": 12,
+    "unidad": "jueces"
+  },
+  {
+    "id": "cul_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas letras tiene actualmente el alfabeto cirílico ruso moderno?",
+    "respuestaCorrecta": 33,
+    "margenTolerancia": 8,
+    "unidad": "letras"
+  },
+  {
+    "id": "cul_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se fundó la Real Academia Española (RAE) en Madrid?",
+    "respuestaCorrecta": 1713,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se envió el primer mensaje a través de ARPANET (precursor directo de Internet) entre la UCLA y el Instituto de Investigación de Stanford?",
+    "respuestaCorrecta": 1969,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año lanzó Sony el primer reproductor portátil de casetes Walkman (modelo TPS-L2) en Japón?",
+    "respuestaCorrecta": 1979,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año derrotó la supercomputadora Deep Blue de IBM al campeón mundial de ajedrez Garri Kaspárov en un match oficial a seis partidas?",
+    "respuestaCorrecta": 1997,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas fichas con letras (incluyendo los dos comodines en blanco) trae un juego estándar internacional de Scrabble (en español o en inglés)?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 25,
+    "unidad": "fichas"
+  },
+  {
+    "id": "cul_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se disputó en Reikiavik el famoso 'Match del Siglo' del campeonato mundial de ajedrez entre Bobby Fischer y Borís Spaski?",
+    "respuestaCorrecta": 1972,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año creó el profesor húngaro Ernő Rubik el prototipo original del famoso Cubo de Rubik?",
+    "respuestaCorrecta": 1974,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año fundó Ole Kirk Christiansen el taller de carpintería que dio origen a la empresa LEGO?",
+    "respuestaCorrecta": 1932,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se publicó por primera vez el 'Libro Guinness de los Récords' en el Reino Unido?",
+    "respuestaCorrecta": 1955,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  }
+]

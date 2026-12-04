@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "mat_om_facil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el único número primo que además es par?",
+    "respuestaCorrecta": "2",
+    "opcionesIncorrectas": [
+      "0",
+      "1",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+    ]
+  },
+  {
+    "id": "mat_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama un polígono plano de ocho lados?",
+    "respuestaCorrecta": "Octágono",
+    "opcionesIncorrectas": [
+      "Pentágono",
+      "Hexágono",
+      "Heptágono",
+      "Eneágono",
+      "Decágono",
+      "Dodecágono",
+      "Trapecio",
+      "Rombo",
+      "Cuadrilátero"
+    ]
+  },
+  {
+    "id": "mat_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el triángulo que tiene sus tres lados de exactamente la misma longitud?",
+    "respuestaCorrecta": "Equilátero",
+    "opcionesIncorrectas": [
+      "Isósceles",
+      "Escaleno",
+      "Rectángulo",
+      "Obtusángulo",
+      "Acutángulo",
+      "Oblicuángulo",
+      "Romboide",
+      "Trapezoide",
+      "Paralelogramo"
+    ]
+  },
+  {
+    "id": "mat_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "En una fracción como 3/4, ¿cómo se llama el número que se escribe arriba de la línea?",
+    "respuestaCorrecta": "Numerador",
+    "opcionesIncorrectas": [
+      "Denominador",
+      "Divisor",
+      "Cociente",
+      "Residuo",
+      "Factor",
+      "Exponente",
+      "Radicando",
+      "Sumando",
+      "Minuendo"
+    ]
+  },
+  {
+    "id": "mat_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el nombre del segmento que une el centro de un círculo con cualquier punto de su circunferencia?",
+    "respuestaCorrecta": "Radio",
+    "opcionesIncorrectas": [
+      "Diámetro",
+      "Cuerda",
+      "Tangente",
+      "Secante",
+      "Arco",
+      "Perímetro",
+      "Apotema",
+      "Diagonal",
+      "Mediana"
+    ]
+  },
+  {
+    "id": "mat_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué letra griega representa la razón entre la longitud de una circunferencia y su diámetro (aproximadamente 3,14)?",
+    "respuestaCorrecta": "Pi (π)",
+    "opcionesIncorrectas": [
+      "Alfa (α)",
+      "Beta (β)",
+      "Gamma (γ)",
+      "Delta (δ)",
+      "Sigma (σ)",
+      "Omega (ω)",
+      "Theta (θ)",
+      "Lambda (λ)",
+      "Épsilon (ε)"
+    ]
+  },
+  {
+    "id": "mat_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama un ángulo que mide exactamente 90 grados?",
+    "respuestaCorrecta": "Ángulo recto",
+    "opcionesIncorrectas": [
+      "Ángulo agudo",
+      "Ángulo obtuso",
+      "Ángulo llano",
+      "Ángulo completo",
+      "Ángulo nulo",
+      "Ángulo cóncavo",
+      "Ángulo reflejo",
+      "Ángulo complementario",
+      "Ángulo suplementario"
+    ]
+  },
+  {
+    "id": "mat_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el resultado de multiplicar cualquier número real por cero?",
+    "respuestaCorrecta": "0",
+    "opcionesIncorrectas": [
+      "1",
+      "El mismo número",
+      "-1",
+      "Infinito",
+      "10",
+      "El doble del número",
+      "La mitad del número",
+      "Indefinido",
+      "El opuesto del número"
+    ]
+  },
+  {
+    "id": "mat_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "En un triángulo rectángulo, ¿cómo se llama el lado más largo, ubicado frente al ángulo de 90 grados?",
+    "respuestaCorrecta": "Hipotenusa",
+    "opcionesIncorrectas": [
+      "Cateto",
+      "Altura",
+      "Mediana",
+      "Bisectriz",
+      "Apotema",
+      "Base",
+      "Diagonal",
+      "Arista",
+      "Generatriz"
+    ]
+  },
+  {
+    "id": "mat_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué nombre recibe el resultado de una división?",
+    "respuestaCorrecta": "Cociente",
+    "opcionesIncorrectas": [
+      "Producto",
+      "Residuo",
+      "Dividendo",
+      "Divisor",
+      "Diferencia",
+      "Sumando",
+      "Factor",
+      "Potencia",
+      "Módulo"
+    ]
+  },
+  {
+    "id": "mat_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se denomina una recta que corta a otra formando cuatro ángulos de 90 grados?",
+    "respuestaCorrecta": "Perpendicular",
+    "opcionesIncorrectas": [
+      "Paralela",
+      "Oblicua",
+      "Tangente",
+      "Coincidente",
+      "Asíntota",
+      "Alabeada",
+      "Curva",
+      "Espiral",
+      "Horizontal"
+    ]
+  },
+  {
+    "id": "mat_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál de los siguientes números enteros es un número primo?",
+    "respuestaCorrecta": "17",
+    "opcionesIncorrectas": [
+      "15",
+      "21",
+      "27",
+      "33",
+      "39",
+      "49",
+      "51",
+      "57",
+      "63"
+    ]
+  },
+  {
+    "id": "mat_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la fracción irreducible equivalente al 25%?",
+    "respuestaCorrecta": "1/4",
+    "opcionesIncorrectas": [
+      "1/2",
+      "1/3",
+      "1/5",
+      "1/8",
+      "2/5",
+      "3/4",
+      "2/3",
+      "3/8",
+      "1/6"
+    ]
+  },
+  {
+    "id": "mat_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué filósofo y matemático griego da nombre al famoso teorema sobre los lados de un triángulo rectángulo (a² + b² = c²)?",
+    "respuestaCorrecta": "Pitágoras",
+    "opcionesIncorrectas": [
+      "Arquímedes",
+      "Euclides",
+      "Tales de Mileto",
+      "Aristóteles",
+      "Platón",
+      "Eratóstenes",
+      "Hipatia",
+      "Herón de Alejandría",
+      "Apolonio"
+    ]
+  },
+  {
+    "id": "mat_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el contorno o la suma de las longitudes de todos los lados de una figura plana?",
+    "respuestaCorrecta": "Perímetro",
+    "opcionesIncorrectas": [
+      "Área",
+      "Volumen",
+      "Superficie",
+      "Diámetro",
+      "Diagonal",
+      "Apotema",
+      "Altura",
+      "Radio",
+      "Vértice"
+    ]
+  },
+  {
+    "id": "mat_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué figura geométrica tridimensional tiene forma de dado clásico con seis caras cuadradas iguales?",
+    "respuestaCorrecta": "Cubo",
+    "opcionesIncorrectas": [
+      "Esfera",
+      "Cilindro",
+      "Cono",
+      "Pirámide",
+      "Tetraedro",
+      "Octaedro",
+      "Prisma triangular",
+      "Dodecaedro",
+      "Icosaedro"
+    ]
+  },
+  {
+    "id": "mat_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué número sigue lógicamente en la secuencia de múltiplos de 7: 7, 14, 21, 28, ...?",
+    "respuestaCorrecta": "35",
+    "opcionesIncorrectas": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "37",
+      "38",
+      "40",
+      "42",
+      "49"
+    ]
+  },
+  {
+    "id": "mat_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "En el sistema de numeración romana, ¿qué valor representa la letra L?",
+    "respuestaCorrecta": "50",
+    "opcionesIncorrectas": [
+      "5",
+      "10",
+      "25",
+      "40",
+      "60",
+      "100",
+      "200",
+      "500",
+      "1000"
+    ]
+  },
+  {
+    "id": "mat_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama un ángulo que mide más de 0 grados y menos de 90 grados?",
+    "respuestaCorrecta": "Ángulo agudo",
+    "opcionesIncorrectas": [
+      "Ángulo recto",
+      "Ángulo obtuso",
+      "Ángulo llano",
+      "Ángulo completo",
+      "Ángulo cóncavo",
+      "Ángulo nulo",
+      "Ángulo perigonal",
+      "Ángulo suplementario",
+      "Ángulo reflejo"
+    ]
+  },
+  {
+    "id": "mat_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué operación matemática es la inversa directa de elevar al cuadrado para números positivos?",
+    "respuestaCorrecta": "Raíz cuadrada",
+    "opcionesIncorrectas": [
+      "Multiplicación",
+      "División",
+      "Resta",
+      "Suma",
+      "Factorial",
+      "Valor absoluto",
+      "Porcentaje",
+      "Módulo",
+      "Redondeo"
+    ]
+  },
+  {
+    "id": "mat_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el cuadrilátero que tiene sus cuatro lados iguales pero cuyos ángulos no necesariamente son rectos?",
+    "respuestaCorrecta": "Rombo",
+    "opcionesIncorrectas": [
+      "Rectángulo",
+      "Trapecio",
+      "Trapezoide",
+      "Pentágono",
+      "Hexágono",
+      "Triángulo",
+      "Deltoide",
+      "Semicírculo",
+      "Elipse"
+    ]
+  },
+  {
+    "id": "mat_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el elemento neutro de la multiplicación en los números reales?",
+    "respuestaCorrecta": "1",
+    "opcionesIncorrectas": [
+      "0",
+      "-1",
+      "2",
+      "10",
+      "0,5",
+      "100",
+      "Infinito",
+      "Pi",
+      "-10"
+    ]
+  },
+  {
+    "id": "mat_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué nombre recibe el valor que aparece más veces dentro de un conjunto de datos estadísticos?",
+    "respuestaCorrecta": "Moda",
+    "opcionesIncorrectas": [
+      "Media",
+      "Mediana",
+      "Rango",
+      "Varianza",
+      "Desviación",
+      "Promedio",
+      "Cuartil",
+      "Percentil",
+      "Frecuencia"
+    ]
+  },
+  {
+    "id": "mat_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el valor de 2 elevado a la quinta potencia (2⁵)?",
+    "respuestaCorrecta": "32",
+    "opcionesIncorrectas": [
+      "10",
+      "16",
+      "24",
+      "25",
+      "30",
+      "36",
+      "48",
+      "64",
+      "128"
+    ]
+  },
+  {
+    "id": "mat_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el polígono plano que tiene exactamente cinco lados?",
+    "respuestaCorrecta": "Pentágono",
+    "opcionesIncorrectas": [
+      "Triángulo",
+      "Cuadrilátero",
+      "Hexágono",
+      "Heptágono",
+      "Octágono",
+      "Eneágono",
+      "Decágono",
+      "Dodecágono",
+      "Trapecio"
+    ]
+  },
+  {
+    "id": "mat_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué clasificación numérica corresponde específicamente el número -7?",
+    "respuestaCorrecta": "Entero negativo",
+    "opcionesIncorrectas": [
+      "Número natural",
+      "Número primo positivo",
+      "Número irracional",
+      "Número imaginario",
+      "Decimal periódico",
+      "Número compuesto positivo",
+      "Número trascendente",
+      "Número complejo puro",
+      "Entero par positivo"
+    ]
+  },
+  {
+    "id": "mat_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "En el plano cartesiano, ¿cómo se llama el punto donde se cruzan el eje X y el eje Y, con coordenadas (0, 0)?",
+    "respuestaCorrecta": "Origen",
+    "opcionesIncorrectas": [
+      "Vértice",
+      "Foco",
+      "Centroide",
+      "Abscisa",
+      "Ordenada",
+      "Cuadrante",
+      "Polo norte",
+      "Asíntota",
+      "Pendiente"
+    ]
+  },
+  {
+    "id": "mat_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué instrumento de geometría se utiliza habitualmente para medir ángulos en grados?",
+    "respuestaCorrecta": "Transportador",
+    "opcionesIncorrectas": [
+      "Compás",
+      "Escuadra",
+      "Regla T",
+      "Escalímetro",
+      "Calibre",
+      "Micrómetro",
+      "Ábaco",
+      "Plomada",
+      "Nivel de burbuja"
+    ]
+  },
+  {
+    "id": "mat_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama la propiedad matemática que indica que cambiar el orden de los factores no altera el producto (a × b = b × a)?",
+    "respuestaCorrecta": "Propiedad conmutativa",
+    "opcionesIncorrectas": [
+      "Propiedad asociativa",
+      "Propiedad distributiva",
+      "Propiedad clausurativa",
+      "Propiedad reflexiva",
+      "Propiedad transitiva",
+      "Propiedad absorbente",
+      "Propiedad simétrica",
+      "Propiedad cancelativa",
+      "Propiedad idempotente"
+    ]
+  },
+  {
+    "id": "mat_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el resultado de calcular el 10% de 250?",
+    "respuestaCorrecta": "25",
+    "opcionesIncorrectas": [
+      "2,5",
+      "10",
+      "15",
+      "20",
+      "30",
+      "35",
+      "40",
+      "50",
+      "225"
+    ]
+  },
+  {
+    "id": "mat_prox_facil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos grados suman siempre los ángulos interiores de cualquier triángulo en geometría euclidiana?",
+    "respuestaCorrecta": 180,
+    "margenTolerancia": 45,
+    "unidad": "grados"
+  },
+  {
+    "id": "mat_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos grados tiene una vuelta completa alrededor de una circunferencia?",
+    "respuestaCorrecta": 360,
+    "margenTolerancia": 90,
+    "unidad": "grados"
+  },
+  {
+    "id": "mat_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el resultado de multiplicar 12 por 12?",
+    "respuestaCorrecta": 144,
+    "margenTolerancia": 35,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas caras cuadradas tiene un cubo?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 4,
+    "unidad": "caras"
+  },
+  {
+    "id": "mat_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos lados tiene un decágono?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 4,
+    "unidad": "lados"
+  },
+  {
+    "id": "mat_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos segundos hay exactamente en una hora completa?",
+    "respuestaCorrecta": 3600,
+    "margenTolerancia": 900,
+    "unidad": "segundos"
+  },
+  {
+    "id": "mat_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el área, en centímetros cuadrados, de un rectángulo que mide 15 cm de base por 8 cm de altura?",
+    "respuestaCorrecta": 120,
+    "margenTolerancia": 30,
+    "unidad": "cm²"
+  },
+  {
+    "id": "mat_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos minutos hay exactamente en un día completo de 24 horas?",
+    "respuestaCorrecta": 1440,
+    "margenTolerancia": 350,
+    "unidad": "minutos"
+  },
+  {
+    "id": "mat_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos metros equivalen exactamente a 1 kilómetro?",
+    "respuestaCorrecta": 1000,
+    "margenTolerancia": 300,
+    "unidad": "metros"
+  },
+  {
+    "id": "mat_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el resultado de sumar todos los números enteros del 1 al 10 inclusive?",
+    "respuestaCorrecta": 55,
+    "margenTolerancia": 15,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas aristas tiene un cubo?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "aristas"
+  },
+  {
+    "id": "mat_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el perímetro, en metros, de un cuadrado cuyo lado mide 18 metros?",
+    "respuestaCorrecta": 72,
+    "margenTolerancia": 20,
+    "unidad": "metros"
+  },
+  {
+    "id": "mat_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuánto es el 50% de 340?",
+    "respuestaCorrecta": 170,
+    "margenTolerancia": 40,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la raíz cuadrada positiva de 81?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos grados mide cada ángulo interior de un triángulo equilátero?",
+    "respuestaCorrecta": 60,
+    "margenTolerancia": 20,
+    "unidad": "grados"
+  },
+  {
+    "id": "mat_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuánto vale 3 elevado a la cuarta potencia (3⁴)?",
+    "respuestaCorrecta": 81,
+    "margenTolerancia": 25,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el valor en nuestro sistema decimal del número romano XC?",
+    "respuestaCorrecta": 90,
+    "margenTolerancia": 25,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el área, en metros cuadrados, de un triángulo que tiene 14 metros de base y 10 metros de altura?",
+    "respuestaCorrecta": 70,
+    "margenTolerancia": 20,
+    "unidad": "m²"
+  },
+  {
+    "id": "mat_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos números primos existen entre el 1 y el 20 inclusive?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "números primos"
+  },
+  {
+    "id": "mat_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el resultado exacto de la operación 15 × 4 + 20?",
+    "respuestaCorrecta": 80,
+    "margenTolerancia": 20,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el volumen, en centímetros cúbicos, de un cubo cuya arista mide 5 centímetros?",
+    "respuestaCorrecta": 125,
+    "margenTolerancia": 35,
+    "unidad": "cm³"
+  },
+  {
+    "id": "mat_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el promedio (media aritmética) de los cuatro números 10, 20, 30 y 40?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 8,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el cociente exacto de dividir 540 entre 12?",
+    "respuestaCorrecta": 45,
+    "margenTolerancia": 12,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "Si una docena equivale a 12 unidades, ¿cuántas unidades hay en 7 docenas?",
+    "respuestaCorrecta": 84,
+    "margenTolerancia": 20,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el valor de x en la ecuación lineal 2x + 6 = 40?",
+    "respuestaCorrecta": 17,
+    "margenTolerancia": 6,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos centímetros equivalen exactamente a 3,5 metros?",
+    "respuestaCorrecta": 350,
+    "margenTolerancia": 80,
+    "unidad": "cm"
+  },
+  {
+    "id": "mat_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el resultado de calcular 2 elevado a la sexta potencia (2⁶)?",
+    "respuestaCorrecta": 64,
+    "margenTolerancia": 20,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuánto es el 20% de 450?",
+    "respuestaCorrecta": 90,
+    "margenTolerancia": 25,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "Si un tren viaja a velocidad constante de 80 km/h durante 3 horas y media, ¿cuántos kilómetros recorre en total?",
+    "respuestaCorrecta": 280,
+    "margenTolerancia": 70,
+    "unidad": "km"
+  },
+  {
+    "id": "mat_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el mínimo común múltiplo (MCM) de 6 y 8?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 8,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_om_normal_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el valor exacto del seno de 30 grados (sen 30°)?",
+    "respuestaCorrecta": "0,5",
+    "opcionesIncorrectas": [
+      "0",
+      "1",
+      "0,25",
+      "0,75",
+      "0,866",
+      "0,707",
+      "2",
+      "-0,5",
+      "0,3"
+    ]
+  },
+  {
+    "id": "mat_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué matemático de la Antigüedad escribió 'Los Elementos', la obra fundacional de la geometría clásica?",
+    "respuestaCorrecta": "Euclides",
+    "opcionesIncorrectas": [
+      "Pitágoras",
+      "Arquímedes",
+      "Tales de Mileto",
+      "Apolonio de Perga",
+      "Diofanto",
+      "Eratóstenes",
+      "Ptolomeo",
+      "Herón de Alejandría",
+      "Hiparco"
+    ]
+  },
+  {
+    "id": "mat_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "En la sucesión de Fibonacci (1, 1, 2, 3, 5, 8, 13, 21, 34, ...), ¿qué número sigue inmediatamente después del 34?",
+    "respuestaCorrecta": "55",
+    "opcionesIncorrectas": [
+      "42",
+      "45",
+      "47",
+      "48",
+      "50",
+      "52",
+      "54",
+      "56",
+      "68"
+    ]
+  },
+  {
+    "id": "mat_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el valor del factorial de 5 (5!)?",
+    "respuestaCorrecta": "120",
+    "opcionesIncorrectas": [
+      "15",
+      "25",
+      "60",
+      "100",
+      "125",
+      "150",
+      "240",
+      "360",
+      "720"
+    ]
+  },
+  {
+    "id": "mat_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la fórmula para calcular el área de un círculo de radio r?",
+    "respuestaCorrecta": "π × r²",
+    "opcionesIncorrectas": [
+      "2 × π × r",
+      "π × r",
+      "2 × π × r²",
+      "π × r³",
+      "4 × π × r²",
+      "π × r / 2",
+      "(4/3) × π × r³",
+      "r² / π",
+      "2 × r²"
+    ]
+  },
+  {
+    "id": "mat_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tipo de número real es la raíz cuadrada de 2 (√2)?",
+    "respuestaCorrecta": "Número irracional",
+    "opcionesIncorrectas": [
+      "Número racional",
+      "Número entero",
+      "Número natural",
+      "Número imaginario",
+      "Número primo",
+      "Número perfecto",
+      "Número decimal exacto",
+      "Decimal periódico puro",
+      "Entero negativo"
+    ]
+  },
+  {
+    "id": "mat_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "Al lanzar dos dados estándar de seis caras al mismo tiempo, ¿cuál es la suma más probable de obtener?",
+    "respuestaCorrecta": "7",
+    "opcionesIncorrectas": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "id": "mat_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué matemático y filósofo francés del siglo XVII introdujo el sistema de coordenadas cartesianas que une el álgebra y la geometría?",
+    "respuestaCorrecta": "René Descartes",
+    "opcionesIncorrectas": [
+      "Blaise Pascal",
+      "Pierre de Fermat",
+      "Évariste Galois",
+      "Joseph-Louis Lagrange",
+      "Pierre-Simon Laplace",
+      "Augustin-Louis Cauchy",
+      "Henri Poincaré",
+      "Jean le Rond d'Alembert",
+      "Joseph Fourier"
+    ]
+  },
+  {
+    "id": "mat_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el valor del logaritmo en base 10 de 1000 (log₁₀ 1000)?",
+    "respuestaCorrecta": "3",
+    "opcionesIncorrectas": [
+      "0,3",
+      "1",
+      "2",
+      "4",
+      "5",
+      "10",
+      "30",
+      "100",
+      "1000"
+    ]
+  },
+  {
+    "id": "mat_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el famoso método antiguo diseñado para encontrar todos los números primos menores que un límite dado tachando múltiplos?",
+    "respuestaCorrecta": "Criba de Eratóstenes",
+    "opcionesIncorrectas": [
+      "Algoritmo de Euclides",
+      "Triángulo de Pascal",
+      "Teorema de Pitágoras",
+      "Espiral de Arquímedes",
+      "Conjetura de Goldbach",
+      "Paradoja de Zenón",
+      "Sucesión de Fibonacci",
+      "Regla de Ruffini",
+      "Teorema de Tales"
+    ]
+  },
+  {
+    "id": "mat_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué valor aproximado (a tres decimales) tiene el número áureo (φ), también conocido como razón dorada?",
+    "respuestaCorrecta": "1,618",
+    "opcionesIncorrectas": [
+      "3,142",
+      "2,718",
+      "1,414",
+      "1,732",
+      "2,236",
+      "0,577",
+      "1,202",
+      "2,503",
+      "1,303"
+    ]
+  },
+  {
+    "id": "mat_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la derivada de la función f(x) = x³ respecto de x?",
+    "respuestaCorrecta": "3x²",
+    "opcionesIncorrectas": [
+      "x²",
+      "3x",
+      "2x³",
+      "3x³",
+      "x⁴ / 4",
+      "6x",
+      "x³ / 3",
+      "2x²",
+      "3x⁴"
+    ]
+  },
+  {
+    "id": "mat_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la curva cónica cerrada con dos focos donde la suma de las distancias de cualquier punto a ambos focos es constante?",
+    "respuestaCorrecta": "Elipse",
+    "opcionesIncorrectas": [
+      "Parábola",
+      "Hipérbola",
+      "Circunferencia",
+      "Espiral",
+      "Cicloide",
+      "Catenaria",
+      "Cardioide",
+      "Lemniscata",
+      "Sinusoide"
+    ]
+  },
+  {
+    "id": "mat_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué premio internacional es considerado comúnmente el equivalente al 'Premio Nobel de las Matemáticas' y se entrega cada cuatro años a matemáticos menores de 40 años?",
+    "respuestaCorrecta": "Medalla Fields",
+    "opcionesIncorrectas": [
+      "Premio Turing",
+      "Premio Abel",
+      "Premio Wolf",
+      "Medalla Copley",
+      "Premio Gauss",
+      "Premio Clay",
+      "Medalla Chern",
+      "Premio Ramanujan",
+      "Premio Euler"
+    ]
+  },
+  {
+    "id": "mat_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "Si en un triángulo rectángulo los catetos miden 6 cm y 8 cm, ¿cuánto mide su hipotenusa?",
+    "respuestaCorrecta": "10 cm",
+    "opcionesIncorrectas": [
+      "7 cm",
+      "9 cm",
+      "11 cm",
+      "12 cm",
+      "13 cm",
+      "14 cm",
+      "15 cm",
+      "16 cm",
+      "20 cm"
+    ]
+  },
+  {
+    "id": "mat_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué matemático alemán, apodado 'el príncipe de las matemáticas', se le atribuye la famosa anécdota infantil de sumar los números del 1 al 100 en pocos segundos?",
+    "respuestaCorrecta": "Carl Friedrich Gauss",
+    "opcionesIncorrectas": [
+      "Leonhard Euler",
+      "Bernhard Riemann",
+      "David Hilbert",
+      "Gottfried Wilhelm Leibniz",
+      "Georg Cantor",
+      "Kurt Gödel",
+      "Karl Weierstrass",
+      "Richard Dedekind",
+      "Felix Klein"
+    ]
+  },
+  {
+    "id": "mat_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos grados sexagesimales equivale exactamente un ángulo de π radianes?",
+    "respuestaCorrecta": "180°",
+    "opcionesIncorrectas": [
+      "45°",
+      "60°",
+      "90°",
+      "120°",
+      "240°",
+      "270°",
+      "300°",
+      "360°",
+      "540°"
+    ]
+  },
+  {
+    "id": "mat_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el arreglo triangular de números en el que cada valor es la suma de los dos situados directamente encima de él, utilizado para obtener coeficientes binomiales?",
+    "respuestaCorrecta": "Triángulo de Pascal",
+    "opcionesIncorrectas": [
+      "Triángulo de Sierpinski",
+      "Triángulo de Penrose",
+      "Triángulo de Herón",
+      "Triángulo de Fermat",
+      "Triángulo de Euclides",
+      "Triángulo de Pitágoras",
+      "Triángulo de Gauss",
+      "Triángulo de Euler",
+      "Triángulo de Descartes"
+    ]
+  },
+  {
+    "id": "mat_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "En trigonometría, ¿qué razón se define en un triángulo rectángulo como cateto opuesto dividido por cateto adyacente?",
+    "respuestaCorrecta": "Tangente",
+    "opcionesIncorrectas": [
+      "Seno",
+      "Coseno",
+      "Cotangente",
+      "Secante",
+      "Cosecante",
+      "Arcoseno",
+      "Arcocoseno",
+      "Hipotenusa",
+      "Seno hiperbólico"
+    ]
+  },
+  {
+    "id": "mat_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el valor de cualquier número real distinto de cero elevado a la potencia cero (por ejemplo, 7⁰)?",
+    "respuestaCorrecta": "1",
+    "opcionesIncorrectas": [
+      "0",
+      "7",
+      "-1",
+      "Infinito",
+      "0,7",
+      "10",
+      "Indefinido",
+      "49",
+      "-7"
+    ]
+  },
+  {
+    "id": "mat_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el poliedro regular (sólido platónico) que tiene 20 caras triangulares equiláteras?",
+    "respuestaCorrecta": "Icosaedro",
+    "opcionesIncorrectas": [
+      "Dodecaedro",
+      "Octaedro",
+      "Tetraedro",
+      "Hexaedro",
+      "Prisma decagonal",
+      "Pirámide pentagonal",
+      "Romboedro",
+      "Cuboctaedro",
+      "Trapezoedro"
+    ]
+  },
+  {
+    "id": "mat_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el máximo común divisor (MCD) de 36 y 48?",
+    "respuestaCorrecta": "12",
+    "opcionesIncorrectas": [
+      "3",
+      "4",
+      "6",
+      "8",
+      "9",
+      "16",
+      "18",
+      "24",
+      "144"
+    ]
+  },
+  {
+    "id": "mat_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "En una baraja inglesa estándar de 52 cartas (sin comodines), ¿cuál es la probabilidad exacta de sacar un As al extraer una carta al azar?",
+    "respuestaCorrecta": "1/13",
+    "opcionesIncorrectas": [
+      "1/52",
+      "1/26",
+      "1/4",
+      "1/12",
+      "1/10",
+      "1/8",
+      "4/13",
+      "1/2",
+      "2/13"
+    ]
+  },
+  {
+    "id": "mat_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué significado tiene el símbolo matemático '∈' en la teoría de conjuntos?",
+    "respuestaCorrecta": "Pertenece a",
+    "opcionesIncorrectas": [
+      "Está incluido en",
+      "Unión de conjuntos",
+      "Intersección de conjuntos",
+      "Conjunto vacío",
+      "Para todo",
+      "Existe al menos un",
+      "No es igual a",
+      "Implica lógicamente",
+      "Equivale a"
+    ]
+  },
+  {
+    "id": "mat_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la suma de los primeros cinco números primos (2, 3, 5, 7 y 11)?",
+    "respuestaCorrecta": "28",
+    "opcionesIncorrectas": [
+      "17",
+      "23",
+      "25",
+      "26",
+      "27",
+      "29",
+      "30",
+      "31",
+      "33"
+    ]
+  },
+  {
+    "id": "mat_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama un número natural que es igual a la suma de sus divisores propios positivos, como el 6 (1 + 2 + 3) o el 28?",
+    "respuestaCorrecta": "Número perfecto",
+    "opcionesIncorrectas": [
+      "Número abundante",
+      "Número deficiente",
+      "Número amigo",
+      "Primo de Mersenne",
+      "Número armónico",
+      "Número feliz",
+      "Número capicúa",
+      "Número de Carmichael",
+      "Número algebraico"
+    ]
+  },
+  {
+    "id": "mat_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se escribe el número decimal 13 en el sistema binario (base 2)?",
+    "respuestaCorrecta": "1101",
+    "opcionesIncorrectas": [
+      "1011",
+      "1110",
+      "1010",
+      "1100",
+      "1001",
+      "1111",
+      "10001",
+      "10110",
+      "0111"
+    ]
+  },
+  {
+    "id": "mat_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "En una ecuación cuadrática ax² + bx + c = 0, ¿cómo se llama la expresión b² - 4ac que determina cuántas raíces reales tiene?",
+    "respuestaCorrecta": "Discriminante",
+    "opcionesIncorrectas": [
+      "Determinante",
+      "Coeficiente principal",
+      "Término independiente",
+      "Polinomio característico",
+      "Residuo",
+      "Conjugado",
+      "Gradiente",
+      "Asintótico",
+      "Factor común"
+    ]
+  },
+  {
+    "id": "mat_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué constante matemática irracional, base de los logaritmos naturales, vale aproximadamente 2,71828?",
+    "respuestaCorrecta": "Número e (constante de Euler)",
+    "opcionesIncorrectas": [
+      "Número pi (π)",
+      "Número áureo (φ)",
+      "Constante de Planck (h)",
+      "Constante de Euler-Mascheroni (γ)",
+      "Raíz de 2 (√2)",
+      "Constante de Feigenbaum (δ)",
+      "Constante de Catalan (G)",
+      "Número tau (τ)",
+      "Unidad imaginaria (i)"
+    ]
+  },
+  {
+    "id": "mat_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el valor de x que satisface la ecuación exponencial 3ˣ = 81?",
+    "respuestaCorrecta": "4",
+    "opcionesIncorrectas": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "12",
+      "27"
+    ]
+  },
+  {
+    "id": "mat_prox_normal_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos números primos existen entre el 1 y el 100 inclusive?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 8,
+    "unidad": "números primos"
+  },
+  {
+    "id": "mat_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la suma de todos los números enteros del 1 al 100 inclusive?",
+    "respuestaCorrecta": 5050,
+    "margenTolerancia": 1200,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos grados suman los ángulos interiores de un pentágono convexo?",
+    "respuestaCorrecta": 540,
+    "margenTolerancia": 140,
+    "unidad": "grados"
+  },
+  {
+    "id": "mat_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el valor exacto del factorial de 6 (6!)?",
+    "respuestaCorrecta": 720,
+    "margenTolerancia": 200,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el duodécimo número de la sucesión de Fibonacci, comenzando con F₁ = 1, F₂ = 1, F₃ = 2, F₄ = 3, F₅ = 5, ...?",
+    "respuestaCorrecta": 144,
+    "margenTolerancia": 35,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas caras pentagonales tiene un dodecaedro regular?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "caras"
+  },
+  {
+    "id": "mat_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuánto vale 2 elevado a la décima potencia (2¹⁰)?",
+    "respuestaCorrecta": 1024,
+    "margenTolerancia": 250,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas diagonales en total pueden trazarse dentro de un hexágono convexo?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "diagonales"
+  },
+  {
+    "id": "mat_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el valor en sistema decimal del número binario 101010?",
+    "respuestaCorrecta": 42,
+    "margenTolerancia": 12,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos grados mide cada ángulo interior de un octágono regular?",
+    "respuestaCorrecta": 135,
+    "margenTolerancia": 30,
+    "unidad": "grados"
+  },
+  {
+    "id": "mat_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuánto mide la hipotenusa, en centímetros, de un triángulo rectángulo cuyos catetos miden 5 cm y 12 cm?",
+    "respuestaCorrecta": 13,
+    "margenTolerancia": 5,
+    "unidad": "cm"
+  },
+  {
+    "id": "mat_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el valor en sistema decimal del número romano CDXLIV?",
+    "respuestaCorrecta": 444,
+    "margenTolerancia": 100,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos sólidos platónicos (poliedros regulares convexos) existen en el espacio tridimensional?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "sólidos"
+  },
+  {
+    "id": "mat_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿De cuántas formas distintas (permutaciones) pueden ordenarse 4 libros diferentes en fila sobre un estante?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 8,
+    "unidad": "permutaciones"
+  },
+  {
+    "id": "mat_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la raíz cuadrada positiva de 625?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 8,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el volumen, en centímetros cúbicos, de un prisma rectangular que mide 12 cm de largo, 7 cm de ancho y 5 cm de alto?",
+    "respuestaCorrecta": 420,
+    "margenTolerancia": 100,
+    "unidad": "cm³"
+  },
+  {
+    "id": "mat_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se entregó por primera vez la Medalla Fields durante el Congreso Internacional de Matemáticos de Oslo?",
+    "respuestaCorrecta": 1936,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "mat_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos pares ordenados de resultados posibles existen al lanzar dos dados estándar de 6 caras?",
+    "respuestaCorrecta": 36,
+    "margenTolerancia": 10,
+    "unidad": "resultados"
+  },
+  {
+    "id": "mat_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el tercer número perfecto positivo (después del 6 y del 28)?",
+    "respuestaCorrecta": 496,
+    "margenTolerancia": 150,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el área, en centímetros cuadrados, de un rombo cuyas diagonales miden 16 cm y 12 cm?",
+    "respuestaCorrecta": 96,
+    "margenTolerancia": 25,
+    "unidad": "cm²"
+  },
+  {
+    "id": "mat_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el resultado de elevar 15 al cuadrado (15²)?",
+    "respuestaCorrecta": 225,
+    "margenTolerancia": 50,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos grados gira la aguja horaria de un reloj analógico clásico en 5 horas exactas?",
+    "respuestaCorrecta": 150,
+    "margenTolerancia": 35,
+    "unidad": "grados"
+  },
+  {
+    "id": "mat_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "Si un artículo que cuesta 800 dólares tiene un descuento del 15%, ¿cuál es su precio final en dólares?",
+    "respuestaCorrecta": 680,
+    "margenTolerancia": 150,
+    "unidad": "dólares"
+  },
+  {
+    "id": "mat_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas maneras distintas hay de elegir un comité de 2 personas a partir de un grupo de 10 personas (sin importar el orden)?",
+    "respuestaCorrecta": 45,
+    "margenTolerancia": 12,
+    "unidad": "combinaciones"
+  },
+  {
+    "id": "mat_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la suma de los primeros 10 números impares positivos (1 + 3 + 5 + ... + 19)?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 25,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el perímetro, en centímetros, de un triángulo rectángulo cuyos catetos miden 8 cm y 15 cm?",
+    "respuestaCorrecta": 40,
+    "margenTolerancia": 12,
+    "unidad": "cm"
+  },
+  {
+    "id": "mat_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año nació el célebre matemático alemán Carl Friedrich Gauss?",
+    "respuestaCorrecta": 1777,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "mat_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el resultado exacto de calcular el logaritmo en base 2 de 256 (log₂ 256)?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos subconjuntos en total (incluyendo el conjunto vacío y el conjunto completo) posee un conjunto de 6 elementos?",
+    "respuestaCorrecta": 64,
+    "margenTolerancia": 20,
+    "unidad": "subconjuntos"
+  },
+  {
+    "id": "mat_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el mínimo común múltiplo (MCM) de 12, 15 y 20?",
+    "respuestaCorrecta": 60,
+    "margenTolerancia": 18,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_om_dificil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué matemático británico completó finalmente la demostración del Último Teorema de Fermat en 1994, más de 350 años después de ser planteado?",
+    "respuestaCorrecta": "Andrew Wiles",
+    "opcionesIncorrectas": [
+      "Grigori Perelman",
+      "Terence Tao",
+      "John Nash",
+      "Alan Turing",
+      "G. H. Hardy",
+      "Paul Erdős",
+      "Alexander Grothendieck",
+      "Cédric Villani",
+      "Shinichi Mochizuki"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la célebre identidad de Euler que vincula cinco constantes fundamentales de la matemática (e, i, π, 1 y 0)?",
+    "respuestaCorrecta": "e^(iπ) + 1 = 0",
+    "opcionesIncorrectas": [
+      "e^(iπ) - 1 = 0",
+      "e^(π) + i = 0",
+      "π^(ie) + 1 = 0",
+      "i^(eπ) + 1 = 0",
+      "e^(iπ) = 1",
+      "e^(2iπ) + 1 = 0",
+      "e^(iπ/2) + 1 = 0",
+      "ln(eπ) + i = 0",
+      "e^(i) + π = 0"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál de los siete Problemas del Milenio del Instituto Clay es el único que ha sido resuelto y verificado oficialmente hasta hoy?",
+    "respuestaCorrecta": "La conjetura de Poincaré",
+    "opcionesIncorrectas": [
+      "La hipótesis de Riemann",
+      "El problema P frente a NP",
+      "La conjetura de Hodge",
+      "La conjetura de Birch y Swinnerton-Dyer",
+      "Las ecuaciones de Navier-Stokes",
+      "La existencia de Yang-Mills y el salto de masa",
+      "La conjetura de Goldbach",
+      "La conjetura de Collatz",
+      "La conjetura de los primos gemelos"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué matemático ruso demostró la conjetura de Poincaré y rechazó tanto la Medalla Fields como el premio de un millón de dólares del Instituto Clay?",
+    "respuestaCorrecta": "Grigori Perelman",
+    "opcionesIncorrectas": [
+      "Andréi Kolmogórov",
+      "Nikolái Lobachevski",
+      "Pafnuti Chebyshov",
+      "Mijaíl Grómov",
+      "Vladímir Arnold",
+      "Yuri Matiyasévich",
+      "Maxim Kontsévich",
+      "Stanislav Smirnov",
+      "Israel Gelfand"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Quién fue la primera mujer en ganar la Medalla Fields en 2014 por sus aportes a la dinámica y geometría de las superficies de Riemann?",
+    "respuestaCorrecta": "Maryam Mirzakhani",
+    "opcionesIncorrectas": [
+      "Emmy Noether",
+      "Maryna Viazovska",
+      "Karen Uhlenbeck",
+      "Sophie Germain",
+      "Sofia Kovalévskaya",
+      "Katherine Johnson",
+      "Ada Lovelace",
+      "Julia Robinson",
+      "Ingrid Daubechies"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué teorema establece que todo sistema formal consistente lo bastante potente para expresar la aritmética contiene enunciados verdaderos que no pueden demostrarse dentro del propio sistema?",
+    "respuestaCorrecta": "Primer teorema de incompletitud de Gödel",
+    "opcionesIncorrectas": [
+      "Teorema de completitud de Gödel",
+      "Teorema de Cantor-Bernstein",
+      "Teorema fundamental del álgebra",
+      "Teorema de Zermelo",
+      "Tesis de Church-Turing",
+      "Teorema de Löwenheim-Skolem",
+      "Teorema de Tarski",
+      "Teorema de Ramsey",
+      "Teorema de Baire"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué problema clásico del siglo XVIII resuelto por Leonhard Euler dio nacimiento a la teoría de grafos y a la topología?",
+    "respuestaCorrecta": "El problema de los siete puentes de Königsberg",
+    "opcionesIncorrectas": [
+      "El problema de Basilea",
+      "La paradoja de San Petersburgo",
+      "El problema de la braquistócrona",
+      "La cuadratura del círculo",
+      "El problema del viajante",
+      "La torre de Hanói",
+      "El problema de las ocho reinas",
+      "La paradoja del hotel infinito",
+      "El problema de Apolonio"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué matemático alemán fundó la teoría moderna de conjuntos y demostró que existen distintos tamaños de infinito?",
+    "respuestaCorrecta": "Georg Cantor",
+    "opcionesIncorrectas": [
+      "David Hilbert",
+      "Richard Dedekind",
+      "Gottlob Frege",
+      "Bernhard Riemann",
+      "Ernst Zermelo",
+      "Felix Hausdorff",
+      "Leopold Kronecker",
+      "Karl Weierstrass",
+      "Kurt Gödel"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué número entero es famoso como el 'número de Hardy-Ramanujan' por ser el menor entero positivo expresable como suma de dos cubos positivos de dos formas distintas (1³ + 12³ y 9³ + 10³)?",
+    "respuestaCorrecta": "1729",
+    "opcionesIncorrectas": [
+      "1029",
+      "1331",
+      "1536",
+      "1634",
+      "1728",
+      "1968",
+      "2048",
+      "2197",
+      "4104"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el teorema que garantiza que cualquier mapa plano dividido en regiones contiguas puede colorearse con a lo sumo cuatro colores sin que dos regiones adyacentes compartan color?",
+    "respuestaCorrecta": "Teorema de los cuatro colores",
+    "opcionesIncorrectas": [
+      "Teorema de Kuratowski",
+      "Teorema de Euler para poliedros",
+      "Teorema de la curva de Jordan",
+      "Teorema de Pick",
+      "Teorema de Menger",
+      "Teorema de Hall",
+      "Teorema de Ramsey",
+      "Teorema del punto fijo de Brouwer",
+      "Teorema de Gauss-Bonnet"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la fórmula de Euler que relaciona el número de vértices (V), aristas (A) y caras (C) en todo poliedro convexo?",
+    "respuestaCorrecta": "V - A + C = 2",
+    "opcionesIncorrectas": [
+      "V + A - C = 2",
+      "V + A + C = 2",
+      "V - A + C = 0",
+      "V - A - C = 2",
+      "V + C - A = 1",
+      "V - 2A + C = 2",
+      "2V - A + C = 2",
+      "V × C - A = 2",
+      "V - A + C = 4"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué célebre conjetura aún no demostrada afirma que todo número entero par mayor que 2 puede escribirse como la suma de dos números primos?",
+    "respuestaCorrecta": "Conjetura de Goldbach",
+    "opcionesIncorrectas": [
+      "Conjetura de Collatz",
+      "Hipótesis de Riemann",
+      "Conjetura de los primos gemelos",
+      "Conjetura ABC",
+      "Conjetura de Legendre",
+      "Conjetura de Catalan",
+      "Conjetura de Brocard",
+      "Conjetura de Beal",
+      "Conjetura de Erdős-Straus"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la suma exacta de la serie infinita del Problema de Basilea (1/1² + 1/2² + 1/3² + 1/4² + ...), resuelta por Euler?",
+    "respuestaCorrecta": "π² / 6",
+    "opcionesIncorrectas": [
+      "π / 2",
+      "π² / 4",
+      "π² / 8",
+      "π² / 12",
+      "2π / 3",
+      "e / 2",
+      "ln(2)",
+      "π / 4",
+      "2"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué joven matemático francés, fallecido en un duelo a los 20 años en 1832, sentó las bases de la teoría de grupos y explicó por qué los polinomios de grado 5 o superior no siempre son resolubles por radicales?",
+    "respuestaCorrecta": "Évariste Galois",
+    "opcionesIncorrectas": [
+      "Niels Henrik Abel",
+      "Augustin-Louis Cauchy",
+      "Joseph-Louis Lagrange",
+      "Siméon Denis Poisson",
+      "Charles Hermite",
+      "Henri Poincaré",
+      "Adrien-Marie Legendre",
+      "Gaspard Monge",
+      "Jean-Baptiste Biot"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama la superficie topológica no orientable de una sola cara y un solo borde descubierta en 1858?",
+    "respuestaCorrecta": "Banda de Möbius",
+    "opcionesIncorrectas": [
+      "Botella de Klein",
+      "Toro topológico",
+      "Plano proyectivo real",
+      "Esfera de Riemann",
+      "Superficie de Boy",
+      "Superficie de Steiner",
+      "Trompeta de Gabriel",
+      "Superficie de Enneper",
+      "Catenoide"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué función analítica compleja, simbolizada como ζ(s), es la protagonista de la célebre Hipótesis de Riemann sobre los números primos?",
+    "respuestaCorrecta": "Función zeta de Riemann",
+    "opcionesIncorrectas": [
+      "Función gamma de Euler",
+      "Función beta de Euler",
+      "Función phi de Euler",
+      "Función W de Lambert",
+      "Función elíptica de Weierstrass",
+      "Función error de Gauss",
+      "Función de Bessel",
+      "Función de Möbius",
+      "Función de Airy"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué matemática alemana revolucionó el álgebra abstracta y demostró el teorema fundamental que vincula cada simetría diferenciable de un sistema físico con una ley de conservación?",
+    "respuestaCorrecta": "Emmy Noether",
+    "opcionesIncorrectas": [
+      "Sofia Kovalévskaya",
+      "Sophie Germain",
+      "Maria Gaetana Agnesi",
+      "Hipatia de Alejandría",
+      "Ada Lovelace",
+      "Julia Robinson",
+      "Olga Ladyzhenskaya",
+      "Émilie du Châtelet",
+      "Grace Hopper"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el valor del determinante de la matriz 2×2 formada por las filas [5, 3] y [2, 4]?",
+    "respuestaCorrecta": "14",
+    "opcionesIncorrectas": [
+      "-14",
+      "8",
+      "10",
+      "11",
+      "12",
+      "16",
+      "17",
+      "20",
+      "26"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En teoría de la probabilidad, ¿cómo se llama el teorema que permite actualizar la probabilidad condicional de una hipótesis al incorporar nueva evidencia?",
+    "respuestaCorrecta": "Teorema de Bayes",
+    "opcionesIncorrectas": [
+      "Teorema del límite central",
+      "Ley de los grandes números",
+      "Desigualdad de Chebyshov",
+      "Desigualdad de Markov",
+      "Teorema de Poisson",
+      "Teorema de Gauss-Markov",
+      "Lema de Borel-Cantelli",
+      "Axiomas de Kolmogórov",
+      "Teorema de De Moivre-Laplace"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué nombre recibe un número primo de la forma 2ᵖ - 1, como 3, 7, 31 o 127?",
+    "respuestaCorrecta": "Primo de Mersenne",
+    "opcionesIncorrectas": [
+      "Primo de Fermat",
+      "Primo de Sophie Germain",
+      "Primo de Wieferich",
+      "Primo de Wilson",
+      "Primo de Wall-Sun-Sun",
+      "Primo de Fibonacci",
+      "Primo de Gauss",
+      "Primo de Carol",
+      "Primo de Newman-Shanks-Williams"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el valor exacto de la integral definida de cos(x) desde x = 0 hasta x = π/2?",
+    "respuestaCorrecta": "1",
+    "opcionesIncorrectas": [
+      "0",
+      "-1",
+      "2",
+      "π/2",
+      "π",
+      "1/2",
+      "√2 / 2",
+      "-1/2",
+      "π/4"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué famoso acertijo de probabilidad demuestra que cambiar de puerta tras abrirse otra con una cabra eleva la probabilidad de ganar de 1/3 a 2/3?",
+    "respuestaCorrecta": "Problema de Monty Hall",
+    "opcionesIncorrectas": [
+      "Paradoja del cumpleaños",
+      "Paradoja de San Petersburgo",
+      "Paradoja de Bertrand",
+      "Paradoja de Simpson",
+      "Problema de la aguja de Buffon",
+      "Paradoja de los dos sobres",
+      "Paradoja de Newcomb",
+      "Problema de la ruina del jugador",
+      "Paradoja de Braess"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En el conjunto de los números complejos, ¿a qué equivale la unidad imaginaria i elevada a la tercera potencia (i³)?",
+    "respuestaCorrecta": "-i",
+    "opcionesIncorrectas": [
+      "i",
+      "1",
+      "-1",
+      "0",
+      "3i",
+      "-3i",
+      "1 - i",
+      "1 + i",
+      "2i"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué geometría no euclidiana reemplaza el quinto postulado de Euclides permitiendo que por un punto exterior a una recta pasen infinitas paralelas?",
+    "respuestaCorrecta": "Geometría hiperbólica",
+    "opcionesIncorrectas": [
+      "Geometría elíptica",
+      "Geometría esférica",
+      "Geometría euclidiana",
+      "Geometría proyectiva",
+      "Geometría afín",
+      "Geometría analítica",
+      "Geometría descriptiva",
+      "Geometría fractal",
+      "Geometría simpléctica"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el célebre conjunto fractal del plano complejo formado por los valores c para los que la sucesión zₙ₊₁ = zₙ² + c (con z₀ = 0) permanece acotada?",
+    "respuestaCorrecta": "Conjunto de Mandelbrot",
+    "opcionesIncorrectas": [
+      "Conjunto de Cantor",
+      "Triángulo de Sierpinski",
+      "Copo de nieve de Koch",
+      "Alfombra de Sierpinski",
+      "Esponja de Menger",
+      "Curva de Peano",
+      "Curva de Hilbert",
+      "Atractor de Lorenz",
+      "Helecho de Barnsley"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el valor de la función phi de Euler φ(12), es decir, cuántos enteros positivos menores o iguales que 12 son coprimos con 12?",
+    "respuestaCorrecta": "4",
+    "opcionesIncorrectas": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué matemático indio autodidacta colaboró con G. H. Hardy en Cambridge y descubrió miles de identidades sobre particiones, fracciones continuas y series para π?",
+    "respuestaCorrecta": "Srinivasa Ramanujan",
+    "opcionesIncorrectas": [
+      "Aryabhata",
+      "Brahmagupta",
+      "Bhaskara II",
+      "Harish-Chandra",
+      "Manjul Bhargava",
+      "C. R. Rao",
+      "Satyendra Nath Bose",
+      "Subrahmanyan Chandrasekhar",
+      "Madhava de Sangamagrama"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama la conjetura aún abierta donde, partiendo de cualquier entero positivo n, se calcula n/2 si es par o 3n + 1 si es impar, afirmándose que siempre se alcanza el 1?",
+    "respuestaCorrecta": "Conjetura de Collatz",
+    "opcionesIncorrectas": [
+      "Conjetura de Goldbach",
+      "Conjetura de Catalan",
+      "Conjetura de Hodge",
+      "Conjetura de Birch y Swinnerton-Dyer",
+      "Conjetura de Legendre",
+      "Conjetura de Cramér",
+      "Conjetura de Beal",
+      "Conjetura de Artin",
+      "Conjetura de Schanuel"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué teorema del cálculo asegura que toda función continua en [a, b] y derivable en (a, b) tiene al menos un punto c donde f'(c) coincide con la pendiente secante entre a y b?",
+    "respuestaCorrecta": "Teorema del valor medio (de Lagrange)",
+    "opcionesIncorrectas": [
+      "Teorema de Bolzano",
+      "Teorema de Weierstrass",
+      "Regla de L'Hôpital",
+      "Teorema de Taylor",
+      "Teorema de Fubini",
+      "Teorema de Stokes",
+      "Teorema de Green",
+      "Teorema integral de Cauchy",
+      "Teorema de Picard-Lindelöf"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "Según el teorema de Abel-Ruffini, ¿cuál es el grado máximo de una ecuación polinómica general que siempre admite fórmula de solución mediante radicales?",
+    "respuestaCorrecta": "4",
+    "opcionesIncorrectas": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "Infinito"
+    ]
+  },
+  {
+    "id": "mat_prox_dificil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "Según la paradoja del cumpleaños, ¿cuál es el número mínimo de personas necesarias en una sala para que la probabilidad de que al menos dos cumplan años el mismo día supere el 50%?",
+    "respuestaCorrecta": 23,
+    "margenTolerancia": 7,
+    "unidad": "personas"
+  },
+  {
+    "id": "mat_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el cuarto número perfecto positivo (después de 6, 28 y 496)?",
+    "respuestaCorrecta": 8128,
+    "margenTolerancia": 2000,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos números primos menores que 1000 existen en total?",
+    "respuestaCorrecta": 168,
+    "margenTolerancia": 35,
+    "unidad": "números primos"
+  },
+  {
+    "id": "mat_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el valor exacto del factorial de 8 (8!)?",
+    "respuestaCorrecta": 40320,
+    "margenTolerancia": 10000,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año publicó el lógico Kurt Gödel sus célebres teoremas de incompletitud?",
+    "respuestaCorrecta": 1931,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "mat_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas aristas tiene en total un dodecaedro regular?",
+    "respuestaCorrecta": 30,
+    "margenTolerancia": 8,
+    "unidad": "aristas"
+  },
+  {
+    "id": "mat_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En cuántos libros está dividida la obra clásica 'Los Elementos' de Euclides?",
+    "respuestaCorrecta": 13,
+    "margenTolerancia": 4,
+    "unidad": "libros"
+  },
+  {
+    "id": "mat_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas diagonales en total tiene un dodecágono convexo (polígono de 12 lados)?",
+    "respuestaCorrecta": 54,
+    "margenTolerancia": 15,
+    "unidad": "diagonales"
+  },
+  {
+    "id": "mat_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el 15.º término de la sucesión de Fibonacci, comenzando con F₁ = 1, F₂ = 1, F₃ = 2, ...?",
+    "respuestaCorrecta": 610,
+    "margenTolerancia": 150,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año presentó Bernhard Riemann su célebre memoria sobre la cantidad de números primos donde planteó la Hipótesis de Riemann?",
+    "respuestaCorrecta": 1859,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "mat_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año lograron Kenneth Appel y Wolfgang Haken la primera demostración asistida por computadora del Teorema de los Cuatro Colores?",
+    "respuestaCorrecta": 1976,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "mat_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el valor del coeficiente binomial C(12, 4), es decir, de cuántas maneras pueden elegirse 4 elementos de un conjunto de 12 sin importar el orden?",
+    "respuestaCorrecta": 495,
+    "margenTolerancia": 120,
+    "unidad": "combinaciones"
+  },
+  {
+    "id": "mat_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos grados suman todos los ángulos interiores de un icoságono convexo (polígono de 20 lados)?",
+    "respuestaCorrecta": 3240,
+    "margenTolerancia": 700,
+    "unidad": "grados"
+  },
+  {
+    "id": "mat_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la suma de los cuadrados de los primeros 10 enteros positivos (1² + 2² + 3² + ... + 10²)?",
+    "respuestaCorrecta": 385,
+    "margenTolerancia": 100,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el valor exacto de 2 elevado a la decimosexta potencia (2¹⁶)?",
+    "respuestaCorrecta": 65536,
+    "margenTolerancia": 15000,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año publicó René Descartes su tratado 'La Géométrie' junto al 'Discurso del método', fundando la geometría analítica?",
+    "respuestaCorrecta": 1637,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "mat_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número de particiones enteras p(10), es decir, de cuántas formas distintas puede escribirse el 10 como suma de enteros positivos sin importar el orden?",
+    "respuestaCorrecta": 42,
+    "margenTolerancia": 12,
+    "unidad": "particiones"
+  },
+  {
+    "id": "mat_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la suma exacta de los cubos de los primeros 6 enteros positivos (1³ + 2³ + 3³ + 4³ + 5³ + 6³)?",
+    "respuestaCorrecta": 441,
+    "margenTolerancia": 110,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año anunció el Instituto Clay de Matemáticas la lista de los siete Problemas del Milenio?",
+    "respuestaCorrecta": 2000,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "mat_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el quinto número primo de Mersenne (de la forma 2ᵖ - 1), después de 3, 7, 31 y 127?",
+    "respuestaCorrecta": 8191,
+    "margenTolerancia": 2000,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el sexto número de Catalan (C₆), que cuenta por ejemplo las formas válidas de emparejar 6 pares de paréntesis?",
+    "respuestaCorrecta": 132,
+    "margenTolerancia": 35,
+    "unidad": "formas"
+  },
+  {
+    "id": "mat_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos grados sexagesimales mide aproximadamente un radián, redondeado al número entero más cercano?",
+    "respuestaCorrecta": 57,
+    "margenTolerancia": 15,
+    "unidad": "grados"
+  },
+  {
+    "id": "mat_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la suma de todos los divisores positivos de 120 (incluyendo al 1 y al propio 120)?",
+    "respuestaCorrecta": 360,
+    "margenTolerancia": 90,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos vértices tiene un icosaedro regular?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 4,
+    "unidad": "vértices"
+  },
+  {
+    "id": "mat_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el resultado de la función phi de Euler φ(100), es decir, cuántos enteros entre 1 y 100 son coprimos con 100?",
+    "respuestaCorrecta": 40,
+    "margenTolerancia": 12,
+    "unidad": "números"
+  },
+  {
+    "id": "mat_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el menor número de Carmichael (entero compuesto que pasa la prueba de Fermat para todas las bases coprimas con él)?",
+    "respuestaCorrecta": 561,
+    "margenTolerancia": 150,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el área exacta, en centímetros cuadrados, de un triángulo cuyos lados miden 13, 14 y 15 centímetros?",
+    "respuestaCorrecta": 84,
+    "margenTolerancia": 20,
+    "unidad": "cm²"
+  },
+  {
+    "id": "mat_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año nació el prolífico matemático suizo Leonhard Euler?",
+    "respuestaCorrecta": 1707,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "mat_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos desarreglos (!5), es decir, permutaciones donde ningún elemento queda en su posición original, existen para un conjunto de 5 elementos?",
+    "respuestaCorrecta": 44,
+    "margenTolerancia": 12,
+    "unidad": "desarreglos"
+  },
+  {
+    "id": "mat_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el 100.º número primo (siendo 2 el primero, 3 el segundo y 5 el tercero)?",
+    "respuestaCorrecta": 541,
+    "margenTolerancia": 130,
+    "unidad": "unidades"
+  }
+]

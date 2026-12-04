@@ -29,9 +29,11 @@ export class CardView extends Component {
     private arrastrando: boolean = false;
     private arrastreHabilitado: boolean = true;
     private ocultoPorVfx: boolean = false;
+    private opacidadBase: number = 255;
     private uiOpacity: UIOpacity | null = null;
 
     private estadosLanzadorActual: IMapaEstadosLectura | undefined = undefined;
+    private estadosEnemigoUnicoActual: IMapaEstadosLectura | undefined = undefined;
     private contextoExtraActual: IContextoCalculoCarta | undefined = undefined;
     private ultimoObjetivoHoverId: string | undefined = undefined;
 
@@ -68,15 +70,19 @@ export class CardView extends Component {
      */
     public setOcultoPorVfx(oculto: boolean): void {
         this.ocultoPorVfx = oculto;
-        if (!this.uiOpacity) {
-            this.uiOpacity = this.node.getComponent(UIOpacity) || this.node.addComponent(UIOpacity);
-        }
-        this.uiOpacity.opacity = oculto ? 0 : 255;
+        this.aplicarOpacidadActual();
 
         if (oculto) {
             this.arrastrando = false;
             this.ultimoObjetivoHoverId = undefined;
         }
+    }
+
+    private aplicarOpacidadActual(): void {
+        if (!this.uiOpacity) {
+            this.uiOpacity = this.node.getComponent(UIOpacity) || this.node.addComponent(UIOpacity);
+        }
+        this.uiOpacity.opacity = this.ocultoPorVfx ? 0 : this.opacidadBase;
     }
 
     public configurar(
@@ -91,22 +97,22 @@ export class CardView extends Component {
         contextoExtra?: IContextoCalculoCarta,
         encantamiento?: EncantamientoId,
         gratisEsteTurno: boolean = false,
-        gratisHastaJugar: boolean = false
+        gratisHastaJugar: boolean = false,
+        estadosEnemigoUnico?: IMapaEstadosLectura,
+        resaltarEspecial: boolean = false,
+        atenuarSiNoJugable: boolean = true
     ) {
         this.indiceMano = indice;
         this.onSolicitarJugar = onJugar;
         this.buscarObjetivoEnPunto = buscarObjetivo;
         this.estadosLanzadorActual = estadosLanzador;
+        this.estadosEnemigoUnicoActual = estadosEnemigoUnico;
         this.contextoExtraActual = contextoExtra;
         this.obtenerEstadosObjetivo = obtenerEstadosObjetivo || null;
         this.arrastreHabilitado = permitirArrastre && !data.injugable;
 
         if (this.arrastrando && this.cartaData?.id === data.id) {
-            this.refrescarTextoDinamico(
-                this.ultimoObjetivoHoverId
-                    ? this.obtenerEstadosObjetivo?.(this.ultimoObjetivoHoverId)
-                    : undefined
-            );
+            this.refrescarTextoDinamico(this.estadosEnemigoUnicoActual);
             return;
         }
 
@@ -139,7 +145,9 @@ export class CardView extends Component {
 
         if (this.labelNombre) {
             this.labelNombre.string = data.nombre;
-            if (data.tipo === "MALDICION") {
+            if (resaltarEspecial) {
+                this.labelNombre.color = new Color(255, 230, 95);
+            } else if (data.tipo === "MALDICION") {
                 this.labelNombre.color = new Color(215, 120, 255);
             } else if (data.esMejorada) {
                 this.labelNombre.color = new Color(130, 255, 140);
@@ -151,11 +159,14 @@ export class CardView extends Component {
         if (this.labelTipo) this.labelTipo.string = data.tipo;
 
         this.actualizarVisualEncantamiento(encantamiento);
-        this.refrescarTextoDinamico(undefined);
+        this.refrescarTextoDinamico(this.estadosEnemigoUnicoActual);
 
         const jugableVisual = puedePagarse && !data.injugable;
-        const escala = jugableVisual ? 1 : 0.92;
+        const escala = resaltarEspecial ? 1.07 : jugableVisual ? 1 : 0.9;
         this.node.setScale(escala, escala, 1);
+
+        this.opacidadBase = !atenuarSiNoJugable || jugableVisual ? 255 : 125;
+        this.aplicarOpacidadActual();
 
         if (cambioDeSprite) {
             void SpriteManager.aplicarSprite(this.imagen, "cartas", data.sprite, "carta_vacia");
@@ -182,6 +193,9 @@ export class CardView extends Component {
             false,
             reduccionDanioCombate > 0 ? { reduccionDanioCombate } : undefined,
             encantamiento,
+            false,
+            false,
+            undefined,
             false,
             false
         );
@@ -247,29 +261,13 @@ export class CardView extends Component {
         if (!this.arrastrando || !this.cartaData) return;
         const delta = event.getUIDelta();
         this.node.setPosition(this.node.position.x + delta.x, this.node.position.y + delta.y, 0);
-
-        if (this.buscarObjetivoEnPunto && this.obtenerEstadosObjetivo) {
-            const uiPos = event.getUILocation();
-            const enemigoBajoCursorId = this.buscarObjetivoEnPunto(
-                "ENEMIGO",
-                new Vec3(uiPos.x, uiPos.y, 0)
-            );
-
-            if (enemigoBajoCursorId !== this.ultimoObjetivoHoverId) {
-                this.ultimoObjetivoHoverId = enemigoBajoCursorId;
-                const estadosEnemigo = enemigoBajoCursorId
-                    ? this.obtenerEstadosObjetivo(enemigoBajoCursorId)
-                    : undefined;
-                this.refrescarTextoDinamico(estadosEnemigo);
-            }
-        }
     }
 
     private onTouchEnd(event: EventTouch) {
         if (!this.arrastrando || !this.cartaData) return;
         this.arrastrando = false;
         this.ultimoObjetivoHoverId = undefined;
-        this.refrescarTextoDinamico(undefined);
+        this.refrescarTextoDinamico(this.estadosEnemigoUnicoActual);
 
         const posSoltadoMundo = this.node.worldPosition.clone();
         const desplazamientoY = this.node.position.y - this.posOriginal.y;
@@ -277,17 +275,18 @@ export class CardView extends Component {
 
         if (desplazamientoY < 90) return;
 
-        if (!this.cartaData.objetivoSeleccion) {
-            this.onSolicitarJugar?.(this.indiceMano, undefined, posSoltadoMundo);
-        } else {
+        if (this.cartaData.objetivoSeleccion === "ALIADO") {
             const uiPos = event.getUILocation();
             const objetivoId = this.buscarObjetivoEnPunto?.(
-                this.cartaData.objetivoSeleccion,
+                "ALIADO",
                 new Vec3(uiPos.x, uiPos.y, 0)
             );
             if (objetivoId) {
                 this.onSolicitarJugar?.(this.indiceMano, objetivoId, posSoltadoMundo);
             }
+        } else {
+            // Sin objetivo o ENEMIGO único: arrastrar hacia arriba juega directamente sin tener que apuntar
+            this.onSolicitarJugar?.(this.indiceMano, undefined, posSoltadoMundo);
         }
     }
 }

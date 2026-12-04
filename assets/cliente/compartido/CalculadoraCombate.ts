@@ -83,7 +83,57 @@ export class CalculadoraCombate {
 
         if (
             monto >= 1 &&
-            (this.leerEstado(estadosDefensor, "CAPARAZON") > 0 ||
+            (this.leerEstado(estadosDefensor, "RESBALADIZO") > 0 ||
+                this.leerEstado(estadosDefensor, "CAPARAZON") > 0 ||
+                this.leerEstado(estadosDefensor, "INTANGIBLE") > 0)
+        ) {
+            monto = 1;
+        }
+
+        return monto;
+    }
+
+    public static calcularDanioProximidad(
+        danioBasePersonaje: number,
+        porcentaje: number,
+        estadosAtacante?: IMapaEstadosLectura,
+        estadosDefensor?: IMapaEstadosLectura
+    ): number {
+        if (!Number.isFinite(porcentaje) || porcentaje <= 0) {
+            return 0;
+        }
+
+        const porcentajeAcotado = Math.max(0, Math.min(100, porcentaje));
+        const fuerza = this.leerEstado(estadosAtacante, "FUERZA");
+        const baseConFuerza = Math.max(0, danioBasePersonaje + fuerza);
+        let monto = Math.round(baseConFuerza * (porcentajeAcotado / 100));
+
+        if (monto <= 0) {
+            return 0;
+        }
+
+        if (this.leerEstado(estadosAtacante, "DEBIL") > 0) {
+            monto = Math.floor(monto * 0.75);
+        }
+
+        if (this.leerEstado(estadosDefensor, "VULNERABLE") > 0) {
+            monto = Math.floor(monto * 1.5);
+        }
+
+        if (this.leerEstado(estadosAtacante, "DOBLE_DANIO_TURNO") > 0) {
+            monto = monto * 2;
+        }
+
+        if (this.leerEstado(estadosDefensor, "VUELO") > 0) {
+            monto = Math.floor(monto * 0.5);
+        }
+
+        monto = Math.max(0, monto);
+
+        if (
+            monto >= 1 &&
+            (this.leerEstado(estadosDefensor, "RESBALADIZO") > 0 ||
+                this.leerEstado(estadosDefensor, "CAPARAZON") > 0 ||
                 this.leerEstado(estadosDefensor, "INTANGIBLE") > 0)
         ) {
             monto = 1;
@@ -97,7 +147,11 @@ export class CalculadoraCombate {
         estadosLanzador?: IMapaEstadosLectura
     ): number {
         const destreza = this.leerEstado(estadosLanzador, "DESTREZA");
-        return Math.max(0, bloqueoBase + destreza);
+        let monto = Math.max(0, bloqueoBase + destreza);
+        if (this.leerEstado(estadosLanzador, "FRAGIL") > 0) {
+            monto = Math.floor(monto * 0.75);
+        }
+        return Math.max(0, monto);
     }
 
     public static formatearDescripcionCarta(

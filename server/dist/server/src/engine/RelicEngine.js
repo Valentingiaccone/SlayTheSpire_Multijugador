@@ -253,6 +253,8 @@ class RelicEngine {
                 return params.cartaJugada?.tipo === condicion.tipoCarta;
             case "DESCARTO_EN_TURNO":
                 return portador.descartoEnTurno;
+            case "PORCENTAJE_PROXIMIDAD_MINIMO":
+                return (params.porcentajeProximidad ?? -1) >= condicion.minimo;
             case "TIENE_ESTADO": {
                 const min = condicion.minimo ?? 1;
                 if (condicion.objetivo === "ENEMIGO" && params.objetivoId) {

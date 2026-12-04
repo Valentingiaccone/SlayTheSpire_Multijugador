@@ -1,6 +1,7 @@
 import { EstadoId, FuenteDanio, TipoAccionSeleccionMano } from "./CondicionesYEfectos";
 import { EstadoNodoMapa, TipoNodoMapa } from "./Mapa";
 import { AmbientacionId, TipoIntencion } from "./Enemigos";
+import { CategoriaTrivia, DificultadTrivia, TipoPreguntaTrivia } from "./TriviaTypes";
 
 export type FaseSala =
     | "LOBBY"
@@ -14,12 +15,40 @@ export type FaseSala =
     | "VICTORY"
     | "DEFEAT";
 
+export type SubfaseCombate =
+    | "FASE_CARTAS"
+    | "PREGUNTA_PROXIMIDAD"
+    | "RESULTADO_PROXIMIDAD"
+    | "RESOLUCION_ENEMIGO"
+    | "PREGUNTA_DEFENSA"
+    | "RESULTADO_DEFENSA";
+
+export const CONFIG_COMBATE_TRIVIA = {
+    ENERGIA_INICIAL_COMBATE: 0,
+    ENERGIA_MAXIMA: 10,
+    ENERGIA_POR_TURNO: 1,
+    CARTAS_INICIALES_COMBATE: 3,
+    CARTAS_POR_TURNO: 1,
+    MANO_MAXIMA: 8,
+    OPCIONES_DEFENSA_BASE: 4,
+    OPCIONES_DEFENSA_MAX: 10,
+    TIEMPO_PROXIMIDAD_SEG: 20,
+    TIEMPO_DEFENSA_SEG: 20,
+    PAUSA_RESULTADO_PROXIMIDAD_SEG: 4,
+    PAUSA_RESULTADO_DEFENSA_SEG: 4,
+    PREGUNTA_DORADA_ORO_ACIERTO: 10,
+    PREGUNTA_DORADA_ORO_FALLO: 7,
+    PRECISION_PORCENTAJE_DANIO_HP_MAX: 0.1
+} as const;
+
 export const MENSAJES = {
     ELEGIR_PERSONAJE: "elegir_personaje",
     TOGGLE_LISTO: "toggle_listo",
     VOTAR_NODO: "votar_nodo",
     JUGAR_CARTA: "jugar_carta",
     TERMINAR_TURNO: "terminar_turno",
+    RESPONDER_PROXIMIDAD: "responder_proximidad",
+    RESPONDER_DEFENSA: "responder_defensa",
     ELEGIR_RECOMPENSA: "elegir_recompensa",
     ABRIR_COFRE: "abrir_cofre",
     VOTAR_RELIQUIA_COFRE: "votar_reliquia_cofre",
@@ -66,6 +95,7 @@ export interface IPersonajeInfo {
     nombre: string;
     icono: string;
     hpMax: number;
+    danioBase: number;
     energiaMax: number;
     oroInicial: number;
     descripcion: string;
@@ -74,21 +104,30 @@ export interface IPersonajeInfo {
     reliquiaInicial: string;
 }
 
+const MAZO_INICIAL_SHELLY: string[] = [
+    "golpe",
+    "golpe",
+    "golpe",
+    "escudo",
+    "escudo",
+    "escudo",
+    "monedas",
+    "monedas",
+    "bash"
+];
+
 export const PERSONAJES_INFO: Record<PersonajeId, IPersonajeInfo> = {
     SHELLY: {
         id: "SHELLY",
         nombre: "Shelly",
         icono: "icono_shelly",
         hpMax: 90,
-        energiaMax: 3,
+        danioBase: 20,
+        energiaMax: CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA,
         oroInicial: ECONOMIA_CONFIG.ORO_INICIAL,
         descripcion: "Personaje simple, tiene buen ataque, defensa y forma de ganar dinero.",
         clases: ["combate", "ladron", "shelly"],
-        mazoInicial: [
-            "golpe_combate", "golpe_combate", "golpe_combate", "golpe_combate",
-            "defender_combate", "defender_combate", "defender_combate", "defender_combate",
-            "bash"
-        ],
+        mazoInicial: [...MAZO_INICIAL_SHELLY],
         reliquiaInicial: "bandita"
     },
     CROW: {
@@ -96,16 +135,14 @@ export const PERSONAJES_INFO: Record<PersonajeId, IPersonajeInfo> = {
         nombre: "Crow",
         icono: "icono_crow",
         hpMax: 70,
-        energiaMax: 3,
+        danioBase: 24,
+        energiaMax: CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA,
         oroInicial: ECONOMIA_CONFIG.ORO_INICIAL,
-        descripcion: "Envenena a sus enemigos y lanza muchos ataques para acabar con sus enemigos.",
-        clases: ["veneno", "asesino", "crow"],
-        mazoInicial: [
-            "golpe_combate", "golpe_combate", "golpe_combate", "golpe_combate",
-            "defender_combate", "defender_combate", "defender_combate", "defender_combate",
-            "neutralizar", "superviviente"
-        ],
-        reliquiaInicial: "cocoroch"
+        descripcion: "Envenena a sus enemigos y lanza ataques precisos con alto daño base.",
+        // Provisorio: incluye combate y ladrón mientras se diseñan sus cartas propias de veneno/asesino
+        clases: ["combate", "ladron", "veneno", "asesino", "crow"],
+        mazoInicial: [...MAZO_INICIAL_SHELLY],
+        reliquiaInicial: "veneno"
     }
 };
 
@@ -212,6 +249,17 @@ export type EventoVisualCombate =
           cantidad: number;
       }
     | {
+          tipo: "OPCIONES_DEFENSA_ELIMINADAS";
+          jugadorId: string;
+          opcionesIds: string[];
+          jugadoresReiniciadosIds: string[];
+      }
+    | {
+          tipo: "ATAQUE_ESQUIVADO";
+          atacanteId: string;
+          objetivoId: string;
+      }
+    | {
           tipo: "ENTIDAD_MURIO";
           entidadId: string;
           esEnemigo: boolean;
@@ -229,6 +277,7 @@ export interface IJugadorCliente {
     listo: boolean;
     hp: number;
     hpMax: number;
+    danioBase: number;
     bloqueo: number;
     energia: number;
     energiaMax: number;
@@ -238,6 +287,7 @@ export interface IJugadorCliente {
     ataquesJugadosTurno: number;
     cartasDescartadasTurno: number;
     turnoTerminado: boolean;
+    respondioTrivia: boolean;
     nodoVotadoId: string;
     reliquiaCofreVotadaId: string;
     recompensaElegida: boolean;
@@ -295,8 +345,58 @@ export interface INodoMapaCliente {
     siguientesIds: Iterable<string>;
 }
 
+export interface IOpcionDefensaCliente {
+    id: string;
+    texto: string;
+    eliminada: boolean;
+}
+
+export interface IResultadoProximidadJugadorCliente {
+    sessionId: string;
+    respondio: boolean;
+    respuestaNumero: number;
+    porcentaje: number;
+    danioCalculado: number;
+}
+
+export interface IResultadoDefensaJugadorCliente {
+    sessionId: string;
+    respondio: boolean;
+    opcionElegidaId: string;
+    acerto: boolean;
+}
+
+export interface ITriviaCombateCliente {
+    preguntaId: string;
+    tipo: "" | TipoPreguntaTrivia;
+    categoria: "" | CategoriaTrivia;
+    dificultad: "" | DificultadTrivia;
+    enunciado: string;
+    unidad: string;
+    opciones: Iterable<IOpcionDefensaCliente> & {
+        length: number;
+        [index: number]: IOpcionDefensaCliente;
+    };
+    revelada: boolean;
+    respuestaCorrectaTexto: string;
+    respuestaCorrectaNumero: number;
+    margenTolerancia: number;
+    opcionCorrectaId: string;
+    resultadosProximidad: {
+        get(sessionId: string): IResultadoProximidadJugadorCliente | undefined;
+        forEach(cb: (res: IResultadoProximidadJugadorCliente, sessionId: string) => void): void;
+    };
+    resultadosDefensa: {
+        get(sessionId: string): IResultadoDefensaJugadorCliente | undefined;
+        forEach(cb: (res: IResultadoDefensaJugadorCliente, sessionId: string) => void): void;
+    };
+}
+
 export interface IEstadoSalaCliente {
     faseActual: FaseSala;
+    subfaseCombate: SubfaseCombate;
+    tiempoRestanteSubfase: number;
+    triviaCombate: ITriviaCombateCliente;
     mapaActual: number;
     ambientacionActual: AmbientacionId;
     pisoActual: number;

@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "fis_om_facil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué fuerza atrae los objetos hacia el centro de la Tierra?",
+    "respuestaCorrecta": "Gravedad",
+    "opcionesIncorrectas": [
+      "Magnetismo",
+      "Rozamiento",
+      "Tensión",
+      "Empuje",
+      "Inercia",
+      "Elasticidad",
+      "Presión",
+      "Cohesión",
+      "Capilaridad"
+    ]
+  },
+  {
+    "id": "fis_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la unidad de medida de la fuerza en el Sistema Internacional?",
+    "respuestaCorrecta": "Newton",
+    "opcionesIncorrectas": [
+      "Julio",
+      "Vatio",
+      "Pascal",
+      "Amperio",
+      "Voltio",
+      "Ohmio",
+      "Hercio",
+      "Kelvin",
+      "Metro"
+    ]
+  },
+  {
+    "id": "fis_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué físico formuló las tres leyes clásicas del movimiento y la ley de gravitación universal?",
+    "respuestaCorrecta": "Isaac Newton",
+    "opcionesIncorrectas": [
+      "Albert Einstein",
+      "Galileo Galilei",
+      "Nikola Tesla",
+      "Marie Curie",
+      "Stephen Hawking",
+      "Michael Faraday",
+      "James Clerk Maxwell",
+      "Arquímedes",
+      "Johannes Kepler"
+    ]
+  },
+  {
+    "id": "fis_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué partícula subatómica posee carga eléctrica negativa?",
+    "respuestaCorrecta": "Electrón",
+    "opcionesIncorrectas": [
+      "Protón",
+      "Neutrón",
+      "Fotón",
+      "Positrón",
+      "Quark",
+      "Neutrino",
+      "Gluón",
+      "Bosón de Higgs",
+      "Pión"
+    ]
+  },
+  {
+    "id": "fis_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál de los siguientes materiales es un excelente conductor de la electricidad?",
+    "respuestaCorrecta": "Cobre",
+    "opcionesIncorrectas": [
+      "Madera",
+      "Vidrio",
+      "Caucho",
+      "Plástico",
+      "Porcelana",
+      "Corcho",
+      "Papel",
+      "Lana",
+      "Aceite mineral"
+    ]
+  },
+  {
+    "id": "fis_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el cambio de estado de líquido a gas al calentarse?",
+    "respuestaCorrecta": "Vaporización",
+    "opcionesIncorrectas": [
+      "Fusión",
+      "Solidificación",
+      "Condensación",
+      "Sublimación",
+      "Cristalización",
+      "Licuefacción",
+      "Ionización",
+      "Deposición",
+      "Congelación"
+    ]
+  },
+  {
+    "id": "fis_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué instrumento se utiliza habitualmente para medir la temperatura?",
+    "respuestaCorrecta": "Termómetro",
+    "opcionesIncorrectas": [
+      "Barómetro",
+      "Dinamómetro",
+      "Amperímetro",
+      "Voltímetro",
+      "Higrómetro",
+      "Anemómetro",
+      "Cronómetro",
+      "Velocímetro",
+      "Sismógrafo"
+    ]
+  },
+  {
+    "id": "fis_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué propiedad describe la tendencia de un cuerpo a mantener su estado de reposo o movimiento uniforme?",
+    "respuestaCorrecta": "Inercia",
+    "opcionesIncorrectas": [
+      "Aceleración",
+      "Densidad",
+      "Viscosidad",
+      "Conductividad",
+      "Elasticidad",
+      "Fragilidad",
+      "Porosidad",
+      "Dureza",
+      "Flotabilidad"
+    ]
+  },
+  {
+    "id": "fis_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tipo de energía posee un cuerpo por el hecho de estar en movimiento?",
+    "respuestaCorrecta": "Energía cinética",
+    "opcionesIncorrectas": [
+      "Energía potencial gravitatoria",
+      "Energía química",
+      "Energía nuclear",
+      "Energía sonora",
+      "Energía luminosa",
+      "Energía magnética",
+      "Energía elástica",
+      "Energía electrostática",
+      "Energía de enlace"
+    ]
+  },
+  {
+    "id": "fis_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué fenómeno óptico explica que podamos ver nuestra imagen en un espejo plano?",
+    "respuestaCorrecta": "Reflexión",
+    "opcionesIncorrectas": [
+      "Refracción",
+      "Difracción",
+      "Dispersión",
+      "Polarización",
+      "Absorción",
+      "Interferencia",
+      "Fluorescencia",
+      "Fosforescencia",
+      "Bioluminiscencia"
+    ]
+  },
+  {
+    "id": "fis_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la estrella que se encuentra en el centro de nuestro sistema solar?",
+    "respuestaCorrecta": "Sol",
+    "opcionesIncorrectas": [
+      "Sirio",
+      "Alfa Centauri",
+      "Polaris",
+      "Betelgeuse",
+      "Vega",
+      "Próxima Centauri",
+      "Rigel",
+      "Antares",
+      "Aldebarán"
+    ]
+  },
+  {
+    "id": "fis_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué científico enunció la célebre ecuación de equivalencia entre masa y energía E = mc²?",
+    "respuestaCorrecta": "Albert Einstein",
+    "opcionesIncorrectas": [
+      "Isaac Newton",
+      "Niels Bohr",
+      "Max Planck",
+      "Richard Feynman",
+      "Erwin Schrödinger",
+      "Werner Heisenberg",
+      "Galileo Galilei",
+      "Enrico Fermi",
+      "Paul Dirac"
+    ]
+  },
+  {
+    "id": "fis_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A través de qué medio NO puede propagarse el sonido?",
+    "respuestaCorrecta": "El vacío",
+    "opcionesIncorrectas": [
+      "El aire",
+      "El agua",
+      "El acero",
+      "La madera",
+      "El vidrio",
+      "El helio",
+      "El aluminio",
+      "El cobre",
+      "El hielo"
+    ]
+  },
+  {
+    "id": "fis_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué ocurre cuando acercamos dos polos magnéticos iguales de dos imanes?",
+    "respuestaCorrecta": "Se repelen",
+    "opcionesIncorrectas": [
+      "Se atraen",
+      "Se neutralizan",
+      "Se funden",
+      "Se desmagnetizan al instante",
+      "Emiten luz visible",
+      "Pierden su masa",
+      "Se congelan",
+      "Se disuelven",
+      "Giran indefinidamente"
+    ]
+  },
+  {
+    "id": "fis_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la unidad de medida de la potencia en el Sistema Internacional?",
+    "respuestaCorrecta": "Vatio",
+    "opcionesIncorrectas": [
+      "Voltio",
+      "Amperio",
+      "Ohmio",
+      "Culombio",
+      "Julio",
+      "Newton",
+      "Pascal",
+      "Tesla",
+      "Faradio"
+    ]
+  },
+  {
+    "id": "fis_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué fuerza de contacto hace que un objeto se frene poco a poco al deslizarse sobre el suelo?",
+    "respuestaCorrecta": "Fricción",
+    "opcionesIncorrectas": [
+      "Gravitación",
+      "Flotabilidad",
+      "Magnetismo",
+      "Resonancia",
+      "Difracción",
+      "Convección",
+      "Inducción",
+      "Radiación",
+      "Capilaridad"
+    ]
+  },
+  {
+    "id": "fis_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué instrumento utiliza una aguja imantada para orientarse según el campo magnético terrestre?",
+    "respuestaCorrecta": "Brújula",
+    "opcionesIncorrectas": [
+      "Sextante",
+      "Astrolabio",
+      "Giroscopio",
+      "Barómetro",
+      "Odómetro",
+      "Altímetro",
+      "Pluviómetro",
+      "Péndulo",
+      "Telescopio"
+    ]
+  },
+  {
+    "id": "fis_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué objeto óptico transparente de vidrio descompone la luz blanca en los colores del arcoíris?",
+    "respuestaCorrecta": "Prisma",
+    "opcionesIncorrectas": [
+      "Espejo plano",
+      "Lámina opaca",
+      "Cable metálico",
+      "Diafragma",
+      "Obturador",
+      "Imán",
+      "Termopar",
+      "Condensador",
+      "Resistor"
+    ]
+  },
+  {
+    "id": "fis_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se denomina la magnitud física que indica la cantidad de materia que posee un cuerpo?",
+    "respuestaCorrecta": "Masa",
+    "opcionesIncorrectas": [
+      "Volumen",
+      "Densidad",
+      "Temperatura",
+      "Presión",
+      "Velocidad",
+      "Aceleración",
+      "Longitud",
+      "Tiempo",
+      "Potencia"
+    ]
+  },
+  {
+    "id": "fis_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué sabio griego formuló el principio que explica la flotabilidad de los cuerpos sumergidos en un fluido?",
+    "respuestaCorrecta": "Arquímedes",
+    "opcionesIncorrectas": [
+      "Pitágoras",
+      "Euclides",
+      "Aristóteles",
+      "Tales de Mileto",
+      "Hipócrates",
+      "Eratóstenes",
+      "Demócrito",
+      "Platón",
+      "Herón de Alejandría"
+    ]
+  },
+  {
+    "id": "fis_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué fuerza ascendente ejercida por un fluido permite que un barco flote en el agua?",
+    "respuestaCorrecta": "Empuje",
+    "opcionesIncorrectas": [
+      "Peso",
+      "Rozamiento",
+      "Tensión superficial",
+      "Fuerza centrípeta",
+      "Fuerza nuclear",
+      "Atracción magnética",
+      "Fuerza elástica",
+      "Torsión",
+      "Compresión"
+    ]
+  },
+  {
+    "id": "fis_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué nombre recibe el fenómeno acústico en el que un sonido rebota contra una superficie lejana y vuelve al oyente?",
+    "respuestaCorrecta": "Eco",
+    "opcionesIncorrectas": [
+      "Armónico",
+      "Timbre",
+      "Frecuencia",
+      "Amplitud",
+      "Silencio",
+      "Ruido blanco",
+      "Infrasonido",
+      "Ultrasonido",
+      "Disonancia"
+    ]
+  },
+  {
+    "id": "fis_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué escala de temperatura se emplea cotidianamente en la mayoría de los países de habla hispana?",
+    "respuestaCorrecta": "Celsius",
+    "opcionesIncorrectas": [
+      "Kelvin",
+      "Fahrenheit",
+      "Rankine",
+      "Réaumur",
+      "Rømer",
+      "Delisle",
+      "Newton",
+      "Leiden",
+      "Wedgwood"
+    ]
+  },
+  {
+    "id": "fis_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la unidad básica de longitud en el Sistema Internacional de Unidades?",
+    "respuestaCorrecta": "Metro",
+    "opcionesIncorrectas": [
+      "Kilogramo",
+      "Segundo",
+      "Litro",
+      "Gramo",
+      "Milla",
+      "Pulgada",
+      "Pie",
+      "Yarda",
+      "Hectárea"
+    ]
+  },
+  {
+    "id": "fis_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué máquina simple consiste en una barra rígida que gira sobre un punto de apoyo para multiplicar una fuerza?",
+    "respuestaCorrecta": "Palanca",
+    "opcionesIncorrectas": [
+      "Polea",
+      "Plano inclinado",
+      "Tornillo",
+      "Cuña",
+      "Engranaje",
+      "Resorte",
+      "Pistón",
+      "Turbina",
+      "Manivela"
+    ]
+  },
+  {
+    "id": "fis_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Mediante qué mecanismo de transferencia de calor llega la energía del Sol a la Tierra a través del vacío del espacio?",
+    "respuestaCorrecta": "Radiación",
+    "opcionesIncorrectas": [
+      "Conducción",
+      "Convección",
+      "Evaporación",
+      "Condensación",
+      "Fricción",
+      "Ósmosis",
+      "Difusión",
+      "Capilaridad",
+      "Advección"
+    ]
+  },
+  {
+    "id": "fis_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿De qué color percibimos la luz cuando se combinan en proporciones equilibradas todas las longitudes de onda del espectro visible?",
+    "respuestaCorrecta": "Blanco",
+    "opcionesIncorrectas": [
+      "Negro",
+      "Rojo",
+      "Azul",
+      "Verde",
+      "Amarillo",
+      "Violeta",
+      "Naranja",
+      "Gris",
+      "Marrón"
+    ]
+  },
+  {
+    "id": "fis_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué instrumento se utiliza para medir intervalos de tiempo con gran precisión en experimentos o deportes?",
+    "respuestaCorrecta": "Cronómetro",
+    "opcionesIncorrectas": [
+      "Balanza",
+      "Regla",
+      "Termómetro",
+      "Barómetro",
+      "Voltímetro",
+      "Dinamómetro",
+      "Calibre",
+      "Brújula",
+      "Manómetro"
+    ]
+  },
+  {
+    "id": "fis_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué partícula del núcleo atómico tiene carga eléctrica positiva?",
+    "respuestaCorrecta": "Protón",
+    "opcionesIncorrectas": [
+      "Electrón",
+      "Neutrón",
+      "Fotón",
+      "Neutrino",
+      "Gluón",
+      "Muón",
+      "Pión",
+      "Kaón",
+      "Bosón W"
+    ]
+  },
+  {
+    "id": "fis_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué unidad del Sistema Internacional se utiliza para medir la energía y el trabajo mecánico?",
+    "respuestaCorrecta": "Julio",
+    "opcionesIncorrectas": [
+      "Newton",
+      "Vatio",
+      "Pascal",
+      "Voltio",
+      "Amperio",
+      "Ohmio",
+      "Hercio",
+      "Tesla",
+      "Candela"
+    ]
+  },
+  {
+    "id": "fis_prox_facil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos grados Celsius hierve el agua pura al nivel del mar (a 1 atmósfera de presión)?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 15,
+    "unidad": "°C"
+  },
+  {
+    "id": "fis_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos grados Celsius se congela el agua pura a presión atmosférica normal?",
+    "respuestaCorrecta": 0,
+    "margenTolerancia": 10,
+    "unidad": "°C"
+  },
+  {
+    "id": "fis_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas leyes fundamentales del movimiento formuló Isaac Newton?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 1,
+    "unidad": "leyes"
+  },
+  {
+    "id": "fis_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos planetas principales orbitan alrededor del Sol en nuestro sistema solar según la Unión Astronómica Internacional?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 2,
+    "unidad": "planetas"
+  },
+  {
+    "id": "fis_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos metros equivalen exactamente a un kilómetro?",
+    "respuestaCorrecta": 1000,
+    "margenTolerancia": 200,
+    "unidad": "metros"
+  },
+  {
+    "id": "fis_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos segundos tiene una hora completa?",
+    "respuestaCorrecta": 3600,
+    "margenTolerancia": 600,
+    "unidad": "segundos"
+  },
+  {
+    "id": "fis_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos colores tradicionales distinguió Isaac Newton en el espectro del arcoíris?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 2,
+    "unidad": "colores"
+  },
+  {
+    "id": "fis_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Aproximadamente cuántos minutos tarda la luz del Sol en llegar hasta la Tierra?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 3,
+    "unidad": "minutos"
+  },
+  {
+    "id": "fis_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Aproximadamente cuántos decibelios alcanza el umbral del dolor auditivo humano?",
+    "respuestaCorrecta": 120,
+    "margenTolerancia": 25,
+    "unidad": "decibelios"
+  },
+  {
+    "id": "fis_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos polos magnéticos tiene siempre un imán común (norte y sur)?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 1,
+    "unidad": "polos"
+  },
+  {
+    "id": "fis_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Aproximadamente cuántos grados Celsius marca la temperatura corporal humana normal?",
+    "respuestaCorrecta": 37,
+    "margenTolerancia": 5,
+    "unidad": "°C"
+  },
+  {
+    "id": "fis_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "Si aplicás una fuerza horizontal constante de 15 newtons para empujar una caja a lo largo de 4 metros, ¿cuántos julios de trabajo realizás?",
+    "respuestaCorrecta": 60,
+    "margenTolerancia": 15,
+    "unidad": "julios"
+  },
+  {
+    "id": "fis_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos hercios tiene la frecuencia estándar de la corriente alterna en la red eléctrica doméstica de Argentina y Europa?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 15,
+    "unidad": "hercios"
+  },
+  {
+    "id": "fis_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas horas tarda aproximadamente la Tierra en dar una vuelta completa sobre su propio eje?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 4,
+    "unidad": "horas"
+  },
+  {
+    "id": "fis_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos días tarda aproximadamente la Tierra en completar una órbita alrededor del Sol?",
+    "respuestaCorrecta": 365,
+    "margenTolerancia": 30,
+    "unidad": "días"
+  },
+  {
+    "id": "fis_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos voltios nominales tiene la batería estándar de un automóvil de pasajeros?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 4,
+    "unidad": "voltios"
+  },
+  {
+    "id": "fis_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos kilómetros por hora equivale una velocidad constante de 10 metros por segundo?",
+    "respuestaCorrecta": 36,
+    "margenTolerancia": 10,
+    "unidad": "km/h"
+  },
+  {
+    "id": "fis_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos grados Fahrenheit equivale el punto de congelación del agua (0 °C)?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 8,
+    "unidad": "°F"
+  },
+  {
+    "id": "fis_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "Si un cuerpo de 5 kilogramos se acelera a 3 m/s², ¿cuántos newtons de fuerza neta actúan sobre él?",
+    "respuestaCorrecta": 15,
+    "margenTolerancia": 5,
+    "unidad": "newtons"
+  },
+  {
+    "id": "fis_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "Si un tren viaja a una velocidad constante de 80 km/h durante 3 horas, ¿cuántos kilómetros recorre?",
+    "respuestaCorrecta": 240,
+    "margenTolerancia": 45,
+    "unidad": "km"
+  },
+  {
+    "id": "fis_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la aceleración aproximada de la gravedad en la superficie terrestre, redondeada al número entero más cercano en m/s²?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 3,
+    "unidad": "m/s²"
+  },
+  {
+    "id": "fis_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos minutos tiene un día completo de 24 horas?",
+    "respuestaCorrecta": 1440,
+    "margenTolerancia": 250,
+    "unidad": "minutos"
+  },
+  {
+    "id": "fis_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Aproximadamente a cuántos metros por segundo viaja el sonido en el aire seco a 20 °C?",
+    "respuestaCorrecta": 343,
+    "margenTolerancia": 80,
+    "unidad": "m/s"
+  },
+  {
+    "id": "fis_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas unidades básicas fundamentales define el Sistema Internacional de Unidades (SI)?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 2,
+    "unidad": "unidades"
+  },
+  {
+    "id": "fis_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos grados Fahrenheit equivale el punto de ebullición del agua al nivel del mar (100 °C)?",
+    "respuestaCorrecta": 212,
+    "margenTolerancia": 35,
+    "unidad": "°F"
+  },
+  {
+    "id": "fis_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la tensión eléctrica nominal en voltios de los tomacorrientes domésticos en Argentina?",
+    "respuestaCorrecta": 220,
+    "margenTolerancia": 40,
+    "unidad": "voltios"
+  },
+  {
+    "id": "fis_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año pisó el ser humano por primera vez la superficie lunar en la misión Apolo 11?",
+    "respuestaCorrecta": 1969,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Aproximadamente cuántos miles de kilómetros separan a la Tierra de la Luna en promedio?",
+    "respuestaCorrecta": 384,
+    "margenTolerancia": 80,
+    "unidad": "mil km"
+  },
+  {
+    "id": "fis_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Aproximadamente cuántos millones de kilómetros separan a la Tierra del Sol (una unidad astronómica)?",
+    "respuestaCorrecta": 150,
+    "margenTolerancia": 35,
+    "unidad": "millones de km"
+  },
+  {
+    "id": "fis_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿A cuántos kelvin equivale aproximadamente una temperatura de 0 grados Celsius?",
+    "respuestaCorrecta": 273,
+    "margenTolerancia": 40,
+    "unidad": "kelvin"
+  },
+  {
+    "id": "fis_om_normal_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué ley eléctrica establece que la corriente que circula por un conductor es directamente proporcional al voltaje e inversamente proporcional a la resistencia?",
+    "respuestaCorrecta": "Ley de Ohm",
+    "opcionesIncorrectas": [
+      "Ley de Coulomb",
+      "Ley de Faraday",
+      "Ley de Lenz",
+      "Ley de Ampère",
+      "Ley de Gauss",
+      "Ley de Joule",
+      "Ley de Kirchhoff",
+      "Ley de Biot-Savart",
+      "Ley de Snell"
+    ]
+  },
+  {
+    "id": "fis_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué fenómeno explica el cambio aparente en la frecuencia de una onda cuando la fuente y el observador están en movimiento relativo, como ocurre con la sirena de una ambulancia?",
+    "respuestaCorrecta": "Efecto Doppler",
+    "opcionesIncorrectas": [
+      "Efecto fotoeléctrico",
+      "Efecto Tyndall",
+      "Efecto Coriolis",
+      "Efecto Venturi",
+      "Efecto Hall",
+      "Efecto Compton",
+      "Efecto Zeeman",
+      "Efecto túnel",
+      "Efecto invernadero"
+    ]
+  },
+  {
+    "id": "fis_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la unidad de medida de la frecuencia en el Sistema Internacional?",
+    "respuestaCorrecta": "Hercio",
+    "opcionesIncorrectas": [
+      "Tesla",
+      "Weber",
+      "Faradio",
+      "Henrio",
+      "Siemens",
+      "Becquerel",
+      "Gray",
+      "Lumen",
+      "Lux"
+    ]
+  },
+  {
+    "id": "fis_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué magnitud física mide el grado de desorden o el número de microestados posibles de un sistema termodinámico?",
+    "respuestaCorrecta": "Entropía",
+    "opcionesIncorrectas": [
+      "Entalpía",
+      "Conductividad",
+      "Viscosidad",
+      "Capacidad calorífica",
+      "Presión osmótica",
+      "Energía interna",
+      "Potencial químico",
+      "Difusividad",
+      "Compresibilidad"
+    ]
+  },
+  {
+    "id": "fis_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué fenómeno óptico ocurre cuando un rayo de luz cambia de dirección al pasar de un medio transparente a otro de distinta densidad, como del aire al agua?",
+    "respuestaCorrecta": "Refracción",
+    "opcionesIncorrectas": [
+      "Reflexión",
+      "Difracción",
+      "Polarización",
+      "Absorción",
+      "Fluorescencia",
+      "Fosforescencia",
+      "Interferencia",
+      "Luminiscencia",
+      "Colimación"
+    ]
+  },
+  {
+    "id": "fis_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué científico británico descubrió la inducción electromagnética, fundamento de los generadores y transformadores eléctricos?",
+    "respuestaCorrecta": "Michael Faraday",
+    "opcionesIncorrectas": [
+      "James Clerk Maxwell",
+      "André-Marie Ampère",
+      "Alessandro Volta",
+      "Georg Simon Ohm",
+      "Heinrich Hertz",
+      "Hans Christian Ørsted",
+      "Charles-Augustin de Coulomb",
+      "Wilhelm Röntgen",
+      "Nikola Tesla"
+    ]
+  },
+  {
+    "id": "fis_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué ley de la termodinámica establece que la energía no se crea ni se destruye, sino que solo se transforma?",
+    "respuestaCorrecta": "Primera ley de la termodinámica",
+    "opcionesIncorrectas": [
+      "Ley cero de la termodinámica",
+      "Segunda ley de la termodinámica",
+      "Tercera ley de la termodinámica",
+      "Ley de Boyle-Mariotte",
+      "Ley de Charles",
+      "Ley de Gay-Lussac",
+      "Ley de Stefan-Boltzmann",
+      "Ley de enfriamiento de Newton",
+      "Ley de Fourier"
+    ]
+  },
+  {
+    "id": "fis_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué nombre recibe la partícula elemental portadora de la luz y de toda radiación electromagnética?",
+    "respuestaCorrecta": "Fotón",
+    "opcionesIncorrectas": [
+      "Gluón",
+      "Gravitón",
+      "Electrón",
+      "Neutrino",
+      "Muón",
+      "Quark",
+      "Protón",
+      "Positrón",
+      "Bosón Z"
+    ]
+  },
+  {
+    "id": "fis_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la unidad de medida de la presión en el Sistema Internacional?",
+    "respuestaCorrecta": "Pascal",
+    "opcionesIncorrectas": [
+      "Bar",
+      "Atmósfera",
+      "Torricelli",
+      "Milímetro de mercurio",
+      "Newton",
+      "Julio",
+      "Vatio",
+      "Poise",
+      "Stokes"
+    ]
+  },
+  {
+    "id": "fis_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué físico alemán descubrió los rayos X y fue galardonado con el primer Premio Nobel de Física?",
+    "respuestaCorrecta": "Wilhelm Röntgen",
+    "opcionesIncorrectas": [
+      "Max Planck",
+      "Albert Einstein",
+      "Werner Heisenberg",
+      "Heinrich Hertz",
+      "Gustav Kirchhoff",
+      "Ludwig Boltzmann",
+      "Philipp Lenard",
+      "Max von Laue",
+      "Otto Hahn"
+    ]
+  },
+  {
+    "id": "fis_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué principio de la dinámica de fluidos indica que la presión de un fluido disminuye donde aumenta su velocidad, contribuyendo a la sustentación de un ala?",
+    "respuestaCorrecta": "Principio de Bernoulli",
+    "opcionesIncorrectas": [
+      "Principio de Pascal",
+      "Principio de Arquímedes",
+      "Principio de incertidumbre",
+      "Principio de exclusión de Pauli",
+      "Principio de equivalencia",
+      "Principio de Fermat",
+      "Principio de Huygens",
+      "Principio de mínima acción",
+      "Principio de correspondencia"
+    ]
+  },
+  {
+    "id": "fis_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tipo de radiación posee la mayor frecuencia y energía dentro del espectro electromagnético?",
+    "respuestaCorrecta": "Rayos gamma",
+    "opcionesIncorrectas": [
+      "Rayos X",
+      "Luz ultravioleta",
+      "Luz visible",
+      "Radiación infrarroja",
+      "Microondas",
+      "Ondas de radio",
+      "Ondas largas",
+      "Radiación de terahercios",
+      "Radiación térmica"
+    ]
+  },
+  {
+    "id": "fis_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué astrónomo y físico alemán formuló las tres leyes que describen las órbitas elípticas de los planetas alrededor del Sol?",
+    "respuestaCorrecta": "Johannes Kepler",
+    "opcionesIncorrectas": [
+      "Nicolás Copérnico",
+      "Tycho Brahe",
+      "Galileo Galilei",
+      "Edwin Hubble",
+      "Edmond Halley",
+      "Christiaan Huygens",
+      "Pierre-Simon Laplace",
+      "Carl Sagan",
+      "William Herschel"
+    ]
+  },
+  {
+    "id": "fis_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué componente eléctrico almacena energía en un campo eléctrico entre dos placas conductoras separadas por un dieléctrico?",
+    "respuestaCorrecta": "Condensador",
+    "opcionesIncorrectas": [
+      "Resistor",
+      "Inductor",
+      "Diodo",
+      "Transistor",
+      "Transformador",
+      "Fusible",
+      "Relé",
+      "Potenciómetro",
+      "Termistor"
+    ]
+  },
+  {
+    "id": "fis_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el proceso nuclear en el que dos núcleos ligeros se unen para formar uno más pesado, fuente de energía de las estrellas como el Sol?",
+    "respuestaCorrecta": "Fusión nuclear",
+    "opcionesIncorrectas": [
+      "Fisión nuclear",
+      "Desintegración alfa",
+      "Desintegración beta",
+      "Captura electrónica",
+      "Emisión gamma",
+      "Aniquilación",
+      "Ionización",
+      "Transmutación química",
+      "Fotorreacción"
+    ]
+  },
+  {
+    "id": "fis_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué físico escocés unificó la electricidad, el magnetismo y la luz en un célebre conjunto de cuatro ecuaciones?",
+    "respuestaCorrecta": "James Clerk Maxwell",
+    "opcionesIncorrectas": [
+      "Michael Faraday",
+      "Lord Kelvin",
+      "Isaac Newton",
+      "Robert Hooke",
+      "Paul Dirac",
+      "Ernest Rutherford",
+      "Joseph John Thomson",
+      "James Prescott Joule",
+      "John Dalton"
+    ]
+  },
+  {
+    "id": "fis_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué fenómeno cuántico consiste en la emisión de electrones desde la superficie de un metal cuando incide luz de frecuencia suficientemente alta?",
+    "respuestaCorrecta": "Efecto fotoeléctrico",
+    "opcionesIncorrectas": [
+      "Efecto Doppler",
+      "Efecto Venturi",
+      "Efecto Coriolis",
+      "Efecto Magnus",
+      "Efecto Joule",
+      "Efecto invernadero",
+      "Efecto Tyndall",
+      "Efecto Peltier",
+      "Efecto Seebeck"
+    ]
+  },
+  {
+    "id": "fis_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la unidad de medida de la resistencia eléctrica en el Sistema Internacional?",
+    "respuestaCorrecta": "Ohmio",
+    "opcionesIncorrectas": [
+      "Voltio",
+      "Amperio",
+      "Vatio",
+      "Faradio",
+      "Henrio",
+      "Culombio",
+      "Tesla",
+      "Weber",
+      "Siemens"
+    ]
+  },
+  {
+    "id": "fis_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué fuerza aparente desvía la trayectoria de los vientos y corrientes oceánicas debido a la rotación de la Tierra?",
+    "respuestaCorrecta": "Fuerza de Coriolis",
+    "opcionesIncorrectas": [
+      "Fuerza centrípeta",
+      "Fuerza de Lorentz",
+      "Fuerza de Van der Waals",
+      "Fuerza de empuje",
+      "Fuerza normal",
+      "Fuerza de tensión",
+      "Fuerza elástica",
+      "Fuerza nuclear fuerte",
+      "Fuerza electromotriz"
+    ]
+  },
+  {
+    "id": "fis_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué ley de la elasticidad establece que el estiramiento de un resorte es proporcional a la fuerza aplicada dentro de su límite elástico?",
+    "respuestaCorrecta": "Ley de Hooke",
+    "opcionesIncorrectas": [
+      "Ley de Ohm",
+      "Ley de Snell",
+      "Ley de Pascal",
+      "Ley de Boyle",
+      "Ley de Kepler",
+      "Ley de Coulomb",
+      "Ley de Joule",
+      "Ley de Stokes",
+      "Ley de Darcy"
+    ]
+  },
+  {
+    "id": "fis_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué científica fue galardonada con el Premio Nobel de Física y posteriormente con el de Química por sus investigaciones sobre la radiactividad?",
+    "respuestaCorrecta": "Marie Curie",
+    "opcionesIncorrectas": [
+      "Lise Meitner",
+      "Rosalind Franklin",
+      "Emmy Noether",
+      "Chien-Shiung Wu",
+      "Jocelyn Bell Burnell",
+      "Vera Rubin",
+      "Maria Goeppert-Mayer",
+      "Donna Strickland",
+      "Andrea Ghez"
+    ]
+  },
+  {
+    "id": "fis_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué nombre recibe la velocidad mínima inicial necesaria para que un objeto escape de la atracción gravitatoria de un planeta sin propulsión adicional?",
+    "respuestaCorrecta": "Velocidad de escape",
+    "opcionesIncorrectas": [
+      "Velocidad terminal",
+      "Velocidad orbital",
+      "Velocidad tangencial",
+      "Velocidad angular",
+      "Velocidad de fase",
+      "Velocidad de grupo",
+      "Velocidad crítica",
+      "Velocidad supersónica",
+      "Velocidad relativista"
+    ]
+  },
+  {
+    "id": "fis_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué instrumento meteorológico y físico se emplea para medir la presión atmosférica?",
+    "respuestaCorrecta": "Barómetro",
+    "opcionesIncorrectas": [
+      "Higrómetro",
+      "Anemómetro",
+      "Termómetro",
+      "Dinamómetro",
+      "Amperímetro",
+      "Espectrómetro",
+      "Calorímetro",
+      "Pirómetro",
+      "Tacómetro"
+    ]
+  },
+  {
+    "id": "fis_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la unidad de medida de la carga eléctrica en el Sistema Internacional?",
+    "respuestaCorrecta": "Culombio",
+    "opcionesIncorrectas": [
+      "Amperio",
+      "Voltio",
+      "Ohmio",
+      "Faradio",
+      "Tesla",
+      "Henrio",
+      "Julio",
+      "Vatio",
+      "Weber"
+    ]
+  },
+  {
+    "id": "fis_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué físico descubrió el núcleo atómico mediante su célebre experimento de dispersión de partículas alfa en una lámina de oro?",
+    "respuestaCorrecta": "Ernest Rutherford",
+    "opcionesIncorrectas": [
+      "Joseph John Thomson",
+      "Niels Bohr",
+      "James Chadwick",
+      "John Dalton",
+      "Max Planck",
+      "Enrico Fermi",
+      "Marie Curie",
+      "Robert Millikan",
+      "Werner Heisenberg"
+    ]
+  },
+  {
+    "id": "fis_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué elemento óptico es más grueso en el centro que en los bordes y hace converger rayos de luz paralelos en un foco?",
+    "respuestaCorrecta": "Lente convergente",
+    "opcionesIncorrectas": [
+      "Lente divergente",
+      "Espejo plano",
+      "Espejo cóncavo",
+      "Espejo convexo",
+      "Prisma triangular",
+      "Red de difracción",
+      "Filtro polarizador",
+      "Fibra óptica",
+      "Lente bicóncava"
+    ]
+  },
+  {
+    "id": "fis_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué ley de la óptica relaciona los ángulos de incidencia y refracción con los índices de refracción de dos medios?",
+    "respuestaCorrecta": "Ley de Snell",
+    "opcionesIncorrectas": [
+      "Ley de Brewster",
+      "Ley de Malus",
+      "Ley de Beer-Lambert",
+      "Ley de Bragg",
+      "Ley de Wien",
+      "Ley de Planck",
+      "Ley de Kirchhoff",
+      "Ley de Ohm",
+      "Ley de Hooke"
+    ]
+  },
+  {
+    "id": "fis_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué propiedad cuántica presentan ciertos materiales al perder completamente su resistencia eléctrica por debajo de una temperatura crítica?",
+    "respuestaCorrecta": "Superconductividad",
+    "opcionesIncorrectas": [
+      "Semiconductividad",
+      "Ferromagnetismo",
+      "Piezoelectricidad",
+      "Superfluidez",
+      "Termoelectricidad",
+      "Diamagnetismo",
+      "Paramagnetismo",
+      "Fotoelectricidad",
+      "Ferroelectricidad"
+    ]
+  },
+  {
+    "id": "fis_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué unidad astronómica de longitud mide la distancia que recorre la luz en el vacío durante un año juliano?",
+    "respuestaCorrecta": "Año luz",
+    "opcionesIncorrectas": [
+      "Unidad astronómica",
+      "Pársec",
+      "Megapársec",
+      "Segundo luz",
+      "Minuto luz",
+      "Radio solar",
+      "Kilómetro espacial",
+      "Grado de arco",
+      "Radio terrestre"
+    ]
+  },
+  {
+    "id": "fis_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se denomina el punto de la órbita elíptica de un planeta en el que se encuentra más cerca del Sol?",
+    "respuestaCorrecta": "Perihelio",
+    "opcionesIncorrectas": [
+      "Afelio",
+      "Perigeo",
+      "Apogeo",
+      "Cenit",
+      "Nadir",
+      "Equinoccio",
+      "Solsticio",
+      "Eclíptica",
+      "Azimut"
+    ]
+  },
+  {
+    "id": "fis_prox_normal_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año publicó Albert Einstein sus cuatro artículos del 'Annus Mirabilis', incluida la teoría de la relatividad especial?",
+    "respuestaCorrecta": 1905,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año publicó Isaac Newton su obra fundamental 'Philosophiæ Naturalis Principia Mathematica'?",
+    "respuestaCorrecta": 1687,
+    "margenTolerancia": 40,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Aproximadamente cuántos días terrestres tarda el planeta Mercurio en dar una vuelta completa alrededor del Sol?",
+    "respuestaCorrecta": 88,
+    "margenTolerancia": 20,
+    "unidad": "días"
+  },
+  {
+    "id": "fis_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas fuerzas fundamentales de la naturaleza describe la física moderna (gravedad, electromagnética, nuclear fuerte y nuclear débil)?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 1,
+    "unidad": "fuerzas"
+  },
+  {
+    "id": "fis_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Aproximadamente cuántos kilómetros por segundo necesita un objeto para alcanzar la velocidad de escape desde la superficie de la Tierra (redondeado al entero)?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 4,
+    "unidad": "km/s"
+  },
+  {
+    "id": "fis_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué año corresponde el Premio Nobel de Física otorgado a Albert Einstein por su explicación del efecto fotoeléctrico?",
+    "respuestaCorrecta": 1921,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es aproximadamente la frecuencia máxima audible en kilohercios (kHz) para un oído humano joven sano?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 6,
+    "unidad": "kHz"
+  },
+  {
+    "id": "fis_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos vatios equivale aproximadamente un caballo de fuerza mecánico (HP)?",
+    "respuestaCorrecta": 746,
+    "margenTolerancia": 150,
+    "unidad": "vatios"
+  },
+  {
+    "id": "fis_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se otorgó por primera vez el Premio Nobel de Física (a Wilhelm Röntgen)?",
+    "respuestaCorrecta": 1901,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos grados Celsius alcanza el agua pura su densidad máxima a presión atmosférica normal?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "°C"
+  },
+  {
+    "id": "fis_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Aproximadamente cuántos kilómetros mide el radio medio de la Tierra?",
+    "respuestaCorrecta": 6371,
+    "margenTolerancia": 1200,
+    "unidad": "km"
+  },
+  {
+    "id": "fis_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es aproximadamente la temperatura superficial visible del Sol (fotosfera) en grados Celsius?",
+    "respuestaCorrecta": 5500,
+    "margenTolerancia": 1500,
+    "unidad": "°C"
+  },
+  {
+    "id": "fis_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año presentó Albert Einstein las ecuaciones de campo de la teoría de la relatividad general?",
+    "respuestaCorrecta": 1915,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas leyes fundamentales de la termodinámica existen en total contando la ley cero?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 1,
+    "unidad": "leyes"
+  },
+  {
+    "id": "fis_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos milímetros de mercurio (mmHg) equivale una atmósfera estándar de presión?",
+    "respuestaCorrecta": 760,
+    "margenTolerancia": 120,
+    "unidad": "mmHg"
+  },
+  {
+    "id": "fis_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año observó Galileo Galilei por primera vez con un telescopio las cuatro lunas mayores de Júpiter?",
+    "respuestaCorrecta": 1610,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Aproximadamente cuántos kilómetros de altitud sobre el ecuador terrestre se ubica la órbita geoestacionaria?",
+    "respuestaCorrecta": 35786,
+    "margenTolerancia": 7500,
+    "unidad": "km"
+  },
+  {
+    "id": "fis_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año fue lanzado al espacio el telescopio espacial Hubble?",
+    "respuestaCorrecta": 1990,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos grados Celsius se funde aproximadamente el hierro puro a presión atmosférica normal?",
+    "respuestaCorrecta": 1538,
+    "margenTolerancia": 350,
+    "unidad": "°C"
+  },
+  {
+    "id": "fis_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "Si una corriente eléctrica de 5 amperios circula por una resistencia de 12 ohmios, ¿cuántos voltios tiene la diferencia de potencial?",
+    "respuestaCorrecta": 60,
+    "margenTolerancia": 15,
+    "unidad": "voltios"
+  },
+  {
+    "id": "fis_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año descubrió Michael Faraday el fenómeno de la inducción electromagnética?",
+    "respuestaCorrecta": 1831,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos quarks de valencia conforman la estructura de un protón o de un neutrón?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 1,
+    "unidad": "quarks"
+  },
+  {
+    "id": "fis_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos kilómetros de altitud sobre el nivel del mar se fija convencionalmente la línea de Kármán, frontera del espacio exterior?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 25,
+    "unidad": "km"
+  },
+  {
+    "id": "fis_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se anunció oficialmente en el CERN el descubrimiento experimental del bosón de Higgs?",
+    "respuestaCorrecta": 2012,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Aproximadamente cuántos minutos tarda la Estación Espacial Internacional en completar una órbita alrededor de la Tierra?",
+    "respuestaCorrecta": 93,
+    "margenTolerancia": 20,
+    "unidad": "minutos"
+  },
+  {
+    "id": "fis_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Aproximadamente cuántos miles de millones de años tiene el universo según el modelo cosmológico estándar (redondeado al entero)?",
+    "respuestaCorrecta": 14,
+    "margenTolerancia": 4,
+    "unidad": "mil millones de años"
+  },
+  {
+    "id": "fis_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año fue puesto en órbita el Sputnik 1, el primer satélite artificial construido por la humanidad?",
+    "respuestaCorrecta": 1957,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos julios de energía cinética posee un cuerpo de 4 kilogramos que se desplaza a 5 metros por segundo?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 15,
+    "unidad": "julios"
+  },
+  {
+    "id": "fis_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Aproximadamente a cuántos metros por segundo se propaga el sonido en el agua dulce a 20 °C?",
+    "respuestaCorrecta": 1480,
+    "margenTolerancia": 350,
+    "unidad": "m/s"
+  },
+  {
+    "id": "fis_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año anunciaron Marie y Pierre Curie el descubrimiento de los elementos radiactivos polonio y radio?",
+    "respuestaCorrecta": 1898,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_om_dificil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué principio cuántico formulado por Werner Heisenberg establece un límite fundamental a la precisión simultánea con que pueden conocerse la posición y el momento de una partícula?",
+    "respuestaCorrecta": "Principio de incertidumbre",
+    "opcionesIncorrectas": [
+      "Principio de exclusión de Pauli",
+      "Principio de complementariedad",
+      "Principio de correspondencia",
+      "Principio de mínima acción",
+      "Principio de equivalencia",
+      "Principio de superposición",
+      "Principio holográfico",
+      "Principio de localidad",
+      "Principio de invarianza de gauge"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué matemática y física alemana demostró el teorema fundamental que vincula cada simetría diferenciable de un sistema físico con una ley de conservación?",
+    "respuestaCorrecta": "Emmy Noether",
+    "opcionesIncorrectas": [
+      "Lise Meitner",
+      "Marie Curie",
+      "Chien-Shiung Wu",
+      "Maria Goeppert-Mayer",
+      "Mileva Marić",
+      "Sophie Germain",
+      "Ada Lovelace",
+      "Vera Rubin",
+      "Fabiola Gianotti"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el bosón de gauge que media la interacción nuclear fuerte entre los quarks?",
+    "respuestaCorrecta": "Gluón",
+    "opcionesIncorrectas": [
+      "Fotón",
+      "Bosón W",
+      "Bosón Z",
+      "Bosón de Higgs",
+      "Gravitón",
+      "Muón",
+      "Tauón",
+      "Pión",
+      "Neutrino"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué efecto cuántico explica el aumento en la longitud de onda de un fotón de rayos X o gamma al dispersarse tras colisionar con un electrón libre?",
+    "respuestaCorrecta": "Efecto Compton",
+    "opcionesIncorrectas": [
+      "Efecto fotoeléctrico",
+      "Efecto Zeeman",
+      "Efecto Stark",
+      "Efecto Casimir",
+      "Efecto Mössbauer",
+      "Efecto Kerr",
+      "Efecto Raman",
+      "Efecto Meissner",
+      "Efecto Hall cuántico"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué fenómeno característico de los superconductores consiste en la expulsión del campo magnético de su interior al enfriarse por debajo de la temperatura crítica?",
+    "respuestaCorrecta": "Efecto Meissner",
+    "opcionesIncorrectas": [
+      "Efecto Hall",
+      "Efecto Seebeck",
+      "Efecto Peltier",
+      "Efecto Josephson",
+      "Efecto Aharonov-Bohm",
+      "Efecto Zeeman",
+      "Efecto Kerr",
+      "Efecto Faraday",
+      "Efecto Kondo"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué físico teórico británico predijo la existencia de la antimateria al formular su ecuación relativista para el electrón en 1928?",
+    "respuestaCorrecta": "Paul Dirac",
+    "opcionesIncorrectas": [
+      "Erwin Schrödinger",
+      "Werner Heisenberg",
+      "Richard Feynman",
+      "Wolfgang Pauli",
+      "Enrico Fermi",
+      "Max Born",
+      "Louis de Broglie",
+      "Julian Schwinger",
+      "Freeman Dyson"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se denomina el radio crítico que define el horizonte de sucesos de un agujero negro esférico, no rotatorio y sin carga eléctrica?",
+    "respuestaCorrecta": "Radio de Schwarzschild",
+    "opcionesIncorrectas": [
+      "Radio de Bohr",
+      "Radio de Larmor",
+      "Radio de Debye",
+      "Radio de Chandrasekhar",
+      "Radio de Jeans",
+      "Radio de Roche",
+      "Radio de Hill",
+      "Radio de Compton",
+      "Radio de Planck"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué físico austríaco formuló el principio de exclusión que impide que dos fermiones idénticos ocupen el mismo estado cuántico simultáneamente?",
+    "respuestaCorrecta": "Wolfgang Pauli",
+    "opcionesIncorrectas": [
+      "Erwin Schrödinger",
+      "Werner Heisenberg",
+      "Max Born",
+      "Paul Dirac",
+      "Niels Bohr",
+      "Satyendra Nath Bose",
+      "Enrico Fermi",
+      "Arnold Sommerfeld",
+      "Hans Bethe"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué físico demostró en 1964 mediante sus célebres desigualdades una forma experimental de distinguir la mecánica cuántica de las teorías de variables ocultas locales?",
+    "respuestaCorrecta": "John Stewart Bell",
+    "opcionesIncorrectas": [
+      "David Bohm",
+      "Alain Aspect",
+      "John Clauser",
+      "Anton Zeilinger",
+      "Hugh Everett",
+      "Eugene Wigner",
+      "John von Neumann",
+      "Lev Landau",
+      "Roger Penrose"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué fenómeno cuántico produce una fuerza atractiva entre dos placas conductoras paralelas muy próximas en el vacío debido a fluctuaciones del campo electromagnético?",
+    "respuestaCorrecta": "Efecto Casimir",
+    "opcionesIncorrectas": [
+      "Efecto túnel",
+      "Efecto Unruh",
+      "Efecto Lamb",
+      "Efecto Stark",
+      "Efecto Zeeman",
+      "Efecto Compton",
+      "Efecto Sagnac",
+      "Efecto Mössbauer",
+      "Efecto Aharonov-Bohm"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el nombre del límite teórico de masa (~1,4 masas solares) que puede sostener una estrella enana blanca estable antes de colapsar?",
+    "respuestaCorrecta": "Límite de Chandrasekhar",
+    "opcionesIncorrectas": [
+      "Límite de Tolman-Oppenheimer-Volkoff",
+      "Límite de Eddington",
+      "Límite de Roche",
+      "Límite de Hayashi",
+      "Límite de Greisen-Zatsepin-Kuzmin",
+      "Límite de Bekenstein",
+      "Límite de Landauer",
+      "Límite de Betz",
+      "Límite de difracción de Abbe"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué física chino-estadounidense dirigió en 1956 el experimento con cobalto-60 que demostró la violación de la conservación de la paridad en la interacción débil?",
+    "respuestaCorrecta": "Chien-Shiung Wu",
+    "opcionesIncorrectas": [
+      "Lise Meitner",
+      "Maria Goeppert-Mayer",
+      "Rosalind Franklin",
+      "Vera Rubin",
+      "Jocelyn Bell Burnell",
+      "Donna Strickland",
+      "Emmy Noether",
+      "Mildred Dresselhaus",
+      "Sau Lan Wu"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la unidad derivada del Sistema Internacional utilizada para medir el flujo magnético?",
+    "respuestaCorrecta": "Weber",
+    "opcionesIncorrectas": [
+      "Tesla",
+      "Henrio",
+      "Faradio",
+      "Siemens",
+      "Gray",
+      "Sievert",
+      "Becquerel",
+      "Candela",
+      "Estereorradián"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué físico francés propuso en su tesis doctoral de 1924 que toda partícula con momento lineal posee una longitud de onda asociada (dualidad onda-partícula de la materia)?",
+    "respuestaCorrecta": "Louis de Broglie",
+    "opcionesIncorrectas": [
+      "Henri Becquerel",
+      "Pierre Curie",
+      "Paul Langevin",
+      "Sadi Carnot",
+      "Augustin-Jean Fresnel",
+      "Léon Foucault",
+      "Jean Baptiste Perrin",
+      "Alain Aspect",
+      "Serge Haroche"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué radiación térmica teórica predicha en 1974 provocaría la lenta evaporación de los agujeros negros por efectos cuánticos cerca del horizonte de sucesos?",
+    "respuestaCorrecta": "Radiación de Hawking",
+    "opcionesIncorrectas": [
+      "Radiación de Cherenkov",
+      "Radiación de sincrotrón",
+      "Radiación de frenado",
+      "Radiación de cuerpo negro",
+      "Radiación cósmica de fondo",
+      "Radiación de Unruh",
+      "Radiación de ciclotrón",
+      "Radiación beta",
+      "Radiación de dipolo"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué nombre recibe el característico resplandor azulado emitido cuando una partícula cargada viaja en un medio dieléctrico más rápido que la velocidad de fase de la luz en ese medio?",
+    "respuestaCorrecta": "Radiación de Cherenkov",
+    "opcionesIncorrectas": [
+      "Radiación de Hawking",
+      "Radiación de sincrotrón",
+      "Radiación de Bremsstrahlung",
+      "Radiación de cuerpo negro",
+      "Dispersión de Rayleigh",
+      "Dispersión de Mie",
+      "Emisión estimulada",
+      "Efecto Tyndall",
+      "Fluorescencia de Stark"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué experimento realizado en 1887 fracasó en detectar el movimiento de la Tierra respecto al hipotético éter luminífero, allanando el camino a la relatividad especial?",
+    "respuestaCorrecta": "Experimento de Michelson-Morley",
+    "opcionesIncorrectas": [
+      "Experimento de Millikan",
+      "Experimento de Stern-Gerlach",
+      "Experimento de Franck-Hertz",
+      "Experimento de Davisson-Germer",
+      "Experimento de Cavendish",
+      "Experimento de Foucault",
+      "Experimento de Rutherford",
+      "Experimento de Young",
+      "Experimento de Pound-Rebka"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué experimento de 1922 demostró la cuantización espacial del momento angular al hacer pasar un haz de átomos de plata por un campo magnético no homogéneo?",
+    "respuestaCorrecta": "Experimento de Stern-Gerlach",
+    "opcionesIncorrectas": [
+      "Experimento de Franck-Hertz",
+      "Experimento de Michelson-Morley",
+      "Experimento de Millikan",
+      "Experimento de Davisson-Germer",
+      "Experimento de Rutherford",
+      "Experimento de Wu",
+      "Experimento de Pound-Rebka",
+      "Experimento de Cavendish",
+      "Experimento de Young"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué estado de la materia se forma cuando un gas diluido de bosones enfriado cerca del cero absoluto colapsa mayoritariamente en el estado cuántico fundamental?",
+    "respuestaCorrecta": "Condensado de Bose-Einstein",
+    "opcionesIncorrectas": [
+      "Plasma de quarks y gluones",
+      "Gas degenerado de electrones",
+      "Materia extraña",
+      "Cristal de tiempo",
+      "Superfluido fermiónico",
+      "Líquido de Luttinger",
+      "Aislante topológico",
+      "Vidrio de espín",
+      "Sólido amorfo"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué físico estadounidense es la única persona en haber recibido dos Premios Nobel de Física, por el transistor y por la teoría BCS de la superconductividad?",
+    "respuestaCorrecta": "John Bardeen",
+    "opcionesIncorrectas": [
+      "Richard Feynman",
+      "Murray Gell-Mann",
+      "Steven Weinberg",
+      "Robert Millikan",
+      "Arthur Compton",
+      "Enrico Fermi",
+      "William Shockley",
+      "Leon Cooper",
+      "Robert Schrieffer"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué número adimensional de la mecánica de fluidos relaciona fuerzas inerciales y viscosas para predecir la transición entre flujo laminar y turbulento?",
+    "respuestaCorrecta": "Número de Reynolds",
+    "opcionesIncorrectas": [
+      "Número de Mach",
+      "Número de Froude",
+      "Número de Prandtl",
+      "Número de Nusselt",
+      "Número de Knudsen",
+      "Número de Strouhal",
+      "Número de Weber",
+      "Número de Péclet",
+      "Número de Grashof"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué físico británico midió por primera vez en laboratorio la densidad media de la Tierra (y permitió determinar la constante gravitacional G) en 1798 con una balanza de torsión?",
+    "respuestaCorrecta": "Henry Cavendish",
+    "opcionesIncorrectas": [
+      "Robert Hooke",
+      "Isaac Newton",
+      "Michael Faraday",
+      "James Prescott Joule",
+      "Lord Rayleigh",
+      "Lord Kelvin",
+      "Charles-Augustin de Coulomb",
+      "Thomas Young",
+      "Joseph John Thomson"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué astrofísica descubrió en 1967 los primeros púlsares, estrellas de neutrones de rápida rotación que emiten pulsos periódicos de radio?",
+    "respuestaCorrecta": "Jocelyn Bell Burnell",
+    "opcionesIncorrectas": [
+      "Vera Rubin",
+      "Henrietta Swan Leavitt",
+      "Cecilia Payne-Gaposchkin",
+      "Annie Jump Cannon",
+      "Nancy Grace Roman",
+      "Andrea Ghez",
+      "Caroline Herschel",
+      "Jill Tarter",
+      "Katie Bouman"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la unidad derivada del Sistema Internacional que mide la inductancia eléctrica?",
+    "respuestaCorrecta": "Henrio",
+    "opcionesIncorrectas": [
+      "Faradio",
+      "Weber",
+      "Tesla",
+      "Siemens",
+      "Ohmio",
+      "Culombio",
+      "Lux",
+      "Lumen",
+      "Becquerel"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué físico alemán demostró experimentalmente la existencia de las ondas electromagnéticas predichas por Maxwell en la década de 1880?",
+    "respuestaCorrecta": "Heinrich Hertz",
+    "opcionesIncorrectas": [
+      "Guglielmo Marconi",
+      "Nikola Tesla",
+      "Michael Faraday",
+      "Wilhelm Röntgen",
+      "Gustav Kirchhoff",
+      "Ludwig Boltzmann",
+      "Max Planck",
+      "Philipp Lenard",
+      "Pieter Zeeman"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué físico teórico propuso el modelo de los quarks en 1964 (de forma independiente a George Zweig) y acuñó su nombre?",
+    "respuestaCorrecta": "Murray Gell-Mann",
+    "opcionesIncorrectas": [
+      "Richard Feynman",
+      "Steven Weinberg",
+      "Abdus Salam",
+      "Sheldon Glashow",
+      "Peter Higgs",
+      "Gerard 't Hooft",
+      "Frank Wilczek",
+      "David Gross",
+      "Yoichiro Nambu"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué ley de la radiación térmica establece que la longitud de onda del pico de emisión de un cuerpo negro es inversamente proporcional a su temperatura absoluta?",
+    "respuestaCorrecta": "Ley de desplazamiento de Wien",
+    "opcionesIncorrectas": [
+      "Ley de Stefan-Boltzmann",
+      "Ley de Rayleigh-Jeans",
+      "Ley de Kirchhoff de la radiación",
+      "Ley de Beer-Lambert",
+      "Ley de Bragg",
+      "Ley de Moseley",
+      "Ley de Dulong-Petit",
+      "Ley de Curie-Weiss",
+      "Ley de Wiedemann-Franz"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué físico austríaco formuló la célebre relación estadística S = k ln W entre la entropía de un sistema y el número de microestados posibles?",
+    "respuestaCorrecta": "Ludwig Boltzmann",
+    "opcionesIncorrectas": [
+      "Josiah Willard Gibbs",
+      "James Clerk Maxwell",
+      "Rudolf Clausius",
+      "Sadi Carnot",
+      "Walther Nernst",
+      "Max Planck",
+      "Lev Landau",
+      "Lars Onsager",
+      "Ilya Prigogine"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se denomina el proceso en el que un electrón y su antipartícula (un positrón) colisionan convirtiendo su masa en fotones de alta energía?",
+    "respuestaCorrecta": "Aniquilación",
+    "opcionesIncorrectas": [
+      "Creación de pares",
+      "Captura electrónica",
+      "Desintegración beta",
+      "Fisión espontánea",
+      "Fotoionización",
+      "Dispersión elástica",
+      "Efecto túnel",
+      "Oscilación de neutrinos",
+      "Hadronización"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué efecto físico describe el desdoblamiento de las líneas espectrales atómicas cuando la fuente luminosa se somete a un campo magnético estático?",
+    "respuestaCorrecta": "Efecto Zeeman",
+    "opcionesIncorrectas": [
+      "Efecto Stark",
+      "Efecto Compton",
+      "Efecto Raman",
+      "Efecto Mössbauer",
+      "Efecto Hall",
+      "Efecto Faraday",
+      "Efecto Kerr",
+      "Efecto Casimir",
+      "Efecto Meissner"
+    ]
+  },
+  {
+    "id": "prox_dificil_fisica_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la velocidad aproximada de la luz en el vacío expresada en miles de kilómetros por segundo?",
+    "respuestaCorrecta": 300,
+    "margenTolerancia": 150,
+    "unidad": "mil km/s"
+  },
+  {
+    "id": "fis_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año detectó directamente el observatorio LIGO por primera vez ondas gravitacionales (evento GW150914)?",
+    "respuestaCorrecta": 2015,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año introdujo Max Planck el cuanto de acción para explicar la radiación del cuerpo negro, dando nacimiento a la física cuántica?",
+    "respuestaCorrecta": 1900,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas partículas elementales componen la tabla clásica del Modelo Estándar (6 quarks, 6 leptones, 4 bosones de gauge y el bosón de Higgs)?",
+    "respuestaCorrecta": 17,
+    "margenTolerancia": 4,
+    "unidad": "partículas"
+  },
+  {
+    "id": "fis_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es aproximadamente la masa del bosón de Higgs expresada en gigaelectronvoltios (GeV/c²)?",
+    "respuestaCorrecta": 125,
+    "margenTolerancia": 35,
+    "unidad": "GeV/c²"
+  },
+  {
+    "id": "fis_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos sabores distintos de quarks existen en el Modelo Estándar de física de partículas?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 2,
+    "unidad": "sabores"
+  },
+  {
+    "id": "fis_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es aproximadamente la longitud de circunferencia en kilómetros del anillo principal del Gran Colisionador de Hadrones (LHC) en el CERN?",
+    "respuestaCorrecta": 27,
+    "margenTolerancia": 7,
+    "unidad": "km"
+  },
+  {
+    "id": "fis_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Aproximadamente cuántas veces mayor es la masa en reposo de un protón en comparación con la masa de un electrón?",
+    "respuestaCorrecta": 1836,
+    "margenTolerancia": 450,
+    "unidad": "veces"
+  },
+  {
+    "id": "fis_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es aproximadamente el valor inverso de la constante de estructura fina (1/α) en electrodinámica cuántica?",
+    "respuestaCorrecta": 137,
+    "margenTolerancia": 35,
+    "unidad": "adimensional"
+  },
+  {
+    "id": "fis_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se logró experimentalmente el primer condensado de Bose-Einstein en un gas diluido de átomos de rubidio?",
+    "respuestaCorrecta": 1995,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año detectaron Arno Penzias y Robert Wilson por primera vez la radiación cósmica de fondo de microondas?",
+    "respuestaCorrecta": 1964,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año descubrió el físico británico James Chadwick el neutrón?",
+    "respuestaCorrecta": 1932,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año descubrió Joseph John Thomson el electrón mediante experimentos con tubos de rayos catódicos?",
+    "respuestaCorrecta": 1897,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se publicó la primera imagen directa de la sombra de un agujero negro (M87*) obtenida por el Telescopio del Horizonte de Sucesos?",
+    "respuestaCorrecta": 2019,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es aproximadamente el diámetro del disco principal de la Vía Láctea expresado en miles de años luz?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 35,
+    "unidad": "mil años luz"
+  },
+  {
+    "id": "fis_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Aproximadamente cuántos millones de grados Celsius alcanza la temperatura en el núcleo del Sol?",
+    "respuestaCorrecta": 15,
+    "margenTolerancia": 5,
+    "unidad": "millones de °C"
+  },
+  {
+    "id": "fis_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es aproximadamente la masa en reposo de un protón expresada en megaelectronvoltios (MeV/c²)?",
+    "respuestaCorrecta": 938,
+    "margenTolerancia": 220,
+    "unidad": "MeV/c²"
+  },
+  {
+    "id": "fis_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es aproximadamente el límite inferior de longitud de onda del espectro visible para el ojo humano (extremo violeta), expresado en nanómetros?",
+    "respuestaCorrecta": 380,
+    "margenTolerancia": 60,
+    "unidad": "nm"
+  },
+  {
+    "id": "fis_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año publicó Erwin Schrödinger su célebre ecuación de onda de la mecánica cuántica?",
+    "respuestaCorrecta": 1926,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año descubrió Heike Kamerlingh Onnes el fenómeno de la superconductividad al enfriar mercurio?",
+    "respuestaCorrecta": 1911,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año logró el equipo dirigido por Enrico Fermi la primera reacción nuclear en cadena autosostenida en el reactor Chicago Pile-1?",
+    "respuestaCorrecta": 1942,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Aproximadamente cuál es la velocidad orbital media de la Tierra alrededor del Sol expresada en kilómetros por segundo?",
+    "respuestaCorrecta": 30,
+    "margenTolerancia": 8,
+    "unidad": "km/s"
+  },
+  {
+    "id": "fis_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Aproximadamente cuántos años dura el período de semidesintegración del isótopo radiactivo carbono-14?",
+    "respuestaCorrecta": 5730,
+    "margenTolerancia": 1500,
+    "unidad": "años"
+  },
+  {
+    "id": "fis_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es aproximadamente el valor actual de la constante de Hubble expresado en kilómetros por segundo por megapársec (km/s/Mpc)?",
+    "respuestaCorrecta": 70,
+    "margenTolerancia": 20,
+    "unidad": "km/s/Mpc"
+  },
+  {
+    "id": "fis_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año fue lanzado al espacio el telescopio espacial James Webb?",
+    "respuestaCorrecta": 2021,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos grados Celsius bajo cero hierve aproximadamente el nitrógeno líquido a presión atmosférica normal?",
+    "respuestaCorrecta": 196,
+    "margenTolerancia": 35,
+    "unidad": "°C bajo cero"
+  },
+  {
+    "id": "fis_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año confirmó Arthur Eddington la desviación gravitatoria de la luz durante un eclipse solar total, validando la relatividad general?",
+    "respuestaCorrecta": 1919,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Aproximadamente cuántos segundos dura la vida media de un neutrón libre antes de sufrir desintegración beta?",
+    "respuestaCorrecta": 880,
+    "margenTolerancia": 250,
+    "unidad": "segundos"
+  },
+  {
+    "id": "fis_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se inventó el primer transistor funcional en los Laboratorios Bell?",
+    "respuestaCorrecta": 1947,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es aproximadamente la energía en reposo de un electrón expresada en kiloelectronvoltios (keV)?",
+    "respuestaCorrecta": 511,
+    "margenTolerancia": 140,
+    "unidad": "keV"
+  }
+]

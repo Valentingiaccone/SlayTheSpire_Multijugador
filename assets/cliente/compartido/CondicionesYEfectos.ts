@@ -36,7 +36,14 @@ export type EstadoId =
     | "INTANGIBLE"
     | "DETERIORO"
     | "DOBLE_HABILIDAD_TURNO"
-    | "EXPLOSION_CORPORAL";
+    | "EXPLOSION_CORPORAL"
+    | "FRAGIL"
+    | "PRECISION"
+    | "PREGUNTA_DORADA"
+    | "OPCIONES_EXTRA"
+    | "MANO_DE_FUEGO"
+    | "FURIA"
+    | "RESBALADIZO";
 
 export type TipoObjetivo =
     | "PROPIO"
@@ -49,6 +56,7 @@ export type TipoObjetivo =
 
 export type FuenteDanio =
     | "ATAQUE_CARTA"
+    | "ATAQUE_PROXIMIDAD"
     | "ATAQUE_ENEMIGO"
     | "RELIQUIA"
     | "ESPINAS"
@@ -95,6 +103,7 @@ export type DescriptorCondicion =
     | { tipo: "ES_COMBATE_JEFE" }
     | { tipo: "CARTA_TIPO_ES"; tipoCarta: "ATAQUE" | "HABILIDAD" | "PODER" | "MALDICION" }
     | { tipo: "DESCARTO_EN_TURNO" }
+    | { tipo: "PORCENTAJE_PROXIMIDAD_MINIMO"; minimo: number }
     | { tipo: "TIENE_ESTADO"; objetivo: TipoObjetivo; estadoId: EstadoId; minimo?: number };
 
 export type DescriptorEfecto =
@@ -116,6 +125,10 @@ export type DescriptorEfecto =
           tipo: "BLOQUEO";
           valor: number;
           objetivo: TipoObjetivo;
+      }
+    | {
+          tipo: "DUPLICAR_BLOQUEO";
+          objetivo: "PROPIO" | "ALIADO" | "TODOS_ALIADOS";
       }
     | {
           tipo: "APLICAR_ESTADO";
@@ -272,6 +285,15 @@ export type DescriptorEfecto =
     | {
           tipo: "AGOTAR_CARTA_MANO_AZAR";
           cantidad: number;
+      }
+    | {
+          tipo: "ELIMINAR_OPCIONES_INCORRECTAS_DEFENSA";
+          cantidad: number;
+      }
+    | {
+          tipo: "MEJORAR_CARTA_MAZO_MAESTRO_AZAR";
+          cantidad: number;
+          filtroTipo: "ATAQUE" | "HABILIDAD" | "PODER" | "MALDICION" | "CUALQUIERA";
       }
     | {
           tipo: "CONDICIONAL";

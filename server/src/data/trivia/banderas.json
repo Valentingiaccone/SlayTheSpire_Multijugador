@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "om_facil_banderas_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera formada por tres franjas horizontales de igual tamaño (celeste arriba y abajo, blanca en el centro) con un sol dorado con rostro humano en el medio?",
+    "respuestaCorrecta": "Argentina",
+    "opcionesIncorrectas": [
+      "Uruguay",
+      "El Salvador",
+      "Honduras",
+      "Nicaragua",
+      "Guatemala",
+      "Grecia",
+      "Paraguay",
+      "Ecuador",
+      "Bolivia"
+    ]
+  },
+  {
+    "id": "band_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo verde con un gran rombo amarillo en el centro y una esfera azul estrellada atravesada por una banda blanca con el lema «Ordem e Progresso»?",
+    "respuestaCorrecta": "Brasil",
+    "opcionesIncorrectas": [
+      "Portugal",
+      "Colombia",
+      "Jamaica",
+      "Bolivia",
+      "Ecuador",
+      "Guyana",
+      "Surinam",
+      "Sudáfrica",
+      "México"
+    ]
+  },
+  {
+    "id": "band_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera rectangular de fondo completamente blanco con un gran círculo rojo centrado que simboliza el sol?",
+    "respuestaCorrecta": "Japón",
+    "opcionesIncorrectas": [
+      "Bangladés",
+      "Corea del Sur",
+      "Palaos",
+      "China",
+      "Polonia",
+      "Indonesia",
+      "Suiza",
+      "Singapur",
+      "Vietnam"
+    ]
+  },
+  {
+    "id": "band_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera compuesta por trece franjas horizontales rojas y blancas alternadas y un rectángulo azul en la esquina superior izquierda con cincuenta estrellas blancas?",
+    "respuestaCorrecta": "Estados Unidos",
+    "opcionesIncorrectas": [
+      "Liberia",
+      "Malasia",
+      "Puerto Rico",
+      "Cuba",
+      "Chile",
+      "Grecia",
+      "Uruguay",
+      "Reino Unido",
+      "Australia"
+    ]
+  },
+  {
+    "id": "band_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera formada por tres franjas verticales de igual ancho, ordenadas desde el asta hacia la derecha en azul, blanco y rojo, sin escudos ni estrellas?",
+    "respuestaCorrecta": "Francia",
+    "opcionesIncorrectas": [
+      "Países Bajos",
+      "Italia",
+      "Rusia",
+      "Bélgica",
+      "Rumania",
+      "Irlanda",
+      "Luxemburgo",
+      "Croacia",
+      "Paraguay"
+    ]
+  },
+  {
+    "id": "band_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera compuesta por tres franjas verticales iguales sin escudo, ordenadas desde el asta hacia la derecha en verde, blanco y rojo?",
+    "respuestaCorrecta": "Italia",
+    "opcionesIncorrectas": [
+      "México",
+      "Irlanda",
+      "Hungría",
+      "Bulgaria",
+      "Francia",
+      "Costa de Marfil",
+      "Nigeria",
+      "Portugal",
+      "Argelia"
+    ]
+  },
+  {
+    "id": "band_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales de igual grosor sin escudos, ordenadas de arriba hacia abajo en negro, rojo y dorado?",
+    "respuestaCorrecta": "Alemania",
+    "opcionesIncorrectas": [
+      "Bélgica",
+      "Austria",
+      "España",
+      "Países Bajos",
+      "Hungría",
+      "Lituania",
+      "Armenia",
+      "Estonia",
+      "Polonia"
+    ]
+  },
+  {
+    "id": "band_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales —roja arriba, amarilla central del doble de ancho y roja abajo— con el escudo nacional desplazado hacia el asta?",
+    "respuestaCorrecta": "España",
+    "opcionesIncorrectas": [
+      "Portugal",
+      "Andorra",
+      "Colombia",
+      "Venezuela",
+      "Ecuador",
+      "Alemania",
+      "Rumania",
+      "Bélgica",
+      "Moldavia"
+    ]
+  },
+  {
+    "id": "band_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas verticales verde, blanca y roja con un escudo central que representa un águila devorando una serpiente sobre un nopal?",
+    "respuestaCorrecta": "México",
+    "opcionesIncorrectas": [
+      "Italia",
+      "Guatemala",
+      "Ecuador",
+      "Perú",
+      "Bolivia",
+      "Colombia",
+      "Irlanda",
+      "Hungría",
+      "El Salvador"
+    ]
+  },
+  {
+    "id": "band_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera conocida como Union Jack, de fondo azul oscuro sobre el que se superponen cruces rectas y diagonales rojas y blancas?",
+    "respuestaCorrecta": "Reino Unido",
+    "opcionesIncorrectas": [
+      "Australia",
+      "Nueva Zelanda",
+      "Noruega",
+      "Islandia",
+      "Estados Unidos",
+      "Fiyi",
+      "Georgia",
+      "Francia",
+      "Dinamarca"
+    ]
+  },
+  {
+    "id": "band_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de nueve franjas horizontales alternadas blancas y azules con un cuadrado blanco en la esquina superior izquierda que contiene un sol dorado con rostro humano?",
+    "respuestaCorrecta": "Uruguay",
+    "opcionesIncorrectas": [
+      "Argentina",
+      "Grecia",
+      "Estados Unidos",
+      "El Salvador",
+      "Honduras",
+      "Paraguay",
+      "Chile",
+      "Cuba",
+      "Nicaragua"
+    ]
+  },
+  {
+    "id": "band_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera dividida horizontalmente en blanco arriba y rojo abajo, con un cuadrado azul en la esquina superior izquierda que lleva una única estrella blanca de cinco puntas?",
+    "respuestaCorrecta": "Chile",
+    "opcionesIncorrectas": [
+      "Cuba",
+      "Puerto Rico",
+      "Panamá",
+      "Estados Unidos",
+      "República Checa",
+      "Polonia",
+      "Liberia",
+      "Filipinas",
+      "Uruguay"
+    ]
+  },
+  {
+    "id": "band_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de formato cuadrado con fondo rojo y una cruz griega blanca centrada cuyos brazos no llegan hasta los bordes?",
+    "respuestaCorrecta": "Suiza",
+    "opcionesIncorrectas": [
+      "Dinamarca",
+      "Austria",
+      "Noruega",
+      "Tonga",
+      "Georgia",
+      "Malta",
+      "Ciudad del Vaticano",
+      "Inglaterra",
+      "Canadá"
+    ]
+  },
+  {
+    "id": "band_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo rojo con una gran estrella amarilla de cinco puntas en el cantón superior izquierdo rodeada por un arco de cuatro estrellas amarillas más pequeñas?",
+    "respuestaCorrecta": "China",
+    "opcionesIncorrectas": [
+      "Vietnam",
+      "Corea del Norte",
+      "Turquía",
+      "Marruecos",
+      "Singapur",
+      "Taiwán",
+      "Kirguistán",
+      "Túnez",
+      "Samoa"
+    ]
+  },
+  {
+    "id": "band_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo blanco con un círculo central dividido en rojo arriba y azul abajo (el Taegeuk) rodeado por cuatro trigramas negros en las esquinas?",
+    "respuestaCorrecta": "Corea del Sur",
+    "opcionesIncorrectas": [
+      "Japón",
+      "Corea del Norte",
+      "China",
+      "Taiwán",
+      "Mongolia",
+      "Tailandia",
+      "Vietnam",
+      "Singapur",
+      "Filipinas"
+    ]
+  },
+  {
+    "id": "band_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales sin escudo ni estrellas donde la franja superior amarilla ocupa la mitad de la altura y las franjas azul y roja ocupan un cuarto cada una?",
+    "respuestaCorrecta": "Colombia",
+    "opcionesIncorrectas": [
+      "Ecuador",
+      "Venezuela",
+      "Rumania",
+      "Armenia",
+      "Bolivia",
+      "Perú",
+      "España",
+      "Alemania",
+      "Paraguay"
+    ]
+  },
+  {
+    "id": "band_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera nacional de tres franjas verticales de igual ancho —roja en ambos extremos y blanca en el centro— sin ninguna hoja ni símbolo en su versión civil estándar?",
+    "respuestaCorrecta": "Perú",
+    "opcionesIncorrectas": [
+      "Canadá",
+      "Austria",
+      "Polonia",
+      "Indonesia",
+      "Líbano",
+      "Suiza",
+      "Dinamarca",
+      "Chile",
+      "Malta"
+    ]
+  },
+  {
+    "id": "band_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera dividida verticalmente en verde junto al asta (dos quintos) y rojo a la derecha (tres quintos), con una esfera armilar dorada y un escudo sobre la línea divisoria?",
+    "respuestaCorrecta": "Portugal",
+    "opcionesIncorrectas": [
+      "España",
+      "Brasil",
+      "Italia",
+      "México",
+      "Marruecos",
+      "Argelia",
+      "Madagascar",
+      "Bielorrusia",
+      "Hungría"
+    ]
+  },
+  {
+    "id": "band_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo azul atravesada por una cruz nórdica amarilla cuyo cruce está desplazado hacia el asta?",
+    "respuestaCorrecta": "Suecia",
+    "opcionesIncorrectas": [
+      "Finlandia",
+      "Noruega",
+      "Dinamarca",
+      "Islandia",
+      "Ucrania",
+      "Grecia",
+      "Escocia",
+      "Suiza",
+      "Kazajistán"
+    ]
+  },
+  {
+    "id": "band_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de nueve franjas horizontales alternadas azules y blancas con un cuadrado azul en la esquina superior izquierda que contiene una cruz blanca centrada?",
+    "respuestaCorrecta": "Grecia",
+    "opcionesIncorrectas": [
+      "Uruguay",
+      "Finlandia",
+      "Israel",
+      "Argentina",
+      "Suecia",
+      "Honduras",
+      "Estados Unidos",
+      "Chipre",
+      "El Salvador"
+    ]
+  },
+  {
+    "id": "band_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo rojo uniforme con una luna creciente blanca abierta hacia la derecha y una estrella blanca de cinco puntas junto a ella?",
+    "respuestaCorrecta": "Turquía",
+    "opcionesIncorrectas": [
+      "Túnez",
+      "Pakistán",
+      "Argelia",
+      "Marruecos",
+      "Singapur",
+      "Malasia",
+      "Azerbaiyán",
+      "Libia",
+      "Vietnam"
+    ]
+  },
+  {
+    "id": "band_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales iguales sin escudos ni estrellas, ordenadas de arriba hacia abajo en blanco, azul y rojo?",
+    "respuestaCorrecta": "Rusia",
+    "opcionesIncorrectas": [
+      "Países Bajos",
+      "Francia",
+      "Serbia",
+      "Eslovaquia",
+      "Eslovenia",
+      "Croacia",
+      "Paraguay",
+      "República Checa",
+      "Luxemburgo"
+    ]
+  },
+  {
+    "id": "band_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales naranja azafrán arriba, blanca en el centro y verde abajo, con una rueda azul marino de veinticuatro radios en el medio?",
+    "respuestaCorrecta": "India",
+    "opcionesIncorrectas": [
+      "Irlanda",
+      "Níger",
+      "Pakistán",
+      "Irán",
+      "Hungría",
+      "Costa de Marfil",
+      "Bangladés",
+      "Sri Lanka",
+      "Tayikistán"
+    ]
+  },
+  {
+    "id": "band_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo blanco con dos franjas horizontales azules cerca de los bordes superior e inferior y una estrella azul de seis puntas en el centro?",
+    "respuestaCorrecta": "Israel",
+    "opcionesIncorrectas": [
+      "Grecia",
+      "Finlandia",
+      "Argentina",
+      "Honduras",
+      "Nicaragua",
+      "Guatemala",
+      "Uruguay",
+      "Marruecos",
+      "Chipre"
+    ]
+  },
+  {
+    "id": "band_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de seis colores atravesada por una franja verde en forma de «Y» horizontal bordeada de blanco y amarillo que separa un triángulo negro junto al asta del rojo arriba y el azul abajo?",
+    "respuestaCorrecta": "Sudáfrica",
+    "opcionesIncorrectas": [
+      "Jamaica",
+      "Kenia",
+      "Zimbabue",
+      "Mozambique",
+      "Namibia",
+      "Seychelles",
+      "Vanuatu",
+      "Guyana",
+      "Ghana"
+    ]
+  },
+  {
+    "id": "band_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera atravesada por una cruz diagonal dorada en forma de «X» que forma dos triángulos verdes arriba y abajo y dos triángulos negros a izquierda y derecha?",
+    "respuestaCorrecta": "Jamaica",
+    "opcionesIncorrectas": [
+      "Sudáfrica",
+      "Brasil",
+      "Guyana",
+      "Bahamas",
+      "Trinidad y Tobago",
+      "Granada",
+      "Kenia",
+      "Tanzania",
+      "Dominica"
+    ]
+  },
+  {
+    "id": "band_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo azul oscuro con la Union Jack en el cantón superior izquierdo, una gran estrella blanca de siete puntas debajo y cinco estrellas blancas de la Cruz del Sur a la derecha?",
+    "respuestaCorrecta": "Australia",
+    "opcionesIncorrectas": [
+      "Nueva Zelanda",
+      "Reino Unido",
+      "Fiyi",
+      "Tuvalu",
+      "Samoa",
+      "Estados Unidos",
+      "Islas Cook",
+      "Papúa Nueva Guinea",
+      "Islas Salomón"
+    ]
+  },
+  {
+    "id": "band_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales de igual ancho —amarilla arriba, azul en el centro y roja abajo— con un arco de ocho estrellas blancas en la franja central?",
+    "respuestaCorrecta": "Venezuela",
+    "opcionesIncorrectas": [
+      "Colombia",
+      "Ecuador",
+      "Bolivia",
+      "Honduras",
+      "Perú",
+      "Paraguay",
+      "Rumania",
+      "Armenia",
+      "Cuba"
+    ]
+  },
+  {
+    "id": "band_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país pertenece la bandera de cinco franjas horizontales alternadas —tres azules y dos blancas— con un triángulo equilátero rojo junto al asta que contiene una estrella blanca de cinco puntas?",
+    "respuestaCorrecta": "Cuba",
+    "opcionesIncorrectas": [
+      "Puerto Rico",
+      "Chile",
+      "República Dominicana",
+      "Panamá",
+      "Filipinas",
+      "República Checa",
+      "Costa Rica",
+      "Estados Unidos",
+      "Uruguay"
+    ]
+  },
+  {
+    "id": "band_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país soberano pertenece la bandera compuesta únicamente por dos franjas horizontales iguales sin escudos: blanca en la mitad superior y roja en la mitad inferior?",
+    "respuestaCorrecta": "Polonia",
+    "opcionesIncorrectas": [
+      "Indonesia",
+      "Mónaco",
+      "Austria",
+      "Suiza",
+      "Singapur",
+      "República Checa",
+      "Malta",
+      "Japón",
+      "Perú"
+    ]
+  },
+  {
+    "id": "band_prox_facil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas blancas aparecen en el cantón azul de la bandera actual de Estados Unidos?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 10,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas franjas horizontales en total (sumando las rojas y las blancas) tiene la bandera de Estados Unidos?",
+    "respuestaCorrecta": 13,
+    "margenTolerancia": 5,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas doradas forman un círculo en la bandera de la Unión Europea?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas amarillas en total tiene la bandera nacional de China?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos anillos entrelazados de distintos colores aparecen en la bandera olímpica?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "anillos"
+  },
+  {
+    "id": "band_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas blancas aparecen en total dentro de la esfera azul de la bandera actual de Brasil?",
+    "respuestaCorrecta": 27,
+    "margenTolerancia": 8,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas blancas forman el arco en la franja azul de la bandera actual de Venezuela?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos colores distintos componen en total la bandera nacional actual de Sudáfrica?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "colores"
+  },
+  {
+    "id": "band_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas blancas en total aparecen sobre el fondo azul de la bandera de Australia?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas rojas con borde blanco aparecen en la bandera de Nueva Zelanda?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas franjas horizontales en total (sumando blancas y azules) tiene la bandera de Uruguay?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas franjas horizontales en total (azules y blancas sumadas) tiene la bandera de Grecia?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas puntas tiene la Estrella de David azul en el centro de la bandera de Israel?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "puntas"
+  },
+  {
+    "id": "band_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas azules aparecen en la franja blanca central de la bandera de Honduras?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas franjas horizontales en total (sumando azules y blancas) tiene la bandera de Cuba?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos rayos en total (sumando rectos y flamígeros) tiene el Sol de Mayo en la bandera oficial de Argentina?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 10,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año izó Manuel Belgrano por primera vez la bandera argentina a orillas del río Paraná?",
+    "respuestaCorrecta": 1812,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas puntas tiene la hoja de arce roja en el centro de la bandera de Canadá?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 5,
+    "unidad": "puntas"
+  },
+  {
+    "id": "band_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos rayos tiene el Sol de Mayo en el cantón blanco de la bandera oficial de Uruguay?",
+    "respuestaCorrecta": 16,
+    "margenTolerancia": 6,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas franjas horizontales en total componen la bandera de Costa Rica?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas franjas horizontales en total componen la bandera de Tailandia?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos radios tiene la rueda azul marino (Ashoka Chakra) en el centro de la bandera de India?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 8,
+    "unidad": "radios"
+  },
+  {
+    "id": "band_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas doradas aparecen en los vértices del triángulo blanco de la bandera de Filipinas?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas aparecen en total en la bandera de Panamá (sumando la azul y la roja)?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos trigramas negros rodean el símbolo central (Taegeuk) en la bandera de Corea del Sur?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "trigramas"
+  },
+  {
+    "id": "band_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas blancas acompañan a la luna creciente en la bandera de Singapur?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se adoptó oficialmente la versión actual de 50 estrellas de la bandera de Estados Unidos tras la incorporación de Hawái?",
+    "respuestaCorrecta": 1960,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año adoptó Canadá oficialmente su actual bandera roja y blanca con la hoja de arce?",
+    "respuestaCorrecta": 1965,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año adoptó Sudáfrica su actual bandera multicolor de seis colores al finalizar el apartheid?",
+    "respuestaCorrecta": 1994,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos rayos principales tiene el sol dorado ubicado dentro del triángulo blanco en la bandera de Filipinas?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "rayos"
+  },
+  {
+    "id": "om_normal_banderas_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué país tiene una bandera con dos franjas verticales rojas en los extremos, un cuadrado blanco central y una hoja de arce roja en el medio?",
+    "respuestaCorrecta": "Canadá",
+    "opcionesIncorrectas": [
+      "Suiza",
+      "Perú",
+      "Austria",
+      "Líbano",
+      "Japón",
+      "Dinamarca",
+      "Polonia",
+      "Singapur",
+      "Turquía"
+    ]
+  },
+  {
+    "id": "band_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo rojo atravesada por una cruz nórdica azul oscuro bordeada de blanco y desplazada hacia el asta?",
+    "respuestaCorrecta": "Noruega",
+    "opcionesIncorrectas": [
+      "Islandia",
+      "Dinamarca",
+      "Suecia",
+      "Finlandia",
+      "Reino Unido",
+      "Suiza",
+      "Islas Feroe",
+      "Georgia",
+      "Tonga"
+    ]
+  },
+  {
+    "id": "band_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo rojo atravesada por una cruz nórdica blanca desplazada hacia el asta, considerada la bandera nacional en uso más antigua del mundo?",
+    "respuestaCorrecta": "Dinamarca",
+    "opcionesIncorrectas": [
+      "Suiza",
+      "Noruega",
+      "Suecia",
+      "Finlandia",
+      "Islandia",
+      "Austria",
+      "Malta",
+      "Georgia",
+      "Tonga"
+    ]
+  },
+  {
+    "id": "band_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo blanco atravesada por una cruz nórdica azul desplazada hacia el asta?",
+    "respuestaCorrecta": "Finlandia",
+    "opcionesIncorrectas": [
+      "Suecia",
+      "Noruega",
+      "Islandia",
+      "Dinamarca",
+      "Grecia",
+      "Israel",
+      "Escocia",
+      "Estonia",
+      "Islas Feroe"
+    ]
+  },
+  {
+    "id": "band_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo azul atravesada por una cruz nórdica roja bordeada de blanco y desplazada hacia el asta?",
+    "respuestaCorrecta": "Islandia",
+    "opcionesIncorrectas": [
+      "Noruega",
+      "Finlandia",
+      "Suecia",
+      "Dinamarca",
+      "Reino Unido",
+      "Islas Feroe",
+      "Grecia",
+      "Escocia",
+      "Suiza"
+    ]
+  },
+  {
+    "id": "band_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera formada por tres franjas verticales iguales sin escudos, ordenadas desde el asta hacia la derecha en negro, amarillo y rojo?",
+    "respuestaCorrecta": "Bélgica",
+    "opcionesIncorrectas": [
+      "Alemania",
+      "Rumania",
+      "Chad",
+      "Francia",
+      "Italia",
+      "Andorra",
+      "Camerún",
+      "Malí",
+      "Guinea"
+    ]
+  },
+  {
+    "id": "band_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de proporción 2:3 con tres franjas horizontales iguales sin escudos: roja arriba, blanca en el centro y azul cobalto oscuro abajo?",
+    "respuestaCorrecta": "Países Bajos",
+    "opcionesIncorrectas": [
+      "Luxemburgo",
+      "Rusia",
+      "Francia",
+      "Croacia",
+      "Paraguay",
+      "Serbia",
+      "Eslovaquia",
+      "Eslovenia",
+      "República Checa"
+    ]
+  },
+  {
+    "id": "band_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas verticales de igual ancho sin escudos, ordenadas desde el asta hacia la derecha en verde, blanco y naranja?",
+    "respuestaCorrecta": "Irlanda",
+    "opcionesIncorrectas": [
+      "Costa de Marfil",
+      "Italia",
+      "India",
+      "México",
+      "Nigeria",
+      "Hungría",
+      "Níger",
+      "Francia",
+      "Bélgica"
+    ]
+  },
+  {
+    "id": "band_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera compuesta por tres franjas horizontales de igual altura sin símbolos: roja arriba, blanca en el centro y roja abajo?",
+    "respuestaCorrecta": "Austria",
+    "opcionesIncorrectas": [
+      "Letonia",
+      "Perú",
+      "Polonia",
+      "Líbano",
+      "Suiza",
+      "Canadá",
+      "Indonesia",
+      "Dinamarca",
+      "Hungría"
+    ]
+  },
+  {
+    "id": "band_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera formada por dos franjas horizontales iguales sin escudos: azul en la mitad superior y amarilla en la mitad inferior?",
+    "respuestaCorrecta": "Ucrania",
+    "opcionesIncorrectas": [
+      "Suecia",
+      "Kazajistán",
+      "Palaos",
+      "Polonia",
+      "Rumania",
+      "Estonia",
+      "San Marino",
+      "Bosnia y Herzegovina",
+      "Ruanda"
+    ]
+  },
+  {
+    "id": "band_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales roja, blanca y azul con un escudo central ajedrezado rojo y blanco coronado por cinco pequeños escudos históricos?",
+    "respuestaCorrecta": "Croacia",
+    "opcionesIncorrectas": [
+      "Serbia",
+      "Eslovaquia",
+      "Eslovenia",
+      "Países Bajos",
+      "Paraguay",
+      "Rusia",
+      "Montenegro",
+      "República Checa",
+      "Bulgaria"
+    ]
+  },
+  {
+    "id": "band_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de dos franjas horizontales iguales —blanca arriba y roja abajo— con un triángulo isósceles azul que se extiende desde el asta hasta el centro?",
+    "respuestaCorrecta": "República Checa",
+    "opcionesIncorrectas": [
+      "Filipinas",
+      "Polonia",
+      "Chile",
+      "Cuba",
+      "Eslovaquia",
+      "Rusia",
+      "Eslovenia",
+      "Croacia",
+      "Puerto Rico"
+    ]
+  },
+  {
+    "id": "band_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales de igual grosor sin escudos, ordenadas de arriba hacia abajo en rojo, blanco y verde?",
+    "respuestaCorrecta": "Hungría",
+    "opcionesIncorrectas": [
+      "Bulgaria",
+      "Italia",
+      "Irán",
+      "Tayikistán",
+      "México",
+      "Austria",
+      "Lituania",
+      "Irlanda",
+      "India"
+    ]
+  },
+  {
+    "id": "band_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país sudamericano pertenece la bandera de tres franjas horizontales roja, blanca y azul que se distingue por llevar un escudo diferente en el anverso y en el reverso?",
+    "respuestaCorrecta": "Paraguay",
+    "opcionesIncorrectas": [
+      "Países Bajos",
+      "Croacia",
+      "Chile",
+      "Uruguay",
+      "Costa Rica",
+      "Bolivia",
+      "Ecuador",
+      "Argentina",
+      "Panamá"
+    ]
+  },
+  {
+    "id": "band_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país sudamericano pertenece la bandera de tres franjas horizontales iguales —roja arriba, amarilla en el centro y verde abajo— cuya versión estatal incluye un escudo con un cóndor y el Cerro Rico?",
+    "respuestaCorrecta": "Bolivia",
+    "opcionesIncorrectas": [
+      "Ghana",
+      "Lituania",
+      "Etiopía",
+      "Camerún",
+      "Senegal",
+      "Ecuador",
+      "Colombia",
+      "Perú",
+      "Guinea"
+    ]
+  },
+  {
+    "id": "band_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales amarilla (del doble de ancho), azul y roja, con un escudo ovalado central coronado por un cóndor con las alas desplegadas?",
+    "respuestaCorrecta": "Ecuador",
+    "opcionesIncorrectas": [
+      "Colombia",
+      "Venezuela",
+      "Bolivia",
+      "Perú",
+      "México",
+      "Guatemala",
+      "El Salvador",
+      "Nicaragua",
+      "Andorra"
+    ]
+  },
+  {
+    "id": "band_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera dividida en cuatro cuadrantes iguales: blanco con estrella azul arriba a la izquierda, rojo arriba a la derecha, azul abajo a la izquierda y blanco con estrella roja abajo a la derecha?",
+    "respuestaCorrecta": "Panamá",
+    "opcionesIncorrectas": [
+      "República Dominicana",
+      "Chile",
+      "Cuba",
+      "Costa Rica",
+      "Puerto Rico",
+      "Honduras",
+      "Haití",
+      "Estados Unidos",
+      "Liberia"
+    ]
+  },
+  {
+    "id": "band_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país centroamericano pertenece la bandera de cinco franjas horizontales dispuestas simétricamente en azul, blanco, rojo (del doble de ancho), blanco y azul?",
+    "respuestaCorrecta": "Costa Rica",
+    "opcionesIncorrectas": [
+      "Tailandia",
+      "Panamá",
+      "Corea del Norte",
+      "Paraguay",
+      "Cuba",
+      "Honduras",
+      "Nicaragua",
+      "El Salvador",
+      "Belice"
+    ]
+  },
+  {
+    "id": "band_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país caribeño pertenece la bandera dividida por una cruz blanca centrada en cuatro rectángulos alternados azules y rojos, con un escudo nacional que incluye una Biblia abierta en el medio?",
+    "respuestaCorrecta": "República Dominicana",
+    "opcionesIncorrectas": [
+      "Panamá",
+      "Haití",
+      "Cuba",
+      "Puerto Rico",
+      "Costa Rica",
+      "Jamaica",
+      "Belice",
+      "Guatemala",
+      "Islandia"
+    ]
+  },
+  {
+    "id": "band_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo azul oscuro con la Union Jack en el cantón superior izquierdo y cuatro estrellas rojas de cinco puntas bordeadas de blanco a la derecha?",
+    "respuestaCorrecta": "Nueva Zelanda",
+    "opcionesIncorrectas": [
+      "Australia",
+      "Fiyi",
+      "Tuvalu",
+      "Samoa",
+      "Reino Unido",
+      "Islas Cook",
+      "Islas Salomón",
+      "Papúa Nueva Guinea",
+      "Tonga"
+    ]
+  },
+  {
+    "id": "band_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país asiático pertenece la bandera de fondo completamente rojo con una única gran estrella amarilla de cinco puntas ubicada en el centro?",
+    "respuestaCorrecta": "Vietnam",
+    "opcionesIncorrectas": [
+      "China",
+      "Marruecos",
+      "Somalia",
+      "Turquía",
+      "Corea del Norte",
+      "Laos",
+      "Camboya",
+      "Kirguistán",
+      "Singapur"
+    ]
+  },
+  {
+    "id": "band_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país del sudeste asiático pertenece la bandera de cinco franjas horizontales simétricas: roja, blanca, azul marino central (del doble de ancho), blanca y roja?",
+    "respuestaCorrecta": "Tailandia",
+    "opcionesIncorrectas": [
+      "Costa Rica",
+      "Camboya",
+      "Laos",
+      "Corea del Norte",
+      "Malasia",
+      "Filipinas",
+      "Indonesia",
+      "Singapur",
+      "Vietnam"
+    ]
+  },
+  {
+    "id": "band_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de dos franjas horizontales azul arriba y roja abajo (que se invierten en tiempo de guerra), con un triángulo blanco junto al asta que lleva un sol dorado de ocho rayos y tres estrellas?",
+    "respuestaCorrecta": "Filipinas",
+    "opcionesIncorrectas": [
+      "República Checa",
+      "Cuba",
+      "Puerto Rico",
+      "Malasia",
+      "Tailandia",
+      "Indonesia",
+      "Timor Oriental",
+      "Chile",
+      "Yibuti"
+    ]
+  },
+  {
+    "id": "band_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo verde intenso con la profesión de fe islámica escrita en caligrafía árabe blanca y una espada blanca horizontal debajo?",
+    "respuestaCorrecta": "Arabia Saudita",
+    "opcionesIncorrectas": [
+      "Pakistán",
+      "Irán",
+      "Irak",
+      "Omán",
+      "Argelia",
+      "Mauritania",
+      "Kuwait",
+      "Jordania",
+      "Emiratos Árabes Unidos"
+    ]
+  },
+  {
+    "id": "band_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales roja, blanca (del doble de ancho) y roja, con un árbol de cedro verde en el centro?",
+    "respuestaCorrecta": "Líbano",
+    "opcionesIncorrectas": [
+      "Canadá",
+      "Austria",
+      "Perú",
+      "Jordania",
+      "Siria",
+      "Israel",
+      "Chipre",
+      "Marruecos",
+      "Túnez"
+    ]
+  },
+  {
+    "id": "band_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país norteafricano pertenece la bandera de fondo rojo liso con una estrella verde de cinco puntas trazada en forma de pentagrama entrelazado en el centro?",
+    "respuestaCorrecta": "Marruecos",
+    "opcionesIncorrectas": [
+      "Vietnam",
+      "Túnez",
+      "Turquía",
+      "Argelia",
+      "Mauritania",
+      "Libia",
+      "Egipto",
+      "China",
+      "Albania"
+    ]
+  },
+  {
+    "id": "band_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país pertenece la bandera de tres franjas horizontales iguales —roja arriba, blanca en el centro y negra abajo— con el Águila de Saladino dorada centrada sobre la franja blanca?",
+    "respuestaCorrecta": "Egipto",
+    "opcionesIncorrectas": [
+      "Irak",
+      "Yemen",
+      "Siria",
+      "Sudán",
+      "Jordania",
+      "Emiratos Árabes Unidos",
+      "Kuwait",
+      "Libia",
+      "Argelia"
+    ]
+  },
+  {
+    "id": "band_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país africano pertenece la bandera de franjas horizontales negra, roja y verde separadas por líneas blancas, con un escudo tradicional masái sobre dos lanzas cruzadas en el centro?",
+    "respuestaCorrecta": "Kenia",
+    "opcionesIncorrectas": [
+      "Esuatini",
+      "Sudán del Sur",
+      "Uganda",
+      "Tanzania",
+      "Malaui",
+      "Sudáfrica",
+      "Mozambique",
+      "Zimbabue",
+      "Etiopía"
+    ]
+  },
+  {
+    "id": "band_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país africano pertenece la bandera de tres franjas verticales de igual ancho sin escudos ni símbolos: verde en ambos extremos y blanca en el centro?",
+    "respuestaCorrecta": "Nigeria",
+    "opcionesIncorrectas": [
+      "Pakistán",
+      "Irlanda",
+      "Argelia",
+      "Costa de Marfil",
+      "Italia",
+      "Perú",
+      "Senegal",
+      "Camerún",
+      "Ghana"
+    ]
+  },
+  {
+    "id": "band_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país africano pertenece la bandera dividida verticalmente en dos mitades iguales —verde junto al asta y blanca a la derecha— con una luna creciente roja y una estrella roja de cinco puntas en el centro?",
+    "respuestaCorrecta": "Argelia",
+    "opcionesIncorrectas": [
+      "Pakistán",
+      "Túnez",
+      "Turquía",
+      "Marruecos",
+      "Libia",
+      "Mauritania",
+      "Nigeria",
+      "Arabia Saudita",
+      "Comoras"
+    ]
+  },
+  {
+    "id": "band_prox_normal_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas franjas horizontales en total (sumando rojas y blancas) tiene la bandera nacional de Malasia?",
+    "respuestaCorrecta": 14,
+    "margenTolerancia": 5,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas franjas horizontales en total (sumando rojas y blancas) tiene la bandera nacional de Liberia?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 4,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas estrellas amarillas forman un círculo en la bandera de Cabo Verde?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 4,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas estrellas amarillas aparecen sobre el fondo celeste de la bandera de Tuvalu?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas estrellas verdes rodean al loro sisserou en el disco central de la bandera de Dominica?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 4,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas estrellas amarillas en total (sumando las del borde rojo y la central) tiene la bandera de Granada?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos rayos dorados irradian desde el sol central hacia los bordes en la bandera de Macedonia del Norte?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos rayos tiene el sol blanco en el cantón azul de la bandera de Taiwán (República de China)?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas puntas tiene la gran Estrella de la Mancomunidad ubicada debajo de la Union Jack en la bandera de Australia?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 3,
+    "unidad": "puntas"
+  },
+  {
+    "id": "band_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas puntas tiene la estrella blanca ubicada dentro del triángulo rojo de la bandera de Jordania?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 3,
+    "unidad": "puntas"
+  },
+  {
+    "id": "band_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas estrellas blancas aparecen en el cantón azul de la bandera de Samoa?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas estrellas blancas aparecen en el triángulo azul superior izquierdo de la bandera de las Islas Salomón?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas estrellas blancas aparecen dispuestas en diamante en la bandera de los Estados Federados de Micronesia?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas franjas oblicuas de distintos colores nacen en abanico desde la esquina inferior izquierda en la bandera de Seychelles?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas franjas horizontales de igual grosor componen la bandera nacional de Mauricio?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas franjas horizontales en total (sumando verdes y amarillas) tiene la bandera de Togo?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas franjas horizontales en total (celestes, blancas y negra) componen la bandera de Botsuana?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "franjas"
+  },
+  {
+    "id": "band_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos rayos tiene el sol dorado ubicado en la esquina superior izquierda de la bandera de Namibia?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas puntas tiene la gran estrella blanca ubicada debajo de la franja amarilla en la bandera de Nauru?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "puntas"
+  },
+  {
+    "id": "band_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas estrellas blancas acompañan a la luna creciente en la franja superior de la bandera de Uzbekistán?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas estrellas doradas forman un arco sobre la corona en el centro de la bandera de Tayikistán?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos pequeños escudos históricos forman la corona sobre el tablero ajedrezado en la bandera de Croacia?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "escudos"
+  },
+  {
+    "id": "band_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se adoptó oficialmente la bandera republicana de Brasil con la esfera azul y el lema «Ordem e Progresso»?",
+    "respuestaCorrecta": 1889,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año adoptó el Consejo de Europa la bandera azul de doce estrellas doradas que hoy identifica a la Unión Europea?",
+    "respuestaCorrecta": 1955,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se adoptó la versión actual de la Union Jack del Reino Unido al incorporar la cruz de San Patricio?",
+    "respuestaCorrecta": 1801,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año fue adoptada oficialmente la actual bandera de Chile, conocida como «La Estrella Solitaria»?",
+    "respuestaCorrecta": 1817,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estableció por ley el diseño definitivo de nueve franjas de la actual bandera de Uruguay?",
+    "respuestaCorrecta": 1830,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año adoptó oficialmente la República Federal de Alemania su actual bandera tricolor negra, roja y dorada de posguerra?",
+    "respuestaCorrecta": 1949,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se aprobó oficialmente el diseño vigente de la bandera de España con su escudo constitucional actual?",
+    "respuestaCorrecta": 1981,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se adoptó oficialmente el diseño vigente de la bandera de México con su actual escudo nacional?",
+    "respuestaCorrecta": 1968,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "om_dificil_banderas_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el único país soberano cuya bandera nacional no es rectangular, sino que está formada por dos triángulos superpuestos de color carmesí con borde azul y símbolos blancos de la luna y el sol?",
+    "respuestaCorrecta": "Nepal",
+    "opcionesIncorrectas": [
+      "Bután",
+      "Sri Lanka",
+      "Bangladés",
+      "Laos",
+      "Camboya",
+      "Mongolia",
+      "Maldivas",
+      "Birmania",
+      "Tailandia"
+    ]
+  },
+  {
+    "id": "band_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país asiático pertenece la bandera dividida diagonalmente en amarillo arriba a la izquierda y naranja abajo a la derecha, con un dragón blanco sosteniendo joyas en sus garras sobre la diagonal?",
+    "respuestaCorrecta": "Bután",
+    "opcionesIncorrectas": [
+      "Nepal",
+      "Sri Lanka",
+      "Gales",
+      "Mongolia",
+      "Camboya",
+      "Brunéi",
+      "Laos",
+      "Birmania",
+      "Tailandia"
+    ]
+  },
+  {
+    "id": "band_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo granate enmarcado en amarillo con un león dorado sosteniendo una espada y cuatro hojas de bo en las esquinas, acompañada a la izquierda por dos franjas verticales verde y naranja?",
+    "respuestaCorrecta": "Sri Lanka",
+    "opcionesIncorrectas": [
+      "Bután",
+      "Nepal",
+      "Maldivas",
+      "Bangladés",
+      "India",
+      "Brunéi",
+      "Camboya",
+      "Montenegro",
+      "Birmania"
+    ]
+  },
+  {
+    "id": "band_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país del sudeste asiático pertenece la bandera de tres franjas horizontales azul, roja (del doble de ancho) y azul, con la silueta blanca del templo de Angkor Wat de tres torres en el centro?",
+    "respuestaCorrecta": "Camboya",
+    "opcionesIncorrectas": [
+      "Laos",
+      "Tailandia",
+      "Birmania",
+      "Vietnam",
+      "Bután",
+      "Sri Lanka",
+      "Brunéi",
+      "Afganistán",
+      "Mongolia"
+    ]
+  },
+  {
+    "id": "band_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo azul turquesa con un sol dorado de treinta y dos rayos sobre un águila esteparia en vuelo en el centro y un patrón ornamental vertical dorado junto al asta?",
+    "respuestaCorrecta": "Kazajistán",
+    "opcionesIncorrectas": [
+      "Kirguistán",
+      "Uzbekistán",
+      "Turkmenistán",
+      "Tayikistán",
+      "Mongolia",
+      "Azerbaiyán",
+      "Ucrania",
+      "Palaos",
+      "Ruanda"
+    ]
+  },
+  {
+    "id": "band_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país de Asia Central pertenece la bandera de fondo rojo con un sol amarillo central de cuarenta rayos que encierra el diseño estilizado de la corona superior de una yurta tradicional?",
+    "respuestaCorrecta": "Kirguistán",
+    "opcionesIncorrectas": [
+      "Kazajistán",
+      "Macedonia del Norte",
+      "Mongolia",
+      "Tayikistán",
+      "Uzbekistán",
+      "Turkmenistán",
+      "Vietnam",
+      "China",
+      "Albania"
+    ]
+  },
+  {
+    "id": "band_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país africano pertenece la bandera de franjas horizontales verde, negra y amarilla separadas por líneas blancas, con un triángulo rojo junto al asta que contiene una estrella amarilla, un libro abierto, una azada y un fusil AK-47 cruzados?",
+    "respuestaCorrecta": "Mozambique",
+    "opcionesIncorrectas": [
+      "Angola",
+      "Zimbabue",
+      "Sudáfrica",
+      "Kenia",
+      "Sudán del Sur",
+      "Esuatini",
+      "Zambia",
+      "Malaui",
+      "Tanzania"
+    ]
+  },
+  {
+    "id": "band_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país africano pertenece la bandera de dos franjas horizontales iguales —roja arriba y negra abajo— con un emblema amarillo en el centro formado por media rueda dentada, un machete y una estrella?",
+    "respuestaCorrecta": "Angola",
+    "opcionesIncorrectas": [
+      "Mozambique",
+      "Papúa Nueva Guinea",
+      "Timor Oriental",
+      "Kenia",
+      "Malaui",
+      "Zimbabue",
+      "Uganda",
+      "Santo Tomé y Príncipe",
+      "Guinea-Bisáu"
+    ]
+  },
+  {
+    "id": "band_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país insular del océano Índico pertenece la bandera formada por cinco franjas oblicuas en abanico que nacen en la esquina inferior izquierda en orden azul, amarillo, rojo, blanco y verde?",
+    "respuestaCorrecta": "Seychelles",
+    "opcionesIncorrectas": [
+      "Mauricio",
+      "Comoras",
+      "Madagascar",
+      "Maldivas",
+      "Sudáfrica",
+      "Guyana",
+      "Namibia",
+      "Tanzania",
+      "Islas Marshall"
+    ]
+  },
+  {
+    "id": "band_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país europeo pertenece la bandera de fondo rojo con un sol amarillo centrado del que irradian ocho rayos dorados que se ensanchan hasta alcanzar los bordes y esquinas?",
+    "respuestaCorrecta": "Macedonia del Norte",
+    "opcionesIncorrectas": [
+      "Kirguistán",
+      "Albania",
+      "Montenegro",
+      "Bosnia y Herzegovina",
+      "Serbia",
+      "Vietnam",
+      "Japón",
+      "Antigua y Barbuda",
+      "Kazajistán"
+    ]
+  },
+  {
+    "id": "band_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país europeo pertenece la bandera de fondo completamente rojo con un águila bicéfala negra con las alas desplegadas en el centro?",
+    "respuestaCorrecta": "Albania",
+    "opcionesIncorrectas": [
+      "Montenegro",
+      "Serbia",
+      "Macedonia del Norte",
+      "Kosovo",
+      "Moldavia",
+      "Austria",
+      "Alemania",
+      "Georgia",
+      "Marruecos"
+    ]
+  },
+  {
+    "id": "band_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país pertenece la bandera de fondo blanco atravesada por una gran cruz roja centrada, con cuatro cruces rojas más pequeñas de tipo Bolnisi ubicadas una en cada cuadrante?",
+    "respuestaCorrecta": "Georgia",
+    "opcionesIncorrectas": [
+      "Inglaterra",
+      "Suiza",
+      "Malta",
+      "Dinamarca",
+      "Armenia",
+      "Azerbaiyán",
+      "Tonga",
+      "Grecia",
+      "Finlandia"
+    ]
+  },
+  {
+    "id": "band_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país mediterráneo pertenece la bandera de fondo blanco que muestra la silueta en color cobre de su propio territorio insular sobre dos ramas de olivo verdes cruzadas?",
+    "respuestaCorrecta": "Chipre",
+    "opcionesIncorrectas": [
+      "Kosovo",
+      "Malta",
+      "Grecia",
+      "Líbano",
+      "Israel",
+      "San Marino",
+      "Eritrea",
+      "Turquía",
+      "Japón"
+    ]
+  },
+  {
+    "id": "band_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país de Oceanía pertenece la bandera dividida diagonalmente en negro abajo a la izquierda —con cinco estrellas blancas de la Cruz del Sur— y rojo arriba a la derecha —con la silueta amarilla de un ave del paraíso en vuelo—?",
+    "respuestaCorrecta": "Papúa Nueva Guinea",
+    "opcionesIncorrectas": [
+      "Islas Salomón",
+      "Vanuatu",
+      "Fiyi",
+      "Samoa",
+      "Timor Oriental",
+      "Angola",
+      "Kiribati",
+      "Australia",
+      "Nueva Zelanda"
+    ]
+  },
+  {
+    "id": "band_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país báltico pertenece la bandera de tres franjas horizontales iguales sin escudos, ordenadas de arriba hacia abajo en azul, negro y blanco?",
+    "respuestaCorrecta": "Estonia",
+    "opcionesIncorrectas": [
+      "Letonia",
+      "Lituania",
+      "Finlandia",
+      "Botsuana",
+      "Ucrania",
+      "Rusia",
+      "Sierra Leona",
+      "Gabón",
+      "Bielorrusia"
+    ]
+  },
+  {
+    "id": "band_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país europeo pertenece la bandera de dos franjas horizontales desiguales —roja arriba (dos tercios) y verde abajo (un tercio)— junto a una banda vertical blanca con un patrón textil tradicional rojo pegada al asta?",
+    "respuestaCorrecta": "Bielorrusia",
+    "opcionesIncorrectas": [
+      "Turkmenistán",
+      "Kazajistán",
+      "Madagascar",
+      "Omán",
+      "Portugal",
+      "Bulgaria",
+      "Ucrania",
+      "Moldavia",
+      "Lituania"
+    ]
+  },
+  {
+    "id": "band_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país balcánico pertenece la bandera de fondo azul oscuro con un triángulo rectángulo amarillo en el centro-derecha y una fila diagonal de estrellas blancas paralela a su hipotenusa?",
+    "respuestaCorrecta": "Bosnia y Herzegovina",
+    "opcionesIncorrectas": [
+      "Kosovo",
+      "Macedonia del Norte",
+      "Croacia",
+      "Eslovenia",
+      "Montenegro",
+      "Ucrania",
+      "Islas Salomón",
+      "San Cristóbal y Nieves",
+      "Cabo Verde"
+    ]
+  },
+  {
+    "id": "band_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país centroamericano pertenece la bandera de fondo azul marino con dos finas franjas rojas en los bordes superior e inferior y un disco blanco central con el escudo de dos leñadores junto a un árbol de caoba?",
+    "respuestaCorrecta": "Belice",
+    "opcionesIncorrectas": [
+      "Guatemala",
+      "Honduras",
+      "El Salvador",
+      "Nicaragua",
+      "Costa Rica",
+      "Haití",
+      "República Dominicana",
+      "Guayana Francesa",
+      "Laos"
+    ]
+  },
+  {
+    "id": "band_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país caribeño pertenece la bandera de tres franjas verticales —azul ultramar en los extremos y dorada en el centro— con la cabeza de un tridente negro en medio de la franja dorada?",
+    "respuestaCorrecta": "Barbados",
+    "opcionesIncorrectas": [
+      "Santa Lucía",
+      "San Vicente y las Granadinas",
+      "Bahamas",
+      "Jamaica",
+      "Dominica",
+      "Granada",
+      "Antigua y Barbuda",
+      "Trinidad y Tobago",
+      "Andorra"
+    ]
+  },
+  {
+    "id": "band_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país insular del Caribe pertenece la bandera de fondo azul celeste con un gran triángulo isósceles negro bordeado de blanco en el centro, superpuesto por un triángulo amarillo más bajo que simboliza los volcanes Pitons?",
+    "respuestaCorrecta": "Santa Lucía",
+    "opcionesIncorrectas": [
+      "Barbados",
+      "Bahamas",
+      "Antigua y Barbuda",
+      "San Vicente y las Granadinas",
+      "Granada",
+      "Dominica",
+      "Jamaica",
+      "Trinidad y Tobago",
+      "Palaos"
+    ]
+  },
+  {
+    "id": "band_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país caribeño pertenece la bandera de fondo verde con una cruz tricolor amarilla, negra y blanca, y un disco rojo central rodeado de diez estrellas verdes que muestra un loro sisserou violeta?",
+    "respuestaCorrecta": "Dominica",
+    "opcionesIncorrectas": [
+      "Granada",
+      "Santa Lucía",
+      "Jamaica",
+      "San Vicente y las Granadinas",
+      "Belice",
+      "Guyana",
+      "Zimbabue",
+      "República Dominicana",
+      "Papúa Nueva Guinea"
+    ]
+  },
+  {
+    "id": "band_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país del sur de África pertenece la bandera de franjas horizontales azul, amarilla, carmesí ancha, amarilla y azul, con un escudo tradicional nguni blanco y negro sobre dos lanzas y un bastón emplumado en el centro?",
+    "respuestaCorrecta": "Esuatini",
+    "opcionesIncorrectas": [
+      "Kenia",
+      "Lesoto",
+      "Botsuana",
+      "Namibia",
+      "Sudáfrica",
+      "Zimbabue",
+      "Mozambique",
+      "Malaui",
+      "Uganda"
+    ]
+  },
+  {
+    "id": "band_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país africano pertenece la bandera de fondo azul celeste atravesada horizontalmente por una franja negra central enmarcada por dos finas líneas blancas?",
+    "respuestaCorrecta": "Botsuana",
+    "opcionesIncorrectas": [
+      "Estonia",
+      "Lesoto",
+      "Namibia",
+      "Esuatini",
+      "Tanzania",
+      "Bahamas",
+      "Yibuti",
+      "Somalia",
+      "San Marino"
+    ]
+  },
+  {
+    "id": "band_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país africano pertenece la bandera dividida diagonalmente por una franja roja bordeada de blanco que separa un triángulo azul arriba a la izquierda —con un sol amarillo de doce rayos— de un triángulo verde abajo a la derecha?",
+    "respuestaCorrecta": "Namibia",
+    "opcionesIncorrectas": [
+      "Tanzania",
+      "República Democrática del Congo",
+      "San Cristóbal y Nieves",
+      "Botsuana",
+      "Sudáfrica",
+      "Seychelles",
+      "Islas Salomón",
+      "Ruanda",
+      "Zambia"
+    ]
+  },
+  {
+    "id": "band_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país asiático pertenece la bandera de tres franjas verticales iguales roja, azul y roja, con el emblema tradicional dorado llamado Soyombo (con fuego, sol, luna y yin-yang) en la franja junto al asta?",
+    "respuestaCorrecta": "Mongolia",
+    "opcionesIncorrectas": [
+      "Kazajistán",
+      "Kirguistán",
+      "Corea del Sur",
+      "Bután",
+      "Laos",
+      "Camboya",
+      "Turkmenistán",
+      "Tayikistán",
+      "Nepal"
+    ]
+  },
+  {
+    "id": "band_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país de Asia Central pertenece la bandera de fondo verde con una luna creciente y cinco estrellas blancas, junto a una banda vertical roja cerca del asta decorada con cinco motivos de alfombras tradicionales y dos ramas de olivo?",
+    "respuestaCorrecta": "Turkmenistán",
+    "opcionesIncorrectas": [
+      "Bielorrusia",
+      "Uzbekistán",
+      "Tayikistán",
+      "Kazajistán",
+      "Kirguistán",
+      "Pakistán",
+      "Azerbaiyán",
+      "Mauritania",
+      "Arabia Saudita"
+    ]
+  },
+  {
+    "id": "band_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país del sudeste asiático pertenece la bandera de catorce franjas horizontales alternadas rojas y blancas con un cantón azul oscuro arriba a la izquierda que contiene una luna creciente y una estrella de catorce puntas amarillas?",
+    "respuestaCorrecta": "Malasia",
+    "opcionesIncorrectas": [
+      "Liberia",
+      "Estados Unidos",
+      "Singapur",
+      "Indonesia",
+      "Brunéi",
+      "Tailandia",
+      "Filipinas",
+      "Turquía",
+      "Pakistán"
+    ]
+  },
+  {
+    "id": "band_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué sultanato del sudeste asiático pertenece la bandera de fondo amarillo atravesada diagonalmente por dos bandas paralelas blanca y negra, con un escudo nacional rojo centrado formado por una luna creciente, un parasol y dos manos alzadas?",
+    "respuestaCorrecta": "Brunéi",
+    "opcionesIncorrectas": [
+      "Malasia",
+      "Omán",
+      "Bután",
+      "Sri Lanka",
+      "Catar",
+      "Baréin",
+      "Singapur",
+      "Indonesia",
+      "Camboya"
+    ]
+  },
+  {
+    "id": "band_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país de Oceanía pertenece la bandera de fondo azul marino con dos bandas diagonales crecientes —naranja arriba y blanca abajo— que nacen en la esquina inferior izquierda y una gran estrella blanca de veinticuatro rayos en la esquina superior izquierda?",
+    "respuestaCorrecta": "Islas Marshall",
+    "opcionesIncorrectas": [
+      "Nauru",
+      "Micronesia",
+      "Islas Salomón",
+      "Kiribati",
+      "Palaos",
+      "Tuvalu",
+      "Seychelles",
+      "Namibia",
+      "Samoa"
+    ]
+  },
+  {
+    "id": "band_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué Estado soberano europeo pertenece la bandera de formato cuadrado dividida verticalmente en amarillo junto al asta y blanco a la derecha, con las llaves cruzadas de San Pedro bajo la tiara papal en la mitad blanca?",
+    "respuestaCorrecta": "Ciudad del Vaticano",
+    "opcionesIncorrectas": [
+      "Suiza",
+      "San Marino",
+      "Malta",
+      "Mónaco",
+      "Andorra",
+      "Liechtenstein",
+      "Portugal",
+      "España",
+      "Chipre"
+    ]
+  },
+  {
+    "id": "band_prox_dificil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos rayos tiene el sol dorado ubicado en el centro de la bandera nacional de Kirguistán?",
+    "respuestaCorrecta": 40,
+    "margenTolerancia": 12,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos rayos tiene el sol dorado sobre el águila esteparia en la bandera de Kazajistán?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 10,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos rayos tiene el sol naciente rojo que aparece en la franja superior de la bandera de Malaui?",
+    "respuestaCorrecta": 31,
+    "margenTolerancia": 10,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos rayos en total (sumando los largos y los cortos) tiene la estrella blanca en la bandera de las Islas Marshall?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 8,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos rayos tiene el sol dorado ubicado en la esquina superior derecha de la bandera de Ruanda?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 8,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos rayos tiene el sol dorado naciente sobre las olas en la bandera de Kiribati?",
+    "respuestaCorrecta": 17,
+    "margenTolerancia": 6,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas estrellas blancas forman el anillo circular en la bandera de las Islas Cook?",
+    "respuestaCorrecta": 15,
+    "margenTolerancia": 5,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas puntas tiene la estrella amarilla que acompaña a la luna creciente en la bandera de Malasia?",
+    "respuestaCorrecta": 14,
+    "margenTolerancia": 5,
+    "unidad": "puntas"
+  },
+  {
+    "id": "band_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos rayos tiene el sol blanco ubicado en el triángulo inferior de la bandera nacional de Nepal?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas puntas triangulares blancas forman el borde dentado en zigzag de la bandera de Catar?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "puntas"
+  },
+  {
+    "id": "band_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas puntas triangulares blancas forman el borde dentado de la bandera actual de Baréin (adoptada en 2002)?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "puntas"
+  },
+  {
+    "id": "band_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos castillos dorados rodean el borde rojo del escudo nacional en la bandera de Portugal?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 3,
+    "unidad": "castillos"
+  },
+  {
+    "id": "band_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos cuadrados rojos y blancos en total componen el tablero ajedrezado central del escudo en la bandera de Croacia?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 8,
+    "unidad": "cuadrados"
+  },
+  {
+    "id": "band_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas hojas de caoba forman la guirnalda circular que rodea el escudo en la bandera de Belice?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 15,
+    "unidad": "hojas"
+  },
+  {
+    "id": "band_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas estrellas blancas aparecen formando un arco sobre el mapa dorado en la bandera de Kosovo?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "band_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año sitúa la tradición histórica el nacimiento de la Dannebrog, la bandera de Dinamarca, en la batalla de Lyndanisse?",
+    "respuestaCorrecta": 1219,
+    "margenTolerancia": 80,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año aprobó el Congreso Continental la primera Ley de la Bandera de Estados Unidos (con 13 franjas y 13 estrellas)?",
+    "respuestaCorrecta": 1777,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año decretó oficialmente la Convención Nacional francesa la bandera tricolor vertical azul, blanca y roja?",
+    "respuestaCorrecta": 1794,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se decretó oficialmente la actual bandera de Colombia con sus tres franjas horizontales amarilla, azul y roja?",
+    "respuestaCorrecta": 1861,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año quedó fijada legalmente la forma cuadrada oficial actual de la bandera nacional de Suiza?",
+    "respuestaCorrecta": 1889,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año adoptó oficialmente Portugal su actual bandera republicana verde y roja?",
+    "respuestaCorrecta": 1911,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año ondeó por primera vez la bandera olímpica de cinco anillos en unos Juegos Olímpicos (en Amberes)?",
+    "respuestaCorrecta": 1920,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año adoptó la República Italiana oficialmente su actual bandera tricolor verde, blanca y roja sin el escudo de la Casa de Saboya?",
+    "respuestaCorrecta": 1946,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año adoptó oficialmente la Asamblea General la bandera celeste actual de la Organización de las Naciones Unidas (ONU)?",
+    "respuestaCorrecta": 1947,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año adoptó oficialmente la República Popular China su actual bandera roja con cinco estrellas amarillas?",
+    "respuestaCorrecta": 1949,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año estandarizó constitucionalmente Nepal las proporciones y el diseño actual de su bandera de dos triángulos?",
+    "respuestaCorrecta": 1962,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año estableció Grecia oficialmente el diseño de nueve franjas azules y blancas como su única bandera nacional de tierra y mar?",
+    "respuestaCorrecta": 1978,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año incorporó la bandera de Brasil sus últimas estrellas para alcanzar el total vigente de 27?",
+    "respuestaCorrecta": 1992,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año promulgó Japón la ley que estableció formalmente al Hinomaru (disco rojo sobre fondo blanco) como su bandera nacional?",
+    "respuestaCorrecta": 1999,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año incorporó Venezuela la octava estrella blanca al arco de su bandera nacional?",
+    "respuestaCorrecta": 2006,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  }
+]

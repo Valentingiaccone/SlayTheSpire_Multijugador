@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "om_facil_brawl_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "En Brawl Stars, ¿cuál es el Brawler inicial que todos los jugadores reciben al comenzar el juego por primera vez?",
+    "respuestaCorrecta": "Shelly",
+    "opcionesIncorrectas": [
+      "Colt",
+      "Nita",
+      "Bull",
+      "El Primo",
+      "Poco",
+      "Brock",
+      "Jessie",
+      "Crow",
+      "Spike"
+    ]
+  },
+  {
+    "id": "bs_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué estudio finlandés es el desarrollador y editor de Brawl Stars?",
+    "respuestaCorrecta": "Supercell",
+    "opcionesIncorrectas": [
+      "Riot Games",
+      "Epic Games",
+      "Mojang Studios",
+      "Valve",
+      "Blizzard Entertainment",
+      "Gameloft",
+      "Ubisoft",
+      "Electronic Arts",
+      "Nintendo"
+    ]
+  },
+  {
+    "id": "bs_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "En Brawl Stars, ¿qué animal invoca Nita en el campo de batalla cuando activa su Súper?",
+    "respuestaCorrecta": "Un oso",
+    "opcionesIncorrectas": [
+      "Un lobo",
+      "Un águila",
+      "Un tiburón",
+      "Un dragón",
+      "Un puma",
+      "Un cocodrilo",
+      "Un gorila",
+      "Un tigre",
+      "Un zorro"
+    ]
+  },
+  {
+    "id": "bs_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el modo de juego por equipos en el que el objetivo es anotar goles en la portería rival?",
+    "respuestaCorrecta": "Balón Brawl",
+    "opcionesIncorrectas": [
+      "Atrapagemas",
+      "Atraco",
+      "Caza Estelar",
+      "Noqueo",
+      "Zona Restringida",
+      "Supervivencia",
+      "Asedio",
+      "Destrucción",
+      "Pelea Robótica"
+    ]
+  },
+  {
+    "id": "bs_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué arma principal utiliza Colt para disparar ráfagas rápidas en línea recta?",
+    "respuestaCorrecta": "Dos revólveres",
+    "opcionesIncorrectas": [
+      "Una escopeta",
+      "Un lanzacohetes",
+      "Un rifle francotirador",
+      "Una pala",
+      "Una guitarra",
+      "Un pico minero",
+      "Un bate de béisbol",
+      "Un lanzallamas",
+      "Un arco"
+    ]
+  },
+  {
+    "id": "bs_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué objetos morados brillantes brotan de la mina central y deben conservar los equipos para ganar en el modo Atrapagemas?",
+    "respuestaCorrecta": "Gemas",
+    "opcionesIncorrectas": [
+      "Estrellas",
+      "Monedas",
+      "Trofeos",
+      "Tornillos",
+      "Cubos de fuerza",
+      "Blines",
+      "Boletos",
+      "Créditos",
+      "Llaves"
+    ]
+  },
+  {
+    "id": "bs_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué Brawler luchador enmascarado ataca con puñetazos cuerpo a cuerpo y salta sobre los enemigos con su Súper «Codazo biónico»?",
+    "respuestaCorrecta": "El Primo",
+    "opcionesIncorrectas": [
+      "Bull",
+      "Rosa",
+      "Frank",
+      "Edgar",
+      "Sam",
+      "Buzz",
+      "Bibi",
+      "Fang",
+      "Darryl"
+    ]
+  },
+  {
+    "id": "bs_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué instrumento musical utiliza Poco para atacar con ondas sonoras y curar a sus aliados?",
+    "respuestaCorrecta": "Una guitarra",
+    "opcionesIncorrectas": [
+      "Una trompeta",
+      "Un violín",
+      "Una batería",
+      "Un acordeón",
+      "Un saxofón",
+      "Un banjo",
+      "Una flauta",
+      "Un arpa",
+      "Un teclado portátil"
+    ]
+  },
+  {
+    "id": "bs_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tipo de planta viviente es Spike, uno de los Brawlers legendarios originales del juego?",
+    "respuestaCorrecta": "Un cactus",
+    "opcionesIncorrectas": [
+      "Un girasol",
+      "Una planta carnívora",
+      "Un pino",
+      "Un helecho",
+      "Una rosa",
+      "Un hongo",
+      "Un bambú",
+      "Una palmera",
+      "Un nenúfar"
+    ]
+  },
+  {
+    "id": "bs_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "En el modo Supervivencia (Showdown), ¿qué peligro rodea los bordes del mapa y se va cerrando progresivamente hacia el centro?",
+    "respuestaCorrecta": "Nubes tóxicas",
+    "opcionesIncorrectas": [
+      "Muros de fuego",
+      "Tormenta de nieve",
+      "Lava creciente",
+      "Rayos láser",
+      "Arena movediza",
+      "Marea de agua",
+      "Espinas metálicas",
+      "Tornados eléctricos",
+      "Niebla congelante"
+    ]
+  },
+  {
+    "id": "bs_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué despliega Jessie sobre el mapa cuando utiliza su Súper?",
+    "respuestaCorrecta": "Una torreta con forma de perro",
+    "opcionesIncorrectas": [
+      "Un cañón mortero",
+      "Un muro de piedra",
+      "Una estación curativa",
+      "Un clon holográfico",
+      "Un robot minero",
+      "Un portal de teletransporte",
+      "Un dron volador controlado",
+      "Una mina gigante",
+      "Una trampa de osos"
+    ]
+  },
+  {
+    "id": "bs_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el objetivo principal del modo de juego Atraco (Heist)?",
+    "respuestaCorrecta": "Destruir la caja fuerte del equipo enemigo",
+    "opcionesIncorrectas": [
+      "Anotar goles en la portería rival",
+      "Mantener gemas durante una cuenta regresiva",
+      "Ser el último sobreviviente del mapa",
+      "Controlar zonas pintadas en el suelo",
+      "Conseguir estrellas eliminando rivales",
+      "Escoltar un robot hasta la base enemiga",
+      "Ganar dos rondas sin reapariciones",
+      "Destruir cinco torretas repartidas por el mapa",
+      "Recolectar tornillos en el centro"
+    ]
+  },
+  {
+    "id": "bs_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué habilidad especial obtiene Leon temporalmente al activar su Súper «Bomba de humo»?",
+    "respuestaCorrecta": "Volverse invisible",
+    "opcionesIncorrectas": [
+      "Volar sobre los muros",
+      "Congelar a los enemigos cercanos",
+      "Invocar un oso aliado",
+      "Crear una pared de arbustos",
+      "Intercambiar posición con un rival",
+      "Teletransportarse a su base",
+      "Hacer rebotar balas en los muros",
+      "Duplicar su tamaño y salud",
+      "Generar un escudo que refleja disparos"
+    ]
+  },
+  {
+    "id": "bs_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tipo de proyectiles dispara Brock con su arma principal?",
+    "respuestaCorrecta": "Cohetes",
+    "opcionesIncorrectas": [
+      "Flechas",
+      "Botellas",
+      "Cartas",
+      "Dagas",
+      "Burbujas",
+      "Monedas",
+      "Bolas de nieve",
+      "Rayos eléctricos",
+      "Semillas"
+    ]
+  },
+  {
+    "id": "bs_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué Brawler legendario tiene apariencia de pájaro negro con chaqueta de cuero y lanza dagas?",
+    "respuestaCorrecta": "Crow",
+    "opcionesIncorrectas": [
+      "Leon",
+      "Spike",
+      "Sandy",
+      "Mortis",
+      "Bo",
+      "Mr. P",
+      "Dynamike",
+      "Rico",
+      "Edgar"
+    ]
+  },
+  {
+    "id": "bs_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué objeto arroja Dynamike por encima de los muros con su ataque básico?",
+    "respuestaCorrecta": "Cartuchos de dinamita",
+    "opcionesIncorrectas": [
+      "Botellas en llamas",
+      "Bombas de pintura",
+      "Granadas de humo",
+      "Latas de aerosol",
+      "Cajas de regalo",
+      "Dagas envenenadas",
+      "Semillas explosivas",
+      "Piedras volcánicas",
+      "Bolas de nieve"
+    ]
+  },
+  {
+    "id": "bs_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué ventaja principal ofrecen los arbustos del mapa cuando un Brawler entra en ellos?",
+    "respuestaCorrecta": "Lo ocultan de la vista de los enemigos a distancia",
+    "opcionesIncorrectas": [
+      "Lo curan automáticamente a velocidad constante",
+      "Duplican su velocidad de movimiento siempre",
+      "Recargan el Súper de manera instantánea",
+      "Bloquean todos los proyectiles rivales",
+      "Otorgan un escudo permanente al salir",
+      "Infligen daño por veneno al enemigo",
+      "Duplican el alcance de cualquier ataque",
+      "Ralentizan a cualquier Brawler que entra",
+      "Impiden recibir daño de ataques cuerpo a cuerpo"
+    ]
+  },
+  {
+    "id": "bs_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué herramienta utiliza Mortis para embestir hacia adelante y atacar a sus oponentes?",
+    "respuestaCorrecta": "Una pala",
+    "opcionesIncorrectas": [
+      "Un martillo gigante",
+      "Un pico minero",
+      "Un bate de béisbol",
+      "Una espada láser",
+      "Una guadaña eléctrica",
+      "Una llave inglesa",
+      "Un hacha vikinga",
+      "Un bastón mágico",
+      "Un remo de madera"
+    ]
+  },
+  {
+    "id": "bs_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "En Supervivencia, ¿qué efecto otorgan los cubos de fuerza que se recogen al destruir cajas o derrotar jugadores?",
+    "respuestaCorrecta": "Aumentan la salud máxima y el daño del Brawler",
+    "opcionesIncorrectas": [
+      "Aumentan únicamente la velocidad de movimiento",
+      "Recargan automáticamente el Súper cada segundo",
+      "Desbloquean una Habilidad Estelar temporal",
+      "Permiten atravesar muros durante unos segundos",
+      "Vuelven invisible al Brawler por diez segundos",
+      "Redoblan las monedas ganadas al acabar la partida",
+      "Aumentan el alcance de los proyectiles básicos",
+      "Añaden una barra extra de munición permanente",
+      "Impiden recibir daño de las nubes tóxicas"
+    ]
+  },
+  {
+    "id": "bs_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué característica especial tienen las balas de Rico cuando chocan contra las paredes del mapa?",
+    "respuestaCorrecta": "Rebotan y ganan alcance adicional",
+    "opcionesIncorrectas": [
+      "Destruyen los muros al primer contacto",
+      "Atraviesan cualquier pared sin desviarse",
+      "Se dividen en seis espinas radiales",
+      "Dejan charcos de veneno sobre el suelo",
+      "Aturden automáticamente al enemigo alcanzado",
+      "Curan a los compañeros de equipo cercanos",
+      "Regresan hacia Rico como un bumerán",
+      "Congelan el área donde impactan",
+      "Se transforman en pequeñas minas ocultas"
+    ]
+  },
+  {
+    "id": "bs_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué Brawler pirata con cuerpo de barril rueda a gran velocidad hacia adelante con su Súper?",
+    "respuestaCorrecta": "Darryl",
+    "opcionesIncorrectas": [
+      "Penny",
+      "Tick",
+      "Bull",
+      "Carl",
+      "Barley",
+      "Sprout",
+      "Surge",
+      "Nani",
+      "8-Bit"
+    ]
+  },
+  {
+    "id": "bs_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué arma pesada empuña Frank para golpear el suelo y lanzar ondas de choque?",
+    "respuestaCorrecta": "Un martillo gigante",
+    "opcionesIncorrectas": [
+      "Un bate de béisbol",
+      "Una pala de enterrador",
+      "Un escudo metálico",
+      "Una guitarra eléctrica",
+      "Una escopeta doble",
+      "Una motosierra",
+      "Un pico de piedra",
+      "Un ancla de barco",
+      "Un mazo de madera"
+    ]
+  },
+  {
+    "id": "bs_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo funciona el ataque principal de Barley en el campo de batalla?",
+    "respuestaCorrecta": "Lanza botellas por encima de muros que dejan un charco dañino",
+    "opcionesIncorrectas": [
+      "Dispara ráfagas rectas de rayos láser",
+      "Golpea cuerpo a cuerpo con un bate que empuja rivales",
+      "Lanza un pico que regresa a su mano",
+      "Dispara flechas explosivas en línea recta",
+      "Coloca minas invisibles en el suelo",
+      "Arroja cartas que atraviesan enemigos",
+      "Lanza una llama continua con barra de calor",
+      "Invoca pequeños robots que persiguen enemigos",
+      "Dispara dardos que curan a los aliados"
+    ]
+  },
+  {
+    "id": "bs_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué Brawler francotiradora utiliza un paraguas como rifle de largo alcance cuyos disparos hacen más daño cuanto más lejos viajan?",
+    "respuestaCorrecta": "Piper",
+    "opcionesIncorrectas": [
+      "Bea",
+      "Belle",
+      "Mandy",
+      "Nani",
+      "Jessie",
+      "Penny",
+      "Emz",
+      "Bibi",
+      "Amber"
+    ]
+  },
+  {
+    "id": "bs_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué Brawler con aspecto de máquina arcade azul se desplaza muy lento pero coloca una torreta que potencia el daño aliado?",
+    "respuestaCorrecta": "8-Bit",
+    "opcionesIncorrectas": [
+      "Rico",
+      "Darryl",
+      "Barley",
+      "Carl",
+      "Sprout",
+      "Surge",
+      "Lou",
+      "Griff",
+      "R-T"
+    ]
+  },
+  {
+    "id": "bs_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué arma utiliza Bibi para golpear en arco y empujar enemigos cuando su barra especial está cargada?",
+    "respuestaCorrecta": "Un bate de béisbol",
+    "opcionesIncorrectas": [
+      "Una pala",
+      "Un martillo",
+      "Una guitarra",
+      "Un paraguas",
+      "Una escoba",
+      "Una raqueta de tenis",
+      "Una espada",
+      "Un bastón",
+      "Un palo de golf"
+    ]
+  },
+  {
+    "id": "bs_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué Brawler con bufanda golpea rápidamente cuerpo a cuerpo y se cura una parte de su salud con cada puñetazo que acierta?",
+    "respuestaCorrecta": "Edgar",
+    "opcionesIncorrectas": [
+      "Mortis",
+      "Fang",
+      "Leon",
+      "El Primo",
+      "Bull",
+      "Buzz",
+      "Mico",
+      "Crow",
+      "Colt"
+    ]
+  },
+  {
+    "id": "bs_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué puntuación clásica ganan o pierden los jugadores en las partidas estándar para subir el rango de cada Brawler?",
+    "respuestaCorrecta": "Trofeos",
+    "opcionesIncorrectas": [
+      "Coronas",
+      "Diamantes",
+      "Medallas de honor",
+      "Cristales",
+      "Estrellas de liga",
+      "Llaves doradas",
+      "Fichas de clan",
+      "Boletos de evento",
+      "Escudos estelares"
+    ]
+  },
+  {
+    "id": "bs_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué modo de juego por equipos se disputa al mejor de tres rondas y no permite reaparecer hasta que termina la ronda en curso?",
+    "respuestaCorrecta": "Noqueo",
+    "opcionesIncorrectas": [
+      "Atrapagemas",
+      "Balón Brawl",
+      "Atraco",
+      "Zona Restringida",
+      "Caza Estelar",
+      "Supervivencia",
+      "Asedio",
+      "Todos contra uno",
+      "Pelea Robótica"
+    ]
+  },
+  {
+    "id": "bs_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué elemento cosmético cambia el diseño visual de un Brawler sin otorgar ventajas de daño ni salud en combate?",
+    "respuestaCorrecta": "Aspecto (Skin)",
+    "opcionesIncorrectas": [
+      "Gadget",
+      "Habilidad Estelar",
+      "Refuerzo",
+      "Hipercarga",
+      "Cubo de fuerza",
+      "Nivel de fuerza",
+      "Escudo táctico",
+      "Mejora de ataque",
+      "Potenciador de Súper"
+    ]
+  },
+  {
+    "id": "prox_facil_brawl_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores participan en total en una partida estándar de Supervivencia (Showdown) en Brawl Stars?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 10,
+    "unidad": "jugadores"
+  },
+  {
+    "id": "bs_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas gemas debe reunir un equipo en el modo Atrapagemas estándar para iniciar la cuenta regresiva de victoria?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 5,
+    "unidad": "gemas"
+  },
+  {
+    "id": "bs_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos goles necesita marcar un equipo para ganar de inmediato una partida de Balón Brawl antes de que acabe el reloj?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "goles"
+  },
+  {
+    "id": "bs_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores integran cada equipo en los modos clásicos por equipos como Atrapagemas, Balón Brawl o Atraco?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "jugadores"
+  },
+  {
+    "id": "bs_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos equipos de parejas compiten entre sí en una partida estándar de Supervivencia Dúo (Duo Showdown)?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "equipos"
+  },
+  {
+    "id": "bs_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores participan en total sumando ambos bandos en una partida clásica de Balón Brawl o Atraco?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "jugadores"
+  },
+  {
+    "id": "bs_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos segundos dura la cuenta regresiva final en Atrapagemas cuando un equipo alcanza la cantidad requerida de gemas?",
+    "respuestaCorrecta": 15,
+    "margenTolerancia": 8,
+    "unidad": "segundos"
+  },
+  {
+    "id": "bs_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas barras de munición estándar tiene la gran mayoría de los Brawlers (como Shelly, Colt o Nita)?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "barras"
+  },
+  {
+    "id": "bs_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos Brawlers componen habitualmente cada trío temático dentro del universo de Starr Park?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "Brawlers"
+  },
+  {
+    "id": "bs_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas rondas debe ganar un equipo para llevarse la victoria definitiva en una partida del modo Noqueo (Knockout)?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "rondas"
+  },
+  {
+    "id": "bs_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el nivel de fuerza máximo al que se puede mejorar un Brawler en Brawl Stars?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 4,
+    "unidad": "nivel"
+  },
+  {
+    "id": "bs_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Hasta qué porcentaje debe llenar su barra de progreso un equipo en Zona Restringida (Hot Zone) para ganar la partida?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 35,
+    "unidad": "por ciento"
+  },
+  {
+    "id": "bs_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas debe alcanzar un equipo en el modo Caza Estelar (Bounty) moderno para ganar anticipadamente?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 8,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "bs_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas Habilidades Estelares diferentes tiene disponibles para elegir cada Brawler estándar?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "habilidades"
+  },
+  {
+    "id": "bs_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos Gadgets distintos tiene disponibles en su repertorio cada Brawler estándar?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "gadgets"
+  },
+  {
+    "id": "bs_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A partir de qué nivel de fuerza desbloquea un Brawler la ranura para usar Gadgets?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 3,
+    "unidad": "nivel"
+  },
+  {
+    "id": "bs_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A partir de qué nivel de fuerza desbloquea un Brawler la ranura para equipar Habilidades Estelares?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 3,
+    "unidad": "nivel"
+  },
+  {
+    "id": "bs_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A partir de qué nivel de fuerza puede un Brawler desbloquear y utilizar su Hipercarga en combate?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 3,
+    "unidad": "nivel"
+  },
+  {
+    "id": "bs_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos Brawlers selecciona cada jugador para formar su alineación en una partida del modo Duelos (Duels)?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "Brawlers"
+  },
+  {
+    "id": "bs_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas ranuras de Refuerzos (Gears) puede equipar simultáneamente como máximo un Brawler al llegar a su nivel máximo?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "ranuras"
+  },
+  {
+    "id": "bs_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores actúan como cazadores contra el Megabrawler en el modo especial Todos contra uno (Big Game)?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "cazadores"
+  },
+  {
+    "id": "bs_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas dagas dispara Crow en abanico con cada uso de su ataque básico?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "dagas"
+  },
+  {
+    "id": "bs_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos cartuchos de dinamita lanza Dynamike en cada ataque básico estándar?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "cartuchos"
+  },
+  {
+    "id": "bs_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas flechas dispara Bo consecutivamente en cada uso de su ataque básico?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "flechas"
+  },
+  {
+    "id": "bs_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas minas explosivas ocultas coloca Bo en el terreno al usar su Súper?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "minas"
+  },
+  {
+    "id": "bs_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas cartas del tarot lanza Tara en abanico con cada ataque básico?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "cartas"
+  },
+  {
+    "id": "bs_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas minas pequeñas arroja Tick en cada disparo de su ataque principal?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "minas"
+  },
+  {
+    "id": "bs_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos segundos dura la prórroga (tiempo extra) cuando una partida de Balón Brawl termina empatada en tiempo reglamentario?",
+    "respuestaCorrecta": 60,
+    "margenTolerancia": 25,
+    "unidad": "segundos"
+  },
+  {
+    "id": "bs_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores colaboran juntos en una partida cooperativa de Pelea Robótica (Robo Rumble) para defender la caja fuerte?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "jugadores"
+  },
+  {
+    "id": "bs_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas barras de munición básicas tiene Carl, ya que debe esperar a que su pico regrese antes de lanzarlo otra vez?",
+    "respuestaCorrecta": 1,
+    "margenTolerancia": 2,
+    "unidad": "barra"
+  },
+  {
+    "id": "om_normal_brawl_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "En Brawl Stars, ¿qué efecto principal provocan las dagas básicas de Crow al impactar contra un rival?",
+    "respuestaCorrecta": "Veneno que inflige daño con el tiempo",
+    "opcionesIncorrectas": [
+      "Aturdimiento instantáneo",
+      "Empuje hacia atrás",
+      "Congelación que detiene al rival",
+      "Robo de munición enemiga",
+      "Silencio que bloquea el Súper",
+      "Ceguera en pantalla",
+      "Quemadura que explota al morir",
+      "Atracción hacia Crow",
+      "Reducción permanente de alcance"
+    ]
+  },
+  {
+    "id": "bs_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el nombre oficial del oso que Nita invoca con su Súper?",
+    "respuestaCorrecta": "Bruce",
+    "opcionesIncorrectas": [
+      "Scrappy",
+      "Peep",
+      "Len",
+      "Porter",
+      "Boris",
+      "Bruno",
+      "Sparky",
+      "Rob",
+      "Clyde"
+    ]
+  },
+  {
+    "id": "bs_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama oficialmente la torreta con forma de perro que despliega Jessie con su Súper?",
+    "respuestaCorrecta": "Scrappy",
+    "opcionesIncorrectas": [
+      "Bruce",
+      "Peep",
+      "Sparky",
+      "Rusty",
+      "Bolt",
+      "Toby",
+      "Rover",
+      "Chispas",
+      "Rob"
+    ]
+  },
+  {
+    "id": "bs_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Brawler minero lanza un pico como ataque principal que avanza y luego regresa a su mano como un bumerán?",
+    "respuestaCorrecta": "Carl",
+    "opcionesIncorrectas": [
+      "Jacky",
+      "Dynamike",
+      "Bo",
+      "Mortis",
+      "Frank",
+      "Bibi",
+      "Sam",
+      "Ash",
+      "Charlie"
+    ]
+  },
+  {
+    "id": "bs_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué efecto especial provoca el Súper de Tara al caer en el campo de batalla?",
+    "respuestaCorrecta": "Crea un pozo gravitatorio que atrae y daña a los enemigos cercanos",
+    "opcionesIncorrectas": [
+      "Invoca una tormenta de arena que vuelve invisibles a los aliados",
+      "Crea una barrera de arbustos que bloquea el paso",
+      "Congela el suelo para que los enemigos resbalen",
+      "Lanza una cabeza explosiva teledirigida",
+      "Marca a un rival para que reciba daño adicional",
+      "Teletransporta a todo su equipo al punto elegido",
+      "Silencia a los enemigos impidiéndoles atacar",
+      "Intercambia salud con el enemigo más cercano",
+      "Despliega una torreta curativa en área"
+    ]
+  },
+  {
+    "id": "bs_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué mecánica única caracteriza el Súper de Surge cada vez que lo activa en una partida?",
+    "respuestaCorrecta": "Mejora sus atributos y su ataque por fases hasta ser derrotado",
+    "opcionesIncorrectas": [
+      "Alterna entre una forma cuerpo a cuerpo y una forma aérea",
+      "Carga una barra continua de fuego que nunca se agota",
+      "Copia el Súper del último enemigo al que impactó",
+      "Genera un clon que persigue al rival más cercano",
+      "Deja minas invisibles en cada punto de aterrizaje",
+      "Convierte su munición en balas que rebotan en muros",
+      "Aumenta su salud máxima de forma permanente con cada eliminación",
+      "Se vuelve invisible dentro de una nube eléctrica",
+      "Intercambia su posición con un compañero herido"
+    ]
+  },
+  {
+    "id": "bs_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué hace el Súper de Sprout al impactar en la zona objetivo del mapa?",
+    "respuestaCorrecta": "Crea un muro temporal de arbustos que bloquea el paso",
+    "opcionesIncorrectas": [
+      "Genera un charco venenoso que dura toda la partida",
+      "Planta una flor gigante que cura en área",
+      "Lanza bombas capaces de destruir todos los muros cercanos",
+      "Abre un portal para atravesar obstáculos",
+      "Dispara un rayo láser de extremo a extremo",
+      "Invoca dos drones que persiguen al rival más cercano",
+      "Ralentiza a los rivales con raíces en el suelo",
+      "Convierte los muros del mapa en hierba alta",
+      "Empuja hacia los bordes a todos los enemigos cercanos"
+    ]
+  },
+  {
+    "id": "bs_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Brawler legendaria ataca manteniendo pulsado para lanzar una corriente continua de fuego con una barra de munición única?",
+    "respuestaCorrecta": "Amber",
+    "opcionesIncorrectas": [
+      "Crow",
+      "Spike",
+      "Leon",
+      "Sandy",
+      "Meg",
+      "Chester",
+      "Cordelius",
+      "Draco",
+      "Kit"
+    ]
+  },
+  {
+    "id": "bs_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué beneficio otorga el Súper de Sandy, «Tormenta de arena», a su equipo?",
+    "respuestaCorrecta": "Vuelve invisibles a Sandy y a sus aliados dentro del área",
+    "opcionesIncorrectas": [
+      "Aumenta el daño de todo el equipo en un cincuenta por ciento",
+      "Cura por completo a los aliados al entrar en el círculo",
+      "Empuja hacia afuera a cualquier enemigo que intente cruzar",
+      "Congela a los rivales que permanecen dentro",
+      "Duplica la velocidad de recarga de todos los aliados",
+      "Bloquea los proyectiles enemigos como una barrera",
+      "Reduce a la mitad el alcance de los rivales en el área",
+      "Teletransporta a los aliados al centro de la tormenta",
+      "Hace rebotar todos los disparos aliados en el borde"
+    ]
+  },
+  {
+    "id": "bs_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué particularidad comparten los Súpers de Darryl y Edgar frente a la mayoría de los Brawlers?",
+    "respuestaCorrecta": "Se recargan automáticamente con el paso del tiempo",
+    "opcionesIncorrectas": [
+      "Solo se cargan al recibir daño de los enemigos",
+      "Se cargan únicamente destruyendo muros y cajas",
+      "Se activan solos al bajar del veinte por ciento de salud",
+      "Se recargan exclusivamente caminando sobre arbustos",
+      "Solo pueden utilizarse una vez por partida",
+      "Se cargan curando a los compañeros de equipo",
+      "Se llenan de golpe al recoger cualquier gema",
+      "Consumen toda la munición disponible al activarse",
+      "Empiezan cargados al máximo desde el primer segundo"
+    ]
+  },
+  {
+    "id": "bs_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el pequeño dron volador explosivo que Nani controla manualmente al activar su Súper?",
+    "respuestaCorrecta": "Peep",
+    "opcionesIncorrectas": [
+      "Scrappy",
+      "Bruce",
+      "Tick",
+      "Sparky",
+      "Beep",
+      "Pip",
+      "Rob",
+      "Porter",
+      "Cil"
+    ]
+  },
+  {
+    "id": "bs_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué invocación despliega Penny en el mapa al utilizar su Súper?",
+    "respuestaCorrecta": "Un cañón mortero que dispara bombas de largo alcance por encima de muros",
+    "opcionesIncorrectas": [
+      "Una torreta automática de disparos rápidos en línea recta",
+      "Un barril explosivo que rueda a gran velocidad",
+      "Dos esqueletos piratas que persiguen enemigos",
+      "Una estación que aumenta el daño de los aliados",
+      "Un ancla gigante que atrae a los rivales hacia Penny",
+      "Un loro robótico que revela enemigos en arbustos",
+      "Un barco fantasma que atraviesa obstáculos",
+      "Una mina gigante invisible que explota al pisarla",
+      "Un cañón fijo que dispara monedas en abanico"
+    ]
+  },
+  {
+    "id": "bs_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué trío de Brawlers conforma el entorno clásico del Viejo Oeste en Brawl Stars?",
+    "respuestaCorrecta": "Shelly, Colt y Spike",
+    "opcionesIncorrectas": [
+      "Shelly, Colt y Bull",
+      "Shelly, Bull y Poco",
+      "Colt, Brock y Piper",
+      "Shelly, Colt y Belle",
+      "Nita, Leon y Bo",
+      "Bull, Crow y Bibi",
+      "Poco, El Primo y Amber",
+      "Penny, Darryl y Tick",
+      "Jessie, Pam y Nani"
+    ]
+  },
+  {
+    "id": "bs_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Brawler mítico puede arrastrar a un enemigo hacia sí a través de muros lanzando una mano mágica con su Súper?",
+    "respuestaCorrecta": "Genio (Gene)",
+    "opcionesIncorrectas": [
+      "Tara",
+      "Sandy",
+      "Buzz",
+      "Gray",
+      "Willow",
+      "Mortis",
+      "Frank",
+      "Chuck",
+      "Sprout"
+    ]
+  },
+  {
+    "id": "bs_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué ocurre con el ataque principal de Bea inmediatamente después de acertar un disparo normal contra un Brawler rival?",
+    "respuestaCorrecta": "Su siguiente disparo queda sobrecargado e inflige mucho más daño",
+    "opcionesIncorrectas": [
+      "Recarga instantáneamente dos barras extra de munición",
+      "Aplica un veneno acumulable durante cinco segundos",
+      "Congela al enemigo en el sitio automáticamente",
+      "Rebota hacia el siguiente rival más cercano",
+      "Cura a Bea la mitad del daño infligido",
+      "Empuja hacia atrás al enemigo impactado",
+      "Atraviesa muros en el siguiente disparo",
+      "Se divide en tres abejas explosivas",
+      "Duplica la velocidad de movimiento de Bea"
+    ]
+  },
+  {
+    "id": "bs_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué doble función cumplen los dardos del ataque básico de Byron según impacten en aliados o en enemigos?",
+    "respuestaCorrecta": "Curan con el tiempo a los aliados y dañan con el tiempo a los enemigos",
+    "opcionesIncorrectas": [
+      "Aceleran a los aliados y congelan a los enemigos",
+      "Atraen a los aliados y empujan a los enemigos",
+      "Aumentan el alcance aliado y reducen el daño enemigo",
+      "Otorgan escudo a los aliados y queman a los enemigos",
+      "Recargan munición aliada y silencian a los enemigos",
+      "Vuelven invisibles a los aliados y ralentizan a los enemigos",
+      "Suben la salud máxima aliada y aturden a los enemigos",
+      "Rebotan en los aliados y atraviesan a los enemigos",
+      "Roban munición enemiga para dársela a los aliados"
+    ]
+  },
+  {
+    "id": "bs_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué regla especial determina el daño del ataque principal de Colette contra otros Brawlers?",
+    "respuestaCorrecta": "Inflige daño proporcional a la salud actual del objetivo",
+    "opcionesIncorrectas": [
+      "Hace más daño cuanto mayor distancia recorre el proyectil",
+      "Aumenta su daño cada vez que rebota en una pared",
+      "Multiplica el daño si el rival está envenenado",
+      "Inflige más daño cuanta menos salud le queda a Colette",
+      "Solo inflige daño completo si el rival está quieto",
+      "Duplica el daño al atacar por la espalda",
+      "Sube su daño por cada disparo fallado anteriormente",
+      "Inflige daño adicional únicamente a objetivos con escudo",
+      "Aumenta su daño según la cantidad de gemas del objetivo"
+    ]
+  },
+  {
+    "id": "bs_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Brawler lanzador puede desprenderse de su propia cabeza con el Súper para que persiga y explote sobre el rival más cercano?",
+    "respuestaCorrecta": "Tick",
+    "opcionesIncorrectas": [
+      "Barley",
+      "Dynamike",
+      "Sprout",
+      "Grom",
+      "Penny",
+      "Darryl",
+      "Nani",
+      "Surge",
+      "Rico"
+    ]
+  },
+  {
+    "id": "bs_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué modo de juego deben permanecer los equipos dentro de círculos marcados en el suelo para llenar su barra de control antes que el rival?",
+    "respuestaCorrecta": "Zona Restringida",
+    "opcionesIncorrectas": [
+      "Atrapagemas",
+      "Caza Estelar",
+      "Noqueo",
+      "Atraco",
+      "Balón Brawl",
+      "Supervivencia",
+      "Destrucción",
+      "Asedio",
+      "Duelos"
+    ]
+  },
+  {
+    "id": "bs_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué efecto provoca la pista de hielo que crea Lou en el suelo con su Súper?",
+    "respuestaCorrecta": "Hace que los enemigos resbalen y llena progresivamente su medidor de congelación",
+    "opcionesIncorrectas": [
+      "Bloquea completamente el paso como un muro sólido",
+      "Cura de manera continua a los aliados que caminan sobre ella",
+      "Invoca muñecos de nieve que persiguen a los rivales",
+      "Hace rebotar todos los proyectiles del mapa",
+      "Quema a los rivales que permanecen inmóviles",
+      "Reduce el alcance de los ataques enemigos a la mitad",
+      "Empuja hacia el centro a todos los jugadores cercanos",
+      "Vuelve invisibles a los aliados que pisan el hielo",
+      "Destruye de inmediato los arbustos y muros cercanos"
+    ]
+  },
+  {
+    "id": "bs_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Brawler tanque con escopeta forma el trío de Retrópolis junto con Crow y Bibi?",
+    "respuestaCorrecta": "Bull",
+    "opcionesIncorrectas": [
+      "Colt",
+      "El Primo",
+      "Barley",
+      "Brock",
+      "Stu",
+      "Sam",
+      "Griff",
+      "Frank",
+      "Edgar"
+    ]
+  },
+  {
+    "id": "bs_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué efecto principal otorga el Súper de Max cuando lo activa junto a sus compañeros?",
+    "respuestaCorrecta": "Aumenta temporalmente la velocidad de movimiento de Max y de los aliados cercanos",
+    "opcionesIncorrectas": [
+      "Recarga de golpe toda la munición de los aliados",
+      "Crea un escudo que absorbe todo el daño recibido",
+      "Vuelve invisibles a los aliados durante cinco segundos",
+      "Cura la mitad de la salud máxima en un área amplia",
+      "Teletransporta a los compañeros hasta la posición de Max",
+      "Duplica el tamaño de todos los proyectiles aliados",
+      "Invoca un dron energético que sigue a Max",
+      "Congela a todos los enemigos a su alrededor",
+      "Otorga inmunidad total a empujes y aturdimientos"
+    ]
+  },
+  {
+    "id": "bs_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué rasgo hace famosa la carga del Súper de Stu en comparación con el resto de los Brawlers?",
+    "respuestaCorrecta": "Se carga por completo con un solo impacto de su ataque básico",
+    "opcionesIncorrectas": [
+      "Se recarga automáticamente sin necesidad de atacar",
+      "Requiere recibir daño enemigo para llenarse",
+      "Solo se llena tras eliminar a un rival",
+      "Necesita golpear a tres enemigos a la vez para cargarse",
+      "Tarda treinta segundos fijos en volver a estar disponible",
+      "Se carga simplemente caminando por el mapa",
+      "Exige acertar cinco disparos seguidos sin fallar",
+      "Se recarga únicamente destruyendo obstáculos",
+      "Comienza cargado pero no puede volver a llenarse"
+    ]
+  },
+  {
+    "id": "bs_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Brawler legendaria piloto combate montada en su mecha llamado Rob y sigue luchando a pie si este es destruido?",
+    "respuestaCorrecta": "Meg",
+    "opcionesIncorrectas": [
+      "Surge",
+      "Nani",
+      "Jessie",
+      "Pam",
+      "Pearl",
+      "Colette",
+      "Amber",
+      "Max",
+      "Janet"
+    ]
+  },
+  {
+    "id": "bs_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Brawler salvavidas del Parque Acuático lanza su boya con el Súper para engancharse a muros o enemigos y aturdir al llegar?",
+    "respuestaCorrecta": "Buzz",
+    "opcionesIncorrectas": [
+      "Doug",
+      "Otis",
+      "Hank",
+      "Fang",
+      "Edgar",
+      "Darryl",
+      "Bull",
+      "Sam",
+      "El Primo"
+    ]
+  },
+  {
+    "id": "bs_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué son los Gadgets dentro del sistema de combate de Brawl Stars?",
+    "respuestaCorrecta": "Habilidades activables mediante un botón dedicado que aportan efectos tácticos",
+    "opcionesIncorrectas": [
+      "Mejoras pasivas permanentes que nunca se activan manualmente",
+      "Objetos cosméticos que solo cambian la apariencia del Brawler",
+      "Cartas que permiten votar el mapa antes de cada partida",
+      "Bonificaciones que añaden una cuarta barra de munición a todos",
+      "Habilidades que reemplazan el ataque básico durante toda la partida",
+      "Multiplicadores que duplican los trofeos ganados al vencer",
+      "Herramientas para cambiar de Brawler en medio del combate",
+      "Potenciadores que eliminan el tiempo de reaparición",
+      "Escudos permanentes que bloquean todos los Súpers rivales"
+    ]
+  },
+  {
+    "id": "bs_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo funcionan los Premios Starr (Starr Drops) que se obtienen jugando en Brawl Stars?",
+    "respuestaCorrecta": "Son recompensas aleatorias que pueden subir de rareza al tocarlas antes de abrirse",
+    "opcionesIncorrectas": [
+      "Son torneos mensuales exclusivos para los clubes más grandes",
+      "Son monedas fijas usadas solo para comprar Brawlers legendarios",
+      "Son trofeos dorados que se entregan al llegar al rango máximo",
+      "Son habilidades pasivas que reemplazan a los Refuerzos",
+      "Son niveles secretos del modo campaña para un jugador",
+      "Son mascotas cosméticas que acompañan al Brawler en el menú",
+      "Son entradas obligatorias para acceder al modo Competitivo",
+      "Son cromos coleccionables intercambiables entre amigos",
+      "Son cofres que únicamente pueden abrirse gastando gemas"
+    ]
+  },
+  {
+    "id": "bs_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Brawler con cabeza de caja registradora lanza monedas en su ataque principal y billetes en abanico con su Súper?",
+    "respuestaCorrecta": "Griff",
+    "opcionesIncorrectas": [
+      "Edgar",
+      "Colette",
+      "Byron",
+      "Gale",
+      "Mr. P",
+      "Lou",
+      "Ruffs",
+      "Ash",
+      "Chester"
+    ]
+  },
+  {
+    "id": "bs_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué efecto único provoca el Súper de Cordelius al alcanzar a un Brawler rival?",
+    "respuestaCorrecta": "Transporta a Cordelius y al enemigo al Reino de las Sombras para un duelo uno contra uno",
+    "opcionesIncorrectas": [
+      "Intercambia su barra de salud con la del rival",
+      "Controla mentalmente al enemigo durante cuatro segundos",
+      "Invoca hongos gigantes que bloquean el mapa entero",
+      "Vuelve invisibles a todos los aliados durante diez segundos",
+      "Copia el Súper del enemigo alcanzado",
+      "Congela el temporizador de la partida durante cinco segundos",
+      "Encierra al rival en un capullo inmóvil en el mismo plano",
+      "Crea dos clones venenosos que explotan al morir",
+      "Atrae a todos los enemigos hacia un agujero negro"
+    ]
+  },
+  {
+    "id": "bs_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué efecto principal produce el Súper de Gale, «Vendaval»?",
+    "respuestaCorrecta": "Lanza una amplia ráfaga de viento que empuja hacia atrás a los enemigos",
+    "opcionesIncorrectas": [
+      "Congela a los rivales dentro de bloques de hielo sólidos",
+      "Crea un muro de nieve permanente en el centro",
+      "Genera una tormenta que vuelve invisibles a sus aliados",
+      "Atrae a los rivales hacia el centro del cono",
+      "Invoca un muñeco de nieve que dispara bolas de hielo",
+      "Cubre el suelo con aceite resbaladizo",
+      "Despliega un trampolín gigante frente al enemigo",
+      "Lanza una avalancha que destruye todos los muros",
+      "Cura a todos los compañeros alcanzados por la brisa"
+    ]
+  },
+  {
+    "id": "prox_normal_brawl_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se produjo el lanzamiento global oficial de Brawl Stars?",
+    "respuestaCorrecta": 2018,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "bs_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas monedas cuesta comprar un Gadget individual para un Brawler que ya tiene esa ranura desbloqueada?",
+    "respuestaCorrecta": 1000,
+    "margenTolerancia": 400,
+    "unidad": "monedas"
+  },
+  {
+    "id": "bs_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas monedas cuesta comprar una Habilidad Estelar individual para un Brawler que ya desbloqueó su ranura?",
+    "respuestaCorrecta": 2000,
+    "margenTolerancia": 700,
+    "unidad": "monedas"
+  },
+  {
+    "id": "bs_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas monedas cuesta comprar una Hipercarga individual para un Brawler que ya alcanzó el nivel máximo?",
+    "respuestaCorrecta": 5000,
+    "margenTolerancia": 1500,
+    "unidad": "monedas"
+  },
+  {
+    "id": "bs_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas monedas cuesta adquirir un Refuerzo (Gear) de rareza Superespecial?",
+    "respuestaCorrecta": 1000,
+    "margenTolerancia": 400,
+    "unidad": "monedas"
+  },
+  {
+    "id": "bs_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas monedas cuesta adquirir un Refuerzo (Gear) de rareza Épica?",
+    "respuestaCorrecta": 1500,
+    "margenTolerancia": 500,
+    "unidad": "monedas"
+  },
+  {
+    "id": "bs_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas monedas cuesta adquirir un Refuerzo (Gear) de rareza Mítica exclusivo de ciertos Brawlers?",
+    "respuestaCorrecta": 2000,
+    "margenTolerancia": 700,
+    "unidad": "monedas"
+  },
+  {
+    "id": "bs_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A partir de qué nivel de fuerza desbloquea un Brawler su primera ranura de Refuerzo (Gear)?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 3,
+    "unidad": "nivel"
+  },
+  {
+    "id": "bs_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A partir de qué nivel de fuerza desbloquea un Brawler su segunda ranura de Refuerzo (Gear)?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 3,
+    "unidad": "nivel"
+  },
+  {
+    "id": "bs_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas balas dispara Colt en ráfaga con cada ataque básico estándar?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "balas"
+  },
+  {
+    "id": "bs_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas balas dispara Colt en total al activar su Súper «Tormenta de balas»?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "balas"
+  },
+  {
+    "id": "bs_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En cuántas espinas radiales se fragmenta la granada de cactus de Spike al explotar?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "espinas"
+  },
+  {
+    "id": "bs_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas cuchillas giratorias lanza Leon en cada uso de su ataque básico?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "cuchillas"
+  },
+  {
+    "id": "bs_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas balas rebotantes dispara Rico en cada ataque principal?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "balas"
+  },
+  {
+    "id": "bs_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas barras de munición base tiene Max en su arma estándar?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "barras"
+  },
+  {
+    "id": "bs_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas fases totales de evolución (contando su fase inicial) puede alcanzar Surge usando su Súper en una partida?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "fases"
+  },
+  {
+    "id": "bs_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos perdigones dispara Shelly en abanico con cada ataque básico estándar?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "perdigones"
+  },
+  {
+    "id": "bs_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos perdigones dispara Shelly en total cuando activa su Súper «Superbalas»?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "perdigones"
+  },
+  {
+    "id": "bs_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos segundos dura el tiempo reglamentario estándar de una partida de Balón Brawl sin contar la prórroga?",
+    "respuestaCorrecta": 150,
+    "margenTolerancia": 45,
+    "unidad": "segundos"
+  },
+  {
+    "id": "bs_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos segundos dura como máximo una partida estándar de Caza Estelar (Bounty)?",
+    "respuestaCorrecta": 120,
+    "margenTolerancia": 40,
+    "unidad": "segundos"
+  },
+  {
+    "id": "bs_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas estrellas puede acumular como máximo sobre su cabeza un solo Brawler en el modo Caza Estelar?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "bs_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos miembros puede tener como máximo un Club en Brawl Stars?",
+    "respuestaCorrecta": 30,
+    "margenTolerancia": 12,
+    "unidad": "miembros"
+  },
+  {
+    "id": "bs_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos toques de oportunidad de mejora tiene un Premio Starr antes de abrirse definitivamente?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "toques"
+  },
+  {
+    "id": "bs_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas gemas cuesta de forma estándar un aspecto (skin) de rareza Especial en el catálogo?",
+    "respuestaCorrecta": 29,
+    "margenTolerancia": 15,
+    "unidad": "gemas"
+  },
+  {
+    "id": "bs_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas gemas cuesta de forma estándar un aspecto (skin) de rareza Superespecial en el catálogo?",
+    "respuestaCorrecta": 79,
+    "margenTolerancia": 30,
+    "unidad": "gemas"
+  },
+  {
+    "id": "bs_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas gemas cuesta de forma estándar un aspecto (skin) de rareza Épica en el catálogo?",
+    "respuestaCorrecta": 149,
+    "margenTolerancia": 45,
+    "unidad": "gemas"
+  },
+  {
+    "id": "bs_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas gemas cuesta de forma estándar un aspecto (skin) de rareza Legendaria en el catálogo?",
+    "respuestaCorrecta": 299,
+    "margenTolerancia": 80,
+    "unidad": "gemas"
+  },
+  {
+    "id": "bs_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzó la primera fase beta (soft launch) de Brawl Stars en iOS?",
+    "respuestaCorrecta": 2017,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "bs_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se introdujo el primer Brawl Pass en Brawl Stars?",
+    "respuestaCorrecta": 2020,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "bs_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año llegaron los Premios Starr (Starr Drops) a Brawl Stars?",
+    "respuestaCorrecta": 2023,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "om_dificil_brawl_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En el lore oficial de Brawl Stars, ¿cómo se llama el misterioso parque temático en el que se conectan todos los escenarios y tríos de Brawlers?",
+    "respuestaCorrecta": "Starr Park",
+    "opcionesIncorrectas": [
+      "Brawl Land",
+      "Supercell World",
+      "Gem Valley",
+      "Trophy City",
+      "Showdown Plaza",
+      "Mega Box Arena",
+      "Power League Park",
+      "Cactus Kingdom",
+      "Retropolis Central"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué organización de deportes electrónicos ganó la primera edición de la Brawl Stars World Finals celebrada en Busan, Corea del Sur?",
+    "respuestaCorrecta": "Nova Esports",
+    "opcionesIncorrectas": [
+      "ZETA DIVISION",
+      "PSG Esports",
+      "Tribe Gaming",
+      "SK Gaming",
+      "Reply Totem",
+      "HMBLE",
+      "Crazy Raccoon",
+      "NAVI",
+      "STMN Esports"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler fue el primer personaje de la desaparecida rareza Cromática, estrenado junto con la Temporada 1 del Brawl Pass «El Bazar de Tara»?",
+    "respuestaCorrecta": "Gale",
+    "opcionesIncorrectas": [
+      "Surge",
+      "Colette",
+      "Lou",
+      "Ruffs",
+      "Belle",
+      "Buzz",
+      "Ash",
+      "Lola",
+      "Fang"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué país se realizó el primer lanzamiento de prueba (soft launch) de Brawl Stars exclusivamente para iOS?",
+    "respuestaCorrecta": "Canadá",
+    "opcionesIncorrectas": [
+      "Finlandia",
+      "Estados Unidos",
+      "Suecia",
+      "Australia",
+      "Japón",
+      "Reino Unido",
+      "Alemania",
+      "Brasil",
+      "Corea del Sur"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué organización japonesa conquistó tres campeonatos consecutivos de la Brawl Stars World Finals entre 2021 y 2023?",
+    "respuestaCorrecta": "ZETA DIVISION",
+    "opcionesIncorrectas": [
+      "Nova Esports",
+      "PSG Esports",
+      "Tribe Gaming",
+      "SK Gaming",
+      "Reply Totem",
+      "Crazy Raccoon",
+      "HMBLE",
+      "NAVI",
+      "STMN Esports"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler completa el trío de la familia Chatarrera (Junker Family) junto con Pam y Jessie?",
+    "respuestaCorrecta": "Nani",
+    "opcionesIncorrectas": [
+      "Rico",
+      "Darryl",
+      "8-Bit",
+      "Sprout",
+      "Surge",
+      "Carl",
+      "Pearl",
+      "Barley",
+      "Tick"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler forma el trío de la Funeraria (Mortis's Mortuary) junto con Mortis y Frank?",
+    "respuestaCorrecta": "Emz",
+    "opcionesIncorrectas": [
+      "Poco",
+      "Gus",
+      "Byron",
+      "Willow",
+      "Bibi",
+      "Crow",
+      "Tara",
+      "Cordelius",
+      "Lily"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler espacial surgió accidentalmente en el lore a partir de la baba acumulada en los juguetes de perro del Coronel Ruffs?",
+    "respuestaCorrecta": "Squeak",
+    "opcionesIncorrectas": [
+      "Eve",
+      "Sprout",
+      "Otis",
+      "Spike",
+      "Tick",
+      "Hank",
+      "Kit",
+      "Doug",
+      "Lou"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el vínculo familiar oficial entre Pam y Jessie dentro del universo de Brawl Stars?",
+    "respuestaCorrecta": "Pam es la madre de Jessie",
+    "opcionesIncorrectas": [
+      "Son hermanas mayores y menores",
+      "Pam es la abuela de Jessie",
+      "Pam es la tía de Jessie",
+      "Son primas de la misma familia",
+      "No tienen ningún parentesco familiar",
+      "Jessie construyó a Pam como robot",
+      "Pam es la madrastra de Jessie",
+      "Jessie es la tía de Pam",
+      "Son cuñadas dentro de Starr Park"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el parentesco oficial entre Nita y Leon dentro del trío de la Jungla junto a Bo?",
+    "respuestaCorrecta": "Son hermanos",
+    "opcionesIncorrectas": [
+      "Son primos",
+      "Son padre e hija",
+      "No tienen parentesco alguno",
+      "Son tío y sobrina",
+      "Son abuelo y nieta",
+      "Son tía y sobrino",
+      "Son cuñados",
+      "Son padrino y ahijada",
+      "Son rivales de tríos distintos"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler dirige y completa el trío del Hotel Nevado (Snowtel) junto con Gale y Lou?",
+    "respuestaCorrecta": "Mr. P",
+    "opcionesIncorrectas": [
+      "Buzz",
+      "Griff",
+      "Ruffs",
+      "Byron",
+      "Ash",
+      "Grom",
+      "Dynamike",
+      "Frank",
+      "Colt"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler robótica con forma de horno completa el trío de la Banda del Brazo Dorado (Goldarm Gang) junto con Belle y Sam?",
+    "respuestaCorrecta": "Pearl",
+    "opcionesIncorrectas": [
+      "Colt",
+      "Shelly",
+      "Bull",
+      "Crow",
+      "Fang",
+      "Buster",
+      "Maisie",
+      "Charlie",
+      "Angelo"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler alienígena de la Fuerza Starr fue la primera en estrenar el rasgo pasivo de flotar y desplazarse libremente sobre el agua?",
+    "respuestaCorrecta": "Eve",
+    "opcionesIncorrectas": [
+      "Squeak",
+      "Ruffs",
+      "Angelo",
+      "Otis",
+      "Willow",
+      "Hank",
+      "Buzz",
+      "Janet",
+      "Amber"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler utiliza el cañón «Clyde» para alternar entre una forma blindada sobre ruedas y una forma ágil a pie tras dispararse con su Súper?",
+    "respuestaCorrecta": "Bonnie",
+    "opcionesIncorrectas": [
+      "Janet",
+      "Stu",
+      "Meg",
+      "Penny",
+      "Jessie",
+      "Nani",
+      "Pearl",
+      "Bea",
+      "Colette"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué efecto distintivo provoca el Súper de Willow al impactar sobre un Brawler enemigo?",
+    "respuestaCorrecta": "Controla temporalmente al enemigo para hacerlo atacar a su propio equipo",
+    "opcionesIncorrectas": [
+      "Teletransporta al rival a otra dimensión para un duelo",
+      "Silencia al objetivo e impide que recargue munición",
+      "Lo encierra en un capullo inmóvil durante varios segundos",
+      "Copia el Súper del rival para usarlo más tarde",
+      "Convierte al objetivo en un charco venenoso fijo",
+      "Intercambia la salud restante de ambos Brawlers",
+      "Aplica una marca que explota tras tres disparos básicos",
+      "Reduce la velocidad del enemigo a cero durante cinco segundos",
+      "Invoca tres renacuajos explosivos que persiguen al equipo rival"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué moneda cosmética introducida en abril de 2023 reemplazó a los antiguos Puntos Estelares para comprar aspectos, reacciones e iconos en el catálogo?",
+    "respuestaCorrecta": "Blines",
+    "opcionesIncorrectas": [
+      "Créditos",
+      "Gemas estelares",
+      "Fichas doradas",
+      "Boletos de club",
+      "Monedas cromáticas",
+      "Medallas Starr",
+      "Fragmentos",
+      "Coronas",
+      "Cristales"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué mecánica particular rige el ataque básico de Chester con cada disparo consecutivo?",
+    "respuestaCorrecta": "Alterna de forma cíclica una secuencia creciente de campanas por disparo",
+    "opcionesIncorrectas": [
+      "Solo inflige daño completo si los proyectiles rebotan dos veces",
+      "Usa una sola bala que recarga al instante al eliminar un rival",
+      "Obtiene una cuarta barra de munición después de usar su Súper",
+      "Dispara un flujo continuo mediante una barra de calor",
+      "Cambia su alcance máximo según los arbustos cercanos",
+      "Lanza un proyectil único que vuelve a su mano como bumerán",
+      "Cura aliados en los disparos impares y daña rivales en los pares",
+      "Acumula furia al recibir daño para lanzar proyectiles más grandes",
+      "Cambia al azar entre daño de fuego, hielo y veneno"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler robótico del trío del Espectáculo Acrobático (Stunt Show) es el padre adoptivo de las hermanas Janet y Bonnie?",
+    "respuestaCorrecta": "Stu",
+    "opcionesIncorrectas": [
+      "Sam",
+      "Bo",
+      "Byron",
+      "Bull",
+      "Frank",
+      "Griff",
+      "Gale",
+      "Ruffs",
+      "Chuck"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué mecánica de desplazamiento caracteriza el Súper de Chuck en el mapa?",
+    "respuestaCorrecta": "Coloca postes en el suelo para lanzarse a gran velocidad siguiendo la ruta entre ellos",
+    "opcionesIncorrectas": [
+      "Abre dos portales conectados para teletransportar a sus aliados",
+      "Excava bajo tierra haciéndose invulnerable mientras avanza",
+      "Vuela sobre el terreno soltando bombas en línea recta",
+      "Se engancha a las paredes con un arpón eléctrico",
+      "Rebota entre los muros del mapa como una bola de pinball",
+      "Avanza dejando una estela de fuego que sigue a los enemigos",
+      "Intercambia su posición instantáneamente con un clon señuelo",
+      "Salta de enemigo en enemigo encadenando patadas voladoras",
+      "Se desliza automáticamente solo sobre las zonas de agua"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué rareza histórica de Brawlers fue eliminada definitivamente en diciembre de 2023 para redistribuir sus personajes entre Épicos, Míticos y Legendarios?",
+    "respuestaCorrecta": "Cromática",
+    "opcionesIncorrectas": [
+      "Estelar",
+      "Mística",
+      "Ancestral",
+      "Cósmica",
+      "Suprema",
+      "Primordial",
+      "Dorada",
+      "Exclusiva",
+      "Maestra"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler estrella de cine del trío de Brawlywood invoca con su Súper un ego holográfico que imita exactamente sus movimientos y disparos?",
+    "respuestaCorrecta": "Lola",
+    "opcionesIncorrectas": [
+      "Gray",
+      "Mico",
+      "Janet",
+      "Colette",
+      "Emz",
+      "Belle",
+      "Piper",
+      "Tara",
+      "Mandy"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llamaba el modo competitivo clasificado con fases de selección y bloqueo de Brawlers que precedió directamente al Modo Competitivo (Ranked)?",
+    "respuestaCorrecta": "Liga Estelar",
+    "opcionesIncorrectas": [
+      "Lucha Estelar",
+      "Copa Brawl",
+      "Liga de Trofeos",
+      "Torneo Starr",
+      "Arena Maestra",
+      "Desafío Estelar",
+      "Serie Mundial",
+      "Liga Dorada",
+      "Camino de Gloria"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler mimo en blanco y negro abre dos puertas dimensionales con su Súper que permiten teletransportarse a él y a sus aliados?",
+    "respuestaCorrecta": "Gray",
+    "opcionesIncorrectas": [
+      "Lola",
+      "Mico",
+      "Tara",
+      "Cordelius",
+      "Chuck",
+      "Sprout",
+      "Otis",
+      "Genio (Gene)",
+      "Sandy"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué moneda de progresión introdujo Brawl Stars junto con el Camino Starr para reemplazar a las Cajas Brawl en el desbloqueo de Brawlers?",
+    "respuestaCorrecta": "Créditos",
+    "opcionesIncorrectas": [
+      "Blines",
+      "Puntos Estelares",
+      "Fichas de fuerza",
+      "Boletos dorados",
+      "Gemas estelares",
+      "Llaves Starr",
+      "Fragmentos",
+      "Medallas",
+      "Escudos"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler felino legendario puede subirse a un aliado para curarlo y lanzar ovillos explosivos, o saltar sobre un enemigo para inmovilizarlo con su Súper?",
+    "respuestaCorrecta": "Kit",
+    "opcionesIncorrectas": [
+      "Crow",
+      "Mico",
+      "Buzz",
+      "Edgar",
+      "Fang",
+      "Leon",
+      "Byron",
+      "Doug",
+      "Poco"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler con martillo neumático completa el trío de la Mina de Gemas junto con Dynamike y Carl?",
+    "respuestaCorrecta": "Jacky",
+    "opcionesIncorrectas": [
+      "Pam",
+      "Bibi",
+      "Rosa",
+      "Ash",
+      "Frank",
+      "Bull",
+      "Sam",
+      "Nani",
+      "Penny"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Brawler submarino lanza a su estrella de mar «Cil» con su Súper para silenciar al enemigo alcanzado e impedirle atacar durante unos segundos?",
+    "respuestaCorrecta": "Otis",
+    "opcionesIncorrectas": [
+      "Hank",
+      "Buzz",
+      "Doug",
+      "Clancy",
+      "Willow",
+      "Lou",
+      "Squeak",
+      "Eve",
+      "Cordelius"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llamaba el sistema competitivo original (2019-2021) anterior a la Liga Estelar, que exigía tener una Habilidad Estelar y limitaba a tres partidas diarias?",
+    "respuestaCorrecta": "Lucha Estelar",
+    "opcionesIncorrectas": [
+      "Liga Estelar",
+      "Torneo de Clubes",
+      "Copa de Trofeos",
+      "Desafío Mundial",
+      "Arena Estelar",
+      "Liga Suprema",
+      "Duelo Clasificatorio",
+      "Modo Maestro",
+      "Carrera Starr"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué pareja de hermanos gemelos robóticos de seguridad funciona como un solo Brawler en el que uno combate y el otro es invocado con el Súper?",
+    "respuestaCorrecta": "Larry y Lawrie",
+    "opcionesIncorrectas": [
+      "R-T y 8-Bit",
+      "Nani y Peep",
+      "Meg y Rob",
+      "Bonnie y Clyde",
+      "Jessie y Scrappy",
+      "Penny y Darryl",
+      "Sam y Pearl",
+      "Rico y Barley",
+      "Carl y Jacky"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál era el nombre en clave del prototipo espacial original desarrollado por Supercell que evolucionó hasta convertirse en Brawl Stars?",
+    "respuestaCorrecta": "Project Laser",
+    "opcionesIncorrectas": [
+      "Project Brawl",
+      "Project Frontier",
+      "Project Star",
+      "Project Galaxy",
+      "Project Arena",
+      "Project Canyon",
+      "Project Clash",
+      "Project Nova",
+      "Project Orbit"
+    ]
+  },
+  {
+    "id": "bs_prox_dificil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Brawlers formaban el plantel inicial cuando Brawl Stars se lanzó por primera vez en fase beta en Canadá?",
+    "respuestaCorrecta": 15,
+    "margenTolerancia": 6,
+    "unidad": "Brawlers"
+  },
+  {
+    "id": "bs_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Brawlers había disponibles en total en el juego el día de su lanzamiento global oficial?",
+    "respuestaCorrecta": 22,
+    "margenTolerancia": 8,
+    "unidad": "Brawlers"
+  },
+  {
+    "id": "bs_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Brawlers pertenecían a la rareza Cromática en el momento en que esta fue eliminada definitivamente en diciembre de 2023?",
+    "respuestaCorrecta": 21,
+    "margenTolerancia": 8,
+    "unidad": "Brawlers"
+  },
+  {
+    "id": "bs_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Brawlers del antiguo Camino de Trofeos (sin contar a Shelly) fueron redistribuidos en rarezas estándar al llegar el Camino Starr?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 5,
+    "unidad": "Brawlers"
+  },
+  {
+    "id": "bs_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Brawlers recibieron Hipercarga en la primera tanda oficial cuando esta mecánica debutó en septiembre de 2023?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "Brawlers"
+  },
+  {
+    "id": "bs_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Créditos cuesta desbloquear un Brawler de rareza Especial (Rare) en el Camino Starr?",
+    "respuestaCorrecta": 160,
+    "margenTolerancia": 60,
+    "unidad": "créditos"
+  },
+  {
+    "id": "bs_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Créditos cuesta desbloquear un Brawler de rareza Superespecial en el Camino Starr?",
+    "respuestaCorrecta": 430,
+    "margenTolerancia": 150,
+    "unidad": "créditos"
+  },
+  {
+    "id": "bs_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Créditos cuesta desbloquear un Brawler de rareza Épica en el Camino Starr?",
+    "respuestaCorrecta": 925,
+    "margenTolerancia": 300,
+    "unidad": "créditos"
+  },
+  {
+    "id": "bs_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Créditos cuesta desbloquear un Brawler de rareza Mítica en el Camino Starr?",
+    "respuestaCorrecta": 1900,
+    "margenTolerancia": 550,
+    "unidad": "créditos"
+  },
+  {
+    "id": "bs_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Créditos cuesta desbloquear un Brawler de rareza Legendaria en el Camino Starr?",
+    "respuestaCorrecta": 3800,
+    "margenTolerancia": 1000,
+    "unidad": "créditos"
+  },
+  {
+    "id": "bs_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas monedas cuesta comprar un aspecto Plateado (True Silver) para un Brawler?",
+    "respuestaCorrecta": 10000,
+    "margenTolerancia": 3500,
+    "unidad": "monedas"
+  },
+  {
+    "id": "bs_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas monedas cuesta comprar un aspecto Dorado (True Gold) para un Brawler?",
+    "respuestaCorrecta": 25000,
+    "margenTolerancia": 8000,
+    "unidad": "monedas"
+  },
+  {
+    "id": "bs_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Blines cuesta comprar un aspecto de rareza Superespecial en el catálogo?",
+    "respuestaCorrecta": 2750,
+    "margenTolerancia": 900,
+    "unidad": "blines"
+  },
+  {
+    "id": "bs_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Blines cuesta comprar un aspecto de rareza Épica en el catálogo?",
+    "respuestaCorrecta": 5000,
+    "margenTolerancia": 1500,
+    "unidad": "blines"
+  },
+  {
+    "id": "bs_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas gemas cuesta de forma estándar un aspecto de rareza Mítica en el catálogo?",
+    "respuestaCorrecta": 199,
+    "margenTolerancia": 50,
+    "unidad": "gemas"
+  },
+  {
+    "id": "bs_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas monedas se necesitan en total para mejorar un Brawler del nivel 1 al nivel 11 (sin contar Gadgets, Habilidades Estelares, Refuerzos ni Hipercarga)?",
+    "respuestaCorrecta": 7765,
+    "margenTolerancia": 2200,
+    "unidad": "monedas"
+  },
+  {
+    "id": "bs_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Puntos de Fuerza se necesitan en total para mejorar un Brawler desde el nivel 1 hasta el nivel 11?",
+    "respuestaCorrecta": 3740,
+    "margenTolerancia": 1200,
+    "unidad": "puntos de fuerza"
+  },
+  {
+    "id": "bs_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas gemas costaba el Brawl Pass estándar en su formato clásico antes de la remodelación de enero de 2024?",
+    "respuestaCorrecta": 169,
+    "margenTolerancia": 45,
+    "unidad": "gemas"
+  },
+  {
+    "id": "bs_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos niveles (tiers) tenía el recorrido principal del Brawl Pass clásico bimestral antes del rediseño de enero de 2024?",
+    "respuestaCorrecta": 70,
+    "margenTolerancia": 20,
+    "unidad": "niveles"
+  },
+  {
+    "id": "bs_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos niveles (tiers) se redujo el recorrido principal del Brawl Pass mensual tras su rediseño en enero de 2024?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 15,
+    "unidad": "niveles"
+  },
+  {
+    "id": "bs_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos trofeos se necesitaban con un solo Brawler para alcanzar el legendario Rango 35 antes de la remodelación de trofeos de octubre de 2024?",
+    "respuestaCorrecta": 1250,
+    "margenTolerancia": 350,
+    "unidad": "trofeos"
+  },
+  {
+    "id": "bs_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de Maestría se requerían para alcanzar Oro III y desbloquear el título exclusivo de un Brawler en el sistema de Maestrías estrenado en 2023?",
+    "respuestaCorrecta": 24800,
+    "margenTolerancia": 7000,
+    "unidad": "puntos"
+  },
+  {
+    "id": "bs_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos segundos dura como máximo una partida estándar de Atraco (Heist) si ninguna caja fuerte es destruida antes?",
+    "respuestaCorrecta": 150,
+    "margenTolerancia": 45,
+    "unidad": "segundos"
+  },
+  {
+    "id": "bs_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos segundos dura como máximo una partida estándar de Atrapagemas antes de finalizar automáticamente por tiempo?",
+    "respuestaCorrecta": 210,
+    "margenTolerancia": 55,
+    "unidad": "segundos"
+  },
+  {
+    "id": "bs_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas balas rebotantes dispara Rico en total al activar su Súper «Disparo destructor»?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "balas"
+  },
+  {
+    "id": "bs_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se disputó la primera edición de la Brawl Stars World Finals en Busan, Corea del Sur?",
+    "respuestaCorrecta": 2019,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "bs_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se eliminaron las Cajas Brawl y se estrenó el Camino Starr?",
+    "respuestaCorrecta": 2022,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "bs_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año llegaron los Refuerzos (Gears) y la Liga de Clubes a Brawl Stars?",
+    "respuestaCorrecta": 2021,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "bs_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se publicó el icónico «Starr Park: Investor Video» durante la Brawl Talk de septiembre?",
+    "respuestaCorrecta": 2020,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "bs_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año reemplazó el Modo Competitivo (Ranked) a la antigua Liga Estelar?",
+    "respuestaCorrecta": 2024,
+    "margenTolerancia": 3,
+    "unidad": "año"
+  }
+]

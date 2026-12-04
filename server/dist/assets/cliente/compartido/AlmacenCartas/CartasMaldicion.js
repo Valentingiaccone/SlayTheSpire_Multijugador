@@ -60,14 +60,14 @@ exports.CARTAS_MALDICION = [
     {
         id: "maldicion_quemadura",
         nombre: "Quemadura",
-        costo: 0,
+        costo: 1,
         sprite: "maldicion_quemadura",
         clase: "maldicion",
-        descripcion: "Injugable. Al final de tu turno en la mano, recibís 2 de daño.",
+        descripcion: "Agotar. Si sigue en tu mano al finalizar la fase de cartas, recibís 2 de daño.",
         enPoolRecompensa: false,
         enPoolEventos: false,
         tipo: "MALDICION",
-        injugable: true,
+        agotar: true,
         efectos: [],
         efectosFinTurnoEnMano: [
             { tipo: "DANIO", valor: 2, objetivo: "PROPIO", fuente: "EFECTO_DIRECTO" }

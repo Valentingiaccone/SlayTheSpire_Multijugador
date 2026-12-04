@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "vid_om_facil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En Minecraft, ¿cómo se llama la criatura verde y silenciosa que se acerca al jugador y explota al estar demasiado cerca?",
+    "respuestaCorrecta": "Creeper",
+    "opcionesIncorrectas": [
+      "Enderman",
+      "Ghast",
+      "Blaze",
+      "Zombi",
+      "Esqueleto",
+      "Slime",
+      "Piglin",
+      "Warden",
+      "Shulker"
+    ]
+  },
+  {
+    "id": "vid_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el hermano menor de Mario, más alto y vestido habitualmente con gorra y camisa verdes?",
+    "respuestaCorrecta": "Luigi",
+    "opcionesIncorrectas": [
+      "Wario",
+      "Waluigi",
+      "Toad",
+      "Yoshi",
+      "Bowser Jr.",
+      "Donkey Kong",
+      "Diddy Kong",
+      "Kamek",
+      "Koopa Troopa"
+    ]
+  },
+  {
+    "id": "vid_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En la saga The Legend of Zelda, ¿cómo se llama el héroe protagonista que suele empuñar la Espada Maestra?",
+    "respuestaCorrecta": "Link",
+    "opcionesIncorrectas": [
+      "Zelda",
+      "Ganondorf",
+      "Impa",
+      "Tingle",
+      "Midna",
+      "Beedle",
+      "Sidon",
+      "Daruk",
+      "Revali"
+    ]
+  },
+  {
+    "id": "vid_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el zorro amarillo de dos colas que es el mejor amigo y compañero inseparable de Sonic the Hedgehog?",
+    "respuestaCorrecta": "Tails",
+    "opcionesIncorrectas": [
+      "Knuckles",
+      "Shadow",
+      "Amy Rose",
+      "Silver",
+      "Rouge",
+      "Big the Cat",
+      "Vector",
+      "Espio",
+      "Metal Sonic"
+    ]
+  },
+  {
+    "id": "vid_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En el clásico arcade Pac-Man, ¿qué tipo de criaturas son los cuatro enemigos de colores que persiguen al protagonista por el laberinto?",
+    "respuestaCorrecta": "Fantasmas",
+    "opcionesIncorrectas": [
+      "Robots",
+      "Dragones",
+      "Esqueletos",
+      "Murciélagos",
+      "Alienígenas",
+      "Arañas",
+      "Calaveras",
+      "Goblins",
+      "Duendes"
+    ]
+  },
+  {
+    "id": "vid_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué ciudad ficticia inspirada en Los Ángeles transcurre la mayor parte de Grand Theft Auto V?",
+    "respuestaCorrecta": "Los Santos",
+    "opcionesIncorrectas": [
+      "Vice City",
+      "Liberty City",
+      "San Fierro",
+      "Las Venturas",
+      "Night City",
+      "Raccoon City",
+      "Gotham City",
+      "Empire Bay",
+      "Steelport"
+    ]
+  },
+  {
+    "id": "vid_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué vehículo aéreo transporta a los jugadores sobre la isla al comienzo de una partida de Fortnite Battle Royale?",
+    "respuestaCorrecta": "Autobús de batalla",
+    "opcionesIncorrectas": [
+      "Avión de carga militar",
+      "Helicóptero de asalto",
+      "Dirigible pirata",
+      "Nave espacial",
+      "Globo aerostático",
+      "Tren volador",
+      "Portaviones aéreo",
+      "Cohete de lanzamiento",
+      "Barco volador"
+    ]
+  },
+  {
+    "id": "vid_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el mapa principal de 5 contra 5 donde se disputan las partidas competitivas clásicas de League of Legends?",
+    "respuestaCorrecta": "La Grieta del Invocador",
+    "opcionesIncorrectas": [
+      "El Abismo de los Lamentos",
+      "El Bosque Retorcido",
+      "La Cicatriz de Cristal",
+      "La Arena del Vacío",
+      "El Valle de Demacia",
+      "La Fortaleza de Noxus",
+      "El Puente de Piltover",
+      "Las Islas de la Sombra",
+      "La Cumbre de Targon"
+    ]
+  },
+  {
+    "id": "vid_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En el modo clásico de desactivación de Counter-Strike, ¿qué dos bandos se enfrentan entre sí en cada partida?",
+    "respuestaCorrecta": "Terroristas y Antiterroristas",
+    "opcionesIncorrectas": [
+      "Aliados y Eje",
+      "Rebeldes e Imperio",
+      "Marines y Mercenarios",
+      "Policías y Ladrones",
+      "Rojos y Azules",
+      "Espías y Agentes",
+      "Invasores y Defensores",
+      "Bandidos y Rangers",
+      "Vanguardia y Sombra"
+    ]
+  },
+  {
+    "id": "vid_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el guerrero espartano protagonista de la saga God of War?",
+    "respuestaCorrecta": "Kratos",
+    "opcionesIncorrectas": [
+      "Ares",
+      "Zeus",
+      "Deimos",
+      "Perseo",
+      "Aquiles",
+      "Hércules",
+      "Baldur",
+      "Thor",
+      "Odín"
+    ]
+  },
+  {
+    "id": "vid_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Quiénes son los dos protagonistas principales del primer The Last of Us que recorren juntos un Estados Unidos postapocalíptico?",
+    "respuestaCorrecta": "Joel y Ellie",
+    "opcionesIncorrectas": [
+      "Nathan y Elena",
+      "Leon y Ashley",
+      "Arthur y Sadie",
+      "Marcus y Dom",
+      "Geralt y Ciri",
+      "Booker y Elizabeth",
+      "Lee y Clementine",
+      "Tommy y Tess",
+      "Abby y Lev"
+    ]
+  },
+  {
+    "id": "vid_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el dragón jefe final que habita en la dimensión del End en Minecraft?",
+    "respuestaCorrecta": "Dragón del End",
+    "opcionesIncorrectas": [
+      "Wither",
+      "Guardián Anciano",
+      "Warden",
+      "Dragón del Nether",
+      "Gólem de Hierro",
+      "Devastador",
+      "Señor Piglin",
+      "Fénix de Obsidiana",
+      "Hidra de Bedrock"
+    ]
+  },
+  {
+    "id": "vid_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el rey de los Koopas y principal antagonista que suele secuestrar a la Princesa Peach en los juegos de Super Mario?",
+    "respuestaCorrecta": "Bowser",
+    "opcionesIncorrectas": [
+      "Wario",
+      "Ganondorf",
+      "Rey Dedede",
+      "King K. Rool",
+      "Doctor Eggman",
+      "Ridley",
+      "Rey Boo",
+      "Waluigi",
+      "Kamek"
+    ]
+  },
+  {
+    "id": "vid_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué compañía japonesa creó franquicias icónicas como Super Mario, The Legend of Zelda y Metroid?",
+    "respuestaCorrecta": "Nintendo",
+    "opcionesIncorrectas": [
+      "Sega",
+      "Capcom",
+      "Konami",
+      "Sony",
+      "Square Enix",
+      "Bandai Namco",
+      "Atari",
+      "Ubisoft",
+      "Electronic Arts"
+    ]
+  },
+  {
+    "id": "vid_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En Tetris, ¿cuál es la acción básica que elimina bloques del tablero y otorga puntos al jugador?",
+    "respuestaCorrecta": "Completar filas horizontales sin dejar huecos",
+    "opcionesIncorrectas": [
+      "Formar columnas verticales del mismo color",
+      "Conectar tres piezas idénticas en diagonal",
+      "Construir un cuadrado perfecto en el centro",
+      "Alinear cuatro piezas en forma de cruz",
+      "Llegar con una torre hasta la parte superior",
+      "Encajar las piezas sin girarlas ninguna vez",
+      "Emparejar piezas del mismo color en los bordes",
+      "Dejar vacía la columna central del tablero",
+      "Colocar todas las piezas en orden alfabético"
+    ]
+  },
+  {
+    "id": "vid_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se conoce popularmente al supersoldado Spartan con armadura verde que protagoniza la saga Halo?",
+    "respuestaCorrecta": "Jefe Maestro",
+    "opcionesIncorrectas": [
+      "Doom Slayer",
+      "Comandante Shepard",
+      "Marcus Fenix",
+      "Solid Snake",
+      "Samus Aran",
+      "Isaac Clarke",
+      "Gordon Freeman",
+      "Sargento Johnson",
+      "Inquisidor"
+    ]
+  },
+  {
+    "id": "vid_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En Portal, ¿qué herramienta característica utiliza la protagonista Chell para superar las cámaras de pruebas?",
+    "respuestaCorrecta": "Pistola de portales",
+    "opcionesIncorrectas": [
+      "Pistola de gravedad",
+      "Palanca de acero",
+      "Cañón de plasma",
+      "Gancho retráctil",
+      "Escudo energético",
+      "Guantelete magnético",
+      "Rifle congelador",
+      "Brazalete temporal",
+      "Mochila propulsora"
+    ]
+  },
+  {
+    "id": "vid_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En Resident Evil, ¿cómo se llama la corporación farmacéutica responsable del desarrollo del virus T y del brote en Raccoon City?",
+    "respuestaCorrecta": "Corporación Umbrella",
+    "opcionesIncorrectas": [
+      "Aperture Science",
+      "Abstergo Industries",
+      "Shinra Electric Power",
+      "Vault-Tec",
+      "Arasaka",
+      "Tricell",
+      "Black Mesa",
+      "Mishima Zaibatsu",
+      "Sarif Industries"
+    ]
+  },
+  {
+    "id": "vid_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En Mortal Kombat, ¿qué famosa frase anuncia la oportunidad de ejecutar un movimiento final brutal sobre el rival derrotado?",
+    "respuestaCorrecta": "Finish Him",
+    "opcionesIncorrectas": [
+      "Game Over",
+      "You Win",
+      "Round One",
+      "Perfect Victory",
+      "K.O. Final",
+      "Ready Fight",
+      "End Now",
+      "Strike Back",
+      "Ultimate Blow"
+    ]
+  },
+  {
+    "id": "vid_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En Street Fighter, ¿cómo se llama el icónico proyectil de energía que lanza Ryu juntando ambas palmas hacia adelante?",
+    "respuestaCorrecta": "Hadouken",
+    "opcionesIncorrectas": [
+      "Shoryuken",
+      "Sonic Boom",
+      "Spinning Bird Kick",
+      "Yoga Fire",
+      "Psycho Crusher",
+      "Kamehameha",
+      "Tiger Uppercut",
+      "Lightning Kick",
+      "Flash Kick"
+    ]
+  },
+  {
+    "id": "vid_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En Undertale, ¿cómo se llama el esqueleto bromista que lleva campera azul y es uno de los personajes más queridos del juego?",
+    "respuestaCorrecta": "Sans",
+    "opcionesIncorrectas": [
+      "Papyrus",
+      "Flowey",
+      "Toriel",
+      "Undyne",
+      "Asgore",
+      "Mettaton",
+      "Alphys",
+      "Asriel",
+      "Napstablook"
+    ]
+  },
+  {
+    "id": "vid_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En Hollow Knight, ¿qué tipo de criaturas pueblan principalmente el reino subterráneo de Hallownest?",
+    "respuestaCorrecta": "Insectos",
+    "opcionesIncorrectas": [
+      "Dragones",
+      "Robots",
+      "Orcos",
+      "Dinosaurios",
+      "Peces abisales",
+      "Vampiros",
+      "Gólems de piedra",
+      "Aves antropomorfas",
+      "Elfos oscuros"
+    ]
+  },
+  {
+    "id": "vid_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En Stardew Valley, ¿qué propiedad hereda el protagonista al mudarse al valle para dejar atrás su trabajo de oficina?",
+    "respuestaCorrecta": "La granja de su abuelo",
+    "opcionesIncorrectas": [
+      "Una taberna en el puerto",
+      "Una herrería en las montañas",
+      "Una mina abandonada de oro",
+      "Una posada en el bosque",
+      "Un barco pesquero antiguo",
+      "Una biblioteca municipal",
+      "Un faro junto al océano",
+      "Una tienda de pociones",
+      "Un molino de viento encantado"
+    ]
+  },
+  {
+    "id": "vid_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el brujo cazador de monstruos de cabello blanco protagonista de The Witcher 3: Wild Hunt?",
+    "respuestaCorrecta": "Geralt de Rivia",
+    "opcionesIncorrectas": [
+      "Vesemir",
+      "Dandelion",
+      "Eredin",
+      "Lambert",
+      "Eskel",
+      "Zoltan Chivay",
+      "Emhyr var Emreis",
+      "Vernon Roche",
+      "Regis"
+    ]
+  },
+  {
+    "id": "vid_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué título legendario recibe el protagonista de The Elder Scrolls V: Skyrim por poder absorber almas de dragón y utilizar Gritos?",
+    "respuestaCorrecta": "Sangre de Dragón",
+    "opcionesIncorrectas": [
+      "Elegido de la Llama",
+      "Sinluz",
+      "Héroe del Tiempo",
+      "Guardián Gris",
+      "Cazador de Bestias",
+      "Señor de las Cenizas",
+      "Caballero de la Luz",
+      "Portador del Anillo",
+      "Inquisidor del Norte"
+    ]
+  },
+  {
+    "id": "vid_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "En Among Us, ¿cómo se llama el rol de los jugadores encargados de sabotear la nave y eliminar en secreto a los tripulantes?",
+    "respuestaCorrecta": "Impostores",
+    "opcionesIncorrectas": [
+      "Infiltrados",
+      "Piratas espaciales",
+      "Cazadores",
+      "Traidores",
+      "Saboteadores",
+      "Mutantes",
+      "Fantasmas",
+      "Mercenarios",
+      "Parásitos"
+    ]
+  },
+  {
+    "id": "vid_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el protagonista de cabello rubio puntiagudo que empuña la enorme Espada Mortal en Final Fantasy VII?",
+    "respuestaCorrecta": "Cloud Strife",
+    "opcionesIncorrectas": [
+      "Squall Leonhart",
+      "Tidus",
+      "Noctis Lucis Caelum",
+      "Zidane Tribal",
+      "Zack Fair",
+      "Barret Wallace",
+      "Vincent Valentine",
+      "Cecil Harvey",
+      "Clive Rosfield"
+    ]
+  },
+  {
+    "id": "vid_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué estilo artístico clásico están inspirados los gráficos y animaciones dibujadas a mano de Cuphead?",
+    "respuestaCorrecta": "Caricaturas de la década de 1930",
+    "opcionesIncorrectas": [
+      "Pixel art de 8 bits",
+      "Acuarelas renacentistas",
+      "Grabados japoneses ukiyo-e",
+      "Cómics de superhéroes de los años 90",
+      "Animación en plastilina stop-motion",
+      "Vitrales góticos medievales",
+      "Arte vectorial minimalista de los años 80",
+      "Gráficos poligonales de primera generación 3D",
+      "Pintura surrealista al óleo"
+    ]
+  },
+  {
+    "id": "vid_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué estudio estadounidense desarrolló juegos icónicos como Overwatch, World of Warcraft y Diablo?",
+    "respuestaCorrecta": "Blizzard Entertainment",
+    "opcionesIncorrectas": [
+      "Valve",
+      "Riot Games",
+      "Epic Games",
+      "Electronic Arts",
+      "BioWare",
+      "Bungie",
+      "Respawn Entertainment",
+      "Gearbox Software",
+      "Obsidian Entertainment"
+    ]
+  },
+  {
+    "id": "vid_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué compañía japonesa fabrica y comercializa la familia de consolas PlayStation?",
+    "respuestaCorrecta": "Sony",
+    "opcionesIncorrectas": [
+      "Microsoft",
+      "Nintendo",
+      "Sega",
+      "Atari",
+      "Panasonic",
+      "Toshiba",
+      "Samsung",
+      "Valve",
+      "NEC"
+    ]
+  },
+  {
+    "id": "vid_prox_facil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos bloques iguales de un recurso común (como madera, piedra o tierra) caben como máximo en una pila o stack estándar de Minecraft?",
+    "respuestaCorrecta": 64,
+    "margenTolerancia": 25,
+    "unidad": "bloques"
+  },
+  {
+    "id": "vid_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores en total participan en una partida estándar de 5 contra 5 en League of Legends?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 6,
+    "unidad": "jugadores"
+  },
+  {
+    "id": "vid_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores como máximo caen en la isla al iniciar una partida estándar de Fortnite Battle Royale?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 40,
+    "unidad": "jugadores"
+  },
+  {
+    "id": "vid_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos protagonistas jugables puedes alternar durante el modo historia de Grand Theft Auto V (Michael, Franklin y Trevor)?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "protagonistas"
+  },
+  {
+    "id": "vid_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos fantasmas clásicos persiguen a Pac-Man en el laberinto del juego arcade original?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 4,
+    "unidad": "fantasmas"
+  },
+  {
+    "id": "vid_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas piezas geométricas distintas (tetrominós) existen en una partida clásica de Tetris?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 5,
+    "unidad": "piezas"
+  },
+  {
+    "id": "vid_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos mundos principales componen el Super Mario Bros. original de NES y Famicom?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 5,
+    "unidad": "mundos"
+  },
+  {
+    "id": "vid_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores forman cada equipo en una partida competitiva estándar de Counter-Strike o Valorant?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 4,
+    "unidad": "jugadores"
+  },
+  {
+    "id": "vid_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos corazones de vida máxima tiene Link al comenzar una partida nueva en The Legend of Zelda: Breath of the Wild?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "corazones"
+  },
+  {
+    "id": "vid_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas Esmeraldas del Caos existen en el universo clásico de Sonic the Hedgehog?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 5,
+    "unidad": "esmeraldas"
+  },
+  {
+    "id": "vid_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas casillas en total tiene la cuadrícula de fabricación (3 por 3) de una mesa de trabajo en Minecraft?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 5,
+    "unidad": "casillas"
+  },
+  {
+    "id": "vid_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos carriles principales (superior, central e inferior) tiene el mapa La Grieta del Invocador en League of Legends?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "carriles"
+  },
+  {
+    "id": "vid_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos corazones de salud completa tiene un jugador sin efectos adicionales en el modo Supervivencia de Minecraft?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 5,
+    "unidad": "corazones"
+  },
+  {
+    "id": "vid_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estrellas de búsqueda policial como máximo puede alcanzar el jugador en Grand Theft Auto V?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "vid_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas rondas necesita ganar un equipo para llevarse una partida competitiva estándar (sin prórroga) de Valorant?",
+    "respuestaCorrecta": 13,
+    "margenTolerancia": 6,
+    "unidad": "rondas"
+  },
+  {
+    "id": "vid_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos botones frontales de acción clásicos con símbolos geométricos (triángulo, círculo, equis y cuadrado) tiene un mando de PlayStation?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "botones"
+  },
+  {
+    "id": "vid_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos niveles componen cada mundo en el Super Mario Bros. original (por ejemplo, del 1-1 al 1-4)?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "niveles"
+  },
+  {
+    "id": "vid_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos personajes jugables tiene Slay the Spire en su versión completa definitiva (El Blindado, La Silenciosa, El Defecto y La Vigía)?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 4,
+    "unidad": "personajes"
+  },
+  {
+    "id": "vid_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos segundos dura exactamente la cuenta regresiva antes de que explote la bomba C4 una vez plantada en el modo competitivo estándar de Counter-Strike 2?",
+    "respuestaCorrecta": 40,
+    "margenTolerancia": 15,
+    "unidad": "segundos"
+  },
+  {
+    "id": "vid_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas cartas roba normalmente un jugador al inicio de cada turno en Slay the Spire sin reliquias ni efectos adicionales?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 4,
+    "unidad": "cartas"
+  },
+  {
+    "id": "vid_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de energía base recibe el jugador al comienzo de cada turno en Slay the Spire sin reliquias de energía?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "puntos de energía"
+  },
+  {
+    "id": "vid_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores en total compiten dentro de la cancha en un partido estándar de 3 contra 3 en Rocket League?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 4,
+    "unidad": "jugadores"
+  },
+  {
+    "id": "vid_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos minutos reales dura un ciclo completo de día y noche dentro de Minecraft?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 10,
+    "unidad": "minutos"
+  },
+  {
+    "id": "vid_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas máscaras de vida iniciales tiene el Caballero al comenzar una partida nueva en Hollow Knight?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "máscaras"
+  },
+  {
+    "id": "vid_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas monedas rojas deben recolectarse en un nivel de Super Mario 64 para hacer aparecer su Estrella de Poder correspondiente?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "monedas"
+  },
+  {
+    "id": "vid_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el nivel máximo que puede alcanzar un campeón durante una partida estándar de League of Legends?",
+    "respuestaCorrecta": 18,
+    "margenTolerancia": 6,
+    "unidad": "niveles"
+  },
+  {
+    "id": "vid_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas estaciones del año componen un año completo dentro de Stardew Valley?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "estaciones"
+  },
+  {
+    "id": "vid_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos días dura exactamente cada estación del año en Stardew Valley?",
+    "respuestaCorrecta": 28,
+    "margenTolerancia": 10,
+    "unidad": "días"
+  },
+  {
+    "id": "vid_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos niveles en total se pueden jugar de principio a fin en el Super Mario Bros. original (8 mundos de 4 fases cada uno)?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 12,
+    "unidad": "niveles"
+  },
+  {
+    "id": "vid_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores en total participaban en una partida estándar de 6 contra 6 en el primer Overwatch?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "jugadores"
+  },
+  {
+    "id": "vid_om_normal_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué estudio japonés, dirigido por Hidetaka Miyazaki, desarrolló Elden Ring, Dark Souls y Bloodborne?",
+    "respuestaCorrecta": "FromSoftware",
+    "opcionesIncorrectas": [
+      "Capcom",
+      "Square Enix",
+      "Konami",
+      "Bandai Namco",
+      "PlatinumGames",
+      "Atlus",
+      "Kojima Productions",
+      "Team Ninja",
+      "Tango Gameworks"
+    ]
+  },
+  {
+    "id": "vid_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el forajido protagonista al que controlas durante la mayor parte de la historia de Red Dead Redemption 2?",
+    "respuestaCorrecta": "Arthur Morgan",
+    "opcionesIncorrectas": [
+      "John Marston",
+      "Dutch van der Linde",
+      "Micah Bell",
+      "Hosea Matthews",
+      "Javier Escuella",
+      "Charles Smith",
+      "Bill Williamson",
+      "Niko Bellic",
+      "Joel Miller"
+    ]
+  },
+  {
+    "id": "vid_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En God of War (2018), ¿cómo se llama el hacha mágica imbuida con poder de hielo que empuña Kratos en tierras nórdicas?",
+    "respuestaCorrecta": "Hacha Leviatán",
+    "opcionesIncorrectas": [
+      "Mjölnir",
+      "Espadas del Caos",
+      "Espada del Olimpo",
+      "Lanza Draupnir",
+      "Gungnir",
+      "Hoja del Exilio",
+      "Martillo de Tyr",
+      "Garra de Hades",
+      "Espada de Atenea"
+    ]
+  },
+  {
+    "id": "vid_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En Hollow Knight, ¿cómo se llama la guerrera ágil de capa roja que custodia el reino de Hallownest y protagoniza la secuela Silksong?",
+    "respuestaCorrecta": "Hornet",
+    "opcionesIncorrectas": [
+      "Quirrel",
+      "Zote",
+      "Cloth",
+      "Bretta",
+      "Cornifer",
+      "Sly",
+      "Iselda",
+      "Tiso",
+      "Grimm"
+    ]
+  },
+  {
+    "id": "vid_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En Slay the Spire, ¿cuál de los cuatro personajes jugables basa su estilo de combate en canalizar Orbes de Rayo, Escarcha, Oscuridad y Plasma?",
+    "respuestaCorrecta": "El Defecto",
+    "opcionesIncorrectas": [
+      "El Blindado",
+      "La Silenciosa",
+      "La Vigía",
+      "El Mercader",
+      "El Ermitaño",
+      "El Alquimista",
+      "La Cazadora",
+      "El Nigromante",
+      "El Centinela"
+    ]
+  },
+  {
+    "id": "vid_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la inteligencia artificial sarcástica que controla las instalaciones de Aperture Science y antagoniza a Chell en Portal?",
+    "respuestaCorrecta": "GLaDOS",
+    "opcionesIncorrectas": [
+      "Wheatley",
+      "Cortana",
+      "SHODAN",
+      "VEGA",
+      "EDI",
+      "Sovereign",
+      "Claptrap",
+      "343 Guilty Spark",
+      "Ordis"
+    ]
+  },
+  {
+    "id": "vid_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el físico teórico protagonista de la saga Half-Life, famoso por vestir el traje HEV y usar una palanca como arma?",
+    "respuestaCorrecta": "Gordon Freeman",
+    "opcionesIncorrectas": [
+      "Barney Calhoun",
+      "Eli Vance",
+      "Isaac Kleiner",
+      "Adrian Shephard",
+      "Wallace Breen",
+      "Morgan Yu",
+      "Isaac Clarke",
+      "Alan Wake",
+      "Max Payne"
+    ]
+  },
+  {
+    "id": "vid_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En el juego de plataformas Celeste, ¿cómo se llama la joven protagonista que se propone escalar la montaña Celeste?",
+    "respuestaCorrecta": "Madeline",
+    "opcionesIncorrectas": [
+      "Badeline",
+      "Theo",
+      "Granny",
+      "Oshiro",
+      "Hat Kid",
+      "Shantae",
+      "Ori",
+      "Gris",
+      "Six"
+    ]
+  },
+  {
+    "id": "vid_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En Terraria, ¿qué jefe del Inframundo debe ser derrotado para transformar permanentemente el mundo al modo Difícil (Hardmode)?",
+    "respuestaCorrecta": "Muro Carnoso",
+    "opcionesIncorrectas": [
+      "Ojo de Cthulhu",
+      "Devoramundos",
+      "Cerebro de Cthulhu",
+      "Esqueletrón",
+      "Rey Slime",
+      "Abeja Reina",
+      "Señor de la Luna",
+      "Plantera",
+      "Gólem"
+    ]
+  },
+  {
+    "id": "vid_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En la saga The Legend of Zelda, ¿cuáles son los tres atributos representados por los fragmentos de la Trifuerza?",
+    "respuestaCorrecta": "Poder, Sabiduría y Valor",
+    "opcionesIncorrectas": [
+      "Fuerza, Magia y Destino",
+      "Luz, Tiempo y Espíritu",
+      "Fuego, Agua y Bosque",
+      "Honor, Justicia y Verdad",
+      "Vida, Muerte y Equilibrio",
+      "Cielo, Tierra y Mar",
+      "Mente, Cuerpo y Alma",
+      "Fe, Esperanza y Gloria",
+      "Guerra, Paz y Orden"
+    ]
+  },
+  {
+    "id": "vid_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el protagonista de Grand Theft Auto: San Andreas que regresa a Grove Street tras la muerte de su madre?",
+    "respuestaCorrecta": "Carl \"CJ\" Johnson",
+    "opcionesIncorrectas": [
+      "Tommy Vercetti",
+      "Niko Bellic",
+      "Claude Speed",
+      "Franklin Clinton",
+      "Michael De Santa",
+      "Trevor Philips",
+      "Luis Lopez",
+      "Johnny Klebitz",
+      "Toni Cipriani"
+    ]
+  },
+  {
+    "id": "vid_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En The Last of Us, ¿qué hongo parasitario real inspiró la infección que destruye la civilización humana?",
+    "respuestaCorrecta": "Cordyceps",
+    "opcionesIncorrectas": [
+      "Aspergillus",
+      "Candida",
+      "Amanita",
+      "Penicillium",
+      "Fusarium",
+      "Trichophyton",
+      "Botrytis",
+      "Claviceps",
+      "Psilocybe"
+    ]
+  },
+  {
+    "id": "vid_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el juego de cartas coleccionables dentro de The Witcher 3: Wild Hunt que luego recibió su propio título independiente?",
+    "respuestaCorrecta": "Gwent",
+    "opcionesIncorrectas": [
+      "Triple Triad",
+      "Pazaak",
+      "Caravan",
+      "Hearthstone",
+      "Tetra Master",
+      "Orlog",
+      "Machine Strike",
+      "Farkle",
+      "Liar's Dice"
+    ]
+  },
+  {
+    "id": "vid_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En The Elder Scrolls V: Skyrim, ¿cuál es el Grito de Dragón más emblemático de tres palabras que empuja a los enemigos con Fuerza Implacable?",
+    "respuestaCorrecta": "Fus Ro Dah",
+    "opcionesIncorrectas": [
+      "Yol Toor Shul",
+      "Wuld Nah Kest",
+      "Od Ah Viing",
+      "Lok Vah Koor",
+      "Tiid Klo Ul",
+      "Feim Zii Gron",
+      "Strun Bah Qo",
+      "Kaan Drem Ov",
+      "Su Grah Dun"
+    ]
+  },
+  {
+    "id": "vid_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En Minecraft, ¿qué bloque oscuro y resistente se necesita colocar formando un marco para construir un portal hacia el Nether?",
+    "respuestaCorrecta": "Obsidiana",
+    "opcionesIncorrectas": [
+      "Piedra base",
+      "Piedra del End",
+      "Basalto",
+      "Netherrack",
+      "Cuarzo",
+      "Piedra luminosa",
+      "Netherita",
+      "Ladrillo abisal",
+      "Pizarra profunda"
+    ]
+  },
+  {
+    "id": "vid_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En League of Legends, ¿cómo se llama el monstruo épico con forma de serpiente gigante del Vacío cuya derrota otorga una mejora que potencia a los súbditos aliados cercanos?",
+    "respuestaCorrecta": "Barón Nashor",
+    "opcionesIncorrectas": [
+      "Dragón Anciano",
+      "Heraldo de la Grieta",
+      "Vilemaw",
+      "Cangrejo Escurridizo",
+      "Gromp",
+      "Picuchillo Carmesí",
+      "Coloso Azul",
+      "Espino Rojo",
+      "Larvas del Vacío"
+    ]
+  },
+  {
+    "id": "vid_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En Counter-Strike, ¿cuál es el famoso rifle de francotirador de cerrojo capaz de eliminar a un enemigo de un solo disparo al pecho o la cabeza?",
+    "respuestaCorrecta": "AWP",
+    "opcionesIncorrectas": [
+      "AK-47",
+      "M4A4",
+      "Desert Eagle",
+      "SSG 08",
+      "FAMAS",
+      "P90",
+      "AUG",
+      "Galil AR",
+      "SCAR-20"
+    ]
+  },
+  {
+    "id": "vid_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En Valorant, ¿cómo se llama el dispositivo explosivo que el equipo atacante debe plantar en uno de los sitios designados?",
+    "respuestaCorrecta": "Spike",
+    "opcionesIncorrectas": [
+      "C4",
+      "Radianita",
+      "Núcleo Alfa",
+      "Carga Omega",
+      "Detonador",
+      "Reactor",
+      "Pulso",
+      "Orbe",
+      "Baliza"
+    ]
+  },
+  {
+    "id": "vid_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué heroína británica de Overwatch, capaz de teletransportarse y retroceder en el tiempo, fue la imagen de portada del juego original?",
+    "respuestaCorrecta": "Tracer",
+    "opcionesIncorrectas": [
+      "Mercy",
+      "D.Va",
+      "Widowmaker",
+      "Pharah",
+      "Sombra",
+      "Mei",
+      "Brigitte",
+      "Ashe",
+      "Kiriko"
+    ]
+  },
+  {
+    "id": "vid_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué entrega de la saga Resident Evil el agente Leon S. Kennedy viaja a una aldea rural de España para rescatar a Ashley Graham, la hija del presidente?",
+    "respuestaCorrecta": "Resident Evil 4",
+    "opcionesIncorrectas": [
+      "Resident Evil 2",
+      "Resident Evil 3: Nemesis",
+      "Resident Evil 5",
+      "Resident Evil 6",
+      "Resident Evil 7: Biohazard",
+      "Resident Evil Village",
+      "Resident Evil Zero",
+      "Resident Evil Code: Veronica",
+      "Resident Evil Revelations"
+    ]
+  },
+  {
+    "id": "vid_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la metrópolis industrial de forma circular impulsada por reactores de energía Mako donde comienza Final Fantasy VII?",
+    "respuestaCorrecta": "Midgar",
+    "opcionesIncorrectas": [
+      "Zanarkand",
+      "Rabanastre",
+      "Insomnia",
+      "Lindblum",
+      "Balamb",
+      "Nibelheim",
+      "Cosmo Canyon",
+      "Junon",
+      "Esthar"
+    ]
+  },
+  {
+    "id": "vid_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En Mortal Kombat, ¿qué ninja de traje amarillo lanza un arpón encadenado mientras grita su icónica frase 'Get over here!'?",
+    "respuestaCorrecta": "Scorpion",
+    "opcionesIncorrectas": [
+      "Sub-Zero",
+      "Reptile",
+      "Smoke",
+      "Ermac",
+      "Noob Saibot",
+      "Rain",
+      "Raiden",
+      "Liu Kang",
+      "Johnny Cage"
+    ]
+  },
+  {
+    "id": "vid_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué luchadora de Street Fighter, agente de la Interpol famosa por sus patadas veloces, debutó en Street Fighter II convirtiéndose en la primera mujer jugable de la saga?",
+    "respuestaCorrecta": "Chun-Li",
+    "opcionesIncorrectas": [
+      "Cammy",
+      "Sakura",
+      "Juri",
+      "Ibuki",
+      "Rose",
+      "Crimson Viper",
+      "Karin",
+      "R. Mika",
+      "Elena"
+    ]
+  },
+  {
+    "id": "vid_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Quién desarrolló, escribió y compuso casi por completo el exitoso RPG independiente Undertale?",
+    "respuestaCorrecta": "Toby Fox",
+    "opcionesIncorrectas": [
+      "Eric Barone",
+      "Markus Persson",
+      "Scott Cawthon",
+      "Lucas Pope",
+      "Edmund McMillen",
+      "Maddy Thorson",
+      "Andrew Spinks",
+      "Jonathan Blow",
+      "Derek Yu"
+    ]
+  },
+  {
+    "id": "vid_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En Stardew Valley, ¿qué corporación moderna y fría compite contra el Centro Cívico y la tienda local de Pierre en Pueblo Pelícano?",
+    "respuestaCorrecta": "JojaMart",
+    "opcionesIncorrectas": [
+      "Nook Inc.",
+      "Aperture Science",
+      "Shinra Electric Power",
+      "Vault-Tec",
+      "Abstergo Industries",
+      "Arasaka",
+      "Hyperion",
+      "TriOptimum",
+      "Sarif Industries"
+    ]
+  },
+  {
+    "id": "vid_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En la saga Halo, ¿cómo se llama la inteligencia artificial de color azul que acompaña y asiste al Jefe Maestro durante la trilogía original?",
+    "respuestaCorrecta": "Cortana",
+    "opcionesIncorrectas": [
+      "Roland",
+      "Serina",
+      "Kalmiya",
+      "Isabel",
+      "El Arma",
+      "343 Guilty Spark",
+      "Mendicant Bias",
+      "Auntie Dot",
+      "Superintendent"
+    ]
+  },
+  {
+    "id": "vid_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En Cuphead, ¿cómo se llama el hermano de nariz azul que acompaña a Cuphead como segundo jugador en el modo cooperativo?",
+    "respuestaCorrecta": "Mugman",
+    "opcionesIncorrectas": [
+      "Ms. Chalice",
+      "King Dice",
+      "Elder Kettle",
+      "Porkrind",
+      "Cagney Carnation",
+      "Djimmi",
+      "Beppi",
+      "Wally Warbles",
+      "Goopy Le Grande"
+    ]
+  },
+  {
+    "id": "vid_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué juego de rol basado en Dungeons & Dragons, desarrollado por Larian Studios, ganó el premio a Juego del Año en The Game Awards 2023?",
+    "respuestaCorrecta": "Baldur's Gate 3",
+    "opcionesIncorrectas": [
+      "The Legend of Zelda: Tears of the Kingdom",
+      "Alan Wake 2",
+      "Marvel's Spider-Man 2",
+      "Resident Evil 4",
+      "Super Mario Bros. Wonder",
+      "Starfield",
+      "Diablo IV",
+      "Final Fantasy XVI",
+      "Hogwarts Legacy"
+    ]
+  },
+  {
+    "id": "vid_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué consola de Sony lanzada en el año 2000 incluyó un reproductor de DVD integrado y superó los 155 millones de unidades vendidas?",
+    "respuestaCorrecta": "PlayStation 2",
+    "opcionesIncorrectas": [
+      "PlayStation 1",
+      "PlayStation 3",
+      "PlayStation 4",
+      "PlayStation Portable",
+      "PlayStation Vita",
+      "Xbox",
+      "Nintendo GameCube",
+      "Sega Dreamcast",
+      "Nintendo Wii"
+    ]
+  },
+  {
+    "id": "vid_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "En el universo de Sonic the Hedgehog, ¿qué equidna rojo es el guardián de la Esmeralda Maestra en Angel Island?",
+    "respuestaCorrecta": "Knuckles",
+    "opcionesIncorrectas": [
+      "Shadow",
+      "Silver",
+      "Vector",
+      "Espio",
+      "Charmy",
+      "Mighty",
+      "Ray",
+      "Bark",
+      "Fang"
+    ]
+  },
+  {
+    "id": "vid_prox_normal_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzó oficialmente la versión completa 1.0 de Minecraft (tras sus etapas Alpha y Beta)?",
+    "respuestaCorrecta": 2011,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año salió al mercado por primera vez Grand Theft Auto V (para PlayStation 3 y Xbox 360)?",
+    "respuestaCorrecta": 2013,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó el primer Portal de Valve, incluido originalmente en el paquete The Orange Box?",
+    "respuestaCorrecta": 2007,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzó la consola Nintendo Switch en todo el mundo?",
+    "respuestaCorrecta": 2017,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzó The Witcher 3: Wild Hunt, ganador del premio a Juego del Año en The Game Awards?",
+    "respuestaCorrecta": 2015,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año salió a la venta Elden Ring, desarrollado por FromSoftware?",
+    "respuestaCorrecta": 2022,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año debutó Super Mario Bros. en Japón para la consola Famicom?",
+    "respuestaCorrecta": 1985,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzó oficialmente League of Legends?",
+    "respuestaCorrecta": 2009,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año salió al mercado la primera consola PlayStation en Japón?",
+    "respuestaCorrecta": 1994,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó Red Dead Redemption 2 para PlayStation 4 y Xbox One?",
+    "respuestaCorrecta": 2018,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzaron mundialmente las consolas PlayStation 5 y Xbox Series X/S?",
+    "respuestaCorrecta": 2020,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año salió el primer Sonic the Hedgehog para Sega Genesis / Mega Drive?",
+    "respuestaCorrecta": 1991,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzó originalmente el clásico arcade Pac-Man en Japón?",
+    "respuestaCorrecta": 1980,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año salió al mercado Counter-Strike: Global Offensive (CS:GO)?",
+    "respuestaCorrecta": 2012,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año debutó Final Fantasy VII originalmente en la primera PlayStation?",
+    "respuestaCorrecta": 1997,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas Estrellas de Poder en total existen para recolectar en Super Mario 64?",
+    "respuestaCorrecta": 120,
+    "margenTolerancia": 35,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "vid_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos Pokémon conformaban la Pokédex original de la primera generación (Rojo y Azul)?",
+    "respuestaCorrecta": 151,
+    "margenTolerancia": 40,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "vid_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos diamantes se necesitan para fabricar un conjunto completo de armadura de diamante (casco, pechera, grebas y botas) en Minecraft?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 8,
+    "unidad": "diamantes"
+  },
+  {
+    "id": "vid_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos colosos gigantes debe derrotar Wander a lo largo de Shadow of the Colossus?",
+    "respuestaCorrecta": 16,
+    "margenTolerancia": 6,
+    "unidad": "colosos"
+  },
+  {
+    "id": "vid_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos niveles de experiencia requiere como máximo una mesa de encantamientos rodeada de 15 librerías para desbloquear sus mejores encantamientos en Minecraft?",
+    "respuestaCorrecta": 30,
+    "margenTolerancia": 10,
+    "unidad": "niveles"
+  },
+  {
+    "id": "vid_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de vida máxima tiene El Blindado (The Ironclad) al iniciar una partida estándar sin Ascensión en Slay the Spire?",
+    "respuestaCorrecta": 80,
+    "margenTolerancia": 25,
+    "unidad": "puntos de vida"
+  },
+  {
+    "id": "vid_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos segundos dura la cuenta regresiva de la Spike en Valorant desde que se planta hasta que detona?",
+    "respuestaCorrecta": 45,
+    "margenTolerancia": 15,
+    "unidad": "segundos"
+  },
+  {
+    "id": "vid_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuánto cuesta en dólares del juego comprar un rifle AK-47 en el modo competitivo de Counter-Strike 2?",
+    "respuestaCorrecta": 2700,
+    "margenTolerancia": 700,
+    "unidad": "dólares"
+  },
+  {
+    "id": "vid_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos corredores compiten simultáneamente en una carrera estándar completa de Mario Kart 8 Deluxe?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 4,
+    "unidad": "corredores"
+  },
+  {
+    "id": "vid_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos anillos debe recolectar Sonic para conseguir una vida extra en los juegos clásicos en 2D de Sonic the Hedgehog?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 35,
+    "unidad": "anillos"
+  },
+  {
+    "id": "vid_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos luchadores seleccionables conformaban originalmente el plantel jugable del arcade Street Fighter II: The World Warrior (1991)?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "luchadores"
+  },
+  {
+    "id": "vid_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos héroes jugables tenía el primer Overwatch en su lanzamiento inicial en mayo de 2016?",
+    "respuestaCorrecta": 21,
+    "margenTolerancia": 7,
+    "unidad": "héroes"
+  },
+  {
+    "id": "vid_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas habilidades distintas componen el sistema de constelaciones de un personaje en The Elder Scrolls V: Skyrim?",
+    "respuestaCorrecta": 18,
+    "margenTolerancia": 6,
+    "unidad": "habilidades"
+  },
+  {
+    "id": "vid_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos reinos de la mitología nórdica puede visitar Kratos a lo largo de God of War Ragnarök?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "reinos"
+  },
+  {
+    "id": "vid_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál era el nivel máximo que podía alcanzar un personaje en el lanzamiento original de World of Warcraft (2004)?",
+    "respuestaCorrecta": 60,
+    "margenTolerancia": 20,
+    "unidad": "niveles"
+  },
+  {
+    "id": "vid_om_dificil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En el primer Dark Souls, ¿cómo se llama la legendaria pareja de jefes que custodia el salón principal de la catedral de Anor Londo?",
+    "respuestaCorrecta": "Ornstein y Smough",
+    "opcionesIncorrectas": [
+      "Artorias y Sif",
+      "Lothric y Lorian",
+      "Gwyn y Gwyndolin",
+      "Nito y Seath",
+      "Dúo Sacrodermo",
+      "Gárgolas de la Campana",
+      "Friede y Ariandel",
+      "Malenia y Miquella",
+      "Radagon y Marika"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué célebre escritor de fantasía colaboró con Hidetaka Miyazaki en la creación de la mitología y el trasfondo del mundo de Elden Ring?",
+    "respuestaCorrecta": "George R. R. Martin",
+    "opcionesIncorrectas": [
+      "Brandon Sanderson",
+      "Neil Gaiman",
+      "Andrzej Sapkowski",
+      "Patrick Rothfuss",
+      "Joe Abercrombie",
+      "Terry Pratchett",
+      "Robert Jordan",
+      "Steven Erikson",
+      "R. A. Salvatore"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué compositor australiano creó la aclamada banda sonora de Hollow Knight y su secuela Silksong?",
+    "respuestaCorrecta": "Christopher Larkin",
+    "opcionesIncorrectas": [
+      "Gareth Coker",
+      "Lena Raine",
+      "Darren Korb",
+      "Toby Fox",
+      "Austin Wintory",
+      "Ben Prunty",
+      "Chris Christodoulou",
+      "Disasterpeace",
+      "Danny Baranowsky"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el estudio independiente fundado por Anthony Giovannetti y Casey Yano que desarrolló Slay the Spire?",
+    "respuestaCorrecta": "Mega Crit",
+    "opcionesIncorrectas": [
+      "Supergiant Games",
+      "Red Hook Studios",
+      "Subset Games",
+      "Motion Twin",
+      "Team Cherry",
+      "LocalThunk",
+      "Poncle",
+      "Brace Yourself Games",
+      "ConcernedApe"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Slay the Spire, ¿qué tres llaves de gemas debe reunir el jugador durante los primeros tres actos para desbloquear el Acto 4 secreto?",
+    "respuestaCorrecta": "Rubí, Esmeralda y Zafiro",
+    "opcionesIncorrectas": [
+      "Oro, Plata y Bronce",
+      "Fuego, Hielo y Rayo",
+      "Diamante, Ónice y Ámbar",
+      "Topacio, Amatista y Ópalo",
+      "Sangre, Sombra y Luz",
+      "Hierro, Acero y Mitrilo",
+      "Sol, Luna y Estrella",
+      "Rojo, Negro y Blanco",
+      "Jade, Coral y Perla"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el nombre real del desarrollador solitario conocido como ConcernedApe, creador de Stardew Valley?",
+    "respuestaCorrecta": "Eric Barone",
+    "opcionesIncorrectas": [
+      "Toby Fox",
+      "Markus Persson",
+      "Lucas Pope",
+      "Daisuke Amaya",
+      "Jonathan Blow",
+      "Derek Yu",
+      "Andrew Spinks",
+      "Edmund McMillen",
+      "Sean Murray"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué compositora creó la banda sonora electrónica de Celeste y posteriormente compuso piezas célebres de Minecraft como 'Pigstep'?",
+    "respuestaCorrecta": "Lena Raine",
+    "opcionesIncorrectas": [
+      "C418",
+      "Laura Shigihara",
+      "Yoko Shimomura",
+      "Michiru Yamane",
+      "Manami Matsumae",
+      "Kumi Tanioka",
+      "Jessica Curry",
+      "Sarah Schachner",
+      "Winifred Phillips"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Bajo qué seudónimo es conocido el músico alemán Daniel Rosenfeld, compositor de la banda sonora original clásica de Minecraft?",
+    "respuestaCorrecta": "C418",
+    "opcionesIncorrectas": [
+      "Deadmau5",
+      "Disasterpeace",
+      "Lifeformed",
+      "Carpenter Brut",
+      "Perturbator",
+      "Chipzel",
+      "Savant",
+      "Kavinsky",
+      "Scattle"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué legendario compositor de Nintendo creó el tema principal de Super Mario Bros. y la banda sonora original de The Legend of Zelda?",
+    "respuestaCorrecta": "Koji Kondo",
+    "opcionesIncorrectas": [
+      "Nobuo Uematsu",
+      "Yasunori Mitsuda",
+      "Yoko Shimomura",
+      "Hirokazu Tanaka",
+      "Kazumi Totaka",
+      "Mahito Yokota",
+      "Grant Kirkhope",
+      "David Wise",
+      "Junichi Masuda"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué compositor japonés creó casi la totalidad de las bandas sonoras clásicas de Final Fantasy desde la primera entrega hasta Final Fantasy IX?",
+    "respuestaCorrecta": "Nobuo Uematsu",
+    "opcionesIncorrectas": [
+      "Masayoshi Soken",
+      "Yoko Shimomura",
+      "Yasunori Mitsuda",
+      "Koichi Sugiyama",
+      "Motoi Sakuraba",
+      "Hitoshi Sakimoto",
+      "Masashi Hamauzu",
+      "Shoji Meguro",
+      "Keiichi Okabe"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el buque rompehielos de investigación de Aperture Science que desapareció misteriosamente y conecta las historias de Half-Life 2 y Portal 2?",
+    "respuestaCorrecta": "Borealis",
+    "opcionesIncorrectas": [
+      "Ishimura",
+      "Pillar of Autumn",
+      "Normandy",
+      "Nostromo",
+      "Hyperion",
+      "UNSC Infinity",
+      "Talos I",
+      "Aurora",
+      "Von Braun"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el desarrollador vietnamita-canadiense, conocido como 'Gooseman', que cocreó el mod original de Counter-Strike para Half-Life en 1999?",
+    "respuestaCorrecta": "Minh Le",
+    "opcionesIncorrectas": [
+      "John Romero",
+      "Gabe Newell",
+      "John Carmack",
+      "Cliff Bleszinski",
+      "Brendan Greene",
+      "Steve Feak",
+      "Robin Walker",
+      "Dave Jones",
+      "Marc Laidlaw"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué ingeniero informático soviético creó el juego original de Tetris en 1984 mientras trabajaba en la Academia de Ciencias de la URSS?",
+    "respuestaCorrecta": "Alexey Pajitnov",
+    "opcionesIncorrectas": [
+      "Henk Rogers",
+      "Vadim Gerasimov",
+      "Toru Iwatani",
+      "Shigeru Miyamoto",
+      "Nolan Bushnell",
+      "Ralph Baer",
+      "Tomohiro Nishikado",
+      "Eugene Jarvis",
+      "Will Wright"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En el arcade original de Pac-Man, ¿cuál es el apodo en inglés del fantasma rojo que persigue directamente la posición actual del jugador?",
+    "respuestaCorrecta": "Blinky",
+    "opcionesIncorrectas": [
+      "Pinky",
+      "Inky",
+      "Clyde",
+      "Sue",
+      "Funky",
+      "Spunky",
+      "Tim",
+      "Kinzo",
+      "Orson"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "Antes de recibir el nombre de Mario, ¿con qué apodo figuraba el protagonista en el manual y material promocional estadounidense del arcade Donkey Kong (1981)?",
+    "respuestaCorrecta": "Jumpman",
+    "opcionesIncorrectas": [
+      "Mr. Video",
+      "Plumber Boy",
+      "Hammerman",
+      "Barrel Boy",
+      "Red Runner",
+      "Capman",
+      "Climbman",
+      "Super Guy",
+      "Starman"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué equipo surcoreano liderado por Faker conquistó su quinto título del Campeonato Mundial (Worlds) de League of Legends en 2024?",
+    "respuestaCorrecta": "T1",
+    "opcionesIncorrectas": [
+      "Gen.G",
+      "Bilibili Gaming",
+      "Weibo Gaming",
+      "DRX",
+      "Dplus KIA",
+      "EDward Gaming",
+      "FunPlus Phoenix",
+      "Invictus Gaming",
+      "KT Rolster"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En el trasfondo de Valorant, ¿cómo se llama el recurso energético de origen misterioso que dio origen al evento conocido como la Primera Luz?",
+    "respuestaCorrecta": "Radianita",
+    "opcionesIncorrectas": [
+      "Eridio",
+      "Australium",
+      "Imulsión",
+      "Tiberio",
+      "Mako",
+      "Elemento Cero",
+      "Vespene",
+      "Lyrium",
+      "Ámbar Rojo"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En The Witcher 3: Wild Hunt, ¿cómo se llama el enigmático y poderoso ser conocido como el Señor Espejo que protagoniza la expansión Hearts of Stone?",
+    "respuestaCorrecta": "Gaunter O'Dimm",
+    "opcionesIncorrectas": [
+      "Dettlaff van der Eretein",
+      "Olgierd von Everec",
+      "Eredin Bréacc Glas",
+      "Imlerith",
+      "Caranthir",
+      "Vilgefortz",
+      "Letho de Guleta",
+      "Jacques de Aldersberg",
+      "Sigismund Dijkstra"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En The Elder Scrolls V: Skyrim, ¿cómo se llama el dragón anciano líder de los Barbas Grises que medita en la cima de la Garganta del Mundo?",
+    "respuestaCorrecta": "Paarthurnax",
+    "opcionesIncorrectas": [
+      "Alduin",
+      "Odahviing",
+      "Durnehviir",
+      "Mirmulnir",
+      "Sahloknir",
+      "Vulthuryol",
+      "Krosulhah",
+      "Sahrotaar",
+      "Numinex"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Red Dead Redemption 2, ¿a qué isla caribeña controlada por el coronel Alberto Fussar naufragan Arthur Morgan y varios miembros de la banda en el Capítulo 5?",
+    "respuestaCorrecta": "Guarma",
+    "opcionesIncorrectas": [
+      "Nuevo Paraíso",
+      "Saint Denis",
+      "Tahití",
+      "Ambarino",
+      "Lemoyne",
+      "Blackwater",
+      "Van Horn",
+      "Annesburg",
+      "Sisika"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En The Last of Us, ¿cómo se llama la fase avanzada de infección en la que el hongo cubre por completo el rostro del huésped, lo deja ciego y lo hace guiarse mediante ecolocalización?",
+    "respuestaCorrecta": "Chasqueador",
+    "opcionesIncorrectas": [
+      "Corredor",
+      "Acechador",
+      "Hinchado",
+      "Tambaleante",
+      "Rey Rata",
+      "Esporador",
+      "Errante",
+      "Infectado Alfa",
+      "Necromorfo"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En el primer Resident Evil (1996), ¿cómo se llama la mansión ubicada en las montañas Arklay donde queda atrapado el equipo S.T.A.R.S.?",
+    "respuestaCorrecta": "Mansión Spencer",
+    "opcionesIncorrectas": [
+      "Mansión Ashford",
+      "Mansión Baker",
+      "Castillo Dimitrescu",
+      "Mansión Marcus",
+      "Castillo Salazar",
+      "Mansión Birkin",
+      "Residencia Wesker",
+      "Mansión Redfield",
+      "Villa Arklay"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué desarrolladores cocrearon el primer Mortal Kombat en Midway Games en 1992?",
+    "respuestaCorrecta": "Ed Boon y John Tobias",
+    "opcionesIncorrectas": [
+      "John Carmack y John Romero",
+      "Ken y Roberta Williams",
+      "Dan y Sam Houser",
+      "Shinji Mikami y Hideki Kamiya",
+      "Katsuhiro Harada y Seiichi Ishii",
+      "Takashi Nishiyama y Hiroshi Matsumoto",
+      "Jason Rubin y Andy Gavin",
+      "Tim Schafer y Ron Gilbert",
+      "Vince Zampella y Jason West"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué videojuego de lucha ocurrió el célebre 'Evo Moment #37' (2004), donde Daigo Umehara realizó un parry completo al Super Art de Chun-Li de Justin Wong?",
+    "respuestaCorrecta": "Street Fighter III: 3rd Strike",
+    "opcionesIncorrectas": [
+      "Street Fighter II Turbo",
+      "Street Fighter Alpha 3",
+      "Ultra Street Fighter IV",
+      "Street Fighter V",
+      "Marvel vs. Capcom 2",
+      "Capcom vs. SNK 2",
+      "Street Fighter 6",
+      "Super Street Fighter II",
+      "Street Fighter EX2 Plus"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En la ruta genocida de Undertale, ¿cómo se llama el tema musical icónico que suena durante el combate contra Sans?",
+    "respuestaCorrecta": "MEGALOVANIA",
+    "opcionesIncorrectas": [
+      "Hopes and Dreams",
+      "Spider Dance",
+      "Spear of Justice",
+      "Battle Against a True Hero",
+      "Bonetrousle",
+      "Death by Glamour",
+      "ASGORE",
+      "Heartache",
+      "Finale"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué estudio independiente fundado por Andrew Spinks ('Redigit') desarrolló y publicó Terraria?",
+    "respuestaCorrecta": "Re-Logic",
+    "opcionesIncorrectas": [
+      "Chucklefish",
+      "Klei Entertainment",
+      "Mojang Studios",
+      "Coffee Stain Studios",
+      "Facepunch Studios",
+      "Unknown Worlds",
+      "Iron Gate Studio",
+      "Endnight Games",
+      "Hello Games"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué videojuego de rol desarrollado por BioWare ganó el primer premio a Juego del Año en la edición inaugural de The Game Awards en 2014?",
+    "respuestaCorrecta": "Dragon Age: Inquisition",
+    "opcionesIncorrectas": [
+      "Bayonetta 2",
+      "Dark Souls II",
+      "Hearthstone",
+      "La Tierra Media: Sombras de Mordor",
+      "Mario Kart 8",
+      "Alien: Isolation",
+      "Destiny",
+      "Divinity: Original Sin",
+      "Far Cry 4"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué consola doméstica de Sega, lanzada en 1998 en Japón con un módem integrado de serie, fue la última consola de hardware fabricada por la compañía?",
+    "respuestaCorrecta": "Sega Dreamcast",
+    "opcionesIncorrectas": [
+      "Sega Saturn",
+      "Sega Genesis",
+      "Sega Master System",
+      "Sega Game Gear",
+      "Sega CD",
+      "Sega 32X",
+      "Sega Nomad",
+      "Sega Pico",
+      "Sega SG-1000"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Quién fue el director creativo principal de God of War (2018), el reinicio nórdico que ganó el Juego del Año en The Game Awards 2018?",
+    "respuestaCorrecta": "Cory Barlog",
+    "opcionesIncorrectas": [
+      "David Jaffe",
+      "Neil Druckmann",
+      "Amy Hennig",
+      "Fumito Ueda",
+      "Hideo Kojima",
+      "Ken Levine",
+      "Todd Howard",
+      "Jeff Kaplan",
+      "Sam Lake"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En la mitología de Halo, ¿cómo se llamaba la avanzada y extinta especie alienígena que construyó los anillos Halo para contener al parásito Flood?",
+    "respuestaCorrecta": "Forerunners",
+    "opcionesIncorrectas": [
+      "Covenant",
+      "Sangheili",
+      "Brutes",
+      "Precursores",
+      "Prometeos",
+      "Kig-Yar",
+      "San'Shyuum",
+      "Unggoy",
+      "Yanme'e"
+    ]
+  },
+  {
+    "id": "vid_prox_dificil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se lanzó en Japón la consola Famicom (antecedente directo de la Nintendo Entertainment System)?",
+    "respuestaCorrecta": 1983,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó el primer Half-Life, desarrollado por Valve?",
+    "respuestaCorrecta": 1998,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año salió al mercado el primer Dark Souls de FromSoftware?",
+    "respuestaCorrecta": 2011,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se lanzó originalmente Resident Evil (Biohazard) para la primera PlayStation?",
+    "respuestaCorrecta": 1996,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se publicó inicialmente Hollow Knight para PC?",
+    "respuestaCorrecta": 2017,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año salió Stardew Valley originalmente para PC?",
+    "respuestaCorrecta": 2016,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó el primer God of War para PlayStation 2?",
+    "respuestaCorrecta": 2005,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año lanzó Nintendo su exitosa consola portátil Game Boy en Japón y Norteamérica?",
+    "respuestaCorrecta": 1989,
+    "margenTolerancia": 7,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se lanzó la versión definitiva 1.0 de Slay the Spire tras su etapa en acceso anticipado?",
+    "respuestaCorrecta": 2019,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año salió al mercado el primer Halo: Combat Evolved junto con el estreno de la primera Xbox?",
+    "respuestaCorrecta": 2001,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó el arcade original de Mortal Kombat?",
+    "respuestaCorrecta": 1992,
+    "margenTolerancia": 7,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se fundó originalmente la compañía japonesa Nintendo como fabricante de cartas hanafuda?",
+    "respuestaCorrecta": 1889,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se lanzó el arcade Pong de Atari, uno de los primeros videojuegos comerciales exitosos de la historia?",
+    "respuestaCorrecta": 1972,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año publicó id Software el histórico shooter en primera persona DOOM?",
+    "respuestaCorrecta": 1993,
+    "margenTolerancia": 7,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año salió originalmente Grand Theft Auto: San Andreas para PlayStation 2?",
+    "respuestaCorrecta": 2004,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas Semillas Kolog (Korok Seeds) en total están escondidas por todo Hyrule en The Legend of Zelda: Breath of the Wild?",
+    "respuestaCorrecta": 900,
+    "margenTolerancia": 250,
+    "unidad": "semillas"
+  },
+  {
+    "id": "vid_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas salidas de nivel en total existen en Super Mario World para alcanzar la máxima marca de completado en la pantalla de archivo?",
+    "respuestaCorrecta": 96,
+    "margenTolerancia": 25,
+    "unidad": "salidas"
+  },
+  {
+    "id": "vid_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el nivel máximo de Ascensión que se puede desbloquear y completar en Slay the Spire?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 6,
+    "unidad": "niveles"
+  },
+  {
+    "id": "vid_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas larvas (grubs) atrapadas en frascos debe rescatar el Caballero por todo Hallownest en Hollow Knight?",
+    "respuestaCorrecta": 46,
+    "margenTolerancia": 15,
+    "unidad": "larvas"
+  },
+  {
+    "id": "vid_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el porcentaje máximo de completado que puede alcanzar una partida en Hollow Knight incluyendo todas sus expansiones gratuitas?",
+    "respuestaCorrecta": 112,
+    "margenTolerancia": 12,
+    "unidad": "por ciento"
+  },
+  {
+    "id": "vid_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas fresas rojas regulares (sin contar las fresas doradas ni la fresa lunar) se pueden recolectar en los capítulos del juego base de Celeste?",
+    "respuestaCorrecta": 175,
+    "margenTolerancia": 45,
+    "unidad": "fresas"
+  },
+  {
+    "id": "vid_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuánto cuesta en dólares del juego comprar un rifle de francotirador AWP en el modo competitivo de Counter-Strike 2?",
+    "respuestaCorrecta": 4750,
+    "margenTolerancia": 1000,
+    "unidad": "dólares"
+  },
+  {
+    "id": "vid_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos campeones jugables tenía League of Legends en su lanzamiento oficial en octubre de 2009?",
+    "respuestaCorrecta": 40,
+    "margenTolerancia": 15,
+    "unidad": "campeones"
+  },
+  {
+    "id": "vid_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de vida (sabiendo que cada corazón equivale a 2 puntos) tiene el Dragón del End en Minecraft?",
+    "respuestaCorrecta": 200,
+    "margenTolerancia": 60,
+    "unidad": "puntos de vida"
+  },
+  {
+    "id": "vid_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos jefes en total (incluyendo los opcionales) tenía el lanzamiento original de Dark Souls antes del DLC Artorias of the Abyss?",
+    "respuestaCorrecta": 22,
+    "margenTolerancia": 7,
+    "unidad": "jefes"
+  },
+  {
+    "id": "vid_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el famoso nivel de 'pantalla dividida' (split-screen) del Pac-Man arcade original donde un desbordamiento de byte impide seguir avanzando normalmente?",
+    "respuestaCorrecta": 256,
+    "margenTolerancia": 60,
+    "unidad": "nivel"
+  },
+  {
+    "id": "vid_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos fragmentos de carta debe encontrar el jugador en Grand Theft Auto V para resolver el misterio del asesinato de Leonora Johnson?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 15,
+    "unidad": "fragmentos"
+  },
+  {
+    "id": "vid_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "En el Final Fantasy VII original (1997), ¿cuál es el daño máximo que puede infligir un solo golpe normal al alcanzar el tope numérico estándar del juego?",
+    "respuestaCorrecta": 9999,
+    "margenTolerancia": 2500,
+    "unidad": "puntos de daño"
+  },
+  {
+    "id": "vid_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas Piedras de Barenziah (gemas inusuales) debe recolectar el jugador para completar la misión 'No hay piedra sin remover' en Skyrim?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 8,
+    "unidad": "piedras"
+  },
+  {
+    "id": "vid_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de vida máxima tiene El Corazón Corrupto (The Corrupt Heart) en el Acto 4 jugando sin Ascensión en Slay the Spire?",
+    "respuestaCorrecta": 750,
+    "margenTolerancia": 200,
+    "unidad": "puntos de vida"
+  }
+]

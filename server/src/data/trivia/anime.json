@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "om_facil_dbz_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Dragon Ball Z, ¿quién es el primer personaje en alcanzar la transformación de Super Saiyajin durante la batalla en el planeta Namek?",
+    "respuestaCorrecta": "Goku",
+    "opcionesIncorrectas": [
+      "Vegeta",
+      "Gohan",
+      "Trunks del Futuro",
+      "Piccolo",
+      "Krilin",
+      "Bardock",
+      "Goten",
+      "Raditz",
+      "Yamcha"
+    ]
+  },
+  {
+    "id": "ani_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Naruto, ¿cuál es el título que recibe el líder supremo de la Aldea Oculta de la Hoja (Konoha), puesto que sueña con alcanzar Naruto Uzumaki?",
+    "respuestaCorrecta": "Hokage",
+    "opcionesIncorrectas": [
+      "Kazekage",
+      "Mizukage",
+      "Raikage",
+      "Tsuchikage",
+      "Jonin",
+      "Chunin",
+      "Anbu",
+      "Sannin",
+      "Daimyo"
+    ]
+  },
+  {
+    "id": "ani_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En One Piece, ¿cuál es el nombre del protagonista que sueña con encontrar el tesoro legendario y convertirse en el Rey de los Piratas?",
+    "respuestaCorrecta": "Monkey D. Luffy",
+    "opcionesIncorrectas": [
+      "Roronoa Zoro",
+      "Sanji",
+      "Portgas D. Ace",
+      "Trafalgar Law",
+      "Shanks",
+      "Usopp",
+      "Eustass Kid",
+      "Gol D. Roger",
+      "Sabo"
+    ]
+  },
+  {
+    "id": "ani_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Death Note, ¿cómo se llama el shinigami amante de las manzanas que deja caer su cuaderno en el mundo humano?",
+    "respuestaCorrecta": "Ryuk",
+    "opcionesIncorrectas": [
+      "Rem",
+      "Light Yagami",
+      "L Lawliet",
+      "Near",
+      "Mello",
+      "Soichiro Yagami",
+      "Teru Mikami",
+      "Gelus",
+      "Sidoh"
+    ]
+  },
+  {
+    "id": "ani_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿quién es el protagonista que jura exterminar a todos los titanes tras la caída de la Muralla María?",
+    "respuestaCorrecta": "Eren Jaeger",
+    "opcionesIncorrectas": [
+      "Armin Arlert",
+      "Levi Ackerman",
+      "Reiner Braun",
+      "Jean Kirstein",
+      "Erwin Smith",
+      "Zeke Jaeger",
+      "Connie Springer",
+      "Bertholdt Hoover",
+      "Porco Galliard"
+    ]
+  },
+  {
+    "id": "ani_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Demon Slayer (Kimetsu no Yaiba), ¿cómo se llama la hermana menor de Tanjiro Kamado que fue transformada en demonio?",
+    "respuestaCorrecta": "Nezuko Kamado",
+    "opcionesIncorrectas": [
+      "Shinobu Kocho",
+      "Mitsuri Kanroji",
+      "Kanao Tsuyuri",
+      "Aoi Kanzaki",
+      "Tamayo",
+      "Daki",
+      "Kanae Kocho",
+      "Susamaru",
+      "Nakime"
+    ]
+  },
+  {
+    "id": "ani_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Jujutsu Kaisen, ¿cómo se llama el poderoso hechicero de ojos vendados que es profesor de Yuji Itadori, Megumi Fushiguro y Nobara Kugisaki?",
+    "respuestaCorrecta": "Satoru Gojo",
+    "opcionesIncorrectas": [
+      "Suguru Geto",
+      "Kento Nanami",
+      "Ryomen Sukuna",
+      "Yuta Okkotsu",
+      "Toge Inumaki",
+      "Aoi Todo",
+      "Toji Fushiguro",
+      "Masamichi Yaga",
+      "Kinji Hakari"
+    ]
+  },
+  {
+    "id": "ani_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En My Hero Academia (Boku no Hero Academia), ¿cómo se llama el héroe número 1 que le hereda el don One For All a Izuku Midoriya?",
+    "respuestaCorrecta": "All Might",
+    "opcionesIncorrectas": [
+      "Endeavor",
+      "Hawks",
+      "Eraser Head",
+      "Best Jeanist",
+      "Edgeshot",
+      "Gran Torino",
+      "Mirko",
+      "Present Mic",
+      "Sir Nighteye"
+    ]
+  },
+  {
+    "id": "ani_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En El viaje de Chihiro (Spirited Away), ¿qué estudio japonés de animación produjo esta película ganadora del premio Óscar?",
+    "respuestaCorrecta": "Studio Ghibli",
+    "opcionesIncorrectas": [
+      "Toei Animation",
+      "Kyoto Animation",
+      "Madhouse",
+      "MAPPA",
+      "Bones",
+      "Wit Studio",
+      "Ufotable",
+      "Pierrot",
+      "Trigger"
+    ]
+  },
+  {
+    "id": "ani_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Fullmetal Alchemist: Brotherhood, ¿cuál es el nombre del hermano menor de Edward Elric cuya alma quedó ligada a una armadura metálica?",
+    "respuestaCorrecta": "Alphonse Elric",
+    "opcionesIncorrectas": [
+      "Roy Mustang",
+      "Scar",
+      "Maes Hughes",
+      "Alex Louis Armstrong",
+      "Ling Yao",
+      "Van Hohenheim",
+      "Jean Havoc",
+      "Solf J. Kimblee",
+      "Greed"
+    ]
+  },
+  {
+    "id": "ani_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Dragon Ball, ¿qué técnica energética de color azul es el ataque característico que Goku aprende imitando al Maestro Roshi?",
+    "respuestaCorrecta": "Kamehameha",
+    "opcionesIncorrectas": [
+      "Genkidama",
+      "Final Flash",
+      "Makankosappo",
+      "Galick Ho",
+      "Masenko",
+      "Kienzan",
+      "Kikoho",
+      "Taiyoken",
+      "Big Bang Attack"
+    ]
+  },
+  {
+    "id": "ani_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Spy x Family, ¿qué habilidad psíquica secreta posee la pequeña Anya Forger?",
+    "respuestaCorrecta": "Leer la mente de los demás",
+    "opcionesIncorrectas": [
+      "Volverse invisible",
+      "Ver el futuro lejano",
+      "Teletransportarse",
+      "Controlar el fuego",
+      "Hablar con los animales",
+      "Levitar objetos pesados",
+      "Detener el tiempo",
+      "Cambiar de apariencia",
+      "Escuchar a kilómetros de distancia"
+    ]
+  },
+  {
+    "id": "ani_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Chainsaw Man, ¿cómo se llama el pequeño demonio con aspecto de perro y una motosierra en la cabeza que se fusiona con Denji?",
+    "respuestaCorrecta": "Pochita",
+    "opcionesIncorrectas": [
+      "Power",
+      "Makima",
+      "Aki Hayakawa",
+      "Beam",
+      "Kobeni",
+      "Himeno",
+      "Kishibe",
+      "Meowy",
+      "Reze"
+    ]
+  },
+  {
+    "id": "ani_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Hunter x Hunter, ¿cómo se llama el mejor amigo de Gon Freecss, proveniente de la famosa familia de asesinos Zoldyck?",
+    "respuestaCorrecta": "Killua Zoldyck",
+    "opcionesIncorrectas": [
+      "Kurapika",
+      "Leorio Paradinight",
+      "Hisoka Morow",
+      "Illumi Zoldyck",
+      "Chrollo Lucilfer",
+      "Kite",
+      "Meruem",
+      "Isaac Netero",
+      "Biscuit Krueger"
+    ]
+  },
+  {
+    "id": "ani_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Bleach, ¿cuál es el nombre del protagonista adolescente que obtiene poderes de Shinigami al conocer a Rukia Kuchiki?",
+    "respuestaCorrecta": "Ichigo Kurosaki",
+    "opcionesIncorrectas": [
+      "Renji Abarai",
+      "Uryu Ishida",
+      "Byakuya Kuchiki",
+      "Sosuke Aizen",
+      "Toshiro Hitsugaya",
+      "Kenpachi Zaraki",
+      "Kisuke Urahara",
+      "Yasutora Sado",
+      "Grimmjow Jaegerjaquez"
+    ]
+  },
+  {
+    "id": "ani_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En One Piece, ¿cuál es el nombre del espadachín de pelo verde que pelea con tres espadas y es el primer compañero que recluta Luffy?",
+    "respuestaCorrecta": "Roronoa Zoro",
+    "opcionesIncorrectas": [
+      "Sanji",
+      "Usopp",
+      "Nami",
+      "Tony Tony Chopper",
+      "Franky",
+      "Brook",
+      "Jinbe",
+      "Dracule Mihawk",
+      "Trafalgar Law"
+    ]
+  },
+  {
+    "id": "ani_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Naruto, ¿quién es el sensei enmascarado del Equipo 7 que posee un Sharingan en su ojo izquierdo?",
+    "respuestaCorrecta": "Kakashi Hatake",
+    "opcionesIncorrectas": [
+      "Jiraiya",
+      "Might Guy",
+      "Iruka Umino",
+      "Asuma Sarutobi",
+      "Minato Namikaze",
+      "Orochimaru",
+      "Itachi Uchiha",
+      "Hiruzen Sarutobi",
+      "Yamato"
+    ]
+  },
+  {
+    "id": "ani_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Neon Genesis Evangelion, ¿cómo se llama el protagonista adolescente elegido para pilotear la Unidad 01?",
+    "respuestaCorrecta": "Shinji Ikari",
+    "opcionesIncorrectas": [
+      "Kaworu Nagisa",
+      "Gendo Ikari",
+      "Toji Suzuhara",
+      "Kensuke Aida",
+      "Ryoji Kaji",
+      "Rei Ayanami",
+      "Asuka Langley Soryu",
+      "Misato Katsuragi",
+      "Kozo Fuyutsuki"
+    ]
+  },
+  {
+    "id": "ani_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Sailor Moon, ¿cuál es el nombre civil japonés de la protagonista que se transforma en Sailor Moon?",
+    "respuestaCorrecta": "Usagi Tsukino",
+    "opcionesIncorrectas": [
+      "Ami Mizuno",
+      "Rei Hino",
+      "Makoto Kino",
+      "Minako Aino",
+      "Chibiusa",
+      "Haruka Tenoh",
+      "Michiru Kaioh",
+      "Setsuna Meioh",
+      "Hotaru Tomoe"
+    ]
+  },
+  {
+    "id": "ani_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Sword Art Online, ¿cuál es el apodo dentro del videojuego del protagonista Kazuto Kirigaya?",
+    "respuestaCorrecta": "Kirito",
+    "opcionesIncorrectas": [
+      "Asuna",
+      "Klein",
+      "Agil",
+      "Eugeo",
+      "Sinon",
+      "Leafa",
+      "Heathcliff",
+      "Silica",
+      "Lisbeth"
+    ]
+  },
+  {
+    "id": "ani_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Los Caballeros del Zodiaco (Saint Seiya), ¿qué constelación representa la armadura de bronce del protagonista Seiya?",
+    "respuestaCorrecta": "Pegaso",
+    "opcionesIncorrectas": [
+      "Dragón",
+      "Cisne",
+      "Andrómeda",
+      "Fénix",
+      "Unicornio",
+      "Leo",
+      "Sagitario",
+      "Aries",
+      "Orión"
+    ]
+  },
+  {
+    "id": "ani_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En One-Punch Man, ¿qué característica física distingue a Saitama tras completar durante tres años su agotadora rutina de entrenamiento?",
+    "respuestaCorrecta": "Quedarse completamente calvo",
+    "opcionesIncorrectas": [
+      "Volverse gigante",
+      "Tener ojos rojos brillantes",
+      "Obtener brazos mecánicos",
+      "Teñirse el cabello de blanco",
+      "Perder el sentido del habla",
+      "Ganar alas en la espalda",
+      "Tener cicatrices en todo el rostro",
+      "Cambiar su piel a color azul",
+      "Encoger de estatura"
+    ]
+  },
+  {
+    "id": "ani_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Death Note, ¿cuál es el alimento favorito del shinigami Ryuk en el mundo humano?",
+    "respuestaCorrecta": "Manzanas",
+    "opcionesIncorrectas": [
+      "Naranjas",
+      "Uvas",
+      "Bananas",
+      "Frutillas",
+      "Duraznos",
+      "Sandías",
+      "Peras",
+      "Cerezas",
+      "Chocolates"
+    ]
+  },
+  {
+    "id": "ani_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Haikyuu!!, ¿qué deporte practica Shoyo Hinata junto al equipo de la preparatoria Karasuno?",
+    "respuestaCorrecta": "Voleibol",
+    "opcionesIncorrectas": [
+      "Básquetbol",
+      "Fútbol",
+      "Béisbol",
+      "Tenis",
+      "Natación",
+      "Boxeo",
+      "Atletismo",
+      "Bádminton",
+      "Balonmano"
+    ]
+  },
+  {
+    "id": "ani_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué legendario director japonés cofundó Studio Ghibli y dirigió clásicos como El viaje de Chihiro, Mi vecino Totoro y La princesa Mononoke?",
+    "respuestaCorrecta": "Hayao Miyazaki",
+    "opcionesIncorrectas": [
+      "Makoto Shinkai",
+      "Mamoru Hosoda",
+      "Akira Toriyama",
+      "Hideaki Anno",
+      "Satoshi Kon",
+      "Katsuhiro Otomo",
+      "Isao Takahata",
+      "Shinichiro Watanabe",
+      "Osamu Tezuka"
+    ]
+  },
+  {
+    "id": "ani_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En JoJo's Bizarre Adventure, ¿cómo se llaman las manifestaciones espirituales con poderes sobrenaturales introducidas a partir de la Parte 3 (Stardust Crusaders)?",
+    "respuestaCorrecta": "Stands",
+    "opcionesIncorrectas": [
+      "Nen",
+      "Quirks",
+      "Chakras",
+      "Hakis",
+      "Bankais",
+      "Grimorios",
+      "Zanpakuto",
+      "Alquimias",
+      "Titanes"
+    ]
+  },
+  {
+    "id": "ani_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Dragon Ball Z, ¿de qué planeta provenían originalmente Goku y Vegeta antes de que fuera destruido por Freezer?",
+    "respuestaCorrecta": "Planeta Vegeta",
+    "opcionesIncorrectas": [
+      "Planeta Namek",
+      "Planeta Yardrat",
+      "Planeta Sadala",
+      "Planeta Kaio",
+      "Planeta Kanassa",
+      "Planeta Arlia",
+      "Planeta Cereal",
+      "Planeta Vampa",
+      "Planeta Meat"
+    ]
+  },
+  {
+    "id": "ani_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Doraemon, ¿qué tipo de ser es el protagonista azul que viaja desde el siglo XXII para ayudar a Nobita Nobi?",
+    "respuestaCorrecta": "Un gato robot",
+    "opcionesIncorrectas": [
+      "Un perro alienígena",
+      "Un mapache mágico",
+      "Un oso de peluche vivo",
+      "Un zorro espíritu",
+      "Un conejo ninja",
+      "Un pingüino cyborg",
+      "Un dragón diminuto",
+      "Un ratón mecánico",
+      "Un mono mutante"
+    ]
+  },
+  {
+    "id": "ani_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Captain Tsubasa (Supercampeones), ¿qué deporte protagoniza Oliver Atom (Tsubasa Ozora)?",
+    "respuestaCorrecta": "Fútbol",
+    "opcionesIncorrectas": [
+      "Básquetbol",
+      "Voleibol",
+      "Béisbol",
+      "Tenis",
+      "Boxeo",
+      "Ciclismo",
+      "Rugby",
+      "Atletismo",
+      "Natación"
+    ]
+  },
+  {
+    "id": "ani_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿qué objeto característico lleva siempre alrededor del cuello Mikasa Ackerman como regalo de Eren?",
+    "respuestaCorrecta": "Una bufanda roja",
+    "opcionesIncorrectas": [
+      "Un colgante de llave",
+      "Una capa verde",
+      "Un pañuelo blanco",
+      "Un reloj de bolsillo",
+      "Un collar de plata",
+      "Una cinta amarilla",
+      "Un medallón dorado",
+      "Una corbata negra",
+      "Un broche de alas"
+    ]
+  },
+  {
+    "id": "prox_facil_dbz_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas Esferas del Dragón hay que reunir en la Tierra para invocar a Shenlong en Dragon Ball Z?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 7,
+    "unidad": "esferas"
+  },
+  {
+    "id": "ani_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Naruto, ¿cuántas colas tiene el demonio zorro Kurama sellado dentro de Naruto Uzumaki?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 5,
+    "unidad": "colas"
+  },
+  {
+    "id": "ani_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En One Piece, ¿cuántas espadas utiliza simultáneamente Roronoa Zoro con su estilo de combate característico (Santoryu)?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "espadas"
+  },
+  {
+    "id": "ani_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cuántos poderes de Titanes Cambiantes (como el Titán de Ataque o el Titán Colosal) existen en total en la historia?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 5,
+    "unidad": "titanes"
+  },
+  {
+    "id": "ani_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Death Note, ¿cuántos episodios tiene en total la serie de anime original?",
+    "respuestaCorrecta": 37,
+    "margenTolerancia": 15,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Demon Slayer (Kimetsu no Yaiba), ¿cuántos Pilares (Hashira) conforman el rango más alto del Cuerpo de Exterminio de Demonios al comienzo de la historia?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 5,
+    "unidad": "pilares"
+  },
+  {
+    "id": "ani_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Los Caballeros del Zodiaco (Saint Seiya), ¿cuántos Caballeros Dorados custodian las casas del Santuario, correspondiendo a los signos del zodiaco?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 6,
+    "unidad": "caballeros"
+  },
+  {
+    "id": "ani_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó originalmente en Japón el primer episodio del anime Dragon Ball Z?",
+    "respuestaCorrecta": 1989,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Fullmetal Alchemist: Brotherhood, ¿cuántos episodios tiene en total la serie completa?",
+    "respuestaCorrecta": 64,
+    "margenTolerancia": 20,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Naruto, ¿cuántos integrantes (incluyendo al sensei) conforman un equipo genin estándar como el Equipo 7 de Naruto, Sasuke, Sakura y Kakashi?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 4,
+    "unidad": "integrantes"
+  },
+  {
+    "id": "ani_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cuántas murallas concéntricas (María, Rose y Sina) protegen a la humanidad dentro de la isla Paradis?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "murallas"
+  },
+  {
+    "id": "ani_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó en Japón la película El viaje de Chihiro (Spirited Away) de Studio Ghibli?",
+    "respuestaCorrecta": 2001,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En One-Punch Man, ¿cuántas flexiones diarias incluye la famosa rutina de entrenamiento de Saitama (al igual que sentadillas y abdominales)?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 40,
+    "unidad": "flexiones"
+  },
+  {
+    "id": "ani_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Dragon Ball Z, ¿cuántos episodios tuvo en total la emisión japonesa original de la serie antes de Dragon Ball GT?",
+    "respuestaCorrecta": 291,
+    "margenTolerancia": 80,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Naruto (primera parte, antes de Shippuden), ¿cuántos episodios tiene en total la serie de anime?",
+    "respuestaCorrecta": 220,
+    "margenTolerancia": 60,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En My Hero Academia, ¿cuántos estudiantes conforman la clase 1-A de la Academia U.A.?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 10,
+    "unidad": "estudiantes"
+  },
+  {
+    "id": "ani_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Jujutsu Kaisen, ¿cuántos dedos de Ryomen Sukuna existen en total como objetos malditos de grado especial?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 8,
+    "unidad": "dedos"
+  },
+  {
+    "id": "ani_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Sword Art Online, ¿cuántos pisos tiene el castillo flotante de Aincrad que los jugadores deben superar para escapar del juego?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 40,
+    "unidad": "pisos"
+  },
+  {
+    "id": "ani_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Dragon Ball Z, ¿cuántos minutos dura en condiciones estándar la Danza de la Fusión (como Gotenks o Gogeta) antes de separarse?",
+    "respuestaCorrecta": 30,
+    "margenTolerancia": 15,
+    "unidad": "minutos"
+  },
+  {
+    "id": "ani_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En One Piece, ¿cuántos Emperadores del Mar gobiernan simultáneamente el Nuevo Mundo según el sistema oficial de los Yonko?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 4,
+    "unidad": "emperadores"
+  },
+  {
+    "id": "ani_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Fullmetal Alchemist: Brotherhood, ¿cuántos Homúnculos representan a los pecados capitales al servicio de Father?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 5,
+    "unidad": "homúnculos"
+  },
+  {
+    "id": "ani_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó el primer episodio del anime de One Piece en Japón?",
+    "respuestaCorrecta": 1999,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó el primer episodio del anime de Naruto en Japón?",
+    "respuestaCorrecta": 2002,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cuántos metros mide aproximadamente el Titán Colosal que aparece en el primer episodio?",
+    "respuestaCorrecta": 60,
+    "margenTolerancia": 25,
+    "unidad": "metros"
+  },
+  {
+    "id": "ani_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Spy x Family, ¿cuántas Estrellas Stella necesita conseguir Anya Forger en la Academia Eden para convertirse en una Alumna Imperial?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 5,
+    "unidad": "estrellas"
+  },
+  {
+    "id": "ani_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Haikyuu!!, ¿qué número lleva en su camiseta Shoyo Hinata en el equipo de la preparatoria Karasuno, el mismo que usaba el Pequeño Gigante?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 6,
+    "unidad": "número"
+  },
+  {
+    "id": "ani_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Dragon Ball Z, ¿cuántos días aproximadamente transcurren dentro de la Habitación del Tiempo por cada día que pasa en el mundo exterior?",
+    "respuestaCorrecta": 365,
+    "margenTolerancia": 150,
+    "unidad": "días"
+  },
+  {
+    "id": "ani_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Naruto Shippuden, ¿cuántos episodios tiene en total la serie de anime completa?",
+    "respuestaCorrecta": 500,
+    "margenTolerancia": 120,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Death Note, ¿cuántos segundos tarda por defecto en producirse el ataque al corazón de una persona tras escribir su nombre sin especificar causa de muerte?",
+    "respuestaCorrecta": 40,
+    "margenTolerancia": 20,
+    "unidad": "segundos"
+  },
+  {
+    "id": "ani_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó la primera temporada del anime Attack on Titan (Shingeki no Kyojin) en Japón?",
+    "respuestaCorrecta": 2013,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "om_normal_mdud_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En My Dress-Up Darling (Sono Bisque Doll wa Koi wo Suru), ¿qué oficio artesanal tradicional está aprendiendo Wakana Gojo cuando conoce a Marin Kitagawa?",
+    "respuestaCorrecta": "Fabricar muñecas Hina",
+    "opcionesIncorrectas": [
+      "Tejer kimonos de seda",
+      "Forjar katanas tradicionales",
+      "Esculpir máscaras Noh",
+      "Pintar abanicos plegables",
+      "Crear cerámica Raku",
+      "Tallar sellos Hanko",
+      "Restaurar biombos antiguos",
+      "Diseñar linternas de papel",
+      "Elaborar origami ceremonial"
+    ]
+  },
+  {
+    "id": "om_normal_kaguya_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Kaguya-sama: Love is War, ¿qué cargo ocupa Miyuki Shirogane dentro del consejo estudiantil de la Academia Shuchiin?",
+    "respuestaCorrecta": "Presidente",
+    "opcionesIncorrectas": [
+      "Vicepresidente",
+      "Tesorero",
+      "Secretario",
+      "Auditor",
+      "Vocero",
+      "Director de disciplina",
+      "Capitán del club de debate",
+      "Representante de primer año",
+      "Bibliotecario jefe"
+    ]
+  },
+  {
+    "id": "ani_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Steins;Gate, ¿qué electrodoméstico modificado utiliza Rintaro Okabe para enviar mensajes de texto al pasado (D-Mails)?",
+    "respuestaCorrecta": "Un horno microondas",
+    "opcionesIncorrectas": [
+      "Una heladera portátil",
+      "Un televisor de tubo",
+      "Una lavadora automática",
+      "Una tostadora eléctrica",
+      "Una aspiradora industrial",
+      "Una cafetera de goteo",
+      "Un aire acondicionado",
+      "Una licuadora de vidrio",
+      "Una plancha a vapor"
+    ]
+  },
+  {
+    "id": "ani_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Code Geass: Lelouch of the Rebellion, ¿cuál es el efecto exacto del Geass que obtiene Lelouch vi Britannia en su ojo izquierdo?",
+    "respuestaCorrecta": "Ordenar obediencia absoluta una sola vez por persona",
+    "opcionesIncorrectas": [
+      "Leer los pensamientos de cualquiera a distancia",
+      "Detener la percepción del tiempo brevemente",
+      "Reescribir recuerdos pasados a voluntad",
+      "Ver unos segundos en el futuro",
+      "Anular otros poderes Geass cercanos",
+      "Hacerse completamente invisible al contacto visual",
+      "Intercambiar cuerpos con otra persona",
+      "Hacer que una persona se enamore perdidamente",
+      "Controlar el clima alrededor de su objetivo"
+    ]
+  },
+  {
+    "id": "ani_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En One Piece, ¿cómo se llama el segundo barco de los Piratas del Sombrero de Paja, construido por Franky con madera del Árbol del Tesoro Adam?",
+    "respuestaCorrecta": "Thousand Sunny",
+    "opcionesIncorrectas": [
+      "Going Merry",
+      "Oro Jackson",
+      "Moby Dick",
+      "Red Force",
+      "Polar Tang",
+      "Victoria Punk",
+      "Queen Mama Chanter",
+      "Thriller Bark",
+      "Baratie"
+    ]
+  },
+  {
+    "id": "ani_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Naruto, ¿cuál es el nombre del líder visible de Akatsuki que destruye la Aldea Oculta de la Hoja utilizando los Seis Caminos?",
+    "respuestaCorrecta": "Pain",
+    "opcionesIncorrectas": [
+      "Itachi Uchiha",
+      "Kisame Hoshigaki",
+      "Deidara",
+      "Sasori",
+      "Hidan",
+      "Kakuzu",
+      "Konan",
+      "Zetsu",
+      "Orochimaru"
+    ]
+  },
+  {
+    "id": "ani_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Hunter x Hunter, ¿cómo se llama la infame banda de ladrones de Ciudad Meteoro cuyo símbolo es una araña de doce patas?",
+    "respuestaCorrecta": "Brigada Fantasma (Genei Ryodan)",
+    "opcionesIncorrectas": [
+      "Familia Zoldyck",
+      "Hormigas Quimera",
+      "Asociación de Cazadores",
+      "Zodiacos",
+      "Los Diez Dons",
+      "Familia Nostrade",
+      "Bestias Sombrías",
+      "Ejército de Kakin",
+      "Cazadores de la Lista Negra"
+    ]
+  },
+  {
+    "id": "ani_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué estudio de animación japonés produce el anime Jujutsu Kaisen y la película Jujutsu Kaisen 0?",
+    "respuestaCorrecta": "MAPPA",
+    "opcionesIncorrectas": [
+      "Ufotable",
+      "Wit Studio",
+      "Bones",
+      "Madhouse",
+      "A-1 Pictures",
+      "CloverWorks",
+      "Pierrot",
+      "David Production",
+      "Kyoto Animation"
+    ]
+  },
+  {
+    "id": "ani_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Demon Slayer (Kimetsu no Yaiba), ¿quién es el Rey de los Demonios y el primer demonio de la historia, responsable de asesinar a la familia de Tanjiro?",
+    "respuestaCorrecta": "Muzan Kibutsuji",
+    "opcionesIncorrectas": [
+      "Kokushibo",
+      "Akaza",
+      "Doma",
+      "Gyutaro",
+      "Enmu",
+      "Rui",
+      "Hantengu",
+      "Gyokko",
+      "Kaigaku"
+    ]
+  },
+  {
+    "id": "ani_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Frieren: Más allá del final del viaje (Sousou no Frieren), ¿cómo se llamaba el héroe humano que lideró el antiguo grupo de Frieren para derrotar al Rey Demonio?",
+    "respuestaCorrecta": "Himmel",
+    "opcionesIncorrectas": [
+      "Eisen",
+      "Heiter",
+      "Stark",
+      "Sein",
+      "Flamme",
+      "Kraft",
+      "Wirbel",
+      "Denken",
+      "Land"
+    ]
+  },
+  {
+    "id": "ani_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Cowboy Bebop, ¿cuál es el nombre del perro corgi superinteligente que se une a la tripulación de la nave Bebop?",
+    "respuestaCorrecta": "Ein",
+    "opcionesIncorrectas": [
+      "Iggy",
+      "Bond",
+      "Akamaru",
+      "Sadaharu",
+      "Pakkun",
+      "Menchi",
+      "Alexander",
+      "Taromaru",
+      "Chouchou"
+    ]
+  },
+  {
+    "id": "ani_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Vinland Saga, ¿cómo se llama el astuto líder mercenario que asesina al padre de Thorfinn y a quien este persigue durante años en busca de un duelo?",
+    "respuestaCorrecta": "Askeladd",
+    "opcionesIncorrectas": [
+      "Thorkell",
+      "Canuto",
+      "Floki",
+      "Bjorn",
+      "Einar",
+      "Leif Erikson",
+      "Ketil",
+      "Gardar",
+      "Sweyn"
+    ]
+  },
+  {
+    "id": "ani_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Bocchi the Rock!, ¿qué instrumento toca la tímida protagonista Hitori Gotoh en la banda Kessoku Band?",
+    "respuestaCorrecta": "Guitarra eléctrica",
+    "opcionesIncorrectas": [
+      "Bajo eléctrico",
+      "Batería",
+      "Teclado sintetizador",
+      "Violín",
+      "Saxofón",
+      "Flauta traversa",
+      "Trompeta",
+      "Piano de cola",
+      "Ukelele"
+    ]
+  },
+  {
+    "id": "ani_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Mob Psycho 100, ¿quién es el autor original del manga, también conocido por haber creado el webcómic de One-Punch Man?",
+    "respuestaCorrecta": "ONE",
+    "opcionesIncorrectas": [
+      "Yusuke Murata",
+      "Gege Akutami",
+      "Tatsuki Fujimoto",
+      "Koyoharu Gotouge",
+      "Kohei Horikoshi",
+      "Hajime Isayama",
+      "Sui Ishida",
+      "Atsushi Ohkubo",
+      "Ken Wakui"
+    ]
+  },
+  {
+    "id": "ani_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Fullmetal Alchemist: Brotherhood, ¿cuál es la sustancia legendaria de color rojo que permite eludir la ley del intercambio equivalente en la alquimia?",
+    "respuestaCorrecta": "Piedra Filosofal",
+    "opcionesIncorrectas": [
+      "Cristal de Amestris",
+      "Elixir de Xerxes",
+      "Corazón de Homúnculo",
+      "Esfera Carmesí",
+      "Polvo de Alkahestria",
+      "Rubí de la Verdad",
+      "Gema del Portal",
+      "Sangre de Ishval",
+      "Fragmento de Éter"
+    ]
+  },
+  {
+    "id": "ani_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cómo se llama el comandante rubio que lideró el Cuerpo de Exploración antes de cederle el puesto a Hange Zoë?",
+    "respuestaCorrecta": "Erwin Smith",
+    "opcionesIncorrectas": [
+      "Dot Pixis",
+      "Keith Shadis",
+      "Nile Dok",
+      "Darius Zackly",
+      "Miche Zacharias",
+      "Levi Ackerman",
+      "Kenny Ackerman",
+      "Theo Magath",
+      "Floch Forster"
+    ]
+  },
+  {
+    "id": "ani_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Bleach, ¿cómo se llama la espada espiritual única que porta cada Shinigami y que puede liberar mediante el Shikai y el Bankai?",
+    "respuestaCorrecta": "Zanpakuto",
+    "opcionesIncorrectas": [
+      "Hogyoku",
+      "Kido",
+      "Hollow",
+      "Quincy",
+      "Fullbring",
+      "Arrancar",
+      "Resurrección",
+      "Schrift",
+      "Gigai"
+    ]
+  },
+  {
+    "id": "ani_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Berserk, ¿cómo se llamaba la famosa banda de mercenarios liderada por Griffith a la que pertenecieron Guts y Casca durante el arco de la Edad de Oro?",
+    "respuestaCorrecta": "Banda del Halcón",
+    "opcionesIncorrectas": [
+      "Banda del Lobo Negro",
+      "Caballeros de la Cadena de Hierro",
+      "Espadas del Cuervo",
+      "Legión Carmesí",
+      "Guardia de Midland",
+      "Orden del Fénix",
+      "Mercenarios de Kushan",
+      "Compañía de la Rosa Blanca",
+      "Hijos del Eclipse"
+    ]
+  },
+  {
+    "id": "ani_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Oshi no Ko, ¿cómo se llama la famosa idol del grupo B-Komachi que es la madre de los gemelos Aqua y Ruby?",
+    "respuestaCorrecta": "Ai Hoshino",
+    "opcionesIncorrectas": [
+      "Kana Arima",
+      "Akane Kurokawa",
+      "MEM-cho",
+      "Miyako Saitou",
+      "Frill Shiranui",
+      "Minami Kotobuki",
+      "Yuki Sumi",
+      "Abiko Samejima",
+      "Sarina Tendouji"
+    ]
+  },
+  {
+    "id": "ani_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En JoJo's Bizarre Adventure: Stardust Crusaders, ¿cómo se llama el Stand de Jotaro Kujo, famoso por su velocidad y su grito de combate \"Ora Ora\"?",
+    "respuestaCorrecta": "Star Platinum",
+    "opcionesIncorrectas": [
+      "The World",
+      "Crazy Diamond",
+      "Gold Experience",
+      "Silver Chariot",
+      "Hierophant Green",
+      "Magician's Red",
+      "Hermit Purple",
+      "Killer Queen",
+      "Sticky Fingers"
+    ]
+  },
+  {
+    "id": "ani_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En El castillo ambulante (Howl's Moving Castle) de Studio Ghibli, ¿cómo se llama el demonio del fuego que mantiene en funcionamiento el castillo de Howl?",
+    "respuestaCorrecta": "Calcifer",
+    "opcionesIncorrectas": [
+      "Haku",
+      "Sin Cara",
+      "Jiji",
+      "Ponyo",
+      "Ashitaka",
+      "Yakul",
+      "Moro",
+      "Barón",
+      "Kamaji"
+    ]
+  },
+  {
+    "id": "ani_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En My Hero Academia, ¿bajo qué nombre de villano es conocido el líder de la Liga de Villanos cuyo don desintegra todo lo que toca con sus cinco dedos?",
+    "respuestaCorrecta": "Tomura Shigaraki",
+    "opcionesIncorrectas": [
+      "Dabi",
+      "Himiko Toga",
+      "Twice",
+      "Overhaul",
+      "Stain",
+      "Spinner",
+      "Mr. Compress",
+      "Kurogiri",
+      "Muscular"
+    ]
+  },
+  {
+    "id": "ani_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Death Note, ¿quién asume la investigación del caso Kira y logra acorralar definitivamente a Light Yagami tras la muerte de L?",
+    "respuestaCorrecta": "Near",
+    "opcionesIncorrectas": [
+      "Mello",
+      "Watari",
+      "Matsuda",
+      "Soichiro Yagami",
+      "Raye Penber",
+      "Naomi Misora",
+      "Aizawa",
+      "Mogi",
+      "Matt"
+    ]
+  },
+  {
+    "id": "ani_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Dragon Ball Super, ¿cómo se llama el estado divino que Goku alcanza por primera vez durante el Torneo del Poder y que permite que su cuerpo reaccione de forma autónoma?",
+    "respuestaCorrecta": "Ultra Instinto",
+    "opcionesIncorrectas": [
+      "Super Saiyajin Dios",
+      "Super Saiyajin Blue",
+      "Kaio-ken",
+      "Ultra Ego",
+      "Super Saiyajin 4",
+      "Estado Místico",
+      "Modo Bestia",
+      "Super Saiyajin Rosé",
+      "Super Saiyajin Legendario"
+    ]
+  },
+  {
+    "id": "ani_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Chainsaw Man, ¿qué tipo de demonio encarna Power, la compañera caótica de Denji en la División Especial 4?",
+    "respuestaCorrecta": "Demonio de la Sangre",
+    "opcionesIncorrectas": [
+      "Demonio del Control",
+      "Demonio de las Armas",
+      "Demonio del Futuro",
+      "Demonio de la Oscuridad",
+      "Demonio de las Bombas",
+      "Demonio Ángel",
+      "Demonio Tiburón",
+      "Demonio Zorro",
+      "Demonio Fantasma"
+    ]
+  },
+  {
+    "id": "ani_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Neon Genesis Evangelion, ¿cómo se llama la famosa canción clásica cuyas distintas versiones suenan como tema de cierre (ending) de la serie original?",
+    "respuestaCorrecta": "Fly Me to the Moon",
+    "opcionesIncorrectas": [
+      "Blue Moon",
+      "My Way",
+      "Autumn Leaves",
+      "Over the Rainbow",
+      "Moon River",
+      "What a Wonderful World",
+      "La Vie en Rose",
+      "Stardust",
+      "Take Five"
+    ]
+  },
+  {
+    "id": "ani_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Dandadan, ¿qué espíritu sobrenatural maldice a Ken Takakura (Okarun) al comienzo de la historia?",
+    "respuestaCorrecta": "Turbo Abuela (Turbo Granny)",
+    "opcionesIncorrectas": [
+      "Acrobatic Silky",
+      "Ojo Malvado",
+      "Serpo",
+      "Monstruo de Flatwoods",
+      "Reiko Kashima",
+      "Kuchisake-onna",
+      "Hanako-san",
+      "Teke-Teke",
+      "Hachishakusama"
+    ]
+  },
+  {
+    "id": "ani_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Spy x Family, ¿cuál es el nombre en clave de agente secreto que utiliza Loid Forger para la agencia WISE de Westalis?",
+    "respuestaCorrecta": "Twilight",
+    "opcionesIncorrectas": [
+      "Thorn Princess",
+      "Nightfall",
+      "Daybreak",
+      "Handler",
+      "Scruffy",
+      "Garden",
+      "Eclipse",
+      "Phantom",
+      "Shadow"
+    ]
+  },
+  {
+    "id": "ani_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Re:Zero - Starting Life in Another World, ¿cuál es el nombre de la sirvienta de cabello azul de la mansión Roswaal, hermana gemela de Ram?",
+    "respuestaCorrecta": "Rem",
+    "opcionesIncorrectas": [
+      "Emilia",
+      "Beatrice",
+      "Felt",
+      "Crusch Karsten",
+      "Priscilla Barielle",
+      "Anastasia Hoshin",
+      "Frederica Baumann",
+      "Elsa Granhiert",
+      "Echidna"
+    ]
+  },
+  {
+    "id": "ani_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Your Name (Kimi no Na wa), ¿quién escribió y dirigió esta exitosa película de animación estrenada en 2016?",
+    "respuestaCorrecta": "Makoto Shinkai",
+    "opcionesIncorrectas": [
+      "Hayao Miyazaki",
+      "Mamoru Hosoda",
+      "Hideaki Anno",
+      "Naoko Yamada",
+      "Satoshi Kon",
+      "Isao Takahata",
+      "Masaaki Yuasa",
+      "Keiichi Hara",
+      "Goro Miyazaki"
+    ]
+  },
+  {
+    "id": "prox_normal_mdud_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó la primera temporada del anime My Dress-Up Darling (Marin Kitagawa y Wakana Gojo)?",
+    "respuestaCorrecta": 2022,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó en Japón el anime original de Neon Genesis Evangelion?",
+    "respuestaCorrecta": 1995,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Demon Slayer (Kimetsu no Yaiba)?",
+    "respuestaCorrecta": 26,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos episodios tiene en total la adaptación al anime de Hunter x Hunter producida en 2011 por Madhouse?",
+    "respuestaCorrecta": 148,
+    "margenTolerancia": 40,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Jujutsu Kaisen?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó en Japón la serie de anime Cowboy Bebop?",
+    "respuestaCorrecta": 1998,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos episodios tiene en total la serie original de Cowboy Bebop?",
+    "respuestaCorrecta": 26,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año comenzó a publicarse el manga de One Piece de Eiichiro Oda en la revista Weekly Shonen Jump?",
+    "respuestaCorrecta": 1997,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Dragon Ball Super, ¿cuántos universos existen actualmente en el multiverso liderado por Zeno-sama?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 6,
+    "unidad": "universos"
+  },
+  {
+    "id": "ani_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Dragon Ball Super, ¿cuántos luchadores presenta cada universo participante en el Torneo del Poder?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 5,
+    "unidad": "luchadores"
+  },
+  {
+    "id": "ani_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó en Japón la serie de anime Death Note?",
+    "respuestaCorrecta": 2006,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó el anime Fullmetal Alchemist: Brotherhood en Japón?",
+    "respuestaCorrecta": 2009,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Frieren: Más allá del final del viaje?",
+    "respuestaCorrecta": 28,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Chainsaw Man?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 6,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Code Geass: Lelouch of the Rebellion, ¿cuántos episodios suma en total la serie televisiva original entre sus dos temporadas (R1 y R2)?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 15,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó el primer episodio del anime original de Bleach en Japón?",
+    "respuestaCorrecta": 2004,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó en Japón la película de Studio Ghibli Mi vecino Totoro?",
+    "respuestaCorrecta": 1988,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos episodios tuvo en total la serie original de Neon Genesis Evangelion emitida en televisión (sin contar las películas)?",
+    "respuestaCorrecta": 26,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En One Piece, ¿de cuántos millones de berries fue la primera recompensa que recibió Monkey D. Luffy tras derrotar a Arlong en el East Blue?",
+    "respuestaCorrecta": 30,
+    "margenTolerancia": 15,
+    "unidad": "millones de berries"
+  },
+  {
+    "id": "ani_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cuántos años como máximo puede vivir una persona tras heredar el poder de uno de los Nueve Titanes debido a la Maldición de Ymir?",
+    "respuestaCorrecta": 13,
+    "margenTolerancia": 6,
+    "unidad": "años"
+  },
+  {
+    "id": "ani_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó la primera temporada del anime My Hero Academia (Boku no Hero Academia) en Japón?",
+    "respuestaCorrecta": 2016,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Spy x Family sumando sus dos partes?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó el primer episodio del anime original de Dragon Ball (cuando Goku era niño) en Japón?",
+    "respuestaCorrecta": 1986,
+    "margenTolerancia": 12,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Dragon Ball, ¿cuántos episodios tuvo en total la serie original antes del inicio de Dragon Ball Z?",
+    "respuestaCorrecta": 153,
+    "margenTolerancia": 45,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Steins;Gate, ¿cuántos episodios tuvo la emisión televisiva original de la primera serie (sin contar el episodio OVA)?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Bocchi the Rock!?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 6,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Demon Slayer (Kimetsu no Yaiba), ¿cuántos demonios conforman originalmente el rango élite de las Lunas Demoníacas (sumando Lunas Superiores e Inferiores)?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 6,
+    "unidad": "demonios"
+  },
+  {
+    "id": "ani_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos volúmenes recopilatorios (tomos tankobon) tiene en total el manga original de Naruto creado por Masashi Kishimoto?",
+    "respuestaCorrecta": 72,
+    "margenTolerancia": 20,
+    "unidad": "volúmenes"
+  },
+  {
+    "id": "ani_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó la primera temporada del anime Sword Art Online en Japón?",
+    "respuestaCorrecta": 2012,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cuántos episodios tuvo la primera temporada del anime?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "om_dificil_rezero_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Re:Zero, ¿quién es el espíritu artificial que custodia la Biblioteca Prohibida de la mansión de Roswaal L. Mathers?",
+    "respuestaCorrecta": "Beatrice",
+    "opcionesIncorrectas": [
+      "Puck",
+      "Echidna",
+      "Rem",
+      "Ram",
+      "Emilia",
+      "Frederica Baumann",
+      "Petra Leyte",
+      "Satella",
+      "Minerva"
+    ]
+  },
+  {
+    "id": "om_dificil_kaguya_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Kaguya-sama: Love is War, ¿quién es la ayudante personal y confidente de Kaguya Shinomiya que asiste a la Academia Shuchiin haciéndose pasar por una chica gyaru?",
+    "respuestaCorrecta": "Ai Hayasaka",
+    "opcionesIncorrectas": [
+      "Chika Fujiwara",
+      "Miko Iino",
+      "Nagisa Kashiwagi",
+      "Maki Shijo",
+      "Kei Shirogane",
+      "Tsubame Koyasu",
+      "Kobachi Osaragi",
+      "Karen Kino",
+      "Erika Kose"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Steins;Gate, ¿qué valor numérico de divergencia representa la línea de mundo \"Steins Gate\" que Rintaro Okabe busca alcanzar para salvar tanto a Mayuri como a Kurisu?",
+    "respuestaCorrecta": "1.048596%",
+    "opcionesIncorrectas": [
+      "0.571024%",
+      "0.337187%",
+      "1.130426%",
+      "0.000000%",
+      "1.048599%",
+      "0.409420%",
+      "0.523299%",
+      "1.130205%",
+      "2.615074%"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Fullmetal Alchemist: Brotherhood, ¿cómo se llamaba la antigua civilización del desierto destruida en una sola noche para crear la Piedra Filosofal de Van Hohenheim y Father?",
+    "respuestaCorrecta": "Xerxes",
+    "opcionesIncorrectas": [
+      "Ishval",
+      "Xing",
+      "Drachma",
+      "Aerugo",
+      "Creta",
+      "Briggs",
+      "Resembool",
+      "Liore",
+      "Dublith"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Neon Genesis Evangelion, ¿cómo se llama la ciudad fortificada construida especialmente para resistir los ataques de los Ángeles y albergar la sede de NERV?",
+    "respuestaCorrecta": "Tokio-3",
+    "opcionesIncorrectas": [
+      "Tokio-2",
+      "Neo-Tokio",
+      "Tokio-1",
+      "Tokio-4",
+      "Hakone-2",
+      "Kuroshio-3",
+      "Matsushiro-2",
+      "NERV City",
+      "GeoFront-1"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Hunter x Hunter, ¿cómo se llama la habilidad Nen creada por Chrollo Lucilfer que le permite robar y almacenar técnicas ajenas en un libro?",
+    "respuestaCorrecta": "Skill Hunter (Secreto del Bandido)",
+    "opcionesIncorrectas": [
+      "Bungee Gum",
+      "Emperor Time",
+      "Godspeed",
+      "Crazy Slots",
+      "Doctor Blythe",
+      "Deep Purple",
+      "Hotel Rafflesia",
+      "Hakoware",
+      "Texture Surprise"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En One Piece, ¿cómo se llamaba el legendario carpintero de Water 7 que construyó el Oro Jackson, el barco de Gol D. Roger?",
+    "respuestaCorrecta": "Tom",
+    "opcionesIncorrectas": [
+      "Iceburg",
+      "Paulie",
+      "Kokoro",
+      "Rob Lucci",
+      "Kaku",
+      "Franky",
+      "Tilestone",
+      "Peepley Lulu",
+      "Den"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Naruto, ¿cómo se llama la gigantesca espada con escamas de Kisame Hoshigaki que absorbe chakra y forma parte de las Siete Espadas de la Niebla?",
+    "respuestaCorrecta": "Samehada",
+    "opcionesIncorrectas": [
+      "Kubikiribocho",
+      "Hiramekarei",
+      "Nuibari",
+      "Kabutowari",
+      "Kiba",
+      "Shibuki",
+      "Kusanagi",
+      "Totsuka",
+      "Shichiseiken"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cómo se llamaba la fundadora esclavizada que hace aproximadamente 2.000 años obtuvo por primera vez el poder de los titanes al caer dentro de un árbol gigantesco?",
+    "respuestaCorrecta": "Ymir Fritz",
+    "opcionesIncorrectas": [
+      "Historia Reiss",
+      "Frieda Reiss",
+      "Dina Fritz",
+      "Carla Jaeger",
+      "Faye Jaeger",
+      "Lara Tybur",
+      "Pieck Finger",
+      "Annie Leonhart",
+      "Kiyomi Azumabito"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Berserk, ¿cómo se llama el misterioso objeto con rostro humano que permite invocar a la Mano de Dios y desencadenar un Eclipse en momentos de desesperación extrema?",
+    "respuestaCorrecta": "Behelit",
+    "opcionesIncorrectas": [
+      "Dragonslayer",
+      "Estigma del Sacrificio",
+      "Armadura Berserker",
+      "Espada de Resonancia",
+      "Orbe del Halcón",
+      "Sello de Midland",
+      "Corazón de Elfhelm",
+      "Talismán de Flora",
+      "Amuleto de Qliphoth"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Cowboy Bebop, ¿qué célebre compositora japonesa creó la banda sonora original de la serie junto a su banda The Seatbelts?",
+    "respuestaCorrecta": "Yoko Kanno",
+    "opcionesIncorrectas": [
+      "Yuki Kajiura",
+      "Hiroyuki Sawano",
+      "Joe Hisaishi",
+      "Shiro Sagisu",
+      "Kevin Penkin",
+      "Kensuke Ushio",
+      "Evan Call",
+      "Kenji Kawai",
+      "Susumu Hirasawa"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En JoJo's Bizarre Adventure: Diamond is Unbreakable, ¿cómo se llama la tercera bomba del Stand Killer Queen de Yoshikage Kira, capaz de crear un bucle temporal?",
+    "respuestaCorrecta": "Bites the Dust",
+    "opcionesIncorrectas": [
+      "Sheer Heart Attack",
+      "Stray Cat",
+      "Made in Heaven",
+      "King Crimson",
+      "Dirty Deeds Done Dirt Cheap",
+      "The World Over Heaven",
+      "Gold Experience Requiem",
+      "Bohemian Rhapsody",
+      "Scary Monsters"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Jujutsu Kaisen, ¿cómo se llama el antiguo hechicero que posee el cuerpo de Suguru Geto y orquesta el Incidente de Shibuya?",
+    "respuestaCorrecta": "Kenjaku",
+    "opcionesIncorrectas": [
+      "Tengen",
+      "Uraume",
+      "Mahito",
+      "Jogo",
+      "Hanami",
+      "Dagon",
+      "Choso",
+      "Hajime Kashimo",
+      "Yorozu"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Demon Slayer (Kimetsu no Yaiba), ¿cómo se llamaba el legendario espadachín de la era Sengoku creador de la Respiración Solar y único humano que estuvo a punto de matar a Muzan Kibutsuji?",
+    "respuestaCorrecta": "Yoriichi Tsugikuni",
+    "opcionesIncorrectas": [
+      "Michikatsu Tsugikuni",
+      "Sakonji Urokodaki",
+      "Jigoro Kuwajima",
+      "Shinjuro Rengoku",
+      "Kagaya Ubuyashiki",
+      "Sumiyoshi Kamado",
+      "Tanjuro Kamado",
+      "Gyomei Himejima",
+      "Sanemi Shinazugawa"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Code Geass, ¿cómo se llama el Knightmare Frame blanco experimental diseñado por Lloyd Asplund y piloteado por Suzaku Kururugi?",
+    "respuestaCorrecta": "Lancelot",
+    "opcionesIncorrectas": [
+      "Guren Mk-II",
+      "Gawain",
+      "Shinkiro",
+      "Mordred",
+      "Tristan",
+      "Sutherland",
+      "Glasgow",
+      "Vincent",
+      "Siegfried"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Frieren: Más allá del final del viaje, ¿quién fue la legendaria gran maga humana que rescató a Frieren de niña y se convirtió en su maestra?",
+    "respuestaCorrecta": "Flamme",
+    "opcionesIncorrectas": [
+      "Serie",
+      "Fern",
+      "Sense",
+      "Übel",
+      "Kanne",
+      "Lawine",
+      "Methode",
+      "Aura",
+      "Edel"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Bleach, ¿cómo se llama el Bankai de Ichigo Kurosaki, que comprime su poder en una katana negra delgada y multiplica drásticamente su velocidad?",
+    "respuestaCorrecta": "Tensa Zangetsu",
+    "opcionesIncorrectas": [
+      "Senbonzakura Kageyoshi",
+      "Daiguren Hyorinmaru",
+      "Zanka no Tachi",
+      "Katen Kyokotsu",
+      "Kyoka Suigetsu",
+      "Hihio Zabimaru",
+      "Kamishini no Yari",
+      "Minazuki",
+      "Sode no Shirayuki"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Monster (de Naoki Urasawa), ¿cómo se llama el brillante neurocirujano japonés en Alemania que decide salvar la vida del joven Johan Liebert en lugar de la del alcalde?",
+    "respuestaCorrecta": "Kenzo Tenma",
+    "opcionesIncorrectas": [
+      "Heinrich Lunge",
+      "Wolfgang Grimmer",
+      "Roberto",
+      "Dieter",
+      "Franz Bonaparta",
+      "Julius Reichwein",
+      "Rudy Gillen",
+      "Richard Braun",
+      "Karl Neuman"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Puella Magi Madoka Magica, ¿quién escribió el guion de la serie original de 2011 producida por el estudio Shaft?",
+    "respuestaCorrecta": "Gen Urobuchi",
+    "opcionesIncorrectas": [
+      "Akiyuki Shinbo",
+      "Hideaki Anno",
+      "Nisio Isin",
+      "Kinoko Nasu",
+      "Ichiro Okouchi",
+      "Mari Okada",
+      "Kazuki Nakashima",
+      "Hiroshi Seko",
+      "Chiaki J. Konaka"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Vinland Saga, ¿cómo se llamaba el célebre guerrero de los Jomsvikings conocido como \"El Troll de Jom\", padre de Thorfinn?",
+    "respuestaCorrecta": "Thors",
+    "opcionesIncorrectas": [
+      "Thorkell",
+      "Sigvaldi",
+      "Floki",
+      "Vagn",
+      "Bjorn",
+      "Garm",
+      "Halfdan",
+      "Ulf",
+      "Harald"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Death Note, ¿cuál es el nombre real completo del detective L revelado en el tomo guía oficial Death Note 13: How to Read?",
+    "respuestaCorrecta": "L Lawliet",
+    "opcionesIncorrectas": [
+      "Nate River",
+      "Mihael Keehl",
+      "Quillsh Wammy",
+      "Mail Jeevas",
+      "Rue Ryuzaki",
+      "Hideki Ryuga",
+      "Beyond Birthday",
+      "Lind L. Tailor",
+      "Eraldo Coil"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Chainsaw Man, ¿cómo se llama la entidad primordial que aparece en el Infierno durante el arco de los Asesinos Internacionales y cuya presencia arranca los brazos de casi todos los presentes?",
+    "respuestaCorrecta": "Demonio de la Oscuridad",
+    "opcionesIncorrectas": [
+      "Demonio de la Caída",
+      "Demonio de las Armas",
+      "Demonio de la Guerra",
+      "Demonio del Hambre",
+      "Demonio de la Muerte",
+      "Demonio de la Eternidad",
+      "Demonio del Futuro",
+      "Demonio de los Tifones",
+      "Demonio de las Maldiciones"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Dragon Ball Z, ¿cuál es el nombre del planeta donde Goku aprendió la técnica de la Teletransportación tras escapar de la explosión de Namek?",
+    "respuestaCorrecta": "Planeta Yardrat",
+    "opcionesIncorrectas": [
+      "Planeta Kanassa",
+      "Planeta Arlia",
+      "Planeta Sadala",
+      "Planeta Vampa",
+      "Planeta Cereal",
+      "Planeta Konats",
+      "Planeta Metamor",
+      "Planeta Tsufur",
+      "Planeta Zun"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En My Dress-Up Darling (Sono Bisque Doll wa Koi wo Suru), ¿cómo se llama el primer personaje de videojuego del que Wakana Gojo le confecciona un cosplay a Marin Kitagawa?",
+    "respuestaCorrecta": "Shizuku Kuroe",
+    "opcionesIncorrectas": [
+      "Black Lobelia",
+      "Black Lily",
+      "Veronica-tya",
+      "Rizu-kyun",
+      "Rei-sama",
+      "Haniel",
+      "Rose",
+      "Ciel",
+      "Kou"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Tengen Toppa Gurren Lagann, ¿qué estudio de animación produjo la serie original de 2007 dirigida por Hiroyuki Imaishi?",
+    "respuestaCorrecta": "Gainax",
+    "opcionesIncorrectas": [
+      "Trigger",
+      "Sunrise",
+      "Bones",
+      "Madhouse",
+      "Production I.G",
+      "Khara",
+      "Shaft",
+      "P.A. Works",
+      "David Production"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Made in Abyss, ¿cómo se llama el rango más alto que puede alcanzar un explorador del Abismo, distinguido por el color de su silbato?",
+    "respuestaCorrecta": "Silbato Blanco",
+    "opcionesIncorrectas": [
+      "Silbato Negro",
+      "Silbato Azul",
+      "Silbato Rojo",
+      "Silbato Lunar",
+      "Silbato Dorado",
+      "Silbato Púrpura",
+      "Silbato Carmesí",
+      "Silbato Plateado",
+      "Silbato Esmeralda"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Haikyuu!!, ¿cuál es el nombre del capitán y armador de la preparatoria Aoba Johsai, apodado el \"Gran Rey\" por Shoyo Hinata?",
+    "respuestaCorrecta": "Toru Oikawa",
+    "opcionesIncorrectas": [
+      "Wakatoshi Ushijima",
+      "Kenma Kozume",
+      "Tetsuro Kuroo",
+      "Kotaro Bokuto",
+      "Keiji Akaashi",
+      "Atsumu Miya",
+      "Satori Tendo",
+      "Hajime Iwaizumi",
+      "Korai Hoshiumi"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál fue el primer largometraje producido y estrenado oficialmente por Studio Ghibli tras su fundación en junio de 1985?",
+    "respuestaCorrecta": "El castillo en el cielo",
+    "opcionesIncorrectas": [
+      "Nausicaä del Valle del Viento",
+      "Mi vecino Totoro",
+      "La tumba de las luciérnagas",
+      "Kiki: Entregas a domicilio",
+      "Porco Rosso",
+      "Recuerdos del ayer",
+      "Pompoko",
+      "Susurros del corazón",
+      "La princesa Mononoke"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Mob Psycho 100, ¿cómo se llama el espíritu maligno de clase alta de color verde que inicialmente intenta engañar a Mob y luego se convierte en su recurrente acompañante?",
+    "respuestaCorrecta": "Hoyuelo (Dimple)",
+    "opcionesIncorrectas": [
+      "Arataka Reigen",
+      "Teruki Hanazawa",
+      "Ritsu Kageyama",
+      "Sho Suzuki",
+      "Katsuki Serizawa",
+      "Keiji Mogami",
+      "Toichiro Suzuki",
+      "Tome Kurata",
+      "Musashi Goda"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Oshi no Ko, ¿qué dúo musical japonés interpreta el exitoso tema de apertura (opening) de la primera temporada titulado \"Idol\"?",
+    "respuestaCorrecta": "YOASOBI",
+    "opcionesIncorrectas": [
+      "Creepy Nuts",
+      "Kenshi Yonezu",
+      "LiSA",
+      "Aimer",
+      "Official Hige Dandism",
+      "Mrs. GREEN APPLE",
+      "King Gnu",
+      "Eve",
+      "Ado"
+    ]
+  },
+  {
+    "id": "prox_dificil_rezero_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos episodios tuvo la primera temporada original del anime Re:Zero - Starting Life in Another World (2016)?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 15,
+    "unidad": "episodios"
+  },
+  {
+    "id": "prox_dificil_kaguya_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó la primera temporada del anime Kaguya-sama: Love is War?",
+    "respuestaCorrecta": 2019,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se publicó el primer capítulo del manga de Dragon Ball de Akira Toriyama en la revista Weekly Shonen Jump?",
+    "respuestaCorrecta": 1984,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos capítulos tiene en total el manga completo de Attack on Titan (Shingeki no Kyojin) escrito e ilustrado por Hajime Isayama?",
+    "respuestaCorrecta": 139,
+    "margenTolerancia": 35,
+    "unidad": "capítulos"
+  },
+  {
+    "id": "ani_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos capítulos tiene en total el manga completo de Demon Slayer (Kimetsu no Yaiba) creado por Koyoharu Gotouge?",
+    "respuestaCorrecta": 205,
+    "margenTolerancia": 50,
+    "unidad": "capítulos"
+  },
+  {
+    "id": "ani_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos capítulos tiene en total el manga original de Naruto escrito e ilustrado por Masashi Kishimoto?",
+    "respuestaCorrecta": 700,
+    "margenTolerancia": 150,
+    "unidad": "capítulos"
+  },
+  {
+    "id": "ani_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos capítulos tiene en total el manga completo de Fullmetal Alchemist escrito e ilustrado por Hiromu Arakawa?",
+    "respuestaCorrecta": 108,
+    "margenTolerancia": 30,
+    "unidad": "capítulos"
+  },
+  {
+    "id": "ani_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Haikyuu!!?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En la película Akira (1988), ¿qué número de sujeto experimental tenía asignado el misterioso niño Akira (mientras Tetsuo era el número 41)?",
+    "respuestaCorrecta": 28,
+    "margenTolerancia": 12,
+    "unidad": "número"
+  },
+  {
+    "id": "ani_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Monster (adaptación de Madhouse), ¿cuántos episodios tiene en total la serie de anime completa?",
+    "respuestaCorrecta": 74,
+    "margenTolerancia": 20,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó la película The End of Evangelion en los cines de Japón?",
+    "respuestaCorrecta": 1997,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Bleach, ¿cuántos episodios tuvo en total la serie de anime original antes de su pausa y posterior regreso con el arco Thousand-Year Blood War?",
+    "respuestaCorrecta": 366,
+    "margenTolerancia": 80,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En JoJo's Bizarre Adventure, ¿cuántos episodios tuvo en total la adaptación al anime de la Parte 3, Stardust Crusaders, sumando sus dos temporadas?",
+    "respuestaCorrecta": 48,
+    "margenTolerancia": 15,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Dragon Ball Super, ¿cuántos episodios tuvo en total la serie de televisión emitida originalmente en Japón?",
+    "respuestaCorrecta": 131,
+    "margenTolerancia": 35,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Vinland Saga, ¿cuántos episodios tuvo en total la primera temporada del anime producida por Wit Studio?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año ganó El viaje de Chihiro (Spirited Away) el premio Óscar a la Mejor Película Animada?",
+    "respuestaCorrecta": 2003,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Kaguya-sama: Love is War, ¿cuántos capítulos tiene en total el manga completo escrito e ilustrado por Aka Akasaka?",
+    "respuestaCorrecta": 281,
+    "margenTolerancia": 65,
+    "unidad": "capítulos"
+  },
+  {
+    "id": "ani_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Jujutsu Kaisen, ¿cuántos capítulos numerados tiene en total el manga completo creado por Gege Akutami?",
+    "respuestaCorrecta": 271,
+    "margenTolerancia": 65,
+    "unidad": "capítulos"
+  },
+  {
+    "id": "ani_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos volúmenes recopilatorios (tomos tankobon) tiene en total la edición original del manga de Dragon Ball de Akira Toriyama?",
+    "respuestaCorrecta": 42,
+    "margenTolerancia": 15,
+    "unidad": "volúmenes"
+  },
+  {
+    "id": "ani_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Mob Psycho 100, ¿cuántos episodios televisivos suma en total la serie de anime completa a lo largo de sus tres temporadas (sin contar OVAs)?",
+    "respuestaCorrecta": 37,
+    "margenTolerancia": 12,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó en la televisión japonesa la serie original de Astro Boy (Tetsuwan Atom) de Osamu Tezuka, considerada el hito fundacional del anime televisivo moderno?",
+    "respuestaCorrecta": 1963,
+    "margenTolerancia": 15,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó en Japón la serie de anime Steins;Gate?",
+    "respuestaCorrecta": 2011,
+    "margenTolerancia": 7,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En One Piece, ¿de cuántos millones de berries era la recompensa de Portgas D. Ace como comandante de la segunda división de los Piratas de Barbablanca?",
+    "respuestaCorrecta": 550,
+    "margenTolerancia": 150,
+    "unidad": "millones de berries"
+  },
+  {
+    "id": "ani_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Death Note, ¿cuántos capítulos tiene en total el manga original escrito por Tsugumi Ohba e ilustrado por Takeshi Obata?",
+    "respuestaCorrecta": 108,
+    "margenTolerancia": 30,
+    "unidad": "capítulos"
+  },
+  {
+    "id": "ani_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Puella Magi Madoka Magica, ¿cuántos episodios tiene en total la serie de anime original emitida en televisión?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 6,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó en Japón la primera temporada de la serie de anime Code Geass: Lelouch of the Rebellion?",
+    "respuestaCorrecta": 2006,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "ani_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Oshi no Ko?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 5,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Tengen Toppa Gurren Lagann, ¿cuántos episodios tiene en total la serie de anime original?",
+    "respuestaCorrecta": 27,
+    "margenTolerancia": 10,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Dragon Ball GT, ¿cuántos episodios tuvo en total la serie de anime completa emitida en Japón?",
+    "respuestaCorrecta": 64,
+    "margenTolerancia": 20,
+    "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se estrenó en Japón la película Ghost in the Shell dirigida por Mamoru Oshii, considerada un pilar del anime cyberpunk?",
+    "respuestaCorrecta": 1995,
+    "margenTolerancia": 10,
+    "unidad": "año"
+  }
+]

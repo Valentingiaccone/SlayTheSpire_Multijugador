@@ -1,6 +1,7 @@
 import { Room, Client } from "colyseus";
 import { SpireState, PlayerState } from "./schema/SpireState";
 import {
+    CONFIG_COMBATE_TRIVIA,
     MENSAJES,
     PersonajeId,
     PERSONAJES_INFO,
@@ -19,6 +20,7 @@ import { EventService } from "./services/EventService";
 import { CombatCoordinator } from "./services/CombatCoordinator";
 import { RelicEngine } from "../engine/RelicEngine";
 import { CombatEngine } from "../engine/CombatEngine";
+import { triviaServiceDefault } from "../engine/TriviaService";
 
 export class SpireRoom extends Room<SpireState> {
     maxClients = 4;
@@ -59,8 +61,11 @@ export class SpireRoom extends Room<SpireState> {
 
         this.combatCoordinator = new CombatCoordinator(
             this.state,
+            this.clock,
+            this.roomId,
             () => this.rewardService.prepararRecompensas(),
-            (eventos: EventoVisualCombate[]) => this.broadcast(MENSAJES.SECUENCIA_COMBATE, eventos)
+            (eventos: EventoVisualCombate[]) => this.broadcast(MENSAJES.SECUENCIA_COMBATE, eventos),
+            triviaServiceDefault
         );
 
         this.registrarMensajes();
@@ -86,6 +91,7 @@ export class SpireRoom extends Room<SpireState> {
             this.mapService.cancelarCuentaRegresiva();
             this.chestService.cancelarCuentaRegresiva();
             this.eventService.cancelarCuentaRegresiva();
+            this.combatCoordinator.cancelarTimers();
             return;
         }
 
@@ -97,7 +103,7 @@ export class SpireRoom extends Room<SpireState> {
                 this.mapService.evaluarVotos();
                 break;
             case "COMBAT":
-                this.combatCoordinator.verificarFinTurnoJugadores();
+                this.combatCoordinator.alDesconectarJugador();
                 break;
             case "REWARD":
                 this.rewardService.verificarFinRecompensas();
@@ -115,6 +121,14 @@ export class SpireRoom extends Room<SpireState> {
                 this.eventService.verificarFinEvento();
                 break;
         }
+    }
+
+    onDispose(): void {
+        this.mapService?.cancelarCuentaRegresiva();
+        this.chestService?.cancelarCuentaRegresiva();
+        this.eventService?.cancelarCuentaRegresiva();
+        this.combatCoordinator?.cancelarTimers();
+        triviaServiceDefault.limpiarHistorialSala(this.roomId);
     }
 
     private registrarMensajes(): void {
@@ -143,6 +157,22 @@ export class SpireRoom extends Room<SpireState> {
         this.onMessage(MENSAJES.TERMINAR_TURNO, (client) => {
             this.combatCoordinator.terminarTurnoJugador(client.sessionId);
         });
+
+        this.onMessage(
+            MENSAJES.RESPONDER_PROXIMIDAD,
+            (client, data: { respuesta?: number }) => {
+                if (typeof data?.respuesta !== "number") return;
+                this.combatCoordinator.responderProximidad(client.sessionId, data.respuesta);
+            }
+        );
+
+        this.onMessage(
+            MENSAJES.RESPONDER_DEFENSA,
+            (client, data: { opcionId?: string }) => {
+                if (typeof data?.opcionId !== "string") return;
+                this.combatCoordinator.responderDefensa(client.sessionId, data.opcionId);
+            }
+        );
 
         this.onMessage(MENSAJES.JUGAR_CARTA, (client, data: { indiceMano: number; objetivoId?: string }) => {
             if (!data || typeof data.indiceMano !== "number") return;
@@ -229,6 +259,11 @@ export class SpireRoom extends Room<SpireState> {
             this.mapService.cancelarCuentaRegresiva();
             this.chestService.cancelarCuentaRegresiva();
             this.eventService.cancelarCuentaRegresiva();
+            this.combatCoordinator.cancelarTimers();
+            triviaServiceDefault.limpiarHistorialSala(this.roomId);
+            this.state.subfaseCombate = "FASE_CARTAS";
+            this.state.tiempoRestanteSubfase = 0;
+            this.state.triviaCombate.limpiar();
             this.state.mapaActual = 1;
             this.state.pisoActual = 1;
             this.state.turnoNumero = 1;
@@ -241,6 +276,9 @@ export class SpireRoom extends Room<SpireState> {
 
             this.state.jugadores.forEach((j) => {
                 j.listo = false;
+                j.respondioTrivia = false;
+                j.respuestaProximidadInterna = null;
+                j.respuestaDefensaInterna = "";
                 j.nodoVotadoId = "";
                 j.reliquiaCofreVotadaId = "";
                 j.fogataCompletada = false;
@@ -283,6 +321,7 @@ export class SpireRoom extends Room<SpireState> {
                     break;
                 case "GANAR_COMBATE":
                     if (this.state.faseActual === "COMBAT") {
+                        this.combatCoordinator.cancelarTimers();
                         this.state.enemigos.forEach((e) => {
                             e.hp = 0;
                         });
@@ -295,7 +334,10 @@ export class SpireRoom extends Room<SpireState> {
                     }
                     break;
                 case "BUFF_TEST":
-                    jugador.energia += 5;
+                    jugador.energia = Math.min(
+                        CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA,
+                        jugador.energia + 5
+                    );
                     jugador.oro += 100;
                     jugador.estados.set("FUERZA", (jugador.estados.get("FUERZA") || 0) + 10);
                     break;

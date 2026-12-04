@@ -4,14 +4,14 @@ export const RELIQUIAS_ASESINO: IReliquiaData[] = [
     {
         id: "dinamita",
         nombre: "Dinamita",
-        descripcion: "Cada 3 cartas que juegues en un mismo turno, inflige 5 de daño a todos los enemigos.",
+        descripcion: "Cada 3 cartas que juegues en un mismo turno, inflige 7 de daño al enemigo.",
         icono: "reliquia_dinamita",
         clase: "asesino",
         calidad: "COMUN",
         enPoolRecompensa: true,
         trigger: "AL_JUGAR_CARTA",
         contadorConfig: { modo: "ACUMULAR_CARTAS", meta: 3, reiniciarCadaTurno: true },
-        efectos: [{ tipo: "DANIO", valor: 5, objetivo: "TODOS_ENEMIGOS", fuente: "RELIQUIA" }]
+        efectos: [{ tipo: "DANIO", valor: 7, objetivo: "TODOS_ENEMIGOS", fuente: "RELIQUIA" }]
     },
     {
         id: "kunai",

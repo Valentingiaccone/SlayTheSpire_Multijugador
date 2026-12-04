@@ -1,9 +1,11 @@
 import { Schema, type, MapSchema, ArraySchema } from "@colyseus/schema";
 import {
+    CONFIG_COMBATE_TRIVIA,
     FaseSala,
     PersonajeId,
     PERSONAJES_INFO,
     ECONOMIA_CONFIG,
+    SubfaseCombate,
     TipoAccionReliquiaPendiente,
     TipoSeleccionManoPendiente
 } from "../../../../assets/cliente/compartido/GameTypes";
@@ -14,6 +16,75 @@ import {
     IEfectoIntencionResuelto,
     TipoIntencion
 } from "../../../../assets/cliente/compartido/Enemigos";
+import {
+    CategoriaTrivia,
+    DificultadTrivia,
+    TipoPreguntaTrivia
+} from "../../../../assets/cliente/compartido/TriviaTypes";
+
+export class OpcionDefensaState extends Schema {
+    @type("string") id: string = "";
+    @type("string") texto: string = "";
+    @type("boolean") eliminada: boolean = false;
+}
+
+export class ResultadoProximidadJugadorState extends Schema {
+    @type("string") sessionId: string = "";
+    @type("boolean") respondio: boolean = false;
+    @type("number") respuestaNumero: number = 0;
+    @type("number") porcentaje: number = 0;
+    @type("number") danioCalculado: number = 0;
+}
+
+export class ResultadoDefensaJugadorState extends Schema {
+    @type("string") sessionId: string = "";
+    @type("boolean") respondio: boolean = false;
+    @type("string") opcionElegidaId: string = "";
+    @type("boolean") acerto: boolean = false;
+}
+
+export class TriviaCombateState extends Schema {
+    @type("string") preguntaId: string = "";
+    @type("string") tipo: "" | TipoPreguntaTrivia = "";
+    @type("string") categoria: "" | CategoriaTrivia = "";
+    @type("string") dificultad: "" | DificultadTrivia = "";
+    @type("string") enunciado: string = "";
+    @type("string") unidad: string = "";
+    @type([OpcionDefensaState]) opciones = new ArraySchema<OpcionDefensaState>();
+
+    @type("boolean") revelada: boolean = false;
+    @type("string") respuestaCorrectaTexto: string = "";
+    @type("number") respuestaCorrectaNumero: number = 0;
+    @type("number") margenTolerancia: number = 0;
+    @type("string") opcionCorrectaId: string = "";
+
+    @type({ map: ResultadoProximidadJugadorState })
+    resultadosProximidad = new MapSchema<ResultadoProximidadJugadorState>();
+
+    @type({ map: ResultadoDefensaJugadorState })
+    resultadosDefensa = new MapSchema<ResultadoDefensaJugadorState>();
+
+    /** Solo en memoria del servidor (sin @type): nunca se serializa ni envía al cliente antes de revelar */
+    opcionCorrectaInterna: string = "";
+
+    public limpiar(): void {
+        this.preguntaId = "";
+        this.tipo = "";
+        this.categoria = "";
+        this.dificultad = "";
+        this.enunciado = "";
+        this.unidad = "";
+        this.opciones.clear();
+        this.revelada = false;
+        this.respuestaCorrectaTexto = "";
+        this.respuestaCorrectaNumero = 0;
+        this.margenTolerancia = 0;
+        this.opcionCorrectaId = "";
+        this.resultadosProximidad.clear();
+        this.resultadosDefensa.clear();
+        this.opcionCorrectaInterna = "";
+    }
+}
 
 export class MapNodeState extends Schema {
     @type("string") id: string = "";
@@ -60,15 +131,17 @@ export class PlayerState extends Schema {
 
     @type("number") hp: number = 80;
     @type("number") hpMax: number = 80;
+    @type("number") danioBase: number = 20;
     @type("number") bloqueo: number = 0;
-    @type("number") energia: number = 3;
-    @type("number") energiaMax: number = 3;
+    @type("number") energia: number = CONFIG_COMBATE_TRIVIA.ENERGIA_INICIAL_COMBATE;
+    @type("number") energiaMax: number = CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA;
     @type("number") oro: number = ECONOMIA_CONFIG.ORO_INICIAL;
     @type("number") hpPerdidoCombate: number = 0;
     @type("number") ataquesJugadosTurno: number = 0;
     @type("number") cartasDescartadasTurno: number = 0;
 
     @type("boolean") turnoTerminado: boolean = false;
+    @type("boolean") respondioTrivia: boolean = false;
     @type("string") nodoVotadoId: string = "";
     @type("string") reliquiaCofreVotadaId: string = "";
 
@@ -116,6 +189,8 @@ export class PlayerState extends Schema {
     cartasJugadasTurno: number = 0;
     cartasJugadasCombate: number = 0;
     descartoEnTurno: boolean = false;
+    respuestaProximidadInterna: number | null = null;
+    respuestaDefensaInterna: string = "";
 
     colaAccionesReliquiaPendientes: {
         tipo: TipoAccionReliquiaPendiente;
@@ -134,8 +209,9 @@ export class PlayerState extends Schema {
         this.personajeId = personajeId;
         this.hpMax = info.hpMax;
         this.hp = info.hpMax;
+        this.danioBase = info.danioBase;
         this.energiaMax = info.energiaMax;
-        this.energia = info.energiaMax;
+        this.energia = CONFIG_COMBATE_TRIVIA.ENERGIA_INICIAL_COMBATE;
         this.oro = info.oroInicial ?? ECONOMIA_CONFIG.ORO_INICIAL;
         this.bloqueo = 0;
     }
@@ -143,6 +219,9 @@ export class PlayerState extends Schema {
 
 export class SpireState extends Schema {
     @type("string") faseActual: FaseSala = "LOBBY";
+    @type("string") subfaseCombate: SubfaseCombate = "FASE_CARTAS";
+    @type("number") tiempoRestanteSubfase: number = 0;
+    @type(TriviaCombateState) triviaCombate = new TriviaCombateState();
     @type("number") mapaActual: number = 1;
     @type("string") ambientacionActual: AmbientacionId = "BRAWL_STARS";
     @type("number") pisoActual: number = 1;

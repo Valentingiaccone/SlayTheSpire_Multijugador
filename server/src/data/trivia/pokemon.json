@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "pk_om_facil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el tipo elemental de Pikachu?",
+    "respuestaCorrecta": "Eléctrico",
+    "opcionesIncorrectas": [
+      "Fuego",
+      "Agua",
+      "Planta",
+      "Normal",
+      "Volador",
+      "Hada",
+      "Psíquico",
+      "Roca",
+      "Tierra"
+    ]
+  },
+  {
+    "id": "pk_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué objeto se utiliza principalmente para capturar Pokémon salvajes?",
+    "respuestaCorrecta": "Poké Ball",
+    "opcionesIncorrectas": [
+      "Poción",
+      "Antídoto",
+      "Baya Aranja",
+      "Piedra Trueno",
+      "Caramelo Raro",
+      "Revivir",
+      "Repelente",
+      "Cuerda Huida",
+      "Supercaña"
+    ]
+  },
+  {
+    "id": "pk_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el protagonista humano clásico del anime de Pokémon, originario de Pueblo Paleta?",
+    "respuestaCorrecta": "Ash Ketchum",
+    "opcionesIncorrectas": [
+      "Gary Oak",
+      "Brock",
+      "Tracey Sketchit",
+      "Goh",
+      "Paul",
+      "Alain",
+      "Max",
+      "Ritchie",
+      "Sawyer"
+    ]
+  },
+  {
+    "id": "pk_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el nombre del profesor Pokémon de la región de Kanto que entrega los iniciales a los nuevos entrenadores?",
+    "respuestaCorrecta": "Profesor Oak",
+    "opcionesIncorrectas": [
+      "Profesor Elm",
+      "Profesor Abedul",
+      "Profesor Serbal",
+      "Profesora Encina",
+      "Profesor Ciprés",
+      "Profesor Kukui",
+      "Profesora Magnolia",
+      "Profesora Albora",
+      "Profesor Turo"
+    ]
+  },
+  {
+    "id": "pk_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué Pokémon evoluciona Pikachu cuando se expone a una Piedra Trueno?",
+    "respuestaCorrecta": "Raichu",
+    "opcionesIncorrectas": [
+      "Pichu",
+      "Plusle",
+      "Minun",
+      "Pachirisu",
+      "Emolga",
+      "Dedenne",
+      "Jolteon",
+      "Electabuzz",
+      "Voltorb"
+    ]
+  },
+  {
+    "id": "pk_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál de los siguientes es el Pokémon inicial de tipo Fuego de la región de Kanto?",
+    "respuestaCorrecta": "Charmander",
+    "opcionesIncorrectas": [
+      "Bulbasaur",
+      "Squirtle",
+      "Cyndaquil",
+      "Torchic",
+      "Chimchar",
+      "Tepig",
+      "Fennekin",
+      "Litten",
+      "Fuecoco"
+    ]
+  },
+  {
+    "id": "pk_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la evolución final de Charmander?",
+    "respuestaCorrecta": "Charizard",
+    "opcionesIncorrectas": [
+      "Charmeleon",
+      "Blastoise",
+      "Venusaur",
+      "Dragonite",
+      "Typhlosion",
+      "Arcanine",
+      "Flareon",
+      "Magmar",
+      "Moltres"
+    ]
+  },
+  {
+    "id": "pk_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Contra cuál de estos tipos son supereficaces los ataques de tipo Agua?",
+    "respuestaCorrecta": "Fuego",
+    "opcionesIncorrectas": [
+      "Planta",
+      "Agua",
+      "Dragón",
+      "Eléctrico",
+      "Normal",
+      "Hielo",
+      "Bicho",
+      "Veneno",
+      "Fantasma"
+    ]
+  },
+  {
+    "id": "pk_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tipo de ataques son supereficaces contra un Pokémon de tipo Planta puro?",
+    "respuestaCorrecta": "Fuego",
+    "opcionesIncorrectas": [
+      "Agua",
+      "Planta",
+      "Eléctrico",
+      "Tierra",
+      "Roca",
+      "Normal",
+      "Lucha",
+      "Psíquico",
+      "Fantasma"
+    ]
+  },
+  {
+    "id": "pk_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el Pokémon parlante que integra el trío clásico del Equipo Rocket junto a Jessie y James en el anime?",
+    "respuestaCorrecta": "Meowth",
+    "opcionesIncorrectas": [
+      "Wobbuffet",
+      "Ekans",
+      "Koffing",
+      "Arbok",
+      "Weezing",
+      "Persian",
+      "Victreebel",
+      "Mimikyu",
+      "Psyduck"
+    ]
+  },
+  {
+    "id": "pk_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama la líder de gimnasio de Ciudad Celeste en Kanto, especialista en Pokémon de tipo Agua y compañera de viaje de Ash?",
+    "respuestaCorrecta": "Misty",
+    "opcionesIncorrectas": [
+      "Erika",
+      "Sabrina",
+      "May",
+      "Dawn",
+      "Serena",
+      "Iris",
+      "Lillie",
+      "Lorelei",
+      "Agatha"
+    ]
+  },
+  {
+    "id": "pk_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué poderoso Pokémon de tipo Agua y Volador evoluciona el débil Magikarp?",
+    "respuestaCorrecta": "Gyarados",
+    "opcionesIncorrectas": [
+      "Milotic",
+      "Lapras",
+      "Dragonite",
+      "Blastoise",
+      "Kingdra",
+      "Seaking",
+      "Golduck",
+      "Vaporeon",
+      "Tentacruel"
+    ]
+  },
+  {
+    "id": "pk_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la Poké Ball especial capaz de capturar a cualquier Pokémon salvaje sin fallar jamás?",
+    "respuestaCorrecta": "Master Ball",
+    "opcionesIncorrectas": [
+      "Super Ball",
+      "Ultra Ball",
+      "Safari Ball",
+      "Honor Ball",
+      "Ocaso Ball",
+      "Veloz Ball",
+      "Lujo Ball",
+      "Maya Ball",
+      "Buceo Ball"
+    ]
+  },
+  {
+    "id": "pk_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué famoso Pokémon de tipo Normal es capaz de evolucionar en ocho especies distintas, como Vaporeon, Jolteon o Flareon?",
+    "respuestaCorrecta": "Eevee",
+    "opcionesIncorrectas": [
+      "Ditto",
+      "Pikachu",
+      "Meowth",
+      "Tyrogue",
+      "Poliwhirl",
+      "Gloom",
+      "Slowpoke",
+      "Snorunt",
+      "Ralts"
+    ]
+  },
+  {
+    "id": "pk_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el enorme Pokémon dormilón que suele bloquear caminos en los juegos de Kanto y se despierta con la Poké Flauta?",
+    "respuestaCorrecta": "Snorlax",
+    "opcionesIncorrectas": [
+      "Slaking",
+      "Jigglypuff",
+      "Slowpoke",
+      "Munchlax",
+      "Lickitung",
+      "Gengar",
+      "Lapras",
+      "Wailord",
+      "Kangaskhan"
+    ]
+  },
+  {
+    "id": "pk_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué Pokémon rosado es célebre en el anime por cantar una canción que duerme a quienes lo escuchan y luego garabatearles el rostro?",
+    "respuestaCorrecta": "Jigglypuff",
+    "opcionesIncorrectas": [
+      "Clefairy",
+      "Chansey",
+      "Wigglytuff",
+      "Slowpoke",
+      "Mew",
+      "Ditto",
+      "Togepi",
+      "Audino",
+      "Skitty"
+    ]
+  },
+  {
+    "id": "pk_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el Pokémon legendario de tipo Psíquico creado genéticamente a partir del ADN de Mew?",
+    "respuestaCorrecta": "Mewtwo",
+    "opcionesIncorrectas": [
+      "Lugia",
+      "Arceus",
+      "Rayquaza",
+      "Deoxys",
+      "Celebi",
+      "Jirachi",
+      "Darkrai",
+      "Dialga",
+      "Articuno"
+    ]
+  },
+  {
+    "id": "pk_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el nombre del líder de gimnasio de Ciudad Plateada en Kanto, especialista en tipo Roca y compañero de viaje de Ash?",
+    "respuestaCorrecta": "Brock",
+    "opcionesIncorrectas": [
+      "Lt. Surge",
+      "Blaine",
+      "Koga",
+      "Giovanni",
+      "Bruno",
+      "Lance",
+      "Gary Oak",
+      "Erika",
+      "Sabrina"
+    ]
+  },
+  {
+    "id": "pk_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama la región donde transcurren los primeros videojuegos principales de la franquicia (Pokémon Rojo y Azul)?",
+    "respuestaCorrecta": "Kanto",
+    "opcionesIncorrectas": [
+      "Johto",
+      "Hoenn",
+      "Sinnoh",
+      "Teselia",
+      "Kalos",
+      "Alola",
+      "Galar",
+      "Paldea",
+      "Orre"
+    ]
+  },
+  {
+    "id": "pk_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el Pokémon inicial de tipo Agua de la región de Kanto?",
+    "respuestaCorrecta": "Squirtle",
+    "opcionesIncorrectas": [
+      "Bulbasaur",
+      "Charmander",
+      "Totodile",
+      "Mudkip",
+      "Piplup",
+      "Oshawott",
+      "Froakie",
+      "Popplio",
+      "Quaxly"
+    ]
+  },
+  {
+    "id": "pk_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama la enciclopedia electrónica que registra información sobre los Pokémon vistos y capturados?",
+    "respuestaCorrecta": "Pokédex",
+    "opcionesIncorrectas": [
+      "Pokégear",
+      "PokéNav",
+      "Poké Reloj",
+      "Poké Flauta",
+      "Buscapelea",
+      "Zahorí",
+      "Videomisor",
+      "Caña Vieja",
+      "Bicicleta"
+    ]
+  },
+  {
+    "id": "pk_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el edificio donde los entrenadores pueden curar gratuitamente a todos sus Pokémon?",
+    "respuestaCorrecta": "Centro Pokémon",
+    "opcionesIncorrectas": [
+      "Tienda Pokémon",
+      "Gimnasio Pokémon",
+      "Guardería Pokémon",
+      "Liga Pokémon",
+      "Zona Safari",
+      "Torre Pokémon",
+      "Museo de la Ciencia",
+      "Casino Azulona",
+      "Instituto Silph"
+    ]
+  },
+  {
+    "id": "pk_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llaman las enfermeras idénticas que atienden los Centros Pokémon en el anime?",
+    "respuestaCorrecta": "Enfermera Joy",
+    "opcionesIncorrectas": [
+      "Oficial Jenny",
+      "Delia Ketchum",
+      "Profesora Ivy",
+      "Jessie",
+      "Cassidy",
+      "Lorelei",
+      "Agatha",
+      "Erika",
+      "Sabrina"
+    ]
+  },
+  {
+    "id": "pk_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué Pokémon gelatinoso de color violeta es famoso por poder transformarse en casi cualquier otro Pokémon?",
+    "respuestaCorrecta": "Ditto",
+    "opcionesIncorrectas": [
+      "Mew",
+      "Zorua",
+      "Muk",
+      "Grimer",
+      "Gengar",
+      "Koffing",
+      "Gastly",
+      "Gulpin",
+      "Reuniclus"
+    ]
+  },
+  {
+    "id": "pk_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál de estos es el Pokémon inicial de tipo Planta de la región de Kanto?",
+    "respuestaCorrecta": "Bulbasaur",
+    "opcionesIncorrectas": [
+      "Charmander",
+      "Squirtle",
+      "Chikorita",
+      "Treecko",
+      "Turtwig",
+      "Snivy",
+      "Chespin",
+      "Rowlet",
+      "Sprigatito"
+    ]
+  },
+  {
+    "id": "pk_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el nombre de la evolución de tipo Fuego de Eevee?",
+    "respuestaCorrecta": "Flareon",
+    "opcionesIncorrectas": [
+      "Vaporeon",
+      "Jolteon",
+      "Espeon",
+      "Umbreon",
+      "Leafeon",
+      "Glaceon",
+      "Sylveon",
+      "Ninetales",
+      "Arcanine"
+    ]
+  },
+  {
+    "id": "pk_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál de los siguientes Pokémon es una de las tres aves legendarias de Kanto, asociada al tipo Hielo?",
+    "respuestaCorrecta": "Articuno",
+    "opcionesIncorrectas": [
+      "Zapdos",
+      "Moltres",
+      "Lugia",
+      "Ho-Oh",
+      "Pidgeot",
+      "Fearow",
+      "Delibird",
+      "Lapras",
+      "Suicune"
+    ]
+  },
+  {
+    "id": "pk_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué Pokémon de tipo Eléctrico de la primera generación, preevolución de Electrode, tiene el aspecto de una Poké Ball roja arriba y blanca abajo?",
+    "respuestaCorrecta": "Voltorb",
+    "opcionesIncorrectas": [
+      "Magnemite",
+      "Koffing",
+      "Gastly",
+      "Jigglypuff",
+      "Foongus",
+      "Geodude",
+      "Spheal",
+      "Solosis",
+      "Rowlet"
+    ]
+  },
+  {
+    "id": "pk_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tipo elemental es completamente inmune a los ataques de tipo Eléctrico?",
+    "respuestaCorrecta": "Tierra",
+    "opcionesIncorrectas": [
+      "Roca",
+      "Agua",
+      "Planta",
+      "Dragón",
+      "Eléctrico",
+      "Acero",
+      "Normal",
+      "Fantasma",
+      "Hielo"
+    ]
+  },
+  {
+    "id": "pk_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el nombre del rival clásico de Ash Ketchum en los primeros episodios del anime, nieto del Profesor Oak?",
+    "respuestaCorrecta": "Gary Oak",
+    "opcionesIncorrectas": [
+      "Paul",
+      "Ritchie",
+      "Barry",
+      "Drew",
+      "Trip",
+      "Alain",
+      "Gladion",
+      "Sawyer",
+      "Tracey Sketchit"
+    ]
+  },
+  {
+    "id": "pk_prox_facil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el número de Pikachu en la Pokédex Nacional?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 15,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos Pokémon puede llevar como máximo un entrenador en su equipo activo durante la aventura?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 4,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "pk_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos movimientos puede conocer como máximo un Pokémon al mismo tiempo?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "movimientos"
+  },
+  {
+    "id": "pk_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas medallas de gimnasio suele ser necesario reunir en una región clásica (como Kanto, Johto o Hoenn) para desafiar a la Liga Pokémon?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "medallas"
+  },
+  {
+    "id": "pk_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas especies de Pokémon existían originalmente en la primera generación (región de Kanto)?",
+    "respuestaCorrecta": 151,
+    "margenTolerancia": 40,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "pk_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el nivel máximo que puede alcanzar un Pokémon en los videojuegos principales?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 30,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el número de Bulbasaur en la Pokédex Nacional?",
+    "respuestaCorrecta": 1,
+    "margenTolerancia": 5,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el número de Mewtwo en la Pokédex Nacional?",
+    "respuestaCorrecta": 150,
+    "margenTolerancia": 35,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el número de Mew en la Pokédex Nacional?",
+    "respuestaCorrecta": 151,
+    "margenTolerancia": 35,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas evoluciones diferentes tiene Eevee en total actualmente?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "evoluciones"
+  },
+  {
+    "id": "pk_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos tipos elementales oficiales de especies Pokémon existen actualmente (desde la introducción del tipo Hada)?",
+    "respuestaCorrecta": 18,
+    "margenTolerancia": 6,
+    "unidad": "tipos"
+  },
+  {
+    "id": "pk_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué edad inicia oficialmente Ash Ketchum su viaje como entrenador Pokémon en el primer episodio del anime?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 5,
+    "unidad": "años"
+  },
+  {
+    "id": "pk_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos Pokémon iniciales diferentes ofrece el Profesor Oak a elegir en Pokémon Rojo y Azul?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "pk_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año salieron a la venta en Japón los primeros videojuegos de la franquicia (Pokémon Rojo y Verde para Game Boy)?",
+    "respuestaCorrecta": 1996,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué nivel evoluciona Magikarp en Gyarados?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 10,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas colas tiene el Pokémon de tipo Fuego Ninetales?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "colas"
+  },
+  {
+    "id": "pk_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas generaciones principales de videojuegos de Pokémon existen hasta Pokémon Escarlata y Púrpura?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "generaciones"
+  },
+  {
+    "id": "pk_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el número de Charmander en la Pokédex Nacional?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 6,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el número de Charizard en la Pokédex Nacional?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 6,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el número de Squirtle en la Pokédex Nacional?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 6,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos miembros conforman el Alto Mando (Elite Four) al que se enfrenta el jugador antes del Campeón en la Liga Pokémon?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "miembros"
+  },
+  {
+    "id": "pk_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas cabezas tiene el Pokémon Dodrio?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "cabezas"
+  },
+  {
+    "id": "pk_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué nivel evoluciona Charmander en Charmeleon?",
+    "respuestaCorrecta": 16,
+    "margenTolerancia": 8,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué nivel evoluciona Charmeleon en Charizard?",
+    "respuestaCorrecta": 36,
+    "margenTolerancia": 12,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó mundialmente el popular juego móvil Pokémon GO?",
+    "respuestaCorrecta": 2016,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos tipos elementales como máximo puede tener simultáneamente una especie de Pokémon?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "tipos"
+  },
+  {
+    "id": "pk_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de salud (PS) restaura una Poción común a un Pokémon?",
+    "respuestaCorrecta": 20,
+    "margenTolerancia": 10,
+    "unidad": "PS"
+  },
+  {
+    "id": "pk_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó en Japón la serie original del anime de Pokémon?",
+    "respuestaCorrecta": 1997,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos cuerpos de Diglett aparecen unidos formando un Dugtrio?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "cuerpos"
+  },
+  {
+    "id": "pk_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el número de Eevee en la Pokédex Nacional?",
+    "respuestaCorrecta": 133,
+    "margenTolerancia": 35,
+    "unidad": "número"
+  },
+  {
+    "id": "om_normal_pokemon_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué Pokémon evoluciona directamente Torchic?",
+    "respuestaCorrecta": "Combusken",
+    "opcionesIncorrectas": [
+      "Blaziken",
+      "Charmeleon",
+      "Quilava",
+      "Monferno",
+      "Pignite",
+      "Braixen",
+      "Torracat",
+      "Raboot",
+      "Crocalor"
+    ]
+  },
+  {
+    "id": "pk_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la nueva región principal introducida en Pokémon Oro, Plata y Cristal?",
+    "respuestaCorrecta": "Johto",
+    "opcionesIncorrectas": [
+      "Kanto",
+      "Hoenn",
+      "Sinnoh",
+      "Teselia",
+      "Kalos",
+      "Alola",
+      "Galar",
+      "Paldea",
+      "Hisui"
+    ]
+  },
+  {
+    "id": "pk_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tipo elemental es completamente inmune a los ataques de tipo Dragón?",
+    "respuestaCorrecta": "Hada",
+    "opcionesIncorrectas": [
+      "Acero",
+      "Hielo",
+      "Dragón",
+      "Siniestro",
+      "Fantasma",
+      "Psíquico",
+      "Roca",
+      "Veneno",
+      "Normal"
+    ]
+  },
+  {
+    "id": "pk_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tipo elemental es completamente inmune a los ataques de tipo Psíquico?",
+    "respuestaCorrecta": "Siniestro",
+    "opcionesIncorrectas": [
+      "Fantasma",
+      "Bicho",
+      "Acero",
+      "Psíquico",
+      "Veneno",
+      "Normal",
+      "Hada",
+      "Lucha",
+      "Tierra"
+    ]
+  },
+  {
+    "id": "pk_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tipo elemental es completamente inmune a los ataques de tipo Normal y de tipo Lucha?",
+    "respuestaCorrecta": "Fantasma",
+    "opcionesIncorrectas": [
+      "Roca",
+      "Acero",
+      "Siniestro",
+      "Psíquico",
+      "Hada",
+      "Volador",
+      "Veneno",
+      "Dragón",
+      "Hielo"
+    ]
+  },
+  {
+    "id": "pk_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Contra cuál de estos tipos elementales son supereficaces los ataques de tipo Hielo?",
+    "respuestaCorrecta": "Dragón",
+    "opcionesIncorrectas": [
+      "Fuego",
+      "Agua",
+      "Hielo",
+      "Acero",
+      "Eléctrico",
+      "Lucha",
+      "Psíquico",
+      "Fantasma",
+      "Hada"
+    ]
+  },
+  {
+    "id": "pk_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el nombre de la evolución de tipo Siniestro de Eevee?",
+    "respuestaCorrecta": "Umbreon",
+    "opcionesIncorrectas": [
+      "Espeon",
+      "Sylveon",
+      "Glaceon",
+      "Leafeon",
+      "Vaporeon",
+      "Jolteon",
+      "Flareon",
+      "Absol",
+      "Houndoom"
+    ]
+  },
+  {
+    "id": "pk_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el nombre de la evolución de tipo Hada de Eevee?",
+    "respuestaCorrecta": "Sylveon",
+    "opcionesIncorrectas": [
+      "Espeon",
+      "Umbreon",
+      "Glaceon",
+      "Leafeon",
+      "Vaporeon",
+      "Jolteon",
+      "Flareon",
+      "Gardevoir",
+      "Togekiss"
+    ]
+  },
+  {
+    "id": "pk_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué Pokémon evoluciona Haunter al ser intercambiado con otro entrenador?",
+    "respuestaCorrecta": "Gengar",
+    "opcionesIncorrectas": [
+      "Gastly",
+      "Alakazam",
+      "Machamp",
+      "Golem",
+      "Dusknoir",
+      "Mismagius",
+      "Banette",
+      "Chandelure",
+      "Spiritomb"
+    ]
+  },
+  {
+    "id": "pk_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué Pokémon evoluciona Staryu al exponerlo a una Piedra Agua?",
+    "respuestaCorrecta": "Starmie",
+    "opcionesIncorrectas": [
+      "Vaporeon",
+      "Poliwrath",
+      "Cloyster",
+      "Ludicolo",
+      "Milotic",
+      "Lapras",
+      "Golduck",
+      "Tentacruel",
+      "Lanturn"
+    ]
+  },
+  {
+    "id": "pk_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Pokémon legendario de tipo Dragón y Volador completa el trío climático de Hoenn junto a Groudon y Kyogre?",
+    "respuestaCorrecta": "Rayquaza",
+    "opcionesIncorrectas": [
+      "Latios",
+      "Latias",
+      "Salamence",
+      "Deoxys",
+      "Jirachi",
+      "Giratina",
+      "Lugia",
+      "Ho-Oh",
+      "Zygarde"
+    ]
+  },
+  {
+    "id": "pk_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el Pokémon legendario de Sinnoh conocido por gobernar el tiempo y aparecer en la portada de Pokémon Diamante?",
+    "respuestaCorrecta": "Dialga",
+    "opcionesIncorrectas": [
+      "Palkia",
+      "Giratina",
+      "Arceus",
+      "Darkrai",
+      "Cresselia",
+      "Heatran",
+      "Regigigas",
+      "Uxie",
+      "Azelf"
+    ]
+  },
+  {
+    "id": "pk_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Pokémon legendario aparece en la portada de Pokémon Plata y es considerado el guardián de los mares?",
+    "respuestaCorrecta": "Lugia",
+    "opcionesIncorrectas": [
+      "Ho-Oh",
+      "Suicune",
+      "Kyogre",
+      "Celebi",
+      "Articuno",
+      "Zapdos",
+      "Moltres",
+      "Manaphy",
+      "Raikou"
+    ]
+  },
+  {
+    "id": "pk_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el Pokémon insignia de tipo Dragón y Tierra de la Campeona de Sinnoh, Cintia (Cynthia)?",
+    "respuestaCorrecta": "Garchomp",
+    "opcionesIncorrectas": [
+      "Dragonite",
+      "Salamence",
+      "Tyranitar",
+      "Metagross",
+      "Hydreigon",
+      "Goodra",
+      "Kommo-o",
+      "Dragapult",
+      "Flygon"
+    ]
+  },
+  {
+    "id": "pk_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el especialista en Pokémon de tipo Dragón que actúa como Campeón de la Liga en Pokémon Oro, Plata y Cristal?",
+    "respuestaCorrecta": "Lance",
+    "opcionesIncorrectas": [
+      "Bruno",
+      "Koga",
+      "Giovanni",
+      "Blaine",
+      "Lt. Surge",
+      "Brock",
+      "Lorelei",
+      "Agatha",
+      "Sabrina"
+    ]
+  },
+  {
+    "id": "pk_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el Pokémon inicial de tipo Agua de la región de Hoenn?",
+    "respuestaCorrecta": "Mudkip",
+    "opcionesIncorrectas": [
+      "Totodile",
+      "Piplup",
+      "Oshawott",
+      "Froakie",
+      "Popplio",
+      "Sobble",
+      "Quaxly",
+      "Squirtle",
+      "Treecko"
+    ]
+  },
+  {
+    "id": "pk_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el Pokémon inicial de tipo Planta de la región de Sinnoh?",
+    "respuestaCorrecta": "Turtwig",
+    "opcionesIncorrectas": [
+      "Chikorita",
+      "Treecko",
+      "Snivy",
+      "Chespin",
+      "Rowlet",
+      "Grookey",
+      "Sprigatito",
+      "Bulbasaur",
+      "Piplup"
+    ]
+  },
+  {
+    "id": "pk_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la evolución final de Froakie, el Pokémon inicial de tipo Agua de la región de Kalos?",
+    "respuestaCorrecta": "Greninja",
+    "opcionesIncorrectas": [
+      "Frogadier",
+      "Chesnaught",
+      "Delphox",
+      "Samurott",
+      "Empoleon",
+      "Swampert",
+      "Feraligatr",
+      "Primarina",
+      "Inteleon"
+    ]
+  },
+  {
+    "id": "pk_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la región en la que transcurren los videojuegos Pokémon Diamante, Perla y Platino?",
+    "respuestaCorrecta": "Sinnoh",
+    "opcionesIncorrectas": [
+      "Kanto",
+      "Johto",
+      "Hoenn",
+      "Teselia",
+      "Kalos",
+      "Alola",
+      "Galar",
+      "Paldea",
+      "Almia"
+    ]
+  },
+  {
+    "id": "pk_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué región se introdujo por primera vez la mecánica de la Megaevolución?",
+    "respuestaCorrecta": "Kalos",
+    "opcionesIncorrectas": [
+      "Kanto",
+      "Johto",
+      "Hoenn",
+      "Sinnoh",
+      "Teselia",
+      "Alola",
+      "Galar",
+      "Paldea",
+      "Hisui"
+    ]
+  },
+  {
+    "id": "pk_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la región inspirada en la península ibérica donde transcurren Pokémon Escarlata y Púrpura y se introdujo la Teracristalización?",
+    "respuestaCorrecta": "Paldea",
+    "opcionesIncorrectas": [
+      "Galar",
+      "Alola",
+      "Kalos",
+      "Teselia",
+      "Sinnoh",
+      "Hoenn",
+      "Johto",
+      "Kanto",
+      "Hisui"
+    ]
+  },
+  {
+    "id": "pk_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el jefe del Equipo Rocket y octavo líder de gimnasio de Kanto en los videojuegos originales?",
+    "respuestaCorrecta": "Giovanni",
+    "opcionesIncorrectas": [
+      "Jessie",
+      "James",
+      "Blaine",
+      "Koga",
+      "Lt. Surge",
+      "Bruno",
+      "Lance",
+      "Brock",
+      "Sabrina"
+    ]
+  },
+  {
+    "id": "pk_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Pokémon prehistórico de tipo Roca y Agua se revive a partir del Fósil Hélix en Pokémon Rojo y Azul?",
+    "respuestaCorrecta": "Omanyte",
+    "opcionesIncorrectas": [
+      "Kabuto",
+      "Aerodactyl",
+      "Anorith",
+      "Lileep",
+      "Cranidos",
+      "Shieldon",
+      "Tirtouga",
+      "Archen",
+      "Tyrunt"
+    ]
+  },
+  {
+    "id": "pk_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la preevolución bebé de Pikachu introducida en la segunda generación?",
+    "respuestaCorrecta": "Pichu",
+    "opcionesIncorrectas": [
+      "Raichu",
+      "Cleffa",
+      "Igglybuff",
+      "Togepi",
+      "Elekid",
+      "Plusle",
+      "Minun",
+      "Dedenne",
+      "Morpeko"
+    ]
+  },
+  {
+    "id": "pk_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál de las tres bestias legendarias de Johto es de tipo Agua y protagoniza la portada de Pokémon Cristal?",
+    "respuestaCorrecta": "Suicune",
+    "opcionesIncorrectas": [
+      "Raikou",
+      "Entei",
+      "Lugia",
+      "Ho-Oh",
+      "Celebi",
+      "Kyogre",
+      "Articuno",
+      "Vaporeon",
+      "Lapras"
+    ]
+  },
+  {
+    "id": "pk_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué objeto evolutivo es necesario para hacer evolucionar a Clefairy en Clefable y a Jigglypuff en Wigglytuff?",
+    "respuestaCorrecta": "Piedra Lunar",
+    "opcionesIncorrectas": [
+      "Piedra Solar",
+      "Piedra Trueno",
+      "Piedra Fuego",
+      "Piedra Agua",
+      "Piedra Hoja",
+      "Piedra Día",
+      "Piedra Noche",
+      "Piedra Alba",
+      "Piedra Hielo"
+    ]
+  },
+  {
+    "id": "pk_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el célebre movimiento inofensivo que aprende Magikarp desde el principio y que por sí solo no produce ningún efecto en combate?",
+    "respuestaCorrecta": "Salpicadura",
+    "opcionesIncorrectas": [
+      "Placaje",
+      "Pistola Agua",
+      "Surf",
+      "Gruñido",
+      "Látigo",
+      "Bostezo",
+      "Rizo Defensa",
+      "Mordisco",
+      "Burbuja"
+    ]
+  },
+  {
+    "id": "pk_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Pokémon singular de la cuarta generación es conocido en la mitología de Sinnoh como el creador del universo Pokémon?",
+    "respuestaCorrecta": "Arceus",
+    "opcionesIncorrectas": [
+      "Mew",
+      "Dialga",
+      "Palkia",
+      "Giratina",
+      "Darkrai",
+      "Regigigas",
+      "Eternatus",
+      "Necrozma",
+      "Hoopa"
+    ]
+  },
+  {
+    "id": "pk_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué habilidad clásica, introducida en la tercera generación y poseída por Pokémon como Flygon o Weezing, otorga inmunidad a los movimientos de tipo Tierra?",
+    "respuestaCorrecta": "Levitación",
+    "opcionesIncorrectas": [
+      "Intimidación",
+      "Absorbe Agua",
+      "Absorbe Fuego",
+      "Absorbe Electricidad",
+      "Robustez",
+      "Clorofila",
+      "Nado Rápido",
+      "Pararrayos",
+      "Cuerpo Puro"
+    ]
+  },
+  {
+    "id": "pk_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué región principal ganó Ash Ketchum por primera vez una Liga Pokémon oficial en el anime?",
+    "respuestaCorrecta": "Alola",
+    "opcionesIncorrectas": [
+      "Kanto",
+      "Johto",
+      "Hoenn",
+      "Sinnoh",
+      "Teselia",
+      "Kalos",
+      "Galar",
+      "Paldea",
+      "Hisui"
+    ]
+  },
+  {
+    "id": "pk_prox_normal_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas especies nuevas de Pokémon se introdujeron en la segunda generación (región de Johto)?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 35,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "pk_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas especies nuevas de Pokémon se introdujeron en la tercera generación (región de Hoenn)?",
+    "respuestaCorrecta": 135,
+    "margenTolerancia": 40,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "pk_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzaron originalmente en Japón Pokémon Oro y Plata para Game Boy Color?",
+    "respuestaCorrecta": 1999,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzaron originalmente en Japón Pokémon Rubí y Zafiro para Game Boy Advance?",
+    "respuestaCorrecta": 2002,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzaron mundialmente Pokémon X e Y para Nintendo 3DS?",
+    "respuestaCorrecta": 2013,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzaron mundialmente Pokémon Espada y Escudo para Nintendo Switch?",
+    "respuestaCorrecta": 2019,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzaron mundialmente Pokémon Escarlata y Púrpura para Nintendo Switch?",
+    "respuestaCorrecta": 2022,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número de Snorlax en la Pokédex Nacional?",
+    "respuestaCorrecta": 143,
+    "margenTolerancia": 35,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número de Gengar en la Pokédex Nacional?",
+    "respuestaCorrecta": 94,
+    "margenTolerancia": 30,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número de Gyarados en la Pokédex Nacional?",
+    "respuestaCorrecta": 130,
+    "margenTolerancia": 35,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número de Dragonite en la Pokédex Nacional?",
+    "respuestaCorrecta": 149,
+    "margenTolerancia": 35,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número de Lucario en la Pokédex Nacional?",
+    "respuestaCorrecta": 448,
+    "margenTolerancia": 120,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número de Arceus en la Pokédex Nacional?",
+    "respuestaCorrecta": 493,
+    "margenTolerancia": 120,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué nivel evoluciona Caterpie en Metapod?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 5,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué nivel evoluciona Metapod en Butterfree?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 6,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué nivel evoluciona Dragonair en Dragonite?",
+    "respuestaCorrecta": 55,
+    "margenTolerancia": 15,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué nivel evoluciona Ivysaur en Venusaur?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 10,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas medallas de gimnasio en total se pueden obtener en Pokémon Oro, Plata y Cristal sumando Johto y Kanto?",
+    "respuestaCorrecta": 16,
+    "margenTolerancia": 5,
+    "unidad": "medallas"
+  },
+  {
+    "id": "pk_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuánto cuesta comprar una Poké Ball común en una Tienda Pokémon en los videojuegos principales?",
+    "respuestaCorrecta": 200,
+    "margenTolerancia": 100,
+    "unidad": "Pokédólares"
+  },
+  {
+    "id": "pk_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas formas distintas de Unown existen en total (incluyendo las 26 letras del alfabeto latino y los dos signos de puntuación)?",
+    "respuestaCorrecta": 28,
+    "margenTolerancia": 10,
+    "unidad": "formas"
+  },
+  {
+    "id": "pk_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la potencia base del clásico movimiento Hiperrayo (Hyper Beam) en los videojuegos principales?",
+    "respuestaCorrecta": 150,
+    "margenTolerancia": 40,
+    "unidad": "de potencia"
+  },
+  {
+    "id": "pk_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la potencia base del movimiento Terremoto (Earthquake) en los videojuegos principales?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 30,
+    "unidad": "de potencia"
+  },
+  {
+    "id": "pk_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la potencia base del movimiento Psíquico (Psychic) en los videojuegos principales?",
+    "respuestaCorrecta": 90,
+    "margenTolerancia": 30,
+    "unidad": "de potencia"
+  },
+  {
+    "id": "pk_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la suma total de estadísticas base (BST) de los Pokémon 'pseudolegendarios' clásicos como Dragonite, Tyranitar, Salamence o Garchomp?",
+    "respuestaCorrecta": 600,
+    "margenTolerancia": 120,
+    "unidad": "puntos"
+  },
+  {
+    "id": "pk_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos tipos elementales existían en la primera generación (Pokémon Rojo, Azul y Amarillo) antes de que se añadieran Acero, Siniestro y Hada?",
+    "respuestaCorrecta": 15,
+    "margenTolerancia": 5,
+    "unidad": "tipos"
+  },
+  {
+    "id": "pk_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó en Japón la primera película animada de Pokémon (Mewtwo contraataca / Pokémon: The First Movie)?",
+    "respuestaCorrecta": 1998,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas especies de Pokémon existían en total en la Pokédex Nacional al finalizar la segunda generación (con Celebi)?",
+    "respuestaCorrecta": 251,
+    "margenTolerancia": 60,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "pk_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué nivel se ajustan los Pokémon en el formato estándar oficial de combates competitivos (VGC)?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 20,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas Poké Balls normales hay que comprar juntas en una tienda (desde la tercera generación en adelante) para recibir una Honor Ball (Premier Ball) de regalo?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 5,
+    "unidad": "Poké Balls"
+  },
+  {
+    "id": "pk_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el número de Lugia en la Pokédex Nacional?",
+    "respuestaCorrecta": 249,
+    "margenTolerancia": 50,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_om_dificil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon de tipo Acero y Fantasma de la sexta generación alterna entre Forma Filo y Forma Escudo mediante su habilidad exclusiva Cambio Táctico (Stance Change)?",
+    "respuestaCorrecta": "Aegislash",
+    "opcionesIncorrectas": [
+      "Doublade",
+      "Honedge",
+      "Bisharp",
+      "Kingambit",
+      "Gholdengo",
+      "Zacian",
+      "Zamazenta",
+      "Escavalier",
+      "Kartana"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon legendario introducido en la octava generación ostenta la estadística base de Velocidad más alta de la franquicia, con 200 puntos?",
+    "respuestaCorrecta": "Regieleki",
+    "opcionesIncorrectas": [
+      "Deoxys",
+      "Ninjask",
+      "Pheromosa",
+      "Electrode",
+      "Zeraora",
+      "Dragapult",
+      "Jolteon",
+      "Tapu Koko",
+      "Calyrex"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon de tipo Bicho y Roca de la segunda generación posee las estadísticas base de Defensa y Defensa Especial más altas entre los Pokémon obtenibles (230 en cada una)?",
+    "respuestaCorrecta": "Shuckle",
+    "opcionesIncorrectas": [
+      "Steelix",
+      "Aggron",
+      "Regirock",
+      "Regice",
+      "Registeel",
+      "Bastiodon",
+      "Forretress",
+      "Toxapex",
+      "Avalugg"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon de tipo Bicho y Fantasma posee siempre un máximo de 1 PS y la habilidad exclusiva Superguarda (Wonder Guard)?",
+    "respuestaCorrecta": "Shedinja",
+    "opcionesIncorrectas": [
+      "Ninjask",
+      "Nincada",
+      "Sableye",
+      "Spiritomb",
+      "Mimikyu",
+      "Duskull",
+      "Yamask",
+      "Yanmega",
+      "Accelgor"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon de la sexta generación requiere girar físicamente la consola boca abajo al subir de nivel a partir del nivel 30 para evolucionar?",
+    "respuestaCorrecta": "Inkay",
+    "opcionesIncorrectas": [
+      "Espurr",
+      "Honedge",
+      "Binacle",
+      "Skrelp",
+      "Phantump",
+      "Pumpkaboo",
+      "Swirlix",
+      "Spritzee",
+      "Bergmite"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué condición de estadísticas debe cumplirse al alcanzar el nivel 20 para que Tyrogue evolucione específicamente en Hitmontop?",
+    "respuestaCorrecta": "Ataque igual a Defensa",
+    "opcionesIncorrectas": [
+      "Ataque mayor que Defensa",
+      "Defensa mayor que Ataque",
+      "Velocidad mayor que Ataque",
+      "PS mayores que Defensa",
+      "Ataque Especial mayor que Defensa Especial",
+      "Defensa Especial mayor que Ataque Especial",
+      "Velocidad igual a Ataque",
+      "Amistad al máximo durante el día",
+      "Amistad al máximo durante la noche"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué dos tipos dejó de ser resistente el tipo Acero a partir de la sexta generación (Pokémon X e Y)?",
+    "respuestaCorrecta": "Fantasma y Siniestro",
+    "opcionesIncorrectas": [
+      "Fuego y Lucha",
+      "Agua y Eléctrico",
+      "Dragón y Hada",
+      "Psíquico y Bicho",
+      "Roca y Tierra",
+      "Veneno y Planta",
+      "Hielo y Volador",
+      "Normal y Dragón",
+      "Siniestro y Psíquico"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "Según declaraciones de Ken Sugimori y el índice interno de Pokémon Rojo y Verde, ¿cuál fue el primer Pokémon diseñado en la historia de la franquicia?",
+    "respuestaCorrecta": "Rhydon",
+    "opcionesIncorrectas": [
+      "Bulbasaur",
+      "Pikachu",
+      "Mew",
+      "Clefairy",
+      "Gengar",
+      "Lapras",
+      "Arceus",
+      "Charmander",
+      "Poliwhirl"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se conoce popularmente al célebre Pokémon glitch de la primera generación que aparece en la costa este de Isla Canela y multiplica el sexto objeto de la mochila?",
+    "respuestaCorrecta": "MissingNo.",
+    "opcionesIncorrectas": [
+      "Bad Egg",
+      "Decamark",
+      "Pikablu",
+      "Mewthree",
+      "Porygon-Z",
+      "Código Cero",
+      "Shadow Lugia",
+      "Rotom",
+      "Unown"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el diseñador de videojuegos japonés, fundador de Game Freak y creador original de Pokémon, cuya afición infantil por coleccionar insectos inspiró la franquicia?",
+    "respuestaCorrecta": "Satoshi Tajiri",
+    "opcionesIncorrectas": [
+      "Ken Sugimori",
+      "Junichi Masuda",
+      "Shigeru Miyamoto",
+      "Tsunekazu Ishihara",
+      "Shigeki Morimoto",
+      "Hideo Kojima",
+      "Masahiro Sakurai",
+      "Satoru Iwata",
+      "Eiji Aonuma"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué programador de Game Freak introdujo en secreto a Mew en el código de Pokémon Rojo y Verde poco antes del lanzamiento, aprovechando espacio libre tras quitar las herramientas de depuración?",
+    "respuestaCorrecta": "Shigeki Morimoto",
+    "opcionesIncorrectas": [
+      "Satoshi Tajiri",
+      "Ken Sugimori",
+      "Junichi Masuda",
+      "Tsunekazu Ishihara",
+      "Satoru Iwata",
+      "Shigeru Miyamoto",
+      "James Turner",
+      "Shigeru Ohmori",
+      "Takao Unno"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué miembro histórico de Game Freak compuso la banda sonora original de Pokémon Rojo y Verde (incluidos los temas de Pueblo Lavanda y el combate contra campeones)?",
+    "respuestaCorrecta": "Junichi Masuda",
+    "opcionesIncorrectas": [
+      "Koji Kondo",
+      "Nobuo Uematsu",
+      "Satoshi Tajiri",
+      "Ken Sugimori",
+      "Shigeki Morimoto",
+      "Yoko Shimomura",
+      "Yasunori Mitsuda",
+      "Go Ichinose",
+      "Toby Fox"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el único tipo elemental frente al cual el tipo Hielo tiene resistencia (recibe la mitad de daño)?",
+    "respuestaCorrecta": "Hielo",
+    "opcionesIncorrectas": [
+      "Agua",
+      "Planta",
+      "Volador",
+      "Dragón",
+      "Tierra",
+      "Normal",
+      "Hada",
+      "Bicho",
+      "Eléctrico"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué dos tipos elementales resisten (reciben la mitad de daño de) los ataques de tipo Normal?",
+    "respuestaCorrecta": "Roca y Acero",
+    "opcionesIncorrectas": [
+      "Roca y Tierra",
+      "Acero y Fantasma",
+      "Roca y Fantasma",
+      "Lucha y Acero",
+      "Hielo y Roca",
+      "Tierra y Acero",
+      "Siniestro y Fantasma",
+      "Dragón y Acero",
+      "Veneno y Roca"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon de tipo Normal de la segunda generación puede aprender permanentemente casi cualquier movimiento del juego gracias a su ataque característico Esquema (Sketch)?",
+    "respuestaCorrecta": "Smeargle",
+    "opcionesIncorrectas": [
+      "Ditto",
+      "Mew",
+      "Kecleon",
+      "Chatot",
+      "Spinda",
+      "Delibird",
+      "Dunsparce",
+      "Girafarig",
+      "Stantler"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon de la tercera generación evoluciona de Feebas al subir de nivel tras maximizar su estadística de Belleza (o al intercambiarlo equipado con Escama Bella)?",
+    "respuestaCorrecta": "Milotic",
+    "opcionesIncorrectas": [
+      "Gyarados",
+      "Gorebyss",
+      "Huntail",
+      "Kingdra",
+      "Relicanth",
+      "Luvdisc",
+      "Walrein",
+      "Wailord",
+      "Sharpedo"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon legendario de la cuarta generación ve reducidos a la mitad su Ataque y su Velocidad durante los primeros cinco turnos en combate debido a su habilidad Inicio Lento (Slow Start)?",
+    "respuestaCorrecta": "Regigigas",
+    "opcionesIncorrectas": [
+      "Slaking",
+      "Archeops",
+      "Golisopod",
+      "Regirock",
+      "Regice",
+      "Registeel",
+      "Heatran",
+      "Giratina",
+      "Cresselia"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon de tipo Siniestro y Dragón de la quinta generación tiene el nivel de evolución natural más alto de la franquicia, evolucionando desde Zweilous al nivel 64?",
+    "respuestaCorrecta": "Hydreigon",
+    "opcionesIncorrectas": [
+      "Volcarona",
+      "Tyranitar",
+      "Dragonite",
+      "Garchomp",
+      "Dragapult",
+      "Baxcalibur",
+      "Kommo-o",
+      "Haxorus",
+      "Goodra"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon introducido en la séptima generación posee en su Forma Individual la suma de estadísticas base (BST) más baja de toda la franquicia, con solo 175 puntos?",
+    "respuestaCorrecta": "Wishiwashi",
+    "opcionesIncorrectas": [
+      "Sunkern",
+      "Blipbug",
+      "Snom",
+      "Magikarp",
+      "Feebas",
+      "Caterpie",
+      "Wurmple",
+      "Azurill",
+      "Rellor"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon protagonizó el polémico episodio 38 del anime emitido en Japón en 1997, retirado permanentemente por provocar convulsiones fotosensibles con destellos rojos y azules?",
+    "respuestaCorrecta": "Porygon",
+    "opcionesIncorrectas": [
+      "Jynx",
+      "Kadabra",
+      "Electrode",
+      "Magnemite",
+      "Rotom",
+      "MissingNo.",
+      "Gengar",
+      "Hypno",
+      "Starmie"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál de estos Pokémon evoluciona únicamente si el ejemplar capturado es hembra, transformándose en Vespiquen al nivel 21?",
+    "respuestaCorrecta": "Combee",
+    "opcionesIncorrectas": [
+      "Salandit",
+      "Snorunt",
+      "Burmy",
+      "Ralts",
+      "Espurr",
+      "Nidoran",
+      "Kirlia",
+      "Litleo",
+      "Frillish"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el antiguo nombre histórico de la región de Sinnoh donde se ambienta Leyendas Pokémon: Arceus?",
+    "respuestaCorrecta": "Hisui",
+    "opcionesIncorrectas": [
+      "Orre",
+      "Almia",
+      "Oblivia",
+      "Fiore",
+      "Ransei",
+      "Pasio",
+      "Kitakami",
+      "Paldea",
+      "Sevii"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon fósil de tipo Roca y Planta se revive a partir del Fósil Raíz en la tercera generación?",
+    "respuestaCorrecta": "Lileep",
+    "opcionesIncorrectas": [
+      "Anorith",
+      "Kabuto",
+      "Omanyte",
+      "Cranidos",
+      "Shieldon",
+      "Archen",
+      "Tirtouga",
+      "Amaura",
+      "Tyrunt"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué pareja de videojuegos principales debutó la primera profesora Pokémon mujer encargada de entregar los iniciales (la Profesora Encina / Juniper)?",
+    "respuestaCorrecta": "Pokémon Negro y Blanco",
+    "opcionesIncorrectas": [
+      "Pokémon Oro y Plata",
+      "Pokémon Rubí y Zafiro",
+      "Pokémon Diamante y Perla",
+      "Pokémon X e Y",
+      "Pokémon Sol y Luna",
+      "Pokémon Espada y Escudo",
+      "Pokémon Escarlata y Púrpura",
+      "Pokémon Rojo y Azul",
+      "Pokémon Rojo Fuego y Verde Hoja"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "Sin contar formas regionales posteriores, ¿cuál es la primera especie de tipo Siniestro que aparece en orden numérico en la Pokédex Nacional (n.º 197)?",
+    "respuestaCorrecta": "Umbreon",
+    "opcionesIncorrectas": [
+      "Murkrow",
+      "Sneasel",
+      "Houndour",
+      "Tyranitar",
+      "Absol",
+      "Poochyena",
+      "Mightyena",
+      "Sableye",
+      "Darkrai"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon de la primera generación fue originalmente de tipo Eléctrico puro y pasó a ser el primero de tipo Acero en la Pokédex Nacional al añadirse ese tipo en la segunda generación?",
+    "respuestaCorrecta": "Magnemite",
+    "opcionesIncorrectas": [
+      "Steelix",
+      "Scizor",
+      "Skarmory",
+      "Forretress",
+      "Voltorb",
+      "Electabuzz",
+      "Porygon",
+      "Onix",
+      "Aron"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon legendario cambia a su Forma Origen cuando lleva equipada la Griseosfera (Griseous Orb) o la Gran Griseosfera?",
+    "respuestaCorrecta": "Giratina",
+    "opcionesIncorrectas": [
+      "Dialga",
+      "Palkia",
+      "Arceus",
+      "Shaymin",
+      "Darkrai",
+      "Deoxys",
+      "Kyurem",
+      "Hoopa",
+      "Zygarde"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon legendario de tipo Veneno y Dragón es el causante original del fenómeno Dinamax en la región de Galar?",
+    "respuestaCorrecta": "Eternatus",
+    "opcionesIncorrectas": [
+      "Zacian",
+      "Zamazenta",
+      "Calyrex",
+      "Necrozma",
+      "Zygarde",
+      "Kyurem",
+      "Giratina",
+      "Regidrago",
+      "Terapagos"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "Antes de que Pikachu fuera elegido definitivamente, ¿qué Pokémon estuvo planeado inicialmente como la mascota y compañero principal del protagonista en el anime y el manga original?",
+    "respuestaCorrecta": "Clefairy",
+    "opcionesIncorrectas": [
+      "Poliwhirl",
+      "Eevee",
+      "Jigglypuff",
+      "Meowth",
+      "Charmander",
+      "Snorlax",
+      "Psyduck",
+      "Togepi",
+      "Rhydon"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Pokémon singular introducido en la sexta generación destaca por ser el primero (y único hasta la novena generación) con la combinación elemental de Fuego y Agua?",
+    "respuestaCorrecta": "Volcanion",
+    "opcionesIncorrectas": [
+      "Hoopa",
+      "Diancie",
+      "Magearna",
+      "Marshadow",
+      "Victini",
+      "Keldeo",
+      "Heatran",
+      "Manaphy",
+      "Zeraora"
+    ]
+  },
+  {
+    "id": "pk_prox_dificil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la estadística base de PS (Puntos de Salud) de Blissey, la más alta de cualquier Pokémon obtenible?",
+    "respuestaCorrecta": 255,
+    "margenTolerancia": 60,
+    "unidad": "PS base"
+  },
+  {
+    "id": "pk_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la suma total de estadísticas base (BST) de Arceus?",
+    "respuestaCorrecta": 720,
+    "margenTolerancia": 140,
+    "unidad": "puntos"
+  },
+  {
+    "id": "pk_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el valor que tiene Mew en cada una de sus seis estadísticas base (PS, Ataque, Defensa, Ataque Especial, Defensa Especial y Velocidad)?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 30,
+    "unidad": "puntos"
+  },
+  {
+    "id": "pk_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas especies de Pokémon conformaron la Pokédex Nacional al completarse la novena generación (con Pecharunt como última especie añadida en Escarlata y Púrpura)?",
+    "respuestaCorrecta": 1025,
+    "margenTolerancia": 180,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "pk_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas especies nuevas de Pokémon introdujo la quinta generación (región de Teselia), la mayor cantidad de una sola generación?",
+    "respuestaCorrecta": 156,
+    "margenTolerancia": 40,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "pk_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas especies nuevas de Pokémon introdujo la sexta generación (región de Kalos), la menor cantidad de una generación principal?",
+    "respuestaCorrecta": 72,
+    "margenTolerancia": 25,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "pk_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas especies nuevas de Pokémon se introdujeron en la cuarta generación (región de Sinnoh)?",
+    "respuestaCorrecta": 107,
+    "margenTolerancia": 30,
+    "unidad": "Pokémon"
+  },
+  {
+    "id": "pk_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número de Deoxys en la Pokédex Nacional (última especie de la tercera generación)?",
+    "respuestaCorrecta": 386,
+    "margenTolerancia": 80,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número de Rayquaza en la Pokédex Nacional?",
+    "respuestaCorrecta": 384,
+    "margenTolerancia": 80,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número de Garchomp en la Pokédex Nacional?",
+    "respuestaCorrecta": 445,
+    "margenTolerancia": 100,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número de Greninja en la Pokédex Nacional?",
+    "respuestaCorrecta": 658,
+    "margenTolerancia": 120,
+    "unidad": "número"
+  },
+  {
+    "id": "pk_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas Monedas de Gimmighoul hay que reunir en Pokémon Escarlata y Púrpura para hacer evolucionar a Gimmighoul en Gholdengo (el Pokémon n.º 1000)?",
+    "respuestaCorrecta": 999,
+    "margenTolerancia": 250,
+    "unidad": "monedas"
+  },
+  {
+    "id": "pk_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año salieron a la venta originalmente en Japón Pokémon Diamante y Perla para Nintendo DS?",
+    "respuestaCorrecta": 2006,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se lanzaron originalmente en Japón Pokémon Negro y Blanco para Nintendo DS?",
+    "respuestaCorrecta": 2010,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se lanzaron Pokémon Sol y Luna para Nintendo 3DS?",
+    "respuestaCorrecta": 2016,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se lanzó mundialmente Leyendas Pokémon: Arceus para Nintendo Switch?",
+    "respuestaCorrecta": 2022,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "pk_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "De la segunda a la quinta generación, ¿cuál era el denominador de la probabilidad base (1 entre X) de encontrar un Pokémon variocolor (shiny) salvaje sin modificadores?",
+    "respuestaCorrecta": 8192,
+    "margenTolerancia": 2500,
+    "unidad": "encuentros"
+  },
+  {
+    "id": "pk_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "Desde la sexta generación en adelante (Pokémon X e Y hasta Escarlata y Púrpura), ¿cuál es el denominador de la probabilidad base (1 entre X) de hallar un Pokémon variocolor (shiny) salvaje?",
+    "respuestaCorrecta": 4096,
+    "margenTolerancia": 1200,
+    "unidad": "encuentros"
+  },
+  {
+    "id": "pk_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "Desde la tercera generación en adelante, ¿cuál es el valor máximo de los Valores Individuales (IV) que puede tener un Pokémon en una estadística?",
+    "respuestaCorrecta": 31,
+    "margenTolerancia": 10,
+    "unidad": "IV"
+  },
+  {
+    "id": "pk_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "Desde la tercera generación en adelante, ¿cuántos Puntos de Esfuerzo (EV) puede acumular como máximo un Pokémon sumando todas sus estadísticas?",
+    "respuestaCorrecta": 510,
+    "margenTolerancia": 120,
+    "unidad": "EV"
+  },
+  {
+    "id": "pk_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas naturalezas diferentes existen en total para un Pokémon (desde su introducción en la tercera generación)?",
+    "respuestaCorrecta": 25,
+    "margenTolerancia": 8,
+    "unidad": "naturalezas"
+  },
+  {
+    "id": "pk_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué nivel evoluciona Larvesta en Volcarona?",
+    "respuestaCorrecta": 59,
+    "margenTolerancia": 15,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué nivel evoluciona Gabite en Garchomp?",
+    "respuestaCorrecta": 48,
+    "margenTolerancia": 12,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "Desde la segunda generación en adelante, ¿cuál es la potencia base del movimiento Explosión (Explosion)?",
+    "respuestaCorrecta": 250,
+    "margenTolerancia": 60,
+    "unidad": "de potencia"
+  },
+  {
+    "id": "pk_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la potencia base del movimiento A Bocajarro (Close Combat) en los videojuegos principales?",
+    "respuestaCorrecta": 120,
+    "margenTolerancia": 30,
+    "unidad": "de potencia"
+  },
+  {
+    "id": "pk_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la estadística base de Velocidad de Pikachu en los videojuegos principales?",
+    "respuestaCorrecta": 90,
+    "margenTolerancia": 25,
+    "unidad": "de Velocidad base"
+  },
+  {
+    "id": "pk_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos kilogramos pesa Snorlax según su entrada oficial en la Pokédex?",
+    "respuestaCorrecta": 460,
+    "margenTolerancia": 140,
+    "unidad": "kg"
+  },
+  {
+    "id": "pk_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "Según las entradas clásicas de la Pokédex, ¿cuál es el cociente intelectual (CI) aproximado que se le atribuye a Alakazam?",
+    "respuestaCorrecta": 5000,
+    "margenTolerancia": 1500,
+    "unidad": "de CI"
+  },
+  {
+    "id": "pk_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué nivel tiene el Pikachu de Rojo (Red) en el combate final del Monte Plateado en los videojuegos originales Pokémon Oro, Plata y Cristal?",
+    "respuestaCorrecta": 81,
+    "margenTolerancia": 15,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos pasos dura el efecto de un Máximo Repelente (Max Repel) en los videojuegos principales de Pokémon?",
+    "respuestaCorrecta": 250,
+    "margenTolerancia": 60,
+    "unidad": "pasos"
+  }
+]

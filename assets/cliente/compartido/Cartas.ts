@@ -17,6 +17,7 @@ export type { EstadoId, IEfecto, TipoEfecto, TipoObjetivo, DescriptorEfecto, Enc
 export type TipoCartaId = "ATAQUE" | "HABILIDAD" | "PODER" | "MALDICION";
 export type CalidadCarta = "BASICA" | "COMUN" | "EPICA" | "LEGENDARIA" | "MALDICION";
 export type ContextoGeneracionCartas = "COMBATE" | "ELITE" | "JEFE" | "TIENDA" | "EVENTO";
+export type MomentoJuegoCarta = "FASE_CARTAS" | "EN_PREGUNTA_DEFENSA" | "CUALQUIERA";
 
 export interface IMejoraCartaConfig {
     nombre?: string;
@@ -47,6 +48,10 @@ export interface ICartaData {
     clase: ClaseId;
     calidad?: CalidadCarta;
     tipo: TipoCartaId;
+    /** En qué subfase de combate puede jugarse la carta. Default: "FASE_CARTAS" */
+    momentoJuego?: MomentoJuegoCarta;
+    /** Si es true, pertenece al mazo inicial y nunca aparece en recompensas ni tienda */
+    esInicial?: boolean;
     enPoolRecompensa: boolean;
     /** Para maldiciones: si es false, no puede aparecer en eventos aleatorios (solo combates). Default: true */
     enPoolEventos?: boolean;
@@ -100,9 +105,16 @@ for (const base of TODAS_LAS_CARTAS_BASE) {
         console.error(`[Cartas] ¡ID duplicado detectado!: "${base.id}"`);
     }
 
+    const esInicial = Boolean(base.esInicial);
+    const enPoolRecompensaFinal = esInicial ? false : base.enPoolRecompensa;
+
     const calidadFinal: CalidadCarta =
         base.calidad ||
-        (base.tipo === "MALDICION" ? "MALDICION" : base.enPoolRecompensa ? "COMUN" : "BASICA");
+        (base.tipo === "MALDICION"
+            ? "MALDICION"
+            : enPoolRecompensaFinal
+            ? "COMUN"
+            : "BASICA");
 
     const precioBase = base.precioTienda ?? PRECIOS_POR_CALIDAD[calidadFinal];
     const esSoloMulti = Boolean(base.soloMultijugador || base.objetivoSeleccion === "ALIADO");
@@ -112,6 +124,8 @@ for (const base of TODAS_LAS_CARTAS_BASE) {
 
     const cartaNormal: ICartaData = {
         ...base,
+        esInicial,
+        enPoolRecompensa: enPoolRecompensaFinal,
         calidad: calidadFinal,
         soloMultijugador: esSoloMulti,
         precioTienda: precioBase,
@@ -136,6 +150,7 @@ for (const base of TODAS_LAS_CARTAS_BASE) {
             descripcion: base.mejora.descripcion,
             efectos: base.mejora.efectos,
             efectosAlDescartar: base.mejora.efectosAlDescartar ?? base.efectosAlDescartar,
+            esInicial,
             calidad: calidadFinal,
             soloMultijugador: esSoloMulti,
             enPoolRecompensa: false,
@@ -389,6 +404,7 @@ export function generarCartaPorCalidad(
     let candidatas = Object.values(CATALOGO_CARTAS).filter(
         (c) =>
             c.enPoolRecompensa &&
+            !c.esInicial &&
             !c.esMejorada &&
             c.calidad === calidad &&
             clasesPermitidas.includes(c.clase) &&
@@ -397,7 +413,7 @@ export function generarCartaPorCalidad(
 
     if (candidatas.length === 0) {
         candidatas = Object.values(CATALOGO_CARTAS).filter(
-            (c) => c.enPoolRecompensa && !c.esMejorada && c.calidad === calidad
+            (c) => c.enPoolRecompensa && !c.esInicial && !c.esMejorada && c.calidad === calidad
         );
     }
 
@@ -439,12 +455,25 @@ export function generarOpcionesRecompensa(
     const clasesPermitidas: string[] = infoPersonaje ? [...infoPersonaje.clases] : ["combate"];
     const esJuegoSolitario = cantidadJugadores <= 1;
 
-    const candidatasValidas = Object.values(CATALOGO_CARTAS).filter((carta) => {
-        if (!carta.enPoolRecompensa || carta.esMejorada || carta.tipo === "MALDICION") return false;
+    let candidatasValidas = Object.values(CATALOGO_CARTAS).filter((carta) => {
+        if (!carta.enPoolRecompensa || carta.esInicial || carta.esMejorada || carta.tipo === "MALDICION") {
+            return false;
+        }
         if (!clasesPermitidas.includes(carta.clase)) return false;
         if (esJuegoSolitario && carta.soloMultijugador) return false;
         return true;
     });
+
+    if (candidatasValidas.length === 0) {
+        candidatasValidas = Object.values(CATALOGO_CARTAS).filter(
+            (carta) =>
+                carta.enPoolRecompensa &&
+                !carta.esInicial &&
+                !carta.esMejorada &&
+                carta.tipo !== "MALDICION" &&
+                (!esJuegoSolitario || !carta.soloMultijugador)
+        );
+    }
 
     if (candidatasValidas.length === 0) return [];
 

@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "cr_om_facil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué estudio de videojuegos desarrolló y publicó Clash Royale?",
+    "respuestaCorrecta": "Supercell",
+    "opcionesIncorrectas": [
+      "Riot Games",
+      "Blizzard Entertainment",
+      "Electronic Arts",
+      "King",
+      "Rovio",
+      "Ubisoft",
+      "Gameloft",
+      "Epic Games",
+      "Nintendo"
+    ]
+  },
+  {
+    "id": "cr_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué recurso de color violeta se recarga continuamente durante la partida y sirve para desplegar cartas en la arena?",
+    "respuestaCorrecta": "Elixir",
+    "opcionesIncorrectas": [
+      "Maná",
+      "Oro",
+      "Gemas",
+      "Energía oscura",
+      "Estrellas",
+      "Coronas",
+      "Trofeos",
+      "Pólvora",
+      "Cristales"
+    ]
+  },
+  {
+    "id": "cr_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué torre rival debés destruir para ganar automáticamente la partida al instante con victoria total?",
+    "respuestaCorrecta": "Torre del Rey",
+    "opcionesIncorrectas": [
+      "Torre de Princesas",
+      "Torre Infernal",
+      "Torre Tesla",
+      "Torre Bombardera",
+      "Torre de Arqueras",
+      "Torre del Castillo",
+      "Torre del Mago",
+      "Torre del Puente",
+      "Torre de Campana"
+    ]
+  },
+  {
+    "id": "cr_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué icónica tropa cabalga un cerdo, salta el río y ataca únicamente a estructuras?",
+    "respuestaCorrecta": "Montapuercos",
+    "opcionesIncorrectas": [
+      "Príncipe",
+      "Caballero",
+      "Gigante",
+      "Minero",
+      "Ariete de Batalla",
+      "Valquiria",
+      "Leñador",
+      "Bandida",
+      "Montacarneros"
+    ]
+  },
+  {
+    "id": "cr_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué famoso hechizo legendario de madera con pinchos rueda por el suelo empujando y dañando tropas terrestres?",
+    "respuestaCorrecta": "El Tronco",
+    "opcionesIncorrectas": [
+      "Flechas",
+      "Descarga",
+      "Bola de Fuego",
+      "Tornado",
+      "Barril de Bárbaro",
+      "Bola de Nieve",
+      "Rayo",
+      "Cohete",
+      "Terremoto"
+    ]
+  },
+  {
+    "id": "cr_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Con qué otro exitoso juego de estrategia de Supercell comparte universo y gran parte de sus personajes Clash Royale?",
+    "respuestaCorrecta": "Clash of Clans",
+    "opcionesIncorrectas": [
+      "Hay Day",
+      "Boom Beach",
+      "Brawl Stars",
+      "Squad Busters",
+      "Clash Mini",
+      "Rush Wars",
+      "Everdale",
+      "mo.co",
+      "Beatstar"
+    ]
+  },
+  {
+    "id": "cr_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué carta aérea deja caer una gran bomba explosiva sobre el suelo justo al ser destruida?",
+    "respuestaCorrecta": "Globo Bombástico",
+    "opcionesIncorrectas": [
+      "Bebé Dragón",
+      "Megaesbirro",
+      "Sabueso de Lava",
+      "Dragón Infernal",
+      "Máquina Voladora",
+      "Fénix",
+      "Esbirros",
+      "Murciélagos",
+      "Dragón Eléctrico"
+    ]
+  },
+  {
+    "id": "cr_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué carta lanza un barril por el aire hacia cualquier punto de la arena que al romperse libera duendes?",
+    "respuestaCorrecta": "Barril de Duendes",
+    "opcionesIncorrectas": [
+      "Barril de Esqueletos",
+      "Barril de Bárbaro",
+      "Cohete",
+      "Cementerio",
+      "Paquete Real",
+      "Excavadora de Duendes",
+      "Choza de Duendes",
+      "Pandilla de Duendes",
+      "Bola de Fuego"
+    ]
+  },
+  {
+    "id": "cr_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué guerrera pelirroja gira sobre sí misma con su hacha de doble filo causando daño de área a las tropas terrestres que la rodean?",
+    "respuestaCorrecta": "Valquiria",
+    "opcionesIncorrectas": [
+      "Mosquetera",
+      "Princesa",
+      "Bandida",
+      "Bruja",
+      "Arqueras",
+      "Curandera Guerrera",
+      "Reina Arquera",
+      "Lanzafuegos",
+      "Bruja Nocturna"
+    ]
+  },
+  {
+    "id": "cr_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué pequeña tropa con armadura pesada y cuernos es famosa en la comunidad por su obsesión con los panqueques (tortitas)?",
+    "respuestaCorrecta": "Mini P.E.K.K.A.",
+    "opcionesIncorrectas": [
+      "Caballero",
+      "Príncipe",
+      "Valquiria",
+      "Leñador",
+      "Minero",
+      "Verdugo",
+      "Cazador",
+      "Duende Gigante",
+      "Guardias"
+    ]
+  },
+  {
+    "id": "cr_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál de las siguientes cartas pertenece al tipo Hechizo y no es ni una Tropa ni una Estructura?",
+    "respuestaCorrecta": "Bola de Fuego",
+    "opcionesIncorrectas": [
+      "Mago",
+      "Bebé Dragón",
+      "Espíritu de Fuego",
+      "Horno",
+      "Torre Infernal",
+      "Dragón Infernal",
+      "Bruja",
+      "Lanzafuegos",
+      "Fénix"
+    ]
+  },
+  {
+    "id": "cr_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tropa legendaria se desplaza bajo tierra para aparecer en cualquier punto de la arena y atacar con su pala?",
+    "respuestaCorrecta": "Minero",
+    "opcionesIncorrectas": [
+      "Excavadora de Duendes",
+      "Bandida",
+      "Fantasma Real",
+      "Montapuercos",
+      "Pescador",
+      "Leñador",
+      "Barril de Duendes",
+      "Gran Minero",
+      "Barril de Bárbaro"
+    ]
+  },
+  {
+    "id": "cr_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál de las siguientes tropas ataca únicamente a estructuras enemigas e ignora a las tropas rivales?",
+    "respuestaCorrecta": "Gigante",
+    "opcionesIncorrectas": [
+      "P.E.K.K.A.",
+      "Caballero",
+      "Megacaballero",
+      "Príncipe",
+      "Esqueleto Gigante",
+      "Valquiria",
+      "Bárbaros",
+      "Verdugo",
+      "Lanzarrocas"
+    ]
+  },
+  {
+    "id": "cr_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué hechizo eléctrico de bajo coste aturde brevemente a los enemigos y reinicia ataques cargados como el de la Torre Infernal?",
+    "respuestaCorrecta": "Descarga",
+    "opcionesIncorrectas": [
+      "Flechas",
+      "El Tronco",
+      "Veneno",
+      "Hielo",
+      "Furia",
+      "Tornado",
+      "Bola de Fuego",
+      "Terremoto",
+      "Cohete"
+    ]
+  },
+  {
+    "id": "cr_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama la primera arena competitiva (Arena 1) a la que accedés tras completar el Campo de entrenamiento?",
+    "respuestaCorrecta": "Estadio Duende",
+    "opcionesIncorrectas": [
+      "Foso de Huesos",
+      "Coliseo Bárbaro",
+      "Valle de Hechizos",
+      "Taller del Constructor",
+      "Arena Real",
+      "Pico Helado",
+      "Arena Selvática",
+      "Montepuerco",
+      "Electrovalle"
+    ]
+  },
+  {
+    "id": "cr_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué carta épica de aspecto esquelético carga una enorme bomba en sus manos y la deja caer al morir para hacer explotar todo a su alrededor?",
+    "respuestaCorrecta": "Esqueleto Gigante",
+    "opcionesIncorrectas": [
+      "Rey Esqueleto",
+      "Bombardero",
+      "Ejército de Esqueletos",
+      "Guardias",
+      "Barril de Esqueletos",
+      "Globo Bombástico",
+      "Torre Bombardera",
+      "Rompemuros",
+      "Bruja"
+    ]
+  },
+  {
+    "id": "cr_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué estructura defensiva dispara un rayo de calor continuo cuyo daño aumenta progresivamente cuanto más tiempo ataca al mismo objetivo?",
+    "respuestaCorrecta": "Torre Infernal",
+    "opcionesIncorrectas": [
+      "Torre Tesla",
+      "Cañón",
+      "Torre Bombardera",
+      "Ballesta",
+      "Mortero",
+      "Choza de Duendes",
+      "Lápida",
+      "Recolector de Elixir",
+      "Jaula del Forzudo"
+    ]
+  },
+  {
+    "id": "cr_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué carta pesada de piedra y cristal ataca solo a estructuras y se divide en Golemitas más pequeños al ser destruida?",
+    "respuestaCorrecta": "Gólem",
+    "opcionesIncorrectas": [
+      "Gigante",
+      "Gigante Noble",
+      "Gigante Eléctrico",
+      "P.E.K.K.A.",
+      "Megacaballero",
+      "Esqueleto Gigante",
+      "Gólem de Hielo",
+      "Duende Gigante",
+      "Sabueso de Lava"
+    ]
+  },
+  {
+    "id": "cr_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tropa legendaria con armadura oscura y mazas con púas cae del cielo causando daño de área al desplegarse y salta sobre enemigos cercanos?",
+    "respuestaCorrecta": "Megacaballero",
+    "opcionesIncorrectas": [
+      "P.E.K.K.A.",
+      "Caballero",
+      "Príncipe Oscuro",
+      "Gigante Noble",
+      "Rey Esqueleto",
+      "Caballero Dorado",
+      "Esqueleto Gigante",
+      "Lanzarrocas",
+      "Verdugo"
+    ]
+  },
+  {
+    "id": "cr_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué hechizo paraliza por completo durante unos segundos tanto a tropas como a estructuras enemigas dentro de su radio?",
+    "respuestaCorrecta": "Hielo",
+    "opcionesIncorrectas": [
+      "Veneno",
+      "Furia",
+      "Clon",
+      "Tornado",
+      "Terremoto",
+      "Bola de Nieve",
+      "Descarga",
+      "Cementerio",
+      "Rayo"
+    ]
+  },
+  {
+    "id": "cr_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué invocadora de túnica morada dispara proyectiles mágicos y genera grupos de esqueletos de forma periódica mientras avanza?",
+    "respuestaCorrecta": "Bruja",
+    "opcionesIncorrectas": [
+      "Bruja Nocturna",
+      "Bruja Madre",
+      "Mago",
+      "Mago de Hielo",
+      "Mago Eléctrico",
+      "Princesa",
+      "Mosquetera",
+      "Valquiria",
+      "Reina Arquera"
+    ]
+  },
+  {
+    "id": "cr_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué divisa verde y brillante se usa en Clash Royale para comprar emotes, ingresar a desafíos o adquirir ofertas especiales?",
+    "respuestaCorrecta": "Gemas",
+    "opcionesIncorrectas": [
+      "Oro",
+      "Elixir",
+      "Coronas",
+      "Trofeos",
+      "Comodines",
+      "Fragmentos",
+      "Estrellas",
+      "Fichas de cambio",
+      "Puntos estelares"
+    ]
+  },
+  {
+    "id": "cr_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué hechizo crea una nube tóxica que daña de forma continua a las tropas y estructuras enemigas dentro de su área?",
+    "respuestaCorrecta": "Veneno",
+    "opcionesIncorrectas": [
+      "Hielo",
+      "Furia",
+      "Tornado",
+      "Cementerio",
+      "Terremoto",
+      "Rayo",
+      "Cohete",
+      "Bola de Fuego",
+      "Clon"
+    ]
+  },
+  {
+    "id": "cr_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tropa montada a caballo acelera tras correr unos metros para duplicar el daño de su primer golpe con una carga de lanza?",
+    "respuestaCorrecta": "Príncipe",
+    "opcionesIncorrectas": [
+      "Caballero",
+      "Montapuercos",
+      "Valquiria",
+      "Mini P.E.K.K.A.",
+      "Leñador",
+      "P.E.K.K.A.",
+      "Gigante",
+      "Verdugo",
+      "Minero"
+    ]
+  },
+  {
+    "id": "cr_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el hechizo morado que aumenta temporalmente la velocidad de movimiento y de ataque de tus tropas?",
+    "respuestaCorrecta": "Furia",
+    "opcionesIncorrectas": [
+      "Clon",
+      "Veneno",
+      "Hielo",
+      "Tornado",
+      "Espejo",
+      "Descarga",
+      "Cementerio",
+      "Terremoto",
+      "Vacío"
+    ]
+  },
+  {
+    "id": "cr_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál de las siguientes cartas pertenece al tipo Estructura defensiva?",
+    "respuestaCorrecta": "Torre Tesla",
+    "opcionesIncorrectas": [
+      "Mago Eléctrico",
+      "Dragón Eléctrico",
+      "Espíritu Eléctrico",
+      "Gigante Eléctrico",
+      "Chispitas",
+      "Electrocutadores",
+      "Descarga",
+      "Rayo",
+      "Minero"
+    ]
+  },
+  {
+    "id": "cr_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué carta aérea de rareza épica escupe bolas de fuego de daño de área y es una de las tropas voladoras más clásicas del juego?",
+    "respuestaCorrecta": "Bebé Dragón",
+    "opcionesIncorrectas": [
+      "Dragón Infernal",
+      "Dragón Eléctrico",
+      "Dragones Esqueleto",
+      "Sabueso de Lava",
+      "Globo Bombástico",
+      "Megaesbirro",
+      "Fénix",
+      "Máquina Voladora",
+      "Esbirros"
+    ]
+  },
+  {
+    "id": "cr_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué gigante armado con un cañón portátil dispara a distancia y ataca únicamente a las estructuras rivales?",
+    "respuestaCorrecta": "Gigante Noble",
+    "opcionesIncorrectas": [
+      "Gigante",
+      "Gigante Eléctrico",
+      "Duende Gigante",
+      "Esqueleto Gigante",
+      "Cañón con Ruedas",
+      "Lanzarrocas",
+      "Mosquetera",
+      "Chispitas",
+      "Cazador"
+    ]
+  },
+  {
+    "id": "cr_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué estructura no ataca a los enemigos y sirve exclusivamente para generar elixir adicional poco a poco?",
+    "respuestaCorrecta": "Recolector de Elixir",
+    "opcionesIncorrectas": [
+      "Horno",
+      "Lápida",
+      "Choza de Duendes",
+      "Choza de Bárbaros",
+      "Jaula del Forzudo",
+      "Mortero",
+      "Ballesta",
+      "Cañón",
+      "Torre Tesla"
+    ]
+  },
+  {
+    "id": "cr_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué insignia obtenés al destruir cada torre enemiga y define quién gana la partida al terminar el tiempo?",
+    "respuestaCorrecta": "Corona",
+    "opcionesIncorrectas": [
+      "Trofeo",
+      "Gema",
+      "Medalla",
+      "Estrella",
+      "Escudo",
+      "Bandera",
+      "Ficha",
+      "Copa",
+      "Moneda"
+    ]
+  },
+  {
+    "id": "cr_prox_facil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas cartas conforman un mazo estándar de batalla en Clash Royale?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "cartas"
+  },
+  {
+    "id": "cr_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el máximo de puntos de elixir que podés acumular en tu barra durante una partida estándar?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 5,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas cartas tenés visibles y listas para jugar al mismo tiempo en tu mano durante una batalla?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "cartas"
+  },
+  {
+    "id": "cr_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas torres propias tiene cada jugador al comenzar una partida estándar, contando la Torre del Rey y las laterales?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "torres"
+  },
+  {
+    "id": "cr_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el número máximo de coronas que puede obtener un jugador en una sola partida?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "coronas"
+  },
+  {
+    "id": "cr_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos minutos dura el tiempo reglamentario de una partida estándar 1c1 antes de pasar a muerte súbita?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "minutos"
+  },
+  {
+    "id": "cr_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos jugadores participan en total en una partida del modo 2c2 (en parejas)?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "jugadores"
+  },
+  {
+    "id": "cr_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puentes cruzan el río en una arena estándar de Clash Royale?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "puentes"
+  },
+  {
+    "id": "cr_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se produjo el lanzamiento global oficial de Clash Royale?",
+    "respuestaCorrecta": 2016,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "cr_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos miembros puede albergar como máximo un Clan en Clash Royale?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 20,
+    "unidad": "miembros"
+  },
+  {
+    "id": "cr_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Montapuercos?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Bola de Fuego?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Gigante?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta jugar la carta común Esqueletos?",
+    "respuestaCorrecta": 1,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo legendario El Tronco?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Caballero?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Flechas?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Valquiria?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar el Globo Bombástico?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Megacaballero?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Gólem?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Descarga?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas unidades despliega la carta Arqueras al jugarla?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "arqueras"
+  },
+  {
+    "id": "cr_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos esbirros despliega la carta básica Esbirros (sin confundirla con la Horda)?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "esbirros"
+  },
+  {
+    "id": "cr_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos esbirros despliega la carta Horda de Esbirros?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "esbirros"
+  },
+  {
+    "id": "cr_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos duendes salen del Barril de Duendes al impactar en la arena?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "duendes"
+  },
+  {
+    "id": "cr_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿En cuántos Golemitas se divide el Gólem cuando es destruido?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "golemitas"
+  },
+  {
+    "id": "cr_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos esqueletos aparecen al jugar la carta común Esqueletos (no el Ejército de Esqueletos)?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "esqueletos"
+  },
+  {
+    "id": "cr_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas rarezas o calidades distintas de cartas existen en Clash Royale, desde Común hasta Campeón?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "rarezas"
+  },
+  {
+    "id": "cr_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Con cuántas derrotas quedás eliminado en un Desafío Clásico o en un Gran Desafío?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "derrotas"
+  },
+  {
+    "id": "om_normal_clash_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el coste de elixir estándar de la carta P.E.K.K.A en Clash Royale?",
+    "respuestaCorrecta": "7 de elixir",
+    "opcionesIncorrectas": [
+      "1 de elixir",
+      "2 de elixir",
+      "3 de elixir",
+      "4 de elixir",
+      "5 de elixir",
+      "6 de elixir",
+      "8 de elixir",
+      "9 de elixir",
+      "10 de elixir"
+    ]
+  },
+  {
+    "id": "cr_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tropa legendaria deja caer una botella de Furia en el suelo justo en el momento en que es derrotada?",
+    "respuestaCorrecta": "Leñador",
+    "opcionesIncorrectas": [
+      "Bandida",
+      "Minero",
+      "Pescador",
+      "Fantasma Real",
+      "Megacaballero",
+      "Mago Eléctrico",
+      "Montacarneros",
+      "Bruja Nocturna",
+      "Bruja Madre"
+    ]
+  },
+  {
+    "id": "cr_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tropa legendaria se vuelve invisible cuando no está atacando y reaparece al golpear con su espada de daño de área?",
+    "respuestaCorrecta": "Fantasma Real",
+    "opcionesIncorrectas": [
+      "Bandida",
+      "Reina Arquera",
+      "Minero",
+      "Pescador",
+      "Bruja Nocturna",
+      "Arquero Mágico",
+      "Mago de Hielo",
+      "Princesa",
+      "Leñador"
+    ]
+  },
+  {
+    "id": "cr_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tropa legendaria dispara flechas mágicas que atraviesan a los enemigos y pueden golpear a la torre rival situada detrás?",
+    "respuestaCorrecta": "Arquero Mágico",
+    "opcionesIncorrectas": [
+      "Princesa",
+      "Mosquetera",
+      "Lanzafuegos",
+      "Duende Lanzadardos",
+      "Reina Arquera",
+      "Cazador",
+      "Verdugo",
+      "Mago de Hielo",
+      "Mago Eléctrico"
+    ]
+  },
+  {
+    "id": "cr_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tropa épica arroja un hacha giratoria que daña a los enemigos tanto en el viaje de ida como al regresar a sus manos?",
+    "respuestaCorrecta": "Verdugo",
+    "opcionesIncorrectas": [
+      "Lanzarrocas",
+      "Valquiria",
+      "Cazador",
+      "Bruja",
+      "Príncipe Oscuro",
+      "Bebé Dragón",
+      "Mago",
+      "Arquero Mágico",
+      "Bandida"
+    ]
+  },
+  {
+    "id": "cr_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué carta legendaria atrae tropas enemigas hacia sí con su ancla o se impulsa hacia las estructuras rivales?",
+    "respuestaCorrecta": "Pescador",
+    "opcionesIncorrectas": [
+      "Bandida",
+      "Minero",
+      "Leñador",
+      "Fantasma Real",
+      "Montacarneros",
+      "Mago Eléctrico",
+      "Cazador",
+      "Caballero Dorado",
+      "Gran Minero"
+    ]
+  },
+  {
+    "id": "cr_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué carta legendaria transforma en puercos malditos a las tropas enemigas que mueren bajo el efecto de su maldición?",
+    "respuestaCorrecta": "Bruja Madre",
+    "opcionesIncorrectas": [
+      "Bruja",
+      "Bruja Nocturna",
+      "Princesa",
+      "Reina Arquera",
+      "Curandera Guerrera",
+      "Valquiria",
+      "Bandida",
+      "Maldición Duende",
+      "Duquesa de Dagas"
+    ]
+  },
+  {
+    "id": "cr_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué carta épica lanza una enorme roca que rueda por el suelo empujando hacia atrás a tropas terrestres pequeñas y medianas?",
+    "respuestaCorrecta": "Lanzarrocas",
+    "opcionesIncorrectas": [
+      "Verdugo",
+      "Gigante",
+      "Gólem",
+      "El Tronco",
+      "Megacaballero",
+      "Príncipe Oscuro",
+      "Cazador",
+      "Barril de Bárbaro",
+      "Esqueleto Gigante"
+    ]
+  },
+  {
+    "id": "cr_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué hechizo épico arrastra a las tropas enemigas hacia el centro de su remolino, permitiendo incluso activar tu propia Torre del Rey?",
+    "respuestaCorrecta": "Tornado",
+    "opcionesIncorrectas": [
+      "Terremoto",
+      "Clon",
+      "Hielo",
+      "Veneno",
+      "Rayo",
+      "Descarga",
+      "Bola de Nieve",
+      "Furia",
+      "Vacío"
+    ]
+  },
+  {
+    "id": "cr_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué estructura especial atrae tropas rivales y libera a un luchador cuerpo a cuerpo veloz en el instante en que es destruida?",
+    "respuestaCorrecta": "Jaula del Forzudo",
+    "opcionesIncorrectas": [
+      "Choza de Duendes",
+      "Choza de Bárbaros",
+      "Lápida",
+      "Horno",
+      "Excavadora de Duendes",
+      "Cañón",
+      "Torre Tesla",
+      "Mortero",
+      "Torre Bombardera"
+    ]
+  },
+  {
+    "id": "cr_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál de los siguientes hechizos inflige daño adicional específicamente contra estructuras enemigas y ralentiza a las tropas terrestres?",
+    "respuestaCorrecta": "Terremoto",
+    "opcionesIncorrectas": [
+      "Veneno",
+      "Tornado",
+      "Bola de Fuego",
+      "Rayo",
+      "Cohete",
+      "Flechas",
+      "Descarga",
+      "Bola de Nieve",
+      "Vacío"
+    ]
+  },
+  {
+    "id": "cr_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tropa legendaria se vuelve invulnerable mientras realiza una rápida embestida hacia objetivos situados a media distancia?",
+    "respuestaCorrecta": "Bandida",
+    "opcionesIncorrectas": [
+      "Fantasma Real",
+      "Pescador",
+      "Leñador",
+      "Minero",
+      "Caballero Dorado",
+      "Príncipe",
+      "Príncipe Oscuro",
+      "Montacarneros",
+      "Valquiria"
+    ]
+  },
+  {
+    "id": "cr_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tropa legendaria ralentiza tanto el movimiento como la velocidad de ataque de los enemigos con sus lanzamientos de escarcha?",
+    "respuestaCorrecta": "Mago de Hielo",
+    "opcionesIncorrectas": [
+      "Mago",
+      "Mago Eléctrico",
+      "Espíritu de Hielo",
+      "Gólem de Hielo",
+      "Hielo",
+      "Bola de Nieve",
+      "Bruja",
+      "Princesa",
+      "Arquero Mágico"
+    ]
+  },
+  {
+    "id": "cr_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la habilidad activa del Campeón Rey Esqueleto que recolecta almas de tropas caídas para convocar esqueletos?",
+    "respuestaCorrecta": "Invocación de almas",
+    "opcionesIncorrectas": [
+      "Capa de invisibilidad",
+      "Embestida impetuosa",
+      "Fuga explosiva",
+      "Protección contemplativa",
+      "Rescate Real",
+      "Llamada del ejército",
+      "Tormenta ósea",
+      "Resurrección oscura",
+      "Muro de esqueletos"
+    ]
+  },
+  {
+    "id": "cr_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué carta legendaria sobre ruedas carga lentamente un potente disparo eléctrico de área que puede reiniciarse con Descarga o Mago Eléctrico?",
+    "respuestaCorrecta": "Chispitas",
+    "opcionesIncorrectas": [
+      "Cañón con Ruedas",
+      "Mago Eléctrico",
+      "Dragón Eléctrico",
+      "Electrocutadores",
+      "Gigante Eléctrico",
+      "Torre Tesla",
+      "Máquina Voladora",
+      "Mortero",
+      "Ballesta"
+    ]
+  },
+  {
+    "id": "cr_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué carta épica avanza sobre ruedas con un escudo propio y, al perderlo, queda fija en el terreno funcionando como una estructura estacionaria?",
+    "respuestaCorrecta": "Cañón con Ruedas",
+    "opcionesIncorrectas": [
+      "Chispitas",
+      "Cañón",
+      "Ariete de Batalla",
+      "Ballesta",
+      "Mortero",
+      "Excavadora de Duendes",
+      "Máquina Voladora",
+      "Jaula del Forzudo",
+      "Barril de Bárbaro"
+    ]
+  },
+  {
+    "id": "cr_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué hechizo épico te permite volver a desplegar la última carta jugada con nivel extra a cambio de 1 punto de elixir adicional?",
+    "respuestaCorrecta": "Espejo",
+    "opcionesIncorrectas": [
+      "Clon",
+      "Furia",
+      "Cementerio",
+      "Tornado",
+      "Veneno",
+      "Hielo",
+      "Rayo",
+      "Vacío",
+      "Maldición Duende"
+    ]
+  },
+  {
+    "id": "cr_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué carta aérea legendaria ataca únicamente a estructuras y al morir se fragmenta en un grupo de Cachorros de Lava?",
+    "respuestaCorrecta": "Sabueso de Lava",
+    "opcionesIncorrectas": [
+      "Globo Bombástico",
+      "Dragón Infernal",
+      "Bebé Dragón",
+      "Dragón Eléctrico",
+      "Fénix",
+      "Megaesbirro",
+      "Máquina Voladora",
+      "Dragones Esqueleto",
+      "Horda de Esbirros"
+    ]
+  },
+  {
+    "id": "cr_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tropa legendaria genera una Descarga al entrar a la arena y ataca lanzando rayos simultáneos que aturden a sus objetivos?",
+    "respuestaCorrecta": "Mago Eléctrico",
+    "opcionesIncorrectas": [
+      "Mago de Hielo",
+      "Mago",
+      "Dragón Eléctrico",
+      "Espíritu Eléctrico",
+      "Electrocutadores",
+      "Gigante Eléctrico",
+      "Chispitas",
+      "Arquero Mágico",
+      "Bruja"
+    ]
+  },
+  {
+    "id": "cr_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué carta especial avanza cargando un tronco hacia las estructuras enemigas y libera bárbaros al impactar o romperse?",
+    "respuestaCorrecta": "Ariete de Batalla",
+    "opcionesIncorrectas": [
+      "Montapuercos",
+      "Montacarneros",
+      "Barril de Bárbaro",
+      "Puercos Reales",
+      "Rompemuros",
+      "Príncipe",
+      "Príncipe Oscuro",
+      "Gigante",
+      "Duende Gigante"
+    ]
+  },
+  {
+    "id": "cr_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué carta común de ataque a distancia retrocede ligeramente con cada disparo y lanza proyectiles que se fragmentan en metralla detrás del impacto?",
+    "respuestaCorrecta": "Lanzafuegos",
+    "opcionesIncorrectas": [
+      "Princesa",
+      "Mosquetera",
+      "Arquero Mágico",
+      "Duende Lanzadardos",
+      "Cazador",
+      "Arqueras",
+      "Bombardero",
+      "Mago",
+      "Reina Arquera"
+    ]
+  },
+  {
+    "id": "cr_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué carta especial emite un aura curativa en área cada vez que golpea a un enemigo y regenera su propia salud fuera de combate?",
+    "respuestaCorrecta": "Curandera Guerrera",
+    "opcionesIncorrectas": [
+      "Espíritu Sanador",
+      "Valquiria",
+      "Bruja",
+      "Bruja Madre",
+      "Caballero",
+      "Mosquetera",
+      "Bandida",
+      "Reina Arquera",
+      "Princesa"
+    ]
+  },
+  {
+    "id": "cr_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el modo de juego especial sin torres donde el objetivo es llevar una tropa hasta la zona de anotación rival?",
+    "respuestaCorrecta": "Touchdown",
+    "opcionesIncorrectas": [
+      "Megaelección",
+      "Muerte súbita",
+      "Elixir x7",
+      "Furia infinita",
+      "Megamazo",
+      "Captura de elixir",
+      "Batalla espejo",
+      "Duelo del río",
+      "Asalto real"
+    ]
+  },
+  {
+    "id": "cr_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál fue la primera Tropa de Torre alternativa añadida al juego junto a la clásica Torre de Princesas?",
+    "respuestaCorrecta": "Cañonero",
+    "opcionesIncorrectas": [
+      "Duquesa de Dagas",
+      "Cocinero Real",
+      "Torre Infernal",
+      "Torre Bombardera",
+      "Torre Tesla",
+      "Cañón con Ruedas",
+      "Mosquetera",
+      "Cazador",
+      "Gigante Noble"
+    ]
+  },
+  {
+    "id": "cr_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué estructura de asedio épica posee tanto alcance que puede disparar flechas a la torre de princesas rival desde tu propio lado del río?",
+    "respuestaCorrecta": "Ballesta",
+    "opcionesIncorrectas": [
+      "Cañón",
+      "Torre Tesla",
+      "Torre Infernal",
+      "Torre Bombardera",
+      "Choza de Duendes",
+      "Choza de Bárbaros",
+      "Lápida",
+      "Horno",
+      "Jaula del Forzudo"
+    ]
+  },
+  {
+    "id": "cr_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué carta legendaria ataca cuerpo a cuerpo con su maza mientras invoca murciélagos periódicamente y genera más al morir?",
+    "respuestaCorrecta": "Bruja Nocturna",
+    "opcionesIncorrectas": [
+      "Bruja",
+      "Bruja Madre",
+      "Bandida",
+      "Valquiria",
+      "Curandera Guerrera",
+      "Reina Arquera",
+      "Fénix",
+      "Megaesbirro",
+      "Sabueso de Lava"
+    ]
+  },
+  {
+    "id": "cr_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tropa épica dispara múltiples perdigones en abanico, causando poco daño a larga distancia pero un daño devastador a quemarropa?",
+    "respuestaCorrecta": "Cazador",
+    "opcionesIncorrectas": [
+      "Mosquetera",
+      "Verdugo",
+      "Lanzafuegos",
+      "Duende Lanzadardos",
+      "Arquero Mágico",
+      "Bombardero",
+      "Mago",
+      "Princesa",
+      "Lanzarrocas"
+    ]
+  },
+  {
+    "id": "cr_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué hechizo legendario hace surgir esqueletos de forma continua dentro de un círculo elegido en cualquier punto de la arena?",
+    "respuestaCorrecta": "Cementerio",
+    "opcionesIncorrectas": [
+      "Ejército de Esqueletos",
+      "Lápida",
+      "Barril de Esqueletos",
+      "Bruja",
+      "Rey Esqueleto",
+      "Clon",
+      "Veneno",
+      "Excavadora de Duendes",
+      "Barril de Duendes"
+    ]
+  },
+  {
+    "id": "cr_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tropa legendaria embiste hacia estructuras enemigas mientras su jinete arroja boleadoras que frenan drásticamente a las tropas rivales?",
+    "respuestaCorrecta": "Montacarneros",
+    "opcionesIncorrectas": [
+      "Montapuercos",
+      "Ariete de Batalla",
+      "Príncipe",
+      "Príncipe Oscuro",
+      "Bandida",
+      "Pescador",
+      "Duende Gigante",
+      "Gigante",
+      "Puercos Reales"
+    ]
+  },
+  {
+    "id": "cr_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Campeón puede volverse invisible brevemente y disparar flechas a enorme velocidad mediante su habilidad \"Capa de invisibilidad\"?",
+    "respuestaCorrecta": "Reina Arquera",
+    "opcionesIncorrectas": [
+      "Rey Esqueleto",
+      "Caballero Dorado",
+      "Gran Minero",
+      "Monje",
+      "Principito",
+      "Princesa",
+      "Fantasma Real",
+      "Bandida",
+      "Arquero Mágico"
+    ]
+  },
+  {
+    "id": "cr_prox_normal_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas victorias necesitás alcanzar para completar al máximo un Desafío Clásico o un Gran Desafío?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "victorias"
+  },
+  {
+    "id": "cr_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas gemas cuesta inscribirse en un Desafío Clásico?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 5,
+    "unidad": "gemas"
+  },
+  {
+    "id": "cr_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas gemas cuesta inscribirse en un Gran Desafío?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 40,
+    "unidad": "gemas"
+  },
+  {
+    "id": "cr_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos minutos dura como máximo el tiempo extra (muerte súbita) en una partida estándar 1c1?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "minutos"
+  },
+  {
+    "id": "cr_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Con cuántos puntos de elixir comienza cada jugador al iniciar una partida estándar 1c1?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos mazos de guerra distintos podés armar para competir en Guerras de Clanes 2?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "mazos"
+  },
+  {
+    "id": "cr_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos fragmentos de evolución necesitás reunir para desbloquear la Evolución de una carta?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "fragmentos"
+  },
+  {
+    "id": "cr_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos emotes (reacciones) podés equipar en tu mazo principal de acceso rápido durante el combate?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 4,
+    "unidad": "emotes"
+  },
+  {
+    "id": "cr_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año introdujo Clash Royale el Pass Royale junto con el formato de temporadas mensuales?",
+    "respuestaCorrecta": 2019,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "cr_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año debutó la rareza Campeón en Clash Royale con sus tres primeros héroes?",
+    "respuestaCorrecta": 2021,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "cr_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se lanzó la mecánica de Evoluciones de cartas en Clash Royale?",
+    "respuestaCorrecta": 2023,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "cr_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se incorporó el modo 2c2 (batallas en pareja) a Clash Royale?",
+    "respuestaCorrecta": 2017,
+    "margenTolerancia": 5,
+    "unidad": "año"
+  },
+  {
+    "id": "cr_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Trío de Mosqueteras?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Sabueso de Lava?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Gigante Noble?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Cohete?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Rayo?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Príncipe?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Bruja?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo legendario Cementerio?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Mini P.E.K.K.A.?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Minero?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar el Espíritu de Hielo?",
+    "respuestaCorrecta": 1,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos Cachorros de Lava surgen cuando el Sabueso de Lava es destruido?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "cachorros de lava"
+  },
+  {
+    "id": "cr_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos esqueletos con escudo despliega la carta Guardias?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "guardias"
+  },
+  {
+    "id": "cr_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas unidades despliega la carta Puercos Reales?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "puercos reales"
+  },
+  {
+    "id": "cr_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas unidades despliega la carta Bárbaros de Élite?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "bárbaros de élite"
+  },
+  {
+    "id": "cr_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas unidades despliega la carta Rompemuros?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "rompemuros"
+  },
+  {
+    "id": "cr_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos bárbaros aparecen al romperse o impactar el Ariete de Batalla?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "bárbaros"
+  },
+  {
+    "id": "cr_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos Reclutas Reales se despliegan en fila a lo ancho de la arena al jugar esta carta?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 3,
+    "unidad": "reclutas reales"
+  },
+  {
+    "id": "cr_om_dificil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuáles fueron las dos primeras cartas de rareza Legendaria que se añadieron originalmente a Clash Royale?",
+    "respuestaCorrecta": "Princesa y Mago de Hielo",
+    "opcionesIncorrectas": [
+      "Minero y Sabueso de Lava",
+      "El Tronco y Chispitas",
+      "Leñador y Dragón Infernal",
+      "Mago Eléctrico y Cementerio",
+      "Megacaballero y Bandida",
+      "Princesa y El Tronco",
+      "Mago de Hielo y Minero",
+      "Chispitas y Sabueso de Lava",
+      "Bruja Nocturna y Fantasma Real"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Campeón cuenta con la habilidad activa \"Protección contemplativa\", capaz de reflejar proyectiles y hechizos hacia el rival?",
+    "respuestaCorrecta": "Monje",
+    "opcionesIncorrectas": [
+      "Rey Esqueleto",
+      "Reina Arquera",
+      "Caballero Dorado",
+      "Gran Minero",
+      "Principito",
+      "Duendestein",
+      "Fantasma Real",
+      "Bandida",
+      "Pescador"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama la habilidad activa del Campeón Gran Minero con la que excava un túnel hacia el carril opuesto dejando una bomba?",
+    "respuestaCorrecta": "Fuga explosiva",
+    "opcionesIncorrectas": [
+      "Invocación de almas",
+      "Capa de invisibilidad",
+      "Embestida impetuosa",
+      "Protección contemplativa",
+      "Rescate Real",
+      "Vínculo Electrificante",
+      "Túnel sorpresa",
+      "Salto subterráneo",
+      "Mina oculta"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Tropa de Torre dispara ráfagas muy veloces usando una barra de munición recargable que pierde ritmo cuando se vacía?",
+    "respuestaCorrecta": "Duquesa de Dagas",
+    "opcionesIncorrectas": [
+      "Cañonero",
+      "Torre de Princesas",
+      "Cocinero Real",
+      "Princesa",
+      "Reina Arquera",
+      "Arquero Mágico",
+      "Lanzafuegos",
+      "Bandida",
+      "Mosquetera"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Tropa de Torre prepara y lanza panqueques (tortitas) a la tropa aliada con más vida para subirle un nivel en combate?",
+    "respuestaCorrecta": "Cocinero Real",
+    "opcionesIncorrectas": [
+      "Cañonero",
+      "Duquesa de Dagas",
+      "Torre de Princesas",
+      "Mini P.E.K.K.A.",
+      "Curandera Guerrera",
+      "Espíritu Sanador",
+      "Recolector de Elixir",
+      "Rey Esqueleto",
+      "Principito"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama la guardaespaldas que acude en ayuda del Campeón Principito cuando activás su habilidad \"Rescate Real\"?",
+    "respuestaCorrecta": "Guardiana",
+    "opcionesIncorrectas": [
+      "Valquiria",
+      "Mosquetera",
+      "Princesa",
+      "Reina Arquera",
+      "Bandida",
+      "Caballero Real",
+      "Escudera",
+      "Capitana",
+      "Paladina"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué cuatro cartas fueron las primeras en recibir una Evolución cuando esta mecánica debutó en el juego?",
+    "respuestaCorrecta": "Bárbaros, Esqueletos, Gigante Noble y Lanzafuegos",
+    "opcionesIncorrectas": [
+      "Caballero, Arqueras, Montapuercos y Mortero",
+      "Esqueletos, Duendes, Cañón y Mosquetera",
+      "Bárbaros, Murciélagos, Reclutas Reales y Rompemuros",
+      "Gigante Noble, P.E.K.K.A., Mago y Valquiria",
+      "Lanzafuegos, Bombardero, Descarga y Mortero",
+      "Bárbaros, Esqueletos, Caballero y Arqueras",
+      "Gigante Noble, Montapuercos, Valquiria y Esqueletos",
+      "Bárbaros, Duendes, Esbirros y Arqueras",
+      "Esqueletos, Murciélagos, Bombardero y Espíritu de Hielo"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué carta legendaria aérea renace a partir de un huevo si el rival no logra destruirlo en pocos segundos tras caer derrotada?",
+    "respuestaCorrecta": "Fénix",
+    "opcionesIncorrectas": [
+      "Sabueso de Lava",
+      "Dragón Infernal",
+      "Bebé Dragón",
+      "Dragón Eléctrico",
+      "Globo Bombástico",
+      "Megaesbirro",
+      "Máquina Voladora",
+      "Dragones Esqueleto",
+      "Esbirros"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué carta épica ataca solo a estructuras y lleva un generador en la espalda que electrocuta automáticamente a cualquier enemigo cercano que la golpee?",
+    "respuestaCorrecta": "Gigante Eléctrico",
+    "opcionesIncorrectas": [
+      "Gólem",
+      "Gigante",
+      "Gigante Noble",
+      "Duende Gigante",
+      "Mago Eléctrico",
+      "Dragón Eléctrico",
+      "Chispitas",
+      "Electrocutadores",
+      "Gólem de Elixir"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué carta especial entrega elixir directamente al rival a medida que sus distintas formas y fragmentos son destruidos?",
+    "respuestaCorrecta": "Gólem de Elixir",
+    "opcionesIncorrectas": [
+      "Recolector de Elixir",
+      "Gólem",
+      "Gólem de Hielo",
+      "Gigante",
+      "Duende Gigante",
+      "Sabueso de Lava",
+      "Esqueleto Gigante",
+      "Barril de Esqueletos",
+      "Ariete de Batalla"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál de las siguientes cartas cuenta con un escudo propio que absorbe por completo el daño sobrante del golpe que lo rompe?",
+    "respuestaCorrecta": "Príncipe Oscuro",
+    "opcionesIncorrectas": [
+      "Príncipe",
+      "Caballero",
+      "Valquiria",
+      "Mini P.E.K.K.A.",
+      "Leñador",
+      "Bandida",
+      "P.E.K.K.A.",
+      "Lanzarrocas",
+      "Verdugo"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué carta épica lleva una mochila con dos Duendes con Lanza que atacan a los enemigos cercanos mientras avanza hacia las estructuras?",
+    "respuestaCorrecta": "Duende Gigante",
+    "opcionesIncorrectas": [
+      "Gigante",
+      "Gigante Noble",
+      "Gigante Eléctrico",
+      "Gólem",
+      "Esqueleto Gigante",
+      "Jaula del Forzudo",
+      "Excavadora de Duendes",
+      "Pandilla de Duendes",
+      "Duendestein"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué ciudad se celebraron las primeras Finales Mundiales de la Clash Royale League (CRL)?",
+    "respuestaCorrecta": "Tokio",
+    "opcionesIncorrectas": [
+      "Helsinki",
+      "Los Ángeles",
+      "Londres",
+      "Seúl",
+      "Shanghái",
+      "París",
+      "Berlín",
+      "Nueva York",
+      "Singapur"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué organización de esports se coronó campeona de las primeras Finales Mundiales de la Clash Royale League (CRL)?",
+    "respuestaCorrecta": "Nova Esports",
+    "opcionesIncorrectas": [
+      "Team Liquid",
+      "Team Queso",
+      "SK Gaming",
+      "Tribe Gaming",
+      "Immortals",
+      "Ponos",
+      "Vivo Keyd",
+      "Complexity",
+      "Fnatic"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál de los siguientes hechizos pertenece a la rareza Especial (naranja) y no a la rareza Épica (morada)?",
+    "respuestaCorrecta": "Cohete",
+    "opcionesIncorrectas": [
+      "Rayo",
+      "Tornado",
+      "Veneno",
+      "Hielo",
+      "Clon",
+      "Espejo",
+      "Barril de Duendes",
+      "Barril de Bárbaro",
+      "Furia"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama la Arena 10 clásica ambientada en montañas orientales que históricamente fue la primera Arena Legendaria?",
+    "respuestaCorrecta": "Montepuerco",
+    "opcionesIncorrectas": [
+      "Estadio Duende",
+      "Foso de Huesos",
+      "Coliseo Bárbaro",
+      "Valle de Hechizos",
+      "Taller del Constructor",
+      "Arena Real",
+      "Pico Helado",
+      "Arena Selvática",
+      "Electrovalle"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué estructura épica viaja bajo tierra como el Minero, emerge en cualquier punto de la arena y genera duendes hasta destruirse?",
+    "respuestaCorrecta": "Excavadora de Duendes",
+    "opcionesIncorrectas": [
+      "Barril de Duendes",
+      "Choza de Duendes",
+      "Jaula del Forzudo",
+      "Minero",
+      "Gran Minero",
+      "Lápida",
+      "Horno",
+      "Cementerio",
+      "Pandilla de Duendes"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué hechizo común solo puede lanzarse en tu propia mitad de la arena, cayendo del cielo para hacer daño de área y soltar un Recluta Real?",
+    "respuestaCorrecta": "Paquete Real",
+    "opcionesIncorrectas": [
+      "Barril de Bárbaro",
+      "Barril de Duendes",
+      "Barril de Esqueletos",
+      "Flechas",
+      "Descarga",
+      "Bola de Nieve",
+      "El Tronco",
+      "Terremoto",
+      "Furia"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué hechizo épico inflige su máximo daño cuando golpea a un solo objetivo aislado y reduce su potencia si hay varias unidades dentro de su área?",
+    "respuestaCorrecta": "Vacío",
+    "opcionesIncorrectas": [
+      "Rayo",
+      "Veneno",
+      "Terremoto",
+      "Tornado",
+      "Hielo",
+      "Cohete",
+      "Bola de Fuego",
+      "Descarga",
+      "Maldición Duende"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué trío de Campeones inauguró oficialmente esta rareza al llegar por primera vez a Clash Royale?",
+    "respuestaCorrecta": "Rey Esqueleto, Reina Arquera y Caballero Dorado",
+    "opcionesIncorrectas": [
+      "Gran Minero, Monje y Principito",
+      "Rey Esqueleto, Monje y Gran Minero",
+      "Reina Arquera, Caballero Dorado y Principito",
+      "Caballero Dorado, Monje y Duendestein",
+      "Rey Esqueleto, Reina Arquera y Gran Minero",
+      "Reina Arquera, Monje y Principito",
+      "Rey Esqueleto, Caballero Dorado y Principito",
+      "Gran Minero, Reina Arquera y Duendestein",
+      "Rey Esqueleto, Monje y Principito"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el hechizo épico que amplifica el daño recibido por los enemigos en su zona y convierte en duendes a las tropas que mueren ahí?",
+    "respuestaCorrecta": "Maldición Duende",
+    "opcionesIncorrectas": [
+      "Veneno",
+      "Cementerio",
+      "Clon",
+      "Vacío",
+      "Furia",
+      "Tornado",
+      "Terremoto",
+      "Hielo",
+      "Barril de Duendes"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué carta épica de tipo tropa está compuesta por esqueletos veloces que corren directo hacia las estructuras para explotar contra ellas?",
+    "respuestaCorrecta": "Rompemuros",
+    "opcionesIncorrectas": [
+      "Esqueleto Gigante",
+      "Bombardero",
+      "Barril de Esqueletos",
+      "Ejército de Esqueletos",
+      "Guardias",
+      "Esqueletos",
+      "Dragones Esqueleto",
+      "Ariete de Batalla",
+      "Montapuercos"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué carta común de tipo tropa combina a un luchador resistente al frente escoltado por tiradoras con resortera detrás?",
+    "respuestaCorrecta": "Pillos",
+    "opcionesIncorrectas": [
+      "Pandilla de Duendes",
+      "Reclutas Reales",
+      "Guardias",
+      "Trío de Mosqueteras",
+      "Bárbaros de Élite",
+      "Puercos Reales",
+      "Arqueras",
+      "Electrocutadores",
+      "Dragones Esqueleto"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué país europeo tiene su sede principal Supercell, el estudio creador de Clash Royale?",
+    "respuestaCorrecta": "Finlandia",
+    "opcionesIncorrectas": [
+      "Suecia",
+      "Noruega",
+      "Dinamarca",
+      "Reino Unido",
+      "Alemania",
+      "Francia",
+      "Países Bajos",
+      "Estonia",
+      "Suiza"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué estructura clásica de asedio dispara rocas con daño de área a larguísima distancia, pero tiene un punto ciego cercano donde no puede atacar?",
+    "respuestaCorrecta": "Mortero",
+    "opcionesIncorrectas": [
+      "Ballesta",
+      "Cañón",
+      "Torre Bombardera",
+      "Torre Tesla",
+      "Torre Infernal",
+      "Choza de Duendes",
+      "Choza de Bárbaros",
+      "Lápida",
+      "Horno"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué Campeón despliega a la vez a un Doctor y a un Monstruo conectados por la habilidad eléctrica \"Vínculo Electrificante\"?",
+    "respuestaCorrecta": "Duendestein",
+    "opcionesIncorrectas": [
+      "Principito",
+      "Rey Esqueleto",
+      "Gran Minero",
+      "Monje",
+      "Caballero Dorado",
+      "Reina Arquera",
+      "Duende Gigante",
+      "Máquina Duende",
+      "Gigante Eléctrico"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué tropa legendaria posee el mayor alcance de ataque básico entre todas las tropas del juego, pudiendo disparar a la torre rival desde detrás del puente?",
+    "respuestaCorrecta": "Princesa",
+    "opcionesIncorrectas": [
+      "Arquero Mágico",
+      "Mosquetera",
+      "Duende Lanzadardos",
+      "Lanzafuegos",
+      "Reina Arquera",
+      "Máquina Voladora",
+      "Mago de Hielo",
+      "Mago Eléctrico",
+      "Principito"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el modo competitivo por ligas que convive con el Camino de Trofeos y corona a los jugadores en la liga Campeones Definitivos?",
+    "respuestaCorrecta": "Camino de Leyendas",
+    "opcionesIncorrectas": [
+      "Liga Real",
+      "Camino de Coronas",
+      "Liga de Clanes",
+      "Copa de Campeones",
+      "Torneo Mundial",
+      "Arena Legendaria",
+      "Sendero de Élite",
+      "Desafío Supremo",
+      "Coliseo Real"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué carta especial avanza camuflada hacia las estructuras enemigas y libera dos Duendes del Arbusto al llegar o ser destruida?",
+    "respuestaCorrecta": "Arbusto Sospechoso",
+    "opcionesIncorrectas": [
+      "Excavadora de Duendes",
+      "Barril de Duendes",
+      "Jaula del Forzudo",
+      "Choza de Duendes",
+      "Pandilla de Duendes",
+      "Duende Gigante",
+      "Duende Lanzadardos",
+      "Máquina Duende",
+      "Maldición Duende"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué trío de pequeños robots de rareza Especial dispara descargas de aturdimiento de forma escalonada?",
+    "respuestaCorrecta": "Electrocutadores",
+    "opcionesIncorrectas": [
+      "Dragón Eléctrico",
+      "Espíritu Eléctrico",
+      "Mago Eléctrico",
+      "Chispitas",
+      "Gigante Eléctrico",
+      "Máquina Voladora",
+      "Cañón con Ruedas",
+      "Guardias",
+      "Rompemuros"
+    ]
+  },
+  {
+    "id": "cr_prox_dificil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas casillas (tiles) de ancho tiene una arena estándar de Clash Royale?",
+    "respuestaCorrecta": 18,
+    "margenTolerancia": 6,
+    "unidad": "casillas"
+  },
+  {
+    "id": "cr_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas casillas (tiles) de largo total mide una arena estándar de Clash Royale?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 10,
+    "unidad": "casillas"
+  },
+  {
+    "id": "cr_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el alcance de ataque básico de la Princesa medido en casillas (tiles)?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 3,
+    "unidad": "casillas"
+  },
+  {
+    "id": "cr_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas monedas de oro cuesta fundar un Clan nuevo en Clash Royale?",
+    "respuestaCorrecta": 1000,
+    "margenTolerancia": 400,
+    "unidad": "monedas de oro"
+  },
+  {
+    "id": "cr_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas cartas en total se muestran en el tablero compartido de selección al inicio del modo Megaelección (Mega Draft)?",
+    "respuestaCorrecta": 36,
+    "margenTolerancia": 12,
+    "unidad": "cartas"
+  },
+  {
+    "id": "cr_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas cartas componen cada mazo en el modo especial Megamazo (Mega Deck)?",
+    "respuestaCorrecta": 18,
+    "margenTolerancia": 6,
+    "unidad": "cartas"
+  },
+  {
+    "id": "cr_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas cartas únicas en total necesitás para completar todos tus mazos de guerra en Guerras de Clanes 2 sin repetir ninguna?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 10,
+    "unidad": "cartas"
+  },
+  {
+    "id": "cr_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos segundos totales dura como máximo una partida estándar 1c1 si se agotan por completo el tiempo reglamentario y la muerte súbita?",
+    "respuestaCorrecta": 300,
+    "margenTolerancia": 90,
+    "unidad": "segundos"
+  },
+  {
+    "id": "cr_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos segundos transcurren desde el inicio de una partida estándar 1c1 hasta que se activa el Doble Elixir (x2)?",
+    "respuestaCorrecta": 120,
+    "margenTolerancia": 45,
+    "unidad": "segundos"
+  },
+  {
+    "id": "cr_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de elixir en total le entrega al rival un Gólem de Elixir al ser destruidas por completo todas sus formas y fragmentos?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos objetivos como máximo puede golpear el hechizo Rayo dentro de su radio?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "objetivos"
+  },
+  {
+    "id": "cr_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas oleadas consecutivas de proyectiles dispara el hechizo Flechas en cada lanzamiento?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "oleadas"
+  },
+  {
+    "id": "cr_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos enemigos como máximo puede alcanzar la cadena eléctrica del Espíritu Eléctrico en un solo salto?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 4,
+    "unidad": "objetivos"
+  },
+  {
+    "id": "cr_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A cuántos objetivos como máximo rebota cada rayo en cadena del Dragón Eléctrico?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "objetivos"
+  },
+  {
+    "id": "cr_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas unidades en total despliega la carta Pillos al jugarla, sumando al Niño Pillo y a las Niñas Pillas?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "unidades"
+  },
+  {
+    "id": "cr_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos dragones despliega la carta Dragones Esqueleto?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "dragones"
+  },
+  {
+    "id": "cr_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos bárbaros despliega la carta común Bárbaros?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 2,
+    "unidad": "bárbaros"
+  },
+  {
+    "id": "cr_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la estructura ofensiva Ballesta?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta legendaria Chispitas?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Esqueleto Gigante?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta construir el Recolector de Elixir?",
+    "respuestaCorrecta": 6,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Lanzarrocas?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Mago Eléctrico?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Tornado?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Gólem de Hielo?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se introdujeron las primeras Guerras de Clanes (Clan Wars 1) y la temporada inaugural de la Clash Royale League?",
+    "respuestaCorrecta": 2018,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "cr_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año llegaron las Guerras de Clanes 2 con el formato de carrera del río y barcos de clan?",
+    "respuestaCorrecta": 2020,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "cr_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se incorporaron a Clash Royale las Maestrías de Cartas y el Camino de Leyendas?",
+    "respuestaCorrecta": 2022,
+    "margenTolerancia": 4,
+    "unidad": "año"
+  },
+  {
+    "id": "cr_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se lanzó Clash of Clans, el juego predecesor de Supercell cuyo universo dio origen a Clash Royale?",
+    "respuestaCorrecta": 2012,
+    "margenTolerancia": 6,
+    "unidad": "año"
+  },
+  {
+    "id": "cr_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta activar la habilidad \"Rescate Real\" del Campeón Principito?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 2,
+    "unidad": "puntos de elixir"
+  }
+]

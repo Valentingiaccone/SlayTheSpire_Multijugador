@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "geo_om_facil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la capital de Japón?",
+    "respuestaCorrecta": "Tokio",
+    "opcionesIncorrectas": [
+      "Kioto",
+      "Osaka",
+      "Hiroshima",
+      "Yokohama",
+      "Nagoya",
+      "Seúl",
+      "Pekín",
+      "Sapporo",
+      "Taipéi"
+    ]
+  },
+  {
+    "id": "geo_om_facil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el país más extenso del mundo por superficie territorial?",
+    "respuestaCorrecta": "Rusia",
+    "opcionesIncorrectas": [
+      "Canadá",
+      "China",
+      "Estados Unidos",
+      "Brasil",
+      "Australia",
+      "India",
+      "Argentina",
+      "Kazajistán",
+      "Argelia"
+    ]
+  },
+  {
+    "id": "geo_om_facil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el desierto cálido más grande del planeta, ubicado en el norte de África?",
+    "respuestaCorrecta": "Sahara",
+    "opcionesIncorrectas": [
+      "Gobi",
+      "Atacama",
+      "Kalahari",
+      "Sonora",
+      "Mojave",
+      "Desierto de Arabia",
+      "Gran Desierto de Victoria",
+      "Karakum",
+      "Patagonia"
+    ]
+  },
+  {
+    "id": "geo_om_facil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la cordillera continental más larga de la Tierra, extendida a lo largo del oeste de América del Sur?",
+    "respuestaCorrecta": "Cordillera de los Andes",
+    "opcionesIncorrectas": [
+      "Himalaya",
+      "Montañas Rocosas",
+      "Alpes",
+      "Montes Urales",
+      "Pirineos",
+      "Montes Apalaches",
+      "Cordillera del Cáucaso",
+      "Montes Atlas",
+      "Sierra Madre"
+    ]
+  },
+  {
+    "id": "geo_om_facil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la capital oficial de Brasil?",
+    "respuestaCorrecta": "Brasilia",
+    "opcionesIncorrectas": [
+      "Río de Janeiro",
+      "São Paulo",
+      "Salvador de Bahía",
+      "Belo Horizonte",
+      "Curitiba",
+      "Porto Alegre",
+      "Recife",
+      "Fortaleza",
+      "Manaos"
+    ]
+  },
+  {
+    "id": "geo_om_facil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el río más caudaloso del mundo, cuya cuenca cubre gran parte del norte de América del Sur?",
+    "respuestaCorrecta": "Río Amazonas",
+    "opcionesIncorrectas": [
+      "Río Nilo",
+      "Río Misisipi",
+      "Río Yangtsé",
+      "Río Paraná",
+      "Río Congo",
+      "Río Orinoco",
+      "Río Ganges",
+      "Río Danubio",
+      "Río Mekong"
+    ]
+  },
+  {
+    "id": "geo_om_facil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la capital de Egipto, situada cerca del delta del río Nilo?",
+    "respuestaCorrecta": "El Cairo",
+    "opcionesIncorrectas": [
+      "Alejandría",
+      "Luxor",
+      "Asuán",
+      "Guiza",
+      "Casablanca",
+      "Túnez",
+      "Trípoli",
+      "Jartum",
+      "Argel"
+    ]
+  },
+  {
+    "id": "geo_om_facil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el país soberano más pequeño del mundo en superficie territorial?",
+    "respuestaCorrecta": "Ciudad del Vaticano",
+    "opcionesIncorrectas": [
+      "Mónaco",
+      "San Marino",
+      "Liechtenstein",
+      "Andorra",
+      "Malta",
+      "Luxemburgo",
+      "Singapur",
+      "Nauru",
+      "Tuvalu"
+    ]
+  },
+  {
+    "id": "geo_om_facil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama la línea imaginaria de latitud 0° que divide a la Tierra en hemisferio norte y hemisferio sur?",
+    "respuestaCorrecta": "Línea del Ecuador",
+    "opcionesIncorrectas": [
+      "Trópico de Cáncer",
+      "Trópico de Capricornio",
+      "Meridiano de Greenwich",
+      "Círculo Polar Ártico",
+      "Círculo Polar Antártico",
+      "Línea Internacional de Cambio de Fecha",
+      "Antimeridiano",
+      "Meridiano de París",
+      "Paralelo 38"
+    ]
+  },
+  {
+    "id": "geo_om_facil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué famoso canal artificial de América Central permite el paso de barcos entre el océano Atlántico y el océano Pacífico?",
+    "respuestaCorrecta": "Canal de Panamá",
+    "opcionesIncorrectas": [
+      "Canal de Suez",
+      "Canal de Kiel",
+      "Canal de Corinto",
+      "Canal de Erie",
+      "Gran Canal de China",
+      "Canal del Midi",
+      "Canal Volga-Don",
+      "Canal de Welland",
+      "Canal de Caledonia"
+    ]
+  },
+  {
+    "id": "geo_om_facil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la capital de Canadá?",
+    "respuestaCorrecta": "Ottawa",
+    "opcionesIncorrectas": [
+      "Toronto",
+      "Montreal",
+      "Vancouver",
+      "Quebec",
+      "Calgary",
+      "Edmonton",
+      "Winnipeg",
+      "Halifax",
+      "Victoria"
+    ]
+  },
+  {
+    "id": "geo_om_facil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué célebre conjunto de saltos de agua se ubica en la frontera entre Argentina y Brasil?",
+    "respuestaCorrecta": "Cataratas del Iguazú",
+    "opcionesIncorrectas": [
+      "Cataratas del Niágara",
+      "Salto Ángel",
+      "Cataratas Victoria",
+      "Cataratas del Rin",
+      "Cataratas Kaieteur",
+      "Salto del Tequendama",
+      "Cataratas de Yosemite",
+      "Cataratas Gullfoss",
+      "Cataratas del Tugela"
+    ]
+  },
+  {
+    "id": "geo_om_facil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué país de América del Sur destaca por su silueta larga y angosta recostada sobre el océano Pacífico y la cordillera de los Andes?",
+    "respuestaCorrecta": "Chile",
+    "opcionesIncorrectas": [
+      "Perú",
+      "Argentina",
+      "Ecuador",
+      "Colombia",
+      "Bolivia",
+      "Uruguay",
+      "Paraguay",
+      "Venezuela",
+      "Panamá"
+    ]
+  },
+  {
+    "id": "geo_om_facil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la montaña más alta de la Tierra medida sobre el nivel del mar?",
+    "respuestaCorrecta": "Monte Everest",
+    "opcionesIncorrectas": [
+      "K2",
+      "Aconcagua",
+      "Kilimanjaro",
+      "Mont Blanc",
+      "Monte Fuji",
+      "Denali",
+      "Chimborazo",
+      "Monte Elbrús",
+      "Cervino"
+    ]
+  },
+  {
+    "id": "geo_om_facil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué país sudamericano se encuentra la histórica ciudadela inca de Machu Picchu?",
+    "respuestaCorrecta": "Perú",
+    "opcionesIncorrectas": [
+      "Bolivia",
+      "Ecuador",
+      "Chile",
+      "Colombia",
+      "Argentina",
+      "México",
+      "Guatemala",
+      "Paraguay",
+      "Venezuela"
+    ]
+  },
+  {
+    "id": "geo_om_facil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la isla más grande del mundo (sin contar masas continentales como Australia)?",
+    "respuestaCorrecta": "Groenlandia",
+    "opcionesIncorrectas": [
+      "Madagascar",
+      "Borneo",
+      "Nueva Guinea",
+      "Islandia",
+      "Gran Bretaña",
+      "Sumatra",
+      "Honshu",
+      "Cuba",
+      "Irlanda"
+    ]
+  },
+  {
+    "id": "geo_om_facil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la capital de España?",
+    "respuestaCorrecta": "Madrid",
+    "opcionesIncorrectas": [
+      "Barcelona",
+      "Sevilla",
+      "Valencia",
+      "Bilbao",
+      "Málaga",
+      "Zaragoza",
+      "Granada",
+      "Toledo",
+      "Salamanca"
+    ]
+  },
+  {
+    "id": "geo_om_facil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué gran mar interior se extiende entre el sur de Europa, el norte de África y Asia Occidental?",
+    "respuestaCorrecta": "Mar Mediterráneo",
+    "opcionesIncorrectas": [
+      "Mar Caribe",
+      "Mar Negro",
+      "Mar Rojo",
+      "Mar Báltico",
+      "Mar del Norte",
+      "Mar Caspio",
+      "Mar de Arabia",
+      "Mar de Japón",
+      "Mar de Bering"
+    ]
+  },
+  {
+    "id": "geo_om_facil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué país se alza el Monte Fuji, el famoso volcán cónico coronado de nieve?",
+    "respuestaCorrecta": "Japón",
+    "opcionesIncorrectas": [
+      "Indonesia",
+      "Filipinas",
+      "Corea del Sur",
+      "China",
+      "Italia",
+      "Islandia",
+      "Nueva Zelanda",
+      "Chile",
+      "México"
+    ]
+  },
+  {
+    "id": "geo_om_facil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué famoso río atraviesa la ciudad de Londres antes de desembocar en el mar del Norte?",
+    "respuestaCorrecta": "Río Támesis",
+    "opcionesIncorrectas": [
+      "Río Sena",
+      "Río Danubio",
+      "Río Rin",
+      "Río Tíber",
+      "Río Tajo",
+      "Río Ebro",
+      "Río Loira",
+      "Río Elba",
+      "Río Po"
+    ]
+  },
+  {
+    "id": "geo_om_facil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el país más poblado del mundo en la actualidad, tras superar a China en 2023?",
+    "respuestaCorrecta": "India",
+    "opcionesIncorrectas": [
+      "China",
+      "Estados Unidos",
+      "Indonesia",
+      "Pakistán",
+      "Nigeria",
+      "Brasil",
+      "Bangladés",
+      "Rusia",
+      "México"
+    ]
+  },
+  {
+    "id": "geo_om_facil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Frente a la costa noreste de qué país se extiende la Gran Barrera de Coral, el mayor sistema coralino del mundo?",
+    "respuestaCorrecta": "Australia",
+    "opcionesIncorrectas": [
+      "Indonesia",
+      "Filipinas",
+      "Nueva Zelanda",
+      "Belice",
+      "México",
+      "Brasil",
+      "Maldivas",
+      "Fiyi",
+      "Madagascar"
+    ]
+  },
+  {
+    "id": "geo_om_facil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la capital de la República Argentina?",
+    "respuestaCorrecta": "Buenos Aires",
+    "opcionesIncorrectas": [
+      "Córdoba",
+      "Rosario",
+      "La Plata",
+      "Mendoza",
+      "Mar del Plata",
+      "Salta",
+      "San Miguel de Tucumán",
+      "Santa Fe",
+      "Bariloche"
+    ]
+  },
+  {
+    "id": "geo_om_facil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué archipiélago volcánico ecuatoriano del océano Pacífico es célebre por sus tortugas gigantes y su papel en los estudios de Charles Darwin?",
+    "respuestaCorrecta": "Islas Galápagos",
+    "opcionesIncorrectas": [
+      "Islas Canarias",
+      "Islas Baleares",
+      "Islas Malvinas",
+      "Hawái",
+      "Islas Azores",
+      "Islas Bermudas",
+      "Islas Maldivas",
+      "Islas Cabo Verde",
+      "Islas Caimán"
+    ]
+  },
+  {
+    "id": "geo_om_facil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué país europeo del mar Mediterráneo es reconocido popularmente en el mapa por tener forma de bota?",
+    "respuestaCorrecta": "Italia",
+    "opcionesIncorrectas": [
+      "Grecia",
+      "España",
+      "Portugal",
+      "Francia",
+      "Croacia",
+      "Noruega",
+      "Suecia",
+      "Alemania",
+      "Polonia"
+    ]
+  },
+  {
+    "id": "geo_om_facil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la capital de Alemania?",
+    "respuestaCorrecta": "Berlín",
+    "opcionesIncorrectas": [
+      "Múnich",
+      "Hamburgo",
+      "Fráncfort",
+      "Colonia",
+      "Stuttgart",
+      "Bonn",
+      "Leipzig",
+      "Dresde",
+      "Düsseldorf"
+    ]
+  },
+  {
+    "id": "geo_om_facil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué estrecho separa a España de Marruecos y une el océano Atlántico con el mar Mediterráneo?",
+    "respuestaCorrecta": "Estrecho de Gibraltar",
+    "opcionesIncorrectas": [
+      "Estrecho de Magallanes",
+      "Estrecho de Bering",
+      "Estrecho de Ormuz",
+      "Estrecho de Malaca",
+      "Estrecho del Bósforo",
+      "Estrecho de Dover",
+      "Estrecho de Cook",
+      "Estrecho de Taiwán",
+      "Estrecho de Mesina"
+    ]
+  },
+  {
+    "id": "geo_om_facil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué famoso río cruza la ciudad de París pasando junto a la Torre Eiffel y la catedral de Notre Dame?",
+    "respuestaCorrecta": "Río Sena",
+    "opcionesIncorrectas": [
+      "Río Támesis",
+      "Río Ródano",
+      "Río Loira",
+      "Río Rin",
+      "Río Danubio",
+      "Río Garona",
+      "Río Po",
+      "Río Tíber",
+      "Río Mosa"
+    ]
+  },
+  {
+    "id": "geo_om_facil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué país se encuentra el Gran Cañón, la monumental garganta excavada por el río Colorado?",
+    "respuestaCorrecta": "Estados Unidos",
+    "opcionesIncorrectas": [
+      "México",
+      "Canadá",
+      "Argentina",
+      "Perú",
+      "Chile",
+      "Australia",
+      "Sudáfrica",
+      "China",
+      "Brasil"
+    ]
+  },
+  {
+    "id": "geo_om_facil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué lago hipersalino situado entre Israel, Cisjordania y Jordania es famoso porque su alta densidad permite flotar sin esfuerzo?",
+    "respuestaCorrecta": "Mar Muerto",
+    "opcionesIncorrectas": [
+      "Mar Caspio",
+      "Mar de Aral",
+      "Lago Titicaca",
+      "Lago Victoria",
+      "Lago Baikal",
+      "Gran Lago Salado",
+      "Mar Rojo",
+      "Mar Negro",
+      "Lago de Galilea"
+    ]
+  },
+  {
+    "id": "geo_prox_facil_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En cuántos husos horarios principales de una hora suele dividirse teóricamente la superficie del planeta Tierra?",
+    "respuestaCorrecta": 24,
+    "margenTolerancia": 8,
+    "unidad": "husos horarios"
+  },
+  {
+    "id": "geo_prox_facil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos estados conforman actualmente los Estados Unidos de América?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 15,
+    "unidad": "estados"
+  },
+  {
+    "id": "geo_prox_facil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas provincias integran la República Argentina (sin contar la Ciudad Autónoma de Buenos Aires)?",
+    "respuestaCorrecta": 23,
+    "margenTolerancia": 8,
+    "unidad": "provincias"
+  },
+  {
+    "id": "geo_prox_facil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos océanos reconoce oficialmente la Organización Hidrográfica Internacional en el planeta Tierra?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "océanos"
+  },
+  {
+    "id": "geo_prox_facil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos países soberanos independientes conforman América del Sur (sin contar a la Guayana Francesa)?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 5,
+    "unidad": "países"
+  },
+  {
+    "id": "geo_prox_facil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos grados de latitud separan la línea del Ecuador de cualquiera de los dos polos geográficos?",
+    "respuestaCorrecta": 90,
+    "margenTolerancia": 30,
+    "unidad": "grados"
+  },
+  {
+    "id": "geo_prox_facil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos grados de longitud abarca la circunferencia completa del planeta Tierra?",
+    "respuestaCorrecta": 360,
+    "margenTolerancia": 100,
+    "unidad": "grados"
+  },
+  {
+    "id": "geo_prox_facil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se inauguró oficialmente el Canal de Panamá para el tránsito marítimo?",
+    "respuestaCorrecta": 1914,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "geo_prox_facil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la longitud aproximada del Canal de Panamá de océano a océano, en kilómetros?",
+    "respuestaCorrecta": 82,
+    "margenTolerancia": 30,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_facil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la circunferencia aproximada de la Tierra medida sobre el Ecuador, expresada en miles de kilómetros?",
+    "respuestaCorrecta": 40,
+    "margenTolerancia": 15,
+    "unidad": "mil km"
+  },
+  {
+    "id": "geo_prox_facil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos países soberanos conforman América Central continental, entre México y Colombia?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 4,
+    "unidad": "países"
+  },
+  {
+    "id": "geo_prox_facil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos Estados miembros integran actualmente la Unión Europea tras la salida del Reino Unido?",
+    "respuestaCorrecta": 27,
+    "margenTolerancia": 10,
+    "unidad": "países"
+  },
+  {
+    "id": "geo_prox_facil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Con cuántos países soberanos comparte frontera terrestre la República Argentina?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "países"
+  },
+  {
+    "id": "geo_prox_facil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la población aproximada de la Tierra en la década de 2020, expresada en miles de millones de habitantes?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 3,
+    "unidad": "mil millones"
+  },
+  {
+    "id": "geo_prox_facil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué porcentaje aproximado de la superficie total del planeta Tierra está cubierto por agua?",
+    "respuestaCorrecta": 71,
+    "margenTolerancia": 20,
+    "unidad": "%"
+  },
+  {
+    "id": "geo_prox_facil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la altura aproximada del Monte Fuji en Japón, en metros sobre el nivel del mar?",
+    "respuestaCorrecta": 3776,
+    "margenTolerancia": 1000,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_facil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la longitud aproximada del río Nilo en África, en kilómetros?",
+    "respuestaCorrecta": 6650,
+    "margenTolerancia": 1800,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_facil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la longitud aproximada de la cordillera de los Andes de norte a sur, en kilómetros?",
+    "respuestaCorrecta": 7000,
+    "margenTolerancia": 2000,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_facil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la población aproximada de Argentina según el Censo Nacional de 2022, en millones de habitantes?",
+    "respuestaCorrecta": 46,
+    "margenTolerancia": 15,
+    "unidad": "millones"
+  },
+  {
+    "id": "geo_prox_facil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se inauguró oficialmente la ciudad de Brasilia como nueva capital de Brasil?",
+    "respuestaCorrecta": 1960,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "geo_prox_facil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la superficie aproximada de Rusia, el país más grande del mundo, en millones de kilómetros cuadrados?",
+    "respuestaCorrecta": 17,
+    "margenTolerancia": 5,
+    "unidad": "millones de km²"
+  },
+  {
+    "id": "geo_prox_facil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la población aproximada de Estados Unidos en la década de 2020, en millones de habitantes?",
+    "respuestaCorrecta": 335,
+    "margenTolerancia": 90,
+    "unidad": "millones"
+  },
+  {
+    "id": "geo_prox_facil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el radio medio aproximado del planeta Tierra, en kilómetros?",
+    "respuestaCorrecta": 6371,
+    "margenTolerancia": 2000,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_facil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas provincias integran oficialmente la federación de Canadá (sin contar sus tres territorios del norte)?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 6,
+    "unidad": "provincias"
+  },
+  {
+    "id": "geo_prox_facil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la profundidad máxima aproximada conocida de los océanos, en la Fosa de las Marianas, expresada en kilómetros?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 4,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_facil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la superficie aproximada del desierto del Sahara, en millones de kilómetros cuadrados?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 3,
+    "unidad": "millones de km²"
+  },
+  {
+    "id": "geo_prox_facil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas comunidades autónomas integran el territorio de España?",
+    "respuestaCorrecta": 17,
+    "margenTolerancia": 7,
+    "unidad": "comunidades"
+  },
+  {
+    "id": "geo_prox_facil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas naciones constitutivas integran el Reino Unido?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 2,
+    "unidad": "naciones"
+  },
+  {
+    "id": "geo_prox_facil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la altura aproximada del Salto Ángel en Venezuela, la cascada ininterrumpida más alta del mundo, en metros?",
+    "respuestaCorrecta": 979,
+    "margenTolerancia": 300,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_facil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos kilómetros separan a Europa de África en el punto más angosto del Estrecho de Gibraltar?",
+    "respuestaCorrecta": 14,
+    "margenTolerancia": 6,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_om_normal_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la capital oficial de Australia?",
+    "respuestaCorrecta": "Canberra",
+    "opcionesIncorrectas": [
+      "Sídney",
+      "Melbourne",
+      "Brisbane",
+      "Perth",
+      "Adelaida",
+      "Darwin",
+      "Hobart",
+      "Gold Coast",
+      "Auckland"
+    ]
+  },
+  {
+    "id": "geo_om_normal_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la capital de Turquía?",
+    "respuestaCorrecta": "Ankara",
+    "opcionesIncorrectas": [
+      "Estambul",
+      "Esmirna",
+      "Antalya",
+      "Bursa",
+      "Konya",
+      "Adana",
+      "Gaziantep",
+      "Trebisonda",
+      "Bakú"
+    ]
+  },
+  {
+    "id": "geo_om_normal_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué ciudad actúa como capital federal de facto de Suiza?",
+    "respuestaCorrecta": "Berna",
+    "opcionesIncorrectas": [
+      "Zúrich",
+      "Ginebra",
+      "Basilea",
+      "Lausana",
+      "Lucerna",
+      "Lugano",
+      "San Galo",
+      "Vaduz",
+      "Innsbruck"
+    ]
+  },
+  {
+    "id": "geo_om_normal_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la capital de Marruecos?",
+    "respuestaCorrecta": "Rabat",
+    "opcionesIncorrectas": [
+      "Casablanca",
+      "Marrakech",
+      "Fez",
+      "Tánger",
+      "Agadir",
+      "Argel",
+      "Túnez",
+      "Orán",
+      "Trípoli"
+    ]
+  },
+  {
+    "id": "geo_om_normal_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la capital de Nueva Zelanda, la capital nacional situada más al sur del mundo?",
+    "respuestaCorrecta": "Wellington",
+    "opcionesIncorrectas": [
+      "Auckland",
+      "Christchurch",
+      "Queenstown",
+      "Dunedin",
+      "Hamilton",
+      "Hobart",
+      "Canberra",
+      "Suva",
+      "Rotorua"
+    ]
+  },
+  {
+    "id": "geo_om_normal_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la capital de Vietnam?",
+    "respuestaCorrecta": "Hanói",
+    "opcionesIncorrectas": [
+      "Ciudad Ho Chi Minh",
+      "Da Nang",
+      "Hue",
+      "Bangkok",
+      "Nom Pen",
+      "Vientián",
+      "Kuala Lumpur",
+      "Manila",
+      "Yakarta"
+    ]
+  },
+  {
+    "id": "geo_om_normal_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la capital de Kenia?",
+    "respuestaCorrecta": "Nairobi",
+    "opcionesIncorrectas": [
+      "Mombasa",
+      "Kampala",
+      "Adís Abeba",
+      "Dar es-Salam",
+      "Kigali",
+      "Dodoma",
+      "Lusaka",
+      "Mogadiscio",
+      "Maputo"
+    ]
+  },
+  {
+    "id": "geo_om_normal_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el río más largo de Europa, que recorre Rusia occidental hasta desembocar en el mar Caspio?",
+    "respuestaCorrecta": "Río Volga",
+    "opcionesIncorrectas": [
+      "Río Danubio",
+      "Río Rin",
+      "Río Dniéper",
+      "Río Ural",
+      "Río Don",
+      "Río Elba",
+      "Río Loira",
+      "Río Vístula",
+      "Río Tajo"
+    ]
+  },
+  {
+    "id": "geo_om_normal_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el río más largo de Asia, que cruza China de oeste a este hasta desembocar cerca de Shanghái?",
+    "respuestaCorrecta": "Río Yangtsé",
+    "opcionesIncorrectas": [
+      "Río Amarillo",
+      "Río Mekong",
+      "Río Ganges",
+      "Río Indo",
+      "Río Brahmaputra",
+      "Río Amur",
+      "Río Lena",
+      "Río Éufrates",
+      "Río Obi"
+    ]
+  },
+  {
+    "id": "geo_om_normal_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué gran río europeo pasa por cuatro capitales nacionales (Viena, Bratislava, Budapest y Belgrado)?",
+    "respuestaCorrecta": "Río Danubio",
+    "opcionesIncorrectas": [
+      "Río Rin",
+      "Río Volga",
+      "Río Elba",
+      "Río Ródano",
+      "Río Sena",
+      "Río Dniéper",
+      "Río Vístula",
+      "Río Oder",
+      "Río Po"
+    ]
+  },
+  {
+    "id": "geo_om_normal_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la montaña más alta del continente americano, ubicada en la provincia argentina de Mendoza?",
+    "respuestaCorrecta": "Aconcagua",
+    "opcionesIncorrectas": [
+      "Ojos del Salado",
+      "Huascarán",
+      "Chimborazo",
+      "Denali",
+      "Monte Logan",
+      "Pico de Orizaba",
+      "Cotopaxi",
+      "Illimani",
+      "Mercedario"
+    ]
+  },
+  {
+    "id": "geo_om_normal_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la montaña más alta de África, situada en el noreste de Tanzania?",
+    "respuestaCorrecta": "Kilimanjaro",
+    "opcionesIncorrectas": [
+      "Monte Kenia",
+      "Monte Stanley",
+      "Monte Meru",
+      "Ras Dashen",
+      "Monte Toubkal",
+      "Monte Camerún",
+      "Monte Elbrús",
+      "Mont Blanc",
+      "Monte Karisimbi"
+    ]
+  },
+  {
+    "id": "geo_om_normal_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué desierto del norte de Chile es considerado el desierto no polar más árido de la Tierra?",
+    "respuestaCorrecta": "Desierto de Atacama",
+    "opcionesIncorrectas": [
+      "Desierto del Sahara",
+      "Desierto de Gobi",
+      "Desierto de Kalahari",
+      "Desierto del Namib",
+      "Desierto de Sonora",
+      "Desierto de Mojave",
+      "Desierto de Sechura",
+      "Desierto de Patagonia",
+      "Desierto de Arabia"
+    ]
+  },
+  {
+    "id": "geo_om_normal_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué gran desierto frío se extiende entre el sur de Mongolia y el norte de China?",
+    "respuestaCorrecta": "Desierto de Gobi",
+    "opcionesIncorrectas": [
+      "Desierto de Taklamakán",
+      "Desierto de Karakum",
+      "Desierto de Thar",
+      "Desierto de Kyzylkum",
+      "Desierto de Arabia",
+      "Desierto de Kalahari",
+      "Desierto de Atacama",
+      "Desierto de Mojave",
+      "Gran Desierto de Victoria"
+    ]
+  },
+  {
+    "id": "geo_om_normal_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el lago más extenso de África por superficie, compartido por Uganda, Kenia y Tanzania?",
+    "respuestaCorrecta": "Lago Victoria",
+    "opcionesIncorrectas": [
+      "Lago Tanganica",
+      "Lago Malaui",
+      "Lago Chad",
+      "Lago Turkana",
+      "Lago Alberto",
+      "Lago Kivu",
+      "Lago Baikal",
+      "Lago Superior",
+      "Lago Titicaca"
+    ]
+  },
+  {
+    "id": "geo_om_normal_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué lago del Altiplano andino, compartido por Perú y Bolivia, es el lago navegable más alto del mundo?",
+    "respuestaCorrecta": "Lago Titicaca",
+    "opcionesIncorrectas": [
+      "Lago Poopó",
+      "Lago de Maracaibo",
+      "Lago Nahuel Huapi",
+      "Lago Argentino",
+      "Lago General Carrera",
+      "Lago Nicaragua",
+      "Lago Victoria",
+      "Lago Baikal",
+      "Lago Superior"
+    ]
+  },
+  {
+    "id": "geo_om_normal_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué lago de Siberia, en Rusia, es el más profundo del planeta y contiene alrededor del 20% del agua dulce líquida superficial de la Tierra?",
+    "respuestaCorrecta": "Lago Baikal",
+    "opcionesIncorrectas": [
+      "Lago Tanganica",
+      "Mar Caspio",
+      "Lago Superior",
+      "Lago Victoria",
+      "Lago Malaui",
+      "Lago Ladoga",
+      "Lago Baljash",
+      "Lago Vostok",
+      "Lago Hurón"
+    ]
+  },
+  {
+    "id": "geo_om_normal_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué estrecho marítimo separa el extremo oriental de Rusia (Asia) del estado de Alaska (América del Norte)?",
+    "respuestaCorrecta": "Estrecho de Bering",
+    "opcionesIncorrectas": [
+      "Estrecho de Magallanes",
+      "Estrecho de Gibraltar",
+      "Estrecho de Malaca",
+      "Estrecho de Ormuz",
+      "Estrecho del Bósforo",
+      "Estrecho de Davis",
+      "Estrecho de Dinamarca",
+      "Estrecho de Torres",
+      "Estrecho de Cook"
+    ]
+  },
+  {
+    "id": "geo_om_normal_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué estrecho divide a la ciudad de Estambul entre su parte europea y su parte asiática, conectando el mar Negro con el mar de Mármara?",
+    "respuestaCorrecta": "Estrecho del Bósforo",
+    "opcionesIncorrectas": [
+      "Estrecho de los Dardanelos",
+      "Estrecho de Gibraltar",
+      "Estrecho de Kerch",
+      "Estrecho de Ormuz",
+      "Estrecho de Mesina",
+      "Estrecho de Otranto",
+      "Estrecho de Malaca",
+      "Estrecho de Bab el-Mandeb",
+      "Estrecho de Bering"
+    ]
+  },
+  {
+    "id": "geo_om_normal_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué paso marítimo natural del extremo sur de América fue navegado por primera vez por europeos en 1520, uniendo el Atlántico con el Pacífico?",
+    "respuestaCorrecta": "Estrecho de Magallanes",
+    "opcionesIncorrectas": [
+      "Pasaje de Drake",
+      "Canal Beagle",
+      "Estrecho de Le Maire",
+      "Estrecho de Bering",
+      "Estrecho de Gibraltar",
+      "Estrecho de Cook",
+      "Estrecho de Torres",
+      "Estrecho de Bass",
+      "Estrecho de Malaca"
+    ]
+  },
+  {
+    "id": "geo_om_normal_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la isla más grande de África, separada del continente por el canal de Mozambique y célebre por sus lémures?",
+    "respuestaCorrecta": "Madagascar",
+    "opcionesIncorrectas": [
+      "Zanzíbar",
+      "Mauricio",
+      "Reunión",
+      "Sri Lanka",
+      "Sumatra",
+      "Borneo",
+      "Tasmania",
+      "Cuba",
+      "Islandia"
+    ]
+  },
+  {
+    "id": "geo_om_normal_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la isla más extensa del mar Mediterráneo, perteneciente a Italia y coronada por el volcán Etna?",
+    "respuestaCorrecta": "Sicilia",
+    "opcionesIncorrectas": [
+      "Cerdeña",
+      "Córcega",
+      "Creta",
+      "Chipre",
+      "Mallorca",
+      "Rodas",
+      "Malta",
+      "Eubea",
+      "Menorca"
+    ]
+  },
+  {
+    "id": "geo_om_normal_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué volcán cercano a la bahía de Nápoles sepultó las antiguas ciudades romanas de Pompeya y Herculano en el año 79 d. C.?",
+    "respuestaCorrecta": "Vesubio",
+    "opcionesIncorrectas": [
+      "Etna",
+      "Estrómboli",
+      "Teide",
+      "Krakatoa",
+      "Santorini",
+      "Monte Santa Helena",
+      "Popocatépetl",
+      "Cotopaxi",
+      "Pinatubo"
+    ]
+  },
+  {
+    "id": "geo_om_normal_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué país archipelágico del sudeste asiático tiene su capital en Yakarta y es la cuarta nación más poblada del mundo?",
+    "respuestaCorrecta": "Indonesia",
+    "opcionesIncorrectas": [
+      "Filipinas",
+      "Malasia",
+      "Japón",
+      "Tailandia",
+      "Vietnam",
+      "Papúa Nueva Guinea",
+      "Singapur",
+      "Sri Lanka",
+      "Taiwán"
+    ]
+  },
+  {
+    "id": "geo_om_normal_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué país sudamericano se encuentra el Salar de Uyuni, el mayor desierto de sal continuo del planeta?",
+    "respuestaCorrecta": "Bolivia",
+    "opcionesIncorrectas": [
+      "Chile",
+      "Perú",
+      "Argentina",
+      "Ecuador",
+      "Colombia",
+      "Paraguay",
+      "México",
+      "Venezuela",
+      "Uruguay"
+    ]
+  },
+  {
+    "id": "geo_om_normal_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué parque nacional de Estados Unidos, creado en 1872, fue el primero del mundo y es famoso por el géiser Old Faithful?",
+    "respuestaCorrecta": "Parque Nacional de Yellowstone",
+    "opcionesIncorrectas": [
+      "Parque Nacional de Yosemite",
+      "Parque Nacional del Gran Cañón",
+      "Parque Nacional Banff",
+      "Parque Nacional Serengueti",
+      "Parque Nacional Torres del Paine",
+      "Parque Nacional Los Glaciares",
+      "Parque Nacional Kruger",
+      "Parque Nacional de los Everglades",
+      "Parque Nacional de Zion"
+    ]
+  },
+  {
+    "id": "geo_om_normal_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué gran río del sur de África forma las espectaculares Cataratas Victoria en la frontera entre Zambia y Zimbabue?",
+    "respuestaCorrecta": "Río Zambeze",
+    "opcionesIncorrectas": [
+      "Río Nilo",
+      "Río Congo",
+      "Río Níger",
+      "Río Limpopo",
+      "Río Orange",
+      "Río Senegal",
+      "Río Volta",
+      "Río Okavango",
+      "Río Vaal"
+    ]
+  },
+  {
+    "id": "geo_om_normal_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué cordillera rusa sirve tradicionalmente como frontera geográfica natural entre Europa y Asia?",
+    "respuestaCorrecta": "Montes Urales",
+    "opcionesIncorrectas": [
+      "Alpes",
+      "Cárpatos",
+      "Pirineos",
+      "Apeninos",
+      "Balcanes",
+      "Montes Escandinavos",
+      "Montes Altái",
+      "Himalaya",
+      "Montes Zagros"
+    ]
+  },
+  {
+    "id": "geo_om_normal_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué país nórdico europeo es apodado «la tierra de los mil lagos» por albergar más de cien mil lagos naturales?",
+    "respuestaCorrecta": "Finlandia",
+    "opcionesIncorrectas": [
+      "Suecia",
+      "Noruega",
+      "Islandia",
+      "Estonia",
+      "Letonia",
+      "Suiza",
+      "Polonia",
+      "Austria",
+      "Dinamarca"
+    ]
+  },
+  {
+    "id": "geo_om_normal_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué golfo estratégico de Medio Oriente se comunica con el golfo de Omán a través del estrecho de Ormuz?",
+    "respuestaCorrecta": "Golfo Pérsico",
+    "opcionesIncorrectas": [
+      "Golfo de Adén",
+      "Golfo de Bengala",
+      "Golfo de México",
+      "Golfo de Guinea",
+      "Golfo de Tailandia",
+      "Golfo de California",
+      "Golfo de Botnia",
+      "Golfo de Carpentaria",
+      "Golfo de Aqaba"
+    ]
+  },
+  {
+    "id": "geo_prox_normal_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos países soberanos africanos son miembros de la Organización de las Naciones Unidas?",
+    "respuestaCorrecta": 54,
+    "margenTolerancia": 15,
+    "unidad": "países"
+  },
+  {
+    "id": "geo_prox_normal_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la altura aproximada del Cerro Aconcagua en Mendoza, Argentina, en metros sobre el nivel del mar?",
+    "respuestaCorrecta": 6961,
+    "margenTolerancia": 1500,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_normal_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la altura aproximada del Monte Kilimanjaro en Tanzania, en metros sobre el nivel del mar?",
+    "respuestaCorrecta": 5895,
+    "margenTolerancia": 1500,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_normal_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la altura aproximada del Mont Blanc, la cumbre más alta de los Alpes, en metros sobre el nivel del mar?",
+    "respuestaCorrecta": 4808,
+    "margenTolerancia": 1200,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_normal_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la longitud aproximada del río Yangtsé en China, en kilómetros?",
+    "respuestaCorrecta": 6300,
+    "margenTolerancia": 1500,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_normal_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la longitud aproximada de la frontera terrestre entre Estados Unidos y Canadá, la más extensa del mundo, en kilómetros?",
+    "respuestaCorrecta": 8891,
+    "margenTolerancia": 2200,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_normal_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la longitud aproximada del río Volga en Rusia, en kilómetros?",
+    "respuestaCorrecta": 3531,
+    "margenTolerancia": 900,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_normal_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Con cuántos países soberanos limita Brasil por tierra en América del Sur (incluyendo a Francia a través de la Guayana Francesa)?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 4,
+    "unidad": "países"
+  },
+  {
+    "id": "geo_prox_normal_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Con cuántos países soberanos comparte frontera terrestre la República Popular China?",
+    "respuestaCorrecta": 14,
+    "margenTolerancia": 5,
+    "unidad": "países"
+  },
+  {
+    "id": "geo_prox_normal_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos husos horarios oficiales abarca el territorio de Rusia de oeste a este?",
+    "respuestaCorrecta": 11,
+    "margenTolerancia": 4,
+    "unidad": "husos horarios"
+  },
+  {
+    "id": "geo_prox_normal_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la superficie aproximada de Groenlandia, en miles de kilómetros cuadrados?",
+    "respuestaCorrecta": 2166,
+    "margenTolerancia": 600,
+    "unidad": "mil km²"
+  },
+  {
+    "id": "geo_prox_normal_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la superficie continental aproximada de la República Argentina, en miles de kilómetros cuadrados?",
+    "respuestaCorrecta": 2780,
+    "margenTolerancia": 700,
+    "unidad": "mil km²"
+  },
+  {
+    "id": "geo_prox_normal_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la superficie aproximada de Brasil, en miles de kilómetros cuadrados?",
+    "respuestaCorrecta": 8516,
+    "margenTolerancia": 2000,
+    "unidad": "mil km²"
+  },
+  {
+    "id": "geo_prox_normal_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la superficie aproximada del continente antártico, en millones de kilómetros cuadrados?",
+    "respuestaCorrecta": 14,
+    "margenTolerancia": 4,
+    "unidad": "millones de km²"
+  },
+  {
+    "id": "geo_prox_normal_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la longitud aproximada del Canal de Suez en Egipto, en kilómetros?",
+    "respuestaCorrecta": 193,
+    "margenTolerancia": 60,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_normal_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué altitud aproximada sobre el nivel del mar se encuentra el Lago Titicaca, en metros?",
+    "respuestaCorrecta": 3812,
+    "margenTolerancia": 1000,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_normal_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la profundidad máxima aproximada del Lago Baikal en Siberia, en metros?",
+    "respuestaCorrecta": 1642,
+    "margenTolerancia": 500,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_normal_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la población aproximada de Japón en la década de 2020, en millones de habitantes?",
+    "respuestaCorrecta": 124,
+    "margenTolerancia": 35,
+    "unidad": "millones"
+  },
+  {
+    "id": "geo_prox_normal_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la población aproximada de México en la década de 2020, en millones de habitantes?",
+    "respuestaCorrecta": 130,
+    "margenTolerancia": 35,
+    "unidad": "millones"
+  },
+  {
+    "id": "geo_prox_normal_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la población aproximada del área metropolitana del Gran Tokio, en millones de habitantes?",
+    "respuestaCorrecta": 37,
+    "margenTolerancia": 12,
+    "unidad": "millones"
+  },
+  {
+    "id": "geo_prox_normal_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos países soberanos de Oceanía son Estados miembros de la Organización de las Naciones Unidas?",
+    "respuestaCorrecta": 14,
+    "margenTolerancia": 5,
+    "unidad": "países"
+  },
+  {
+    "id": "geo_prox_normal_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la longitud aproximada de la Gran Barrera de Coral frente a Australia, en kilómetros?",
+    "respuestaCorrecta": 2300,
+    "margenTolerancia": 700,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_normal_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos metros de caída tiene aproximadamente el salto principal de las Cataratas Victoria en África?",
+    "respuestaCorrecta": 108,
+    "margenTolerancia": 35,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_normal_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año ocurrió la catastrófica erupción del volcán Krakatoa en Indonesia?",
+    "respuestaCorrecta": 1883,
+    "margenTolerancia": 35,
+    "unidad": "año"
+  },
+  {
+    "id": "geo_prox_normal_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año alcanzaron por primera vez la cumbre del Monte Everest Edmund Hillary y Tenzing Norgay?",
+    "respuestaCorrecta": 1953,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "geo_prox_normal_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año alcanzó por primera vez el Polo Sur geográfico la expedición noruega de Roald Amundsen?",
+    "respuestaCorrecta": 1911,
+    "margenTolerancia": 25,
+    "unidad": "año"
+  },
+  {
+    "id": "geo_prox_normal_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la superficie aproximada del Mar Mediterráneo, en miles de kilómetros cuadrados?",
+    "respuestaCorrecta": 2500,
+    "margenTolerancia": 700,
+    "unidad": "mil km²"
+  },
+  {
+    "id": "geo_prox_normal_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la altura aproximada del pico Denali, la montaña más alta de América del Norte, en metros sobre el nivel del mar?",
+    "respuestaCorrecta": 6190,
+    "margenTolerancia": 1500,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_normal_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la longitud aproximada del río Rin en Europa occidental, en kilómetros?",
+    "respuestaCorrecta": 1233,
+    "margenTolerancia": 350,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_normal_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos metros por debajo del nivel del mar se encuentra aproximadamente la superficie del Mar Muerto?",
+    "respuestaCorrecta": 430,
+    "margenTolerancia": 130,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_om_dificil_01",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la capital actual de Kazajistán?",
+    "respuestaCorrecta": "Astaná",
+    "opcionesIncorrectas": [
+      "Almatý",
+      "Taskent",
+      "Biskek",
+      "Dusambé",
+      "Asjabad",
+      "Samarcanda",
+      "Shymkent",
+      "Bakú",
+      "Ereván"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_02",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la capital oficial de Myanmar (Birmania) desde el traslado gubernamental de 2005?",
+    "respuestaCorrecta": "Naipyidó",
+    "opcionesIncorrectas": [
+      "Rangún",
+      "Mandalay",
+      "Vientián",
+      "Nom Pen",
+      "Daca",
+      "Katmandú",
+      "Timbu",
+      "Bangkok",
+      "Chiang Mai"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_03",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la capital del Reino de Bután, en el Himalaya?",
+    "respuestaCorrecta": "Timbu",
+    "opcionesIncorrectas": [
+      "Katmandú",
+      "Paro",
+      "Lhasa",
+      "Gangtok",
+      "Daca",
+      "Naipyidó",
+      "Ulán Bator",
+      "Colombo",
+      "Islamabad"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_04",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la capital del Principado de Liechtenstein?",
+    "respuestaCorrecta": "Vaduz",
+    "opcionesIncorrectas": [
+      "Andorra la Vieja",
+      "San Marino",
+      "Luxemburgo",
+      "Berna",
+      "Innsbruck",
+      "Mónaco",
+      "Schaan",
+      "Bolzano",
+      "Bregenz"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_05",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la capital de Malaui, en el sudeste de África?",
+    "respuestaCorrecta": "Lilongüe",
+    "opcionesIncorrectas": [
+      "Blantyre",
+      "Lusaka",
+      "Harare",
+      "Maputo",
+      "Dodoma",
+      "Kigali",
+      "Buyumbura",
+      "Gaborone",
+      "Windhoek"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_06",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la capital legislativa oficial de Sri Lanka (mientras Colombo actúa como capital comercial)?",
+    "respuestaCorrecta": "Sri Jayawardenapura Kotte",
+    "opcionesIncorrectas": [
+      "Colombo",
+      "Kandy",
+      "Galle",
+      "Jaffna",
+      "Malé",
+      "Daca",
+      "Katmandú",
+      "Timbu",
+      "Kochi"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_07",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la capital de un país soberano ubicada más al norte en el planeta?",
+    "respuestaCorrecta": "Reikiavik",
+    "opcionesIncorrectas": [
+      "Oslo",
+      "Helsinki",
+      "Estocolmo",
+      "Tallin",
+      "Moscú",
+      "Riga",
+      "Copenhague",
+      "Ottawa",
+      "Vilna"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_08",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál de estos países asiáticos es uno de los dos únicos Estados «doblemente sin litoral» del mundo (rodeado solo por países que tampoco tienen salida al mar)?",
+    "respuestaCorrecta": "Uzbekistán",
+    "opcionesIncorrectas": [
+      "Kazajistán",
+      "Kirguistán",
+      "Tayikistán",
+      "Turkmenistán",
+      "Mongolia",
+      "Nepal",
+      "Afganistán",
+      "Armenia",
+      "Laos"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_09",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué volcán de Ecuador constituye el punto de la superficie terrestre más alejado del centro de la Tierra debido al abultamiento ecuatorial?",
+    "respuestaCorrecta": "Chimborazo",
+    "opcionesIncorrectas": [
+      "Cotopaxi",
+      "Monte Everest",
+      "Aconcagua",
+      "Ojos del Salado",
+      "Huascarán",
+      "Kilimanjaro",
+      "Mauna Kea",
+      "Cayambe",
+      "Antisana"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_10",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la segunda montaña más alta de la Tierra sobre el nivel del mar, ubicada en la cordillera del Karakórum?",
+    "respuestaCorrecta": "K2",
+    "opcionesIncorrectas": [
+      "Kangchenjunga",
+      "Lhotse",
+      "Makalu",
+      "Cho Oyu",
+      "Dhaulagiri",
+      "Manaslu",
+      "Nanga Parbat",
+      "Annapurna",
+      "Broad Peak"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_11",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué volcán situado en la frontera entre Argentina y Chile es el volcán activo más alto del mundo sobre el nivel del mar?",
+    "respuestaCorrecta": "Ojos del Salado",
+    "opcionesIncorrectas": [
+      "Aconcagua",
+      "Monte Pissis",
+      "Llullaillaco",
+      "Chimborazo",
+      "Cotopaxi",
+      "Mauna Loa",
+      "Kilimanjaro",
+      "Huascarán",
+      "Licancabur"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_12",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué país soberano africano constituye un enclave rodeado íntegramente por el territorio de Sudáfrica?",
+    "respuestaCorrecta": "Lesoto",
+    "opcionesIncorrectas": [
+      "Esuatini",
+      "Botsuana",
+      "Namibia",
+      "Zimbabue",
+      "Mozambique",
+      "Zambia",
+      "Malaui",
+      "Angola",
+      "Burundi"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_13",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué estrecho ubicado entre la península de Malaca y la isla de Sumatra es una de las rutas marítimas comerciales más transitadas del planeta?",
+    "respuestaCorrecta": "Estrecho de Malaca",
+    "opcionesIncorrectas": [
+      "Estrecho de Sonda",
+      "Estrecho de Ormuz",
+      "Estrecho de Bab el-Mandeb",
+      "Estrecho de Taiwán",
+      "Estrecho de Torres",
+      "Estrecho de Lombok",
+      "Estrecho de Macasar",
+      "Estrecho de Corea",
+      "Estrecho de Luzón"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_14",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué estrecho une el mar Rojo con el golfo de Adén, separando Yemen de Yibuti y Eritrea?",
+    "respuestaCorrecta": "Estrecho de Bab el-Mandeb",
+    "opcionesIncorrectas": [
+      "Estrecho de Ormuz",
+      "Estrecho de Tirán",
+      "Estrecho de los Dardanelos",
+      "Estrecho del Bósforo",
+      "Estrecho de Malaca",
+      "Estrecho de Gibraltar",
+      "Estrecho de Kerch",
+      "Estrecho de Otranto",
+      "Estrecho de Mesina"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_15",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la única isla del mundo cuyo territorio está dividido entre tres Estados soberanos (Indonesia, Malasia y Brunéi)?",
+    "respuestaCorrecta": "Borneo",
+    "opcionesIncorrectas": [
+      "Nueva Guinea",
+      "Sumatra",
+      "Java",
+      "Célebes",
+      "Timor",
+      "Chipre",
+      "La Española",
+      "Irlanda",
+      "Tierra del Fuego"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_16",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la segunda isla más extensa del mundo después de Groenlandia, repartida entre Indonesia y Papúa Nueva Guinea?",
+    "respuestaCorrecta": "Nueva Guinea",
+    "opcionesIncorrectas": [
+      "Borneo",
+      "Madagascar",
+      "Isla de Baffin",
+      "Sumatra",
+      "Honshu",
+      "Gran Bretaña",
+      "Isla Victoria",
+      "Isla de Ellesmere",
+      "Java"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_17",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué gran río del África Central es el río más profundo del mundo y el único que cruza dos veces la línea del Ecuador?",
+    "respuestaCorrecta": "Río Congo",
+    "opcionesIncorrectas": [
+      "Río Nilo",
+      "Río Níger",
+      "Río Zambeze",
+      "Río Limpopo",
+      "Río Orange",
+      "Río Senegal",
+      "Río Volta",
+      "Río Okavango",
+      "Río Chari"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_18",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué gran desierto de dunas móviles ocupa la cuenca del Tarim, en la región china de Sinkiang?",
+    "respuestaCorrecta": "Desierto de Taklamakán",
+    "opcionesIncorrectas": [
+      "Desierto de Gobi",
+      "Desierto de Karakum",
+      "Desierto de Kyzylkum",
+      "Desierto de Thar",
+      "Desierto de Dasht-e Kavir",
+      "Rub al-Jali",
+      "Desierto de Ordos",
+      "Desierto de Atacama",
+      "Desierto del Namib"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_19",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el inmenso desierto arenoso que ocupa el tercio sur de la península arábiga y constituye el mayor erg continuo del mundo?",
+    "respuestaCorrecta": "Rub al-Jali",
+    "opcionesIncorrectas": [
+      "Desierto de Nafud",
+      "Desierto de Siria",
+      "Desierto de Taklamakán",
+      "Desierto de Karakum",
+      "Desierto del Namib",
+      "Desierto de Kalahari",
+      "Desierto de Thar",
+      "Gran Desierto Arenoso",
+      "Desierto de Dasht-e Lut"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_20",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué gran lago endorreico entre Kazajistán y Uzbekistán perdió la mayor parte de su superficie desde la década de 1960 por el desvío de los ríos Amu Daria y Sir Daria?",
+    "respuestaCorrecta": "Mar de Aral",
+    "opcionesIncorrectas": [
+      "Mar Caspio",
+      "Lago Baljash",
+      "Lago Issyk-Kul",
+      "Lago Baikal",
+      "Lago Urmía",
+      "Lago Chad",
+      "Mar Muerto",
+      "Lago Poopó",
+      "Lago Van"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_21",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Con qué país comparte la República Francesa su frontera terrestre más extensa (de unos 730 km), gracias a un departamento de ultramar?",
+    "respuestaCorrecta": "Brasil",
+    "opcionesIncorrectas": [
+      "España",
+      "Bélgica",
+      "Alemania",
+      "Italia",
+      "Suiza",
+      "Luxemburgo",
+      "Surinam",
+      "Andorra",
+      "Países Bajos"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_22",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué cuerpo de agua salada situado entre Europa y Asia es el lago (cuenca interior cerrada) más grande del planeta por superficie?",
+    "respuestaCorrecta": "Mar Caspio",
+    "opcionesIncorrectas": [
+      "Lago Superior",
+      "Lago Victoria",
+      "Mar de Aral",
+      "Mar Negro",
+      "Lago Hurón",
+      "Lago Baikal",
+      "Lago Tanganica",
+      "Mar de Azov",
+      "Mar Muerto"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_23",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué mar del océano Atlántico Norte es el único mar del mundo que carece por completo de costas terrestres, al estar delimitado solo por corrientes oceánicas?",
+    "respuestaCorrecta": "Mar de los Sargazos",
+    "opcionesIncorrectas": [
+      "Mar Caribe",
+      "Mar del Norte",
+      "Mar de Noruega",
+      "Mar de Labrador",
+      "Mar de Barents",
+      "Mar de Weddell",
+      "Mar de Tasmania",
+      "Mar de Coral",
+      "Mar de Beaufort"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_24",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué país insular del océano Pacífico es el único Estado soberano del mundo cuyo territorio se extiende por los cuatro hemisferios (norte, sur, este y oeste)?",
+    "respuestaCorrecta": "Kiribati",
+    "opcionesIncorrectas": [
+      "Fiyi",
+      "Samoa",
+      "Tonga",
+      "Tuvalu",
+      "Nauru",
+      "Palaos",
+      "Vanuatu",
+      "Islas Marshall",
+      "Islas Salomón"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_25",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué país europeo se ubica el Parque Nacional de los Lagos de Plitvice, célebre por sus dieciséis lagos turquesa en terrazas conectados por cascadas?",
+    "respuestaCorrecta": "Croacia",
+    "opcionesIncorrectas": [
+      "Eslovenia",
+      "Montenegro",
+      "Bosnia y Herzegovina",
+      "Serbia",
+      "Grecia",
+      "Albania",
+      "Austria",
+      "Italia",
+      "Hungría"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_26",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué país del sur de África se extiende casi por completo el Delta del Okavango, un inmenso abanico fluvial que se evapora en el desierto del Kalahari?",
+    "respuestaCorrecta": "Botsuana",
+    "opcionesIncorrectas": [
+      "Namibia",
+      "Angola",
+      "Zambia",
+      "Zimbabue",
+      "Sudáfrica",
+      "Mozambique",
+      "Malaui",
+      "Tanzania",
+      "Kenia"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_27",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la montaña más alta del continente antártico, ubicada en la cordillera Sentinel?",
+    "respuestaCorrecta": "Macizo Vinson",
+    "opcionesIncorrectas": [
+      "Monte Erebus",
+      "Monte Sidley",
+      "Monte Kirkpatrick",
+      "Monte Markham",
+      "Monte Tyree",
+      "Monte Terror",
+      "Monte Cook",
+      "Monte Kosciuszko",
+      "Monte Wilhelm"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_28",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué fosa submarina alberga el punto más profundo conocido del océano Atlántico?",
+    "respuestaCorrecta": "Fosa de Puerto Rico",
+    "opcionesIncorrectas": [
+      "Fosa de las Marianas",
+      "Fosa de Tonga",
+      "Fosa de Java",
+      "Fosa de Perú-Chile",
+      "Fosa de las Kuriles",
+      "Fosa de Filipinas",
+      "Fosa de las Sandwich del Sur",
+      "Fosa de Kermadec",
+      "Fosa de las Aleutianas"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_29",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué óblast y exclave ruso se ubica a orillas del mar Báltico, separado del resto de Rusia entre Polonia y Lituania?",
+    "respuestaCorrecta": "Kaliningrado",
+    "opcionesIncorrectas": [
+      "Sajalín",
+      "Kamchatka",
+      "Karelia",
+      "Múrmansk",
+      "Pskov",
+      "Smolensk",
+      "Vladivostok",
+      "Arkángel",
+      "Nóvgorod"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_30",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué gran altiplanicie asiática, delimitada al sur por el Himalaya, es la meseta más alta y extensa de la Tierra?",
+    "respuestaCorrecta": "Meseta del Tíbet",
+    "opcionesIncorrectas": [
+      "Meseta de Anatolia",
+      "Meseta del Decán",
+      "Altiplano andino",
+      "Meseta de Irán",
+      "Meseta de Mongolia",
+      "Meseta del Colorado",
+      "Meseta de Siberia Central",
+      "Meseta de Kimberley",
+      "Meseta de Etiopía"
+    ]
+  },
+  {
+    "id": "prox_dificil_geo_01",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la altura aproximada del Monte Everest sobre el nivel del mar, en metros?",
+    "respuestaCorrecta": 8849,
+    "margenTolerancia": 2000,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_dificil_02",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la altura aproximada del K2, la segunda montaña más alta del planeta, en metros sobre el nivel del mar?",
+    "respuestaCorrecta": 8611,
+    "margenTolerancia": 1800,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_dificil_03",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos Estados miembros integran actualmente la Organización de las Naciones Unidas (ONU)?",
+    "respuestaCorrecta": 193,
+    "margenTolerancia": 30,
+    "unidad": "Estados"
+  },
+  {
+    "id": "geo_prox_dificil_04",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos husos horarios abarca en total Francia al incluir todos sus departamentos y territorios de ultramar (récord mundial)?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 4,
+    "unidad": "husos horarios"
+  },
+  {
+    "id": "geo_prox_dificil_05",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la longitud aproximada de norte a sur del territorio continental de Chile, en kilómetros?",
+    "respuestaCorrecta": 4300,
+    "margenTolerancia": 1000,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_dificil_06",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la altura aproximada del volcán Chimborazo en Ecuador, en metros sobre el nivel del mar?",
+    "respuestaCorrecta": 6263,
+    "margenTolerancia": 1400,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_dificil_07",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos grados Celsius bajo cero se registraron aproximadamente en el récord de temperatura mínima medida en superficie (Estación Vostok, Antártida, 1983)?",
+    "respuestaCorrecta": 89,
+    "margenTolerancia": 25,
+    "unidad": "°C bajo cero"
+  },
+  {
+    "id": "geo_prox_dificil_08",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la profundidad máxima aproximada de la Fosa de Puerto Rico en el océano Atlántico, en metros?",
+    "respuestaCorrecta": 8376,
+    "margenTolerancia": 2000,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_dificil_09",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la profundidad máxima aproximada del Lago Tanganica, el segundo lago más profundo del mundo, en metros?",
+    "respuestaCorrecta": 1470,
+    "margenTolerancia": 400,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_dificil_10",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la superficie aproximada del Mar Caspio, en miles de kilómetros cuadrados?",
+    "respuestaCorrecta": 371,
+    "margenTolerancia": 100,
+    "unidad": "mil km²"
+  },
+  {
+    "id": "geo_prox_dificil_11",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la superficie aproximada del Lago Superior en Norteamérica, el mayor lago de agua dulce por área, en miles de kilómetros cuadrados?",
+    "respuestaCorrecta": 82,
+    "margenTolerancia": 25,
+    "unidad": "mil km²"
+  },
+  {
+    "id": "geo_prox_dificil_12",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la longitud aproximada de la frontera terrestre entre Argentina y Chile, la tercera más larga del mundo, en kilómetros?",
+    "respuestaCorrecta": 5308,
+    "margenTolerancia": 1300,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_dificil_13",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la longitud aproximada de la frontera terrestre entre Rusia y Kazajistán, la frontera continua más larga del planeta, en kilómetros?",
+    "respuestaCorrecta": 7644,
+    "margenTolerancia": 1800,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_dificil_14",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la longitud aproximada del río Congo en África Central, en kilómetros?",
+    "respuestaCorrecta": 4700,
+    "margenTolerancia": 1100,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_dificil_15",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la longitud aproximada del río Mekong en el sudeste asiático, en kilómetros?",
+    "respuestaCorrecta": 4350,
+    "margenTolerancia": 1000,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_dificil_16",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la longitud aproximada del río Níger en África occidental, en kilómetros?",
+    "respuestaCorrecta": 4180,
+    "margenTolerancia": 1000,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_dificil_17",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la superficie aproximada de la isla de Borneo, en miles de kilómetros cuadrados?",
+    "respuestaCorrecta": 743,
+    "margenTolerancia": 200,
+    "unidad": "mil km²"
+  },
+  {
+    "id": "geo_prox_dificil_18",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la superficie aproximada de la isla de Madagascar, en miles de kilómetros cuadrados?",
+    "respuestaCorrecta": 587,
+    "margenTolerancia": 150,
+    "unidad": "mil km²"
+  },
+  {
+    "id": "geo_prox_dificil_19",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la superficie aproximada de la Meseta del Tíbet, en miles de kilómetros cuadrados?",
+    "respuestaCorrecta": 2500,
+    "margenTolerancia": 700,
+    "unidad": "mil km²"
+  },
+  {
+    "id": "geo_prox_dificil_20",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué altitud aproximada sobre el nivel del mar se ubica el centro de la ciudad de La Paz, sede de gobierno de Bolivia, en metros?",
+    "respuestaCorrecta": 3640,
+    "margenTolerancia": 900,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_dificil_21",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos países soberanos miembros de la ONU carecen por completo de salida al océano (Estados sin litoral)?",
+    "respuestaCorrecta": 44,
+    "margenTolerancia": 12,
+    "unidad": "países"
+  },
+  {
+    "id": "geo_prox_dificil_22",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la extensión aproximada del litoral marítimo de Canadá, el más largo del mundo, expresada en miles de kilómetros?",
+    "respuestaCorrecta": 202,
+    "margenTolerancia": 60,
+    "unidad": "mil km"
+  },
+  {
+    "id": "geo_prox_dificil_23",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se firmó el Tratado Antártico, que consagró a la Antártida a la paz y la investigación científica?",
+    "respuestaCorrecta": 1959,
+    "margenTolerancia": 20,
+    "unidad": "año"
+  },
+  {
+    "id": "geo_prox_dificil_24",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas islas aproximadas conforman el archipiélago de Indonesia, expresadas en miles de islas?",
+    "respuestaCorrecta": 17,
+    "margenTolerancia": 5,
+    "unidad": "mil islas"
+  },
+  {
+    "id": "geo_prox_dificil_25",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la superficie aproximada de la Ciudad del Vaticano, el Estado más pequeño del mundo, expresada en hectáreas?",
+    "respuestaCorrecta": 44,
+    "margenTolerancia": 15,
+    "unidad": "hectáreas"
+  },
+  {
+    "id": "geo_prox_dificil_26",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la longitud aproximada del Estrecho de Magallanes de extremo a extremo, en kilómetros?",
+    "respuestaCorrecta": 570,
+    "margenTolerancia": 150,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_dificil_27",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la superficie aproximada de Australia, el sexto país más grande del mundo, en miles de kilómetros cuadrados?",
+    "respuestaCorrecta": 7692,
+    "margenTolerancia": 1800,
+    "unidad": "mil km²"
+  },
+  {
+    "id": "geo_prox_dificil_28",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la altura total aproximada del volcán Mauna Kea en Hawái medido desde su base en el fondo del océano Pacífico hasta su cumbre, en metros?",
+    "respuestaCorrecta": 10210,
+    "margenTolerancia": 2500,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_dificil_29",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se independizó Sudán del Sur, convirtiéndose en el país soberano más joven reconocido por la ONU?",
+    "respuestaCorrecta": 2011,
+    "margenTolerancia": 8,
+    "unidad": "año"
+  },
+  {
+    "id": "geo_prox_dificil_30",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos cantones conforman actualmente la Confederación Suiza?",
+    "respuestaCorrecta": 26,
+    "margenTolerancia": 8,
+    "unidad": "cantones"
+  }
+]

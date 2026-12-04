@@ -13,10 +13,10 @@ export const RELIQUIAS_INICIALES: IReliquiaData[] = [
         efectos: [{ tipo: "CURAR_HP", valor: 8, objetivo: "PROPIO" }]
     },
     {
-        id: "cocoroch",
-        nombre: "Cocoroch",
+        id: "veneno",
+        nombre: "Veneno",
         descripcion: "Cada vez que inflijas daño de ataque a un enemigo, le aplica 1 de Veneno.",
-        icono: "reliquia_cocoroch",
+        icono: "reliquia_veneno",
         clase: "crow",
         calidad: "INICIAL",
         enPoolRecompensa: false,

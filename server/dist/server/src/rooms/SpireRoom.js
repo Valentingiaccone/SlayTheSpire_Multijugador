@@ -15,6 +15,7 @@ const EventService_1 = require("./services/EventService");
 const CombatCoordinator_1 = require("./services/CombatCoordinator");
 const RelicEngine_1 = require("../engine/RelicEngine");
 const CombatEngine_1 = require("../engine/CombatEngine");
+const TriviaService_1 = require("../engine/TriviaService");
 class SpireRoom extends colyseus_1.Room {
     constructor() {
         super(...arguments);
@@ -42,7 +43,7 @@ class SpireRoom extends colyseus_1.Room {
         this.campfireService = new CampfireService_1.CampfireService(this.state, avanzarAlMapa);
         this.shopService = new ShopService_1.ShopService(this.state, avanzarAlMapa);
         this.eventService = new EventService_1.EventService(this.state, this.clock, avanzarAlMapa);
-        this.combatCoordinator = new CombatCoordinator_1.CombatCoordinator(this.state, () => this.rewardService.prepararRecompensas(), (eventos) => this.broadcast(GameTypes_1.MENSAJES.SECUENCIA_COMBATE, eventos));
+        this.combatCoordinator = new CombatCoordinator_1.CombatCoordinator(this.state, this.clock, this.roomId, () => this.rewardService.prepararRecompensas(), (eventos) => this.broadcast(GameTypes_1.MENSAJES.SECUENCIA_COMBATE, eventos), TriviaService_1.triviaServiceDefault);
         this.registrarMensajes();
     }
     onJoin(client, options) {
@@ -62,6 +63,7 @@ class SpireRoom extends colyseus_1.Room {
             this.mapService.cancelarCuentaRegresiva();
             this.chestService.cancelarCuentaRegresiva();
             this.eventService.cancelarCuentaRegresiva();
+            this.combatCoordinator.cancelarTimers();
             return;
         }
         switch (this.state.faseActual) {
@@ -72,7 +74,7 @@ class SpireRoom extends colyseus_1.Room {
                 this.mapService.evaluarVotos();
                 break;
             case "COMBAT":
-                this.combatCoordinator.verificarFinTurnoJugadores();
+                this.combatCoordinator.alDesconectarJugador();
                 break;
             case "REWARD":
                 this.rewardService.verificarFinRecompensas();
@@ -91,6 +93,13 @@ class SpireRoom extends colyseus_1.Room {
                 this.eventService.verificarFinEvento();
                 break;
         }
+    }
+    onDispose() {
+        this.mapService?.cancelarCuentaRegresiva();
+        this.chestService?.cancelarCuentaRegresiva();
+        this.eventService?.cancelarCuentaRegresiva();
+        this.combatCoordinator?.cancelarTimers();
+        TriviaService_1.triviaServiceDefault.limpiarHistorialSala(this.roomId);
     }
     registrarMensajes() {
         this.onMessage(GameTypes_1.MENSAJES.ELEGIR_PERSONAJE, (client, data) => {
@@ -116,6 +125,16 @@ class SpireRoom extends colyseus_1.Room {
         });
         this.onMessage(GameTypes_1.MENSAJES.TERMINAR_TURNO, (client) => {
             this.combatCoordinator.terminarTurnoJugador(client.sessionId);
+        });
+        this.onMessage(GameTypes_1.MENSAJES.RESPONDER_PROXIMIDAD, (client, data) => {
+            if (typeof data?.respuesta !== "number")
+                return;
+            this.combatCoordinator.responderProximidad(client.sessionId, data.respuesta);
+        });
+        this.onMessage(GameTypes_1.MENSAJES.RESPONDER_DEFENSA, (client, data) => {
+            if (typeof data?.opcionId !== "string")
+                return;
+            this.combatCoordinator.responderDefensa(client.sessionId, data.opcionId);
         });
         this.onMessage(GameTypes_1.MENSAJES.JUGAR_CARTA, (client, data) => {
             if (!data || typeof data.indiceMano !== "number")
@@ -181,6 +200,11 @@ class SpireRoom extends colyseus_1.Room {
             this.mapService.cancelarCuentaRegresiva();
             this.chestService.cancelarCuentaRegresiva();
             this.eventService.cancelarCuentaRegresiva();
+            this.combatCoordinator.cancelarTimers();
+            TriviaService_1.triviaServiceDefault.limpiarHistorialSala(this.roomId);
+            this.state.subfaseCombate = "FASE_CARTAS";
+            this.state.tiempoRestanteSubfase = 0;
+            this.state.triviaCombate.limpiar();
             this.state.mapaActual = 1;
             this.state.pisoActual = 1;
             this.state.turnoNumero = 1;
@@ -192,6 +216,9 @@ class SpireRoom extends colyseus_1.Room {
             this.state.enemigos.clear();
             this.state.jugadores.forEach((j) => {
                 j.listo = false;
+                j.respondioTrivia = false;
+                j.respuestaProximidadInterna = null;
+                j.respuestaDefensaInterna = "";
                 j.nodoVotadoId = "";
                 j.reliquiaCofreVotadaId = "";
                 j.fogataCompletada = false;
@@ -232,6 +259,7 @@ class SpireRoom extends colyseus_1.Room {
                     break;
                 case "GANAR_COMBATE":
                     if (this.state.faseActual === "COMBAT") {
+                        this.combatCoordinator.cancelarTimers();
                         this.state.enemigos.forEach((e) => {
                             e.hp = 0;
                         });
@@ -245,7 +273,7 @@ class SpireRoom extends colyseus_1.Room {
                     }
                     break;
                 case "BUFF_TEST":
-                    jugador.energia += 5;
+                    jugador.energia = Math.min(GameTypes_1.CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA, jugador.energia + 5);
                     jugador.oro += 100;
                     jugador.estados.set("FUERZA", (jugador.estados.get("FUERZA") || 0) + 10);
                     break;

@@ -68,6 +68,26 @@ export class NetworkManager extends Component {
         this.room?.send(MENSAJES.TERMINAR_TURNO);
     }
 
+    public responderProximidad(valor: number) {
+        if (typeof valor !== "number" || !Number.isFinite(valor)) return;
+        this.room?.send(MENSAJES.RESPONDER_PROXIMIDAD, { respuesta: valor });
+    }
+
+    public responderDefensa(indiceOpcion: number) {
+        if (
+            typeof indiceOpcion !== "number" ||
+            !Number.isInteger(indiceOpcion) ||
+            indiceOpcion < 0
+        ) {
+            return;
+        }
+        const opciones = this.room?.state?.triviaCombate?.opciones;
+        const opcion =
+            opciones && indiceOpcion < opciones.length ? opciones[indiceOpcion] : undefined;
+        const opcionId: string = opcion?.id || `opt_${indiceOpcion}`;
+        this.room?.send(MENSAJES.RESPONDER_DEFENSA, { opcionId });
+    }
+
     public jugarCarta(indiceMano: number, objetivoId?: string) {
         this.room?.send(MENSAJES.JUGAR_CARTA, { indiceMano, objetivoId });
     }

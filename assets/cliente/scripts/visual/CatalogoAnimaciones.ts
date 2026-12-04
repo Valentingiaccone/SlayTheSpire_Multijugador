@@ -73,7 +73,7 @@ export const CATALOGO_ANIMACIONES_ENTIDADES: Record<string, IConfigSpriteEntidad
             morir: { fila: 2, desdeCol: 0, hastaCol: 6, fps: 9, loop: false, mantenerUltimoFrame: true }
         }
     },
-    robot: {
+    robot_puno: {
         archivo: "robot",
         columnas: 7,
         filas: 4,
@@ -119,6 +119,19 @@ export const CATALOGO_ANIMACIONES_ENTIDADES: Record<string, IConfigSpriteEntidad
             }
         }
     },
+    robot_pistola: {
+        archivo: "robot_pistola",
+        columnas: 5,
+        filas: 3,
+        tamano: { ancho: 95, alto: 95 },
+        voltearX: false,
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 2, fps: 6, loop: true },
+            atacar: { fila: 1, desdeCol: 0, hastaCol: 3, fps: 10, loop: false },
+            recibir_danio: { fila: 2, desdeCol: 0, hastaCol: 0, fps: 3, loop: false },
+            morir: { fila: 2, desdeCol: 0, hastaCol: 4, fps: 9, loop: false, mantenerUltimoFrame: true }
+        }
+    },
 
     // Ejemplo de cómo definir tamaño distinto aunque todavía use placeholder o cuando sumes su sheet:
     // CROW: {
@@ -128,36 +141,159 @@ export const CATALOGO_ANIMACIONES_ENTIDADES: Record<string, IConfigSpriteEntidad
     //     tamano: { ancho: 115, alto: 115 },
     //     animaciones: { ... }
     // },
+    larry: {
+        archivo: "larry",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 80, alto: 80 },
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+    arqueras: {
+        archivo: "arqueras",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 120, alto: 120 },
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+    caballero: {
+        archivo: "caballero",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 120, alto: 120 },
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+    horno: {
+        archivo: "horno",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 135, alto: 135 },
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
+    },
 
-    // ================= TAMAÑOS PERSONALIZADOS PARA ENEMIGOS (Opcional) =================
-    // Podés ir agregando cada enemigo a medida que dibujes su spritesheet.
-    // Si querés que un jefe sea más grande incluso usando el placeholder, podés definirlo así:
+    bruja: {
+        archivo: "bruja",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 150, alto: 150 },
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+
     pekka: {
-        archivo: "pekka", // Si aún no existe pekka.png, caerá a placeholder con este tamaño
+        archivo: "pekka",
         columnas: 1,
         filas: 1,
         tamano: { ancho: 170, alto: 170 },
-        animaciones: {}
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+
+    torchic: {
+        archivo: "torchic",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 90, alto: 90 },
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+    flareon: {
+        archivo: "flareon",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 90, alto: 90 },
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+    magikarp: {
+        archivo: "magikarp",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 110, alto: 110 },
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+    cinderace: {
+        archivo: "cinderace",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 140, alto: 140 },
+        voltearX: true,
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
     },
     charizard: {
         archivo: "charizard",
         columnas: 1,
         filas: 1,
         tamano: { ancho: 175, alto: 175 },
-        animaciones: {}
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+    robot_dorado: {
+        archivo: "robot_dorado",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 145, alto: 145 },
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 6, loop: false, mantenerUltimoFrame: true }
+        }
     },
     robot_jefe: {
         archivo: "robot_jefe",
         columnas: 1,
         filas: 1,
         tamano: { ancho: 165, alto: 165 },
-        animaciones: {}
-    },
-    larry: {
-        archivo: "larry",
-        columnas: 1,
-        filas: 1,
-        tamano: { ancho: 80, alto: 80 },
         animaciones: {}
     }
 };

@@ -6,9 +6,156 @@ var __decorate = (this && this.__decorate) || function (decorators, target, key,
     return c > 3 && r && Object.defineProperty(target, key, r), r;
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.SpireState = exports.PlayerState = exports.EnemyState = exports.MapNodeState = void 0;
+exports.SpireState = exports.PlayerState = exports.EnemyState = exports.MapNodeState = exports.TriviaCombateState = exports.ResultadoDefensaJugadorState = exports.ResultadoProximidadJugadorState = exports.OpcionDefensaState = void 0;
 const schema_1 = require("@colyseus/schema");
 const GameTypes_1 = require("../../../../assets/cliente/compartido/GameTypes");
+class OpcionDefensaState extends schema_1.Schema {
+    constructor() {
+        super(...arguments);
+        this.id = "";
+        this.texto = "";
+        this.eliminada = false;
+    }
+}
+exports.OpcionDefensaState = OpcionDefensaState;
+__decorate([
+    (0, schema_1.type)("string")
+], OpcionDefensaState.prototype, "id", void 0);
+__decorate([
+    (0, schema_1.type)("string")
+], OpcionDefensaState.prototype, "texto", void 0);
+__decorate([
+    (0, schema_1.type)("boolean")
+], OpcionDefensaState.prototype, "eliminada", void 0);
+class ResultadoProximidadJugadorState extends schema_1.Schema {
+    constructor() {
+        super(...arguments);
+        this.sessionId = "";
+        this.respondio = false;
+        this.respuestaNumero = 0;
+        this.porcentaje = 0;
+        this.danioCalculado = 0;
+    }
+}
+exports.ResultadoProximidadJugadorState = ResultadoProximidadJugadorState;
+__decorate([
+    (0, schema_1.type)("string")
+], ResultadoProximidadJugadorState.prototype, "sessionId", void 0);
+__decorate([
+    (0, schema_1.type)("boolean")
+], ResultadoProximidadJugadorState.prototype, "respondio", void 0);
+__decorate([
+    (0, schema_1.type)("number")
+], ResultadoProximidadJugadorState.prototype, "respuestaNumero", void 0);
+__decorate([
+    (0, schema_1.type)("number")
+], ResultadoProximidadJugadorState.prototype, "porcentaje", void 0);
+__decorate([
+    (0, schema_1.type)("number")
+], ResultadoProximidadJugadorState.prototype, "danioCalculado", void 0);
+class ResultadoDefensaJugadorState extends schema_1.Schema {
+    constructor() {
+        super(...arguments);
+        this.sessionId = "";
+        this.respondio = false;
+        this.opcionElegidaId = "";
+        this.acerto = false;
+    }
+}
+exports.ResultadoDefensaJugadorState = ResultadoDefensaJugadorState;
+__decorate([
+    (0, schema_1.type)("string")
+], ResultadoDefensaJugadorState.prototype, "sessionId", void 0);
+__decorate([
+    (0, schema_1.type)("boolean")
+], ResultadoDefensaJugadorState.prototype, "respondio", void 0);
+__decorate([
+    (0, schema_1.type)("string")
+], ResultadoDefensaJugadorState.prototype, "opcionElegidaId", void 0);
+__decorate([
+    (0, schema_1.type)("boolean")
+], ResultadoDefensaJugadorState.prototype, "acerto", void 0);
+class TriviaCombateState extends schema_1.Schema {
+    constructor() {
+        super(...arguments);
+        this.preguntaId = "";
+        this.tipo = "";
+        this.categoria = "";
+        this.dificultad = "";
+        this.enunciado = "";
+        this.unidad = "";
+        this.opciones = new schema_1.ArraySchema();
+        this.revelada = false;
+        this.respuestaCorrectaTexto = "";
+        this.respuestaCorrectaNumero = 0;
+        this.margenTolerancia = 0;
+        this.opcionCorrectaId = "";
+        this.resultadosProximidad = new schema_1.MapSchema();
+        this.resultadosDefensa = new schema_1.MapSchema();
+        /** Solo en memoria del servidor (sin @type): nunca se serializa ni envía al cliente antes de revelar */
+        this.opcionCorrectaInterna = "";
+    }
+    limpiar() {
+        this.preguntaId = "";
+        this.tipo = "";
+        this.categoria = "";
+        this.dificultad = "";
+        this.enunciado = "";
+        this.unidad = "";
+        this.opciones.clear();
+        this.revelada = false;
+        this.respuestaCorrectaTexto = "";
+        this.respuestaCorrectaNumero = 0;
+        this.margenTolerancia = 0;
+        this.opcionCorrectaId = "";
+        this.resultadosProximidad.clear();
+        this.resultadosDefensa.clear();
+        this.opcionCorrectaInterna = "";
+    }
+}
+exports.TriviaCombateState = TriviaCombateState;
+__decorate([
+    (0, schema_1.type)("string")
+], TriviaCombateState.prototype, "preguntaId", void 0);
+__decorate([
+    (0, schema_1.type)("string")
+], TriviaCombateState.prototype, "tipo", void 0);
+__decorate([
+    (0, schema_1.type)("string")
+], TriviaCombateState.prototype, "categoria", void 0);
+__decorate([
+    (0, schema_1.type)("string")
+], TriviaCombateState.prototype, "dificultad", void 0);
+__decorate([
+    (0, schema_1.type)("string")
+], TriviaCombateState.prototype, "enunciado", void 0);
+__decorate([
+    (0, schema_1.type)("string")
+], TriviaCombateState.prototype, "unidad", void 0);
+__decorate([
+    (0, schema_1.type)([OpcionDefensaState])
+], TriviaCombateState.prototype, "opciones", void 0);
+__decorate([
+    (0, schema_1.type)("boolean")
+], TriviaCombateState.prototype, "revelada", void 0);
+__decorate([
+    (0, schema_1.type)("string")
+], TriviaCombateState.prototype, "respuestaCorrectaTexto", void 0);
+__decorate([
+    (0, schema_1.type)("number")
+], TriviaCombateState.prototype, "respuestaCorrectaNumero", void 0);
+__decorate([
+    (0, schema_1.type)("number")
+], TriviaCombateState.prototype, "margenTolerancia", void 0);
+__decorate([
+    (0, schema_1.type)("string")
+], TriviaCombateState.prototype, "opcionCorrectaId", void 0);
+__decorate([
+    (0, schema_1.type)({ map: ResultadoProximidadJugadorState })
+], TriviaCombateState.prototype, "resultadosProximidad", void 0);
+__decorate([
+    (0, schema_1.type)({ map: ResultadoDefensaJugadorState })
+], TriviaCombateState.prototype, "resultadosDefensa", void 0);
 class MapNodeState extends schema_1.Schema {
     constructor() {
         super(...arguments);
@@ -101,14 +248,16 @@ class PlayerState extends schema_1.Schema {
         this.listo = false;
         this.hp = 80;
         this.hpMax = 80;
+        this.danioBase = 20;
         this.bloqueo = 0;
-        this.energia = 3;
-        this.energiaMax = 3;
+        this.energia = GameTypes_1.CONFIG_COMBATE_TRIVIA.ENERGIA_INICIAL_COMBATE;
+        this.energiaMax = GameTypes_1.CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA;
         this.oro = GameTypes_1.ECONOMIA_CONFIG.ORO_INICIAL;
         this.hpPerdidoCombate = 0;
         this.ataquesJugadosTurno = 0;
         this.cartasDescartadasTurno = 0;
         this.turnoTerminado = false;
+        this.respondioTrivia = false;
         this.nodoVotadoId = "";
         this.reliquiaCofreVotadaId = "";
         this.recompensaElegida = false;
@@ -148,6 +297,8 @@ class PlayerState extends schema_1.Schema {
         this.cartasJugadasTurno = 0;
         this.cartasJugadasCombate = 0;
         this.descartoEnTurno = false;
+        this.respuestaProximidadInterna = null;
+        this.respuestaDefensaInterna = "";
         this.colaAccionesReliquiaPendientes = [];
         this.seleccionManoPendienteEfectosAlCompletar = [];
         this.seleccionManoPendienteParamNumero = 0;
@@ -161,8 +312,9 @@ class PlayerState extends schema_1.Schema {
         this.personajeId = personajeId;
         this.hpMax = info.hpMax;
         this.hp = info.hpMax;
+        this.danioBase = info.danioBase;
         this.energiaMax = info.energiaMax;
-        this.energia = info.energiaMax;
+        this.energia = GameTypes_1.CONFIG_COMBATE_TRIVIA.ENERGIA_INICIAL_COMBATE;
         this.oro = info.oroInicial ?? GameTypes_1.ECONOMIA_CONFIG.ORO_INICIAL;
         this.bloqueo = 0;
     }
@@ -188,6 +340,9 @@ __decorate([
 ], PlayerState.prototype, "hpMax", void 0);
 __decorate([
     (0, schema_1.type)("number")
+], PlayerState.prototype, "danioBase", void 0);
+__decorate([
+    (0, schema_1.type)("number")
 ], PlayerState.prototype, "bloqueo", void 0);
 __decorate([
     (0, schema_1.type)("number")
@@ -210,6 +365,9 @@ __decorate([
 __decorate([
     (0, schema_1.type)("boolean")
 ], PlayerState.prototype, "turnoTerminado", void 0);
+__decorate([
+    (0, schema_1.type)("boolean")
+], PlayerState.prototype, "respondioTrivia", void 0);
 __decorate([
     (0, schema_1.type)("string")
 ], PlayerState.prototype, "nodoVotadoId", void 0);
@@ -313,6 +471,9 @@ class SpireState extends schema_1.Schema {
     constructor() {
         super(...arguments);
         this.faseActual = "LOBBY";
+        this.subfaseCombate = "FASE_CARTAS";
+        this.tiempoRestanteSubfase = 0;
+        this.triviaCombate = new TriviaCombateState();
         this.mapaActual = 1;
         this.ambientacionActual = "BRAWL_STARS";
         this.pisoActual = 1;
@@ -342,6 +503,15 @@ exports.SpireState = SpireState;
 __decorate([
     (0, schema_1.type)("string")
 ], SpireState.prototype, "faseActual", void 0);
+__decorate([
+    (0, schema_1.type)("string")
+], SpireState.prototype, "subfaseCombate", void 0);
+__decorate([
+    (0, schema_1.type)("number")
+], SpireState.prototype, "tiempoRestanteSubfase", void 0);
+__decorate([
+    (0, schema_1.type)(TriviaCombateState)
+], SpireState.prototype, "triviaCombate", void 0);
 __decorate([
     (0, schema_1.type)("number")
 ], SpireState.prototype, "mapaActual", void 0);

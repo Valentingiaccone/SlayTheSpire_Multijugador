@@ -26,11 +26,13 @@ import {
     CONFIG_ENEMIGOS,
     ENEMIGOS_INFO,
     escalarVidaEnemigo,
+    esIntencionDeAtaque,
     IEnemigoInfo,
     resolverIntencionPatron,
     sortearRangoEntero
 } from "../../../assets/cliente/compartido/Enemigos";
 import {
+    CONFIG_COMBATE_TRIVIA,
     EventoVisualCombate,
     ICartaDescartadaVisual
 } from "../../../assets/cliente/compartido/GameTypes";
@@ -44,6 +46,7 @@ import {
     AccionAplicarDanio,
     AccionAplicarEstado,
     AccionCurarHp,
+    AccionEliminarOpcionesIncorrectasDefensa,
     AccionGanarBloqueo,
     AccionGanarEnergia,
     AccionModificarOro,
@@ -103,6 +106,30 @@ export class CombatEngine {
                 if (escudoAlJugar > 0) {
                     cola.encolarAlFinal(new AccionGanarBloqueo(jugador, escudoAlJugar));
                 }
+
+                const manoDeFuego = jugador.estados.get("MANO_DE_FUEGO") || 0;
+                if (manoDeFuego > 0) {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            if (
+                                jugador.hp <= 0 ||
+                                st.faseActual !== "COMBAT" ||
+                                st.combateFinalizando ||
+                                !st.enemigos.some((e) => e.hp > 0)
+                            ) {
+                                return;
+                            }
+                            q.encolarAlInicio(
+                                new AccionAplicarDanio(
+                                    undefined,
+                                    jugador,
+                                    manoDeFuego,
+                                    "EFECTO_DIRECTO"
+                                )
+                            );
+                        }
+                    });
+                }
             }
         });
 
@@ -133,10 +160,18 @@ export class CombatEngine {
         bus.suscribir("AL_ENEMIGO_RECIBIR_DANIO", ({ state, cola, enemigo, danioRecibido, fuente }) => {
             if (danioRecibido <= 0 || enemigo.hp <= 0 || state.faseActual !== "COMBAT") return;
 
-            if (fuente === "ATAQUE_CARTA") {
+            if (fuente === "ATAQUE_CARTA" || fuente === "ATAQUE_PROXIMIDAD") {
                 const enfurecer = enemigo.estados.get("ENFURECER") || 0;
                 if (enfurecer > 0) {
                     cola.encolarAlInicio(new AccionAplicarEstado(enemigo, "FUERZA", enfurecer));
+                }
+
+                const furia = enemigo.estados.get("FURIA") || 0;
+                if (furia > 0) {
+                    cola.encolarAlInicio(
+                        new AccionAplicarEstado(enemigo, "FUERZA_TEMPORAL", furia)
+                    );
+                    cola.encolarAlInicio(new AccionAplicarEstado(enemigo, "FUERZA", furia));
                 }
             }
 
@@ -202,6 +237,32 @@ export class CombatEngine {
         const copia = [...this.bufferVisualSala];
         this.bufferVisualSala = [];
         return copia;
+    }
+
+    public static obtenerEnemigoActivo(state: SpireState): EnemyState | undefined {
+        return state.enemigos.find((e) => e.hp > 0);
+    }
+
+    public static calcularCantidadOpcionesDefensa(enemigo: EnemyState): number {
+        const extra = enemigo.estados.get("OPCIONES_EXTRA") || 0;
+        return Math.min(
+            CONFIG_COMBATE_TRIVIA.OPCIONES_DEFENSA_MAX,
+            Math.max(2, CONFIG_COMBATE_TRIVIA.OPCIONES_DEFENSA_BASE + extra)
+        );
+    }
+
+    public static tieneOpcionesIncorrectasEliminables(state: SpireState): boolean {
+        if (state.subfaseCombate !== "PREGUNTA_DEFENSA" || state.triviaCombate.revelada) {
+            return false;
+        }
+        const correctaId = state.triviaCombate.opcionCorrectaInterna;
+        for (let i = 0; i < state.triviaCombate.opciones.length; i++) {
+            const op = state.triviaCombate.opciones[i];
+            if (op && !op.eliminada && op.id !== correctaId) {
+                return true;
+            }
+        }
+        return false;
     }
 
     public static crearInstanciaEnemigo(
@@ -367,7 +428,9 @@ export class CombatEngine {
             case "ATACANTE":
                 return atacanteContexto && atacanteContexto.hp > 0 ? [atacanteContexto] : [];
             case "ENEMIGO": {
-                const enemigo = state.enemigos.find((e) => e.uid === objetivoId && e.hp > 0);
+                const enemigo = objetivoId
+                    ? state.enemigos.find((e) => e.uid === objetivoId && e.hp > 0)
+                    : state.enemigos.find((e) => e.hp > 0);
                 return enemigo ? [enemigo] : [];
             }
             case "ENEMIGO_ALEATORIO": {
@@ -494,6 +557,25 @@ export class CombatEngine {
                     for (const obj of objetivos) {
                         cola.encolarAlFinal(new AccionGanarBloqueo(obj, efecto.valor, aplicaDestreza));
                     }
+                    break;
+                }
+                case "DUPLICAR_BLOQUEO": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            const objetivos = this.resolverObjetivos(
+                                st,
+                                lanzador,
+                                efecto.objetivo,
+                                objetivoId,
+                                atacanteContexto
+                            );
+                            for (const obj of objetivos) {
+                                if (obj.hp > 0 && obj.bloqueo > 0) {
+                                    q.encolarAlInicio(new AccionGanarBloqueo(obj, obj.bloqueo));
+                                }
+                            }
+                        }
+                    });
                     break;
                 }
                 case "APLICAR_ESTADO": {
@@ -642,7 +724,10 @@ export class CombatEngine {
                     cola.encolarAlFinal({
                         ejecutar: (_st, q) => {
                             if (lanzador.hp <= 0) return;
-                            const objetivo = Math.min(10, Math.max(0, efecto.objetivoMano));
+                            const objetivo = Math.min(
+                                CONFIG_COMBATE_TRIVIA.MANO_MAXIMA,
+                                Math.max(0, efecto.objetivoMano)
+                            );
                             const faltan = Math.max(0, objetivo - lanzador.mano.length);
                             if (faltan > 0) {
                                 q.encolarAlInicio(
@@ -662,10 +747,16 @@ export class CombatEngine {
                     cola.encolarAlFinal({
                         ejecutar: (st, q) => {
                             if (lanzador.hp <= 0 || st.faseActual !== "COMBAT") return;
-                            if (lanzador.pilaRoboInterna.length === 0 || lanzador.mano.length >= 10) {
+                            if (
+                                lanzador.pilaRoboInterna.length === 0 ||
+                                lanzador.mano.length >= CONFIG_COMBATE_TRIVIA.MANO_MAXIMA
+                            ) {
                                 return;
                             }
-                            const espacioMano = Math.max(0, 10 - lanzador.mano.length);
+                            const espacioMano = Math.max(
+                                0,
+                                CONFIG_COMBATE_TRIVIA.MANO_MAXIMA - lanzador.mano.length
+                            );
                             const cantNecesaria = Math.min(
                                 Math.max(1, efecto.cantidad),
                                 lanzador.pilaRoboInterna.length,
@@ -707,7 +798,7 @@ export class CombatEngine {
                             const copias = Math.max(1, efecto.cantidad || 1);
                             const manoTemp = [...lanzador.mano];
                             for (let i = 0; i < copias; i++) {
-                                if (manoTemp.length < 10) {
+                                if (manoTemp.length < CONFIG_COMBATE_TRIVIA.MANO_MAXIMA) {
                                     manoTemp.push(efecto.cartaId);
                                 } else {
                                     // Igual que en Slay the Spire: el sobrante va al descarte
@@ -736,7 +827,7 @@ export class CombatEngine {
                                 );
                                 if (!poderId) break;
 
-                                if (manoTemp.length < 10) {
+                                if (manoTemp.length < CONFIG_COMBATE_TRIVIA.MANO_MAXIMA) {
                                     manoTemp.push(marcarCartaGratisEsteTurno(poderId));
                                 } else {
                                     lanzador.descarteInterno.push(poderId);
@@ -1282,6 +1373,41 @@ export class CombatEngine {
                     });
                     break;
                 }
+                case "ELIMINAR_OPCIONES_INCORRECTAS_DEFENSA": {
+                    cola.encolarAlFinal(
+                        new AccionEliminarOpcionesIncorrectasDefensa(lanzador, efecto.cantidad)
+                    );
+                    break;
+                }
+                case "MEJORAR_CARTA_MAZO_MAESTRO_AZAR": {
+                    cola.encolarAlFinal({
+                        ejecutar: () => {
+                            const indicesCandidatos: number[] = [];
+                            for (let i = 0; i < lanzador.mazoMaestro.length; i++) {
+                                const rawId = lanzador.mazoMaestro[i];
+                                if (!puedeMejorarseCarta(rawId)) continue;
+                                if (efecto.filtroTipo !== "CUALQUIERA") {
+                                    const cData = obtenerDataCarta(rawId);
+                                    if (cData?.tipo !== efecto.filtroTipo) continue;
+                                }
+                                indicesCandidatos.push(i);
+                            }
+                            this.mezclarIndices(indicesCandidatos);
+                            const limite = Math.min(
+                                Math.max(1, efecto.cantidad),
+                                indicesCandidatos.length
+                            );
+                            for (let k = 0; k < limite; k++) {
+                                const idx = indicesCandidatos[k];
+                                const nuevoId = obtenerIdCartaMejoradaPreservandoExtras(
+                                    lanzador.mazoMaestro[idx]
+                                );
+                                if (nuevoId) lanzador.mazoMaestro[idx] = nuevoId;
+                            }
+                        }
+                    });
+                    break;
+                }
                 case "CONDICIONAL": {
                     cola.encolarAlFinal({
                         ejecutar: (st, q) => {
@@ -1329,13 +1455,31 @@ export class CombatEngine {
         indiceMano: number,
         objetivoId?: string
     ): boolean {
-        if (state.faseActual !== "COMBAT" || jugador.hp <= 0 || jugador.turnoTerminado) return false;
+        if (state.faseActual !== "COMBAT" || jugador.hp <= 0) return false;
         if (jugador.seleccionManoPendienteTipo) return false;
         if (indiceMano < 0 || indiceMano >= jugador.mano.length) return false;
 
         const cartaId = jugador.mano[indiceMano];
         const cartaData = obtenerDataCarta(cartaId);
         if (!cartaData || cartaData.injugable) return false;
+
+        const momentoCarta = cartaData.momentoJuego || "FASE_CARTAS";
+        if (state.subfaseCombate === "FASE_CARTAS") {
+            if (jugador.turnoTerminado) return false;
+            if (momentoCarta !== "FASE_CARTAS" && momentoCarta !== "CUALQUIERA") return false;
+        } else if (state.subfaseCombate === "PREGUNTA_DEFENSA") {
+            if (momentoCarta !== "EN_PREGUNTA_DEFENSA" && momentoCarta !== "CUALQUIERA") {
+                return false;
+            }
+            const eliminaOpciones = cartaData.efectos.some(
+                (ef) => ef.tipo === "ELIMINAR_OPCIONES_INCORRECTAS_DEFENSA"
+            );
+            if (eliminaOpciones && !this.tieneOpcionesIncorrectasEliminables(state)) {
+                return false;
+            }
+        } else {
+            return false;
+        }
 
         if (cartaData.requiereManoSoloAtaques && !this.manoTieneSoloAtaques(jugador)) {
             return false;
@@ -1367,12 +1511,16 @@ export class CombatEngine {
         if (!cartaData.esCostoX && jugador.energia < costoRealEnergia) return false;
         if (cartaData.costoOro && jugador.oro < cartaData.costoOro) return false;
 
+        let objetivoFinalId = objetivoId;
         if (cartaData.objetivoSeleccion === "ENEMIGO") {
-            const existeEnemigoVivo = state.enemigos.some((e) => e.uid === objetivoId && e.hp > 0);
-            if (!existeEnemigoVivo) return false;
+            const enemigoObjetivo = objetivoFinalId
+                ? state.enemigos.find((e) => e.uid === objetivoFinalId && e.hp > 0)
+                : this.obtenerEnemigoActivo(state);
+            if (!enemigoObjetivo) return false;
+            objetivoFinalId = enemigoObjetivo.uid;
         } else if (cartaData.objetivoSeleccion === "ALIADO") {
-            if (!objetivoId || objetivoId === jugador.sessionId) return false;
-            const aliado = state.jugadores.get(objetivoId);
+            if (!objetivoFinalId || objetivoFinalId === jugador.sessionId) return false;
+            const aliado = state.jugadores.get(objetivoFinalId);
             if (!aliado || aliado.hp <= 0) return false;
         }
 
@@ -1409,7 +1557,7 @@ export class CombatEngine {
             tipo: "CARTA_JUGADA",
             jugadorId: jugador.sessionId,
             cartaId,
-            objetivoId,
+            objetivoId: objetivoFinalId,
             indiceMano,
             destinoCarta
         });
@@ -1435,7 +1583,7 @@ export class CombatEngine {
             this.colaActiva,
             jugador,
             cartaData.efectos,
-            objetivoId,
+            objetivoFinalId,
             undefined,
             "ATAQUE_CARTA",
             contextoJuego
@@ -1447,7 +1595,7 @@ export class CombatEngine {
                 this.colaActiva,
                 jugador,
                 cartaData.efectos,
-                objetivoId,
+                objetivoFinalId,
                 undefined,
                 "ATAQUE_CARTA",
                 contextoJuego
@@ -1459,7 +1607,7 @@ export class CombatEngine {
             cola: this.colaActiva,
             jugador,
             carta: cartaData,
-            objetivoId
+            objetivoId: objetivoFinalId
         });
 
         let cartaLimpia = limpiarTodosMarcadoresTemporalesCarta(cartaId);
@@ -1536,7 +1684,7 @@ export class CombatEngine {
         const setElegibles = new Set<number>(elegibles);
         const limiteEspacio =
             accion === "TRAER_DE_PILA_ROBO_GRATIS"
-                ? Math.max(0, 10 - jugador.mano.length)
+                ? Math.max(0, CONFIG_COMBATE_TRIVIA.MANO_MAXIMA - jugador.mano.length)
                 : elegibles.length;
         const cantEsperada = Math.min(
             jugador.seleccionManoPendienteCantidad,
@@ -1751,7 +1899,7 @@ export class CombatEngine {
             this.sincronizarArraySchema(jugador.mano, manoTemp);
         } else if (accion === "TRAER_DE_PILA_ROBO_GRATIS") {
             for (const idx of ordenDesc) {
-                if (manoTemp.length >= 10) break;
+                if (manoTemp.length >= CONFIG_COMBATE_TRIVIA.MANO_MAXIMA) break;
                 const extraida = jugador.pilaRoboInterna.splice(idx, 1)[0];
                 if (!extraida) continue;
                 const marcada = marcarCartaGratisHastaJugar(extraida);
@@ -1866,23 +2014,6 @@ export class CombatEngine {
                 }
             }
 
-            const danioCombustion = jugador.estados.get("COMBUSTION") || 0;
-            if (danioCombustion > 0 && jugador.hp > 0) {
-                this.colaActiva.encolarAlFinal(new AccionPerderHp(jugador, 1, jugador));
-                state.enemigos.forEach((enemigo) => {
-                    if (enemigo.hp > 0) {
-                        this.colaActiva.encolarAlFinal(
-                            new AccionAplicarDanio(
-                                jugador,
-                                enemigo,
-                                danioCombustion,
-                                "EFECTO_DIRECTO"
-                            )
-                        );
-                    }
-                });
-            }
-
             const fuerzaTemp = jugador.estados.get("FUERZA_TEMPORAL") || 0;
             if (fuerzaTemp > 0) {
                 jugador.estados.delete("FUERZA_TEMPORAL");
@@ -1973,13 +2104,266 @@ export class CombatEngine {
 
     public static reducirEstadosPorTurno(entidad: EntidadCombate): void {
         const estadosAReducir: EstadoId[] =
-            entidad instanceof PlayerState ? ["DEBIL"] : ["VULNERABLE", "DEBIL"];
+            entidad instanceof PlayerState
+                ? ["DEBIL", "FRAGIL"]
+                : ["VULNERABLE", "DEBIL", "FRAGIL"];
 
         estadosAReducir.forEach((estado) => {
             const val = entidad.estados.get(estado) || 0;
             if (val > 1) entidad.estados.set(estado, val - 1);
             else if (val === 1) entidad.estados.delete(estado);
         });
+    }
+
+    /** Captura los debuffs por turno que cada jugador vivo ya poseía antes de actuar el enemigo */
+    public static capturarEstadosDefensivosPrevios(state: SpireState): Map<string, Set<EstadoId>> {
+        const mapa = new Map<string, Set<EstadoId>>();
+        const estadosRevisar: EstadoId[] = ["DEBIL", "VULNERABLE", "FRAGIL"];
+
+        state.jugadores.forEach((j) => {
+            if (j.hp <= 0) return;
+            const presentes = new Set<EstadoId>();
+            for (const est of estadosRevisar) {
+                if ((j.estados.get(est) || 0) > 0) {
+                    presentes.add(est);
+                }
+            }
+            mapa.set(j.sessionId, presentes);
+        });
+
+        return mapa;
+    }
+
+    /**
+     * Ejecuta los ataques por pregunta de proximidad de cada jugador vivo contra el único enemigo
+     * y, si el enemigo sobrevive y posee PRECISION, aplica el castigo bloqueable del 10% HP máx.
+     */
+    public static ejecutarAtaquesProximidad(
+        state: SpireState,
+        resultados: { jugador: PlayerState; porcentaje: number }[]
+    ): void {
+        if (state.faseActual !== "COMBAT") return;
+        const enemigo = this.obtenerEnemigoActivo(state);
+        if (!enemigo) {
+            this.verificarVictoriaCombate(state);
+            return;
+        }
+
+        for (const { jugador, porcentaje } of resultados) {
+            if (state.faseActual !== "COMBAT" || enemigo.hp <= 0) break;
+            if (jugador.hp <= 0 || porcentaje <= 0) continue;
+
+            const danioEstimado = CalculadoraCombate.calcularDanioProximidad(
+                jugador.danioBase,
+                porcentaje,
+                jugador.estados,
+                enemigo.estados
+            );
+            if (danioEstimado <= 0) continue;
+
+            this.colaActiva.emitirVisual({
+                tipo: "ATAQUE_EJECUTADO",
+                atacanteId: jugador.sessionId,
+                objetivoId: enemigo.uid,
+                indiceGolpe: 1,
+                totalGolpes: 1
+            });
+            this.colaActiva.encolarAlFinal(
+                new AccionAplicarDanio(jugador, enemigo, jugador.danioBase, "ATAQUE_PROXIMIDAD", {
+                    porcentajeProximidad: porcentaje
+                })
+            );
+            this.procesarColaPendiente(state);
+        }
+
+        // Castigo de PRECISION del enemigo si sigue vivo tras los ataques de proximidad
+        if (enemigo.hp > 0 && state.faseActual === "COMBAT") {
+            const umbralPrecision = enemigo.estados.get("PRECISION") || 0;
+            if (umbralPrecision > 0) {
+                for (const { jugador, porcentaje } of resultados) {
+                    if (state.faseActual !== "COMBAT" || enemigo.hp <= 0) break;
+                    if (jugador.hp <= 0) continue;
+                    if (porcentaje <= umbralPrecision) {
+                        const danioCastigo = Math.max(
+                            1,
+                            Math.round(
+                                jugador.hpMax *
+                                    CONFIG_COMBATE_TRIVIA.PRECISION_PORCENTAJE_DANIO_HP_MAX
+                            )
+                        );
+                        this.colaActiva.emitirVisual({
+                            tipo: "ATAQUE_EJECUTADO",
+                            atacanteId: enemigo.uid,
+                            objetivoId: jugador.sessionId,
+                            indiceGolpe: 1,
+                            totalGolpes: 1
+                        });
+                        this.colaActiva.encolarAlFinal(
+                            new AccionAplicarDanio(enemigo, jugador, danioCastigo, "EFECTO_DIRECTO")
+                        );
+                        this.procesarColaPendiente(state);
+                    }
+                }
+            }
+        }
+
+        this.verificarVictoriaCombate(state);
+    }
+
+    /**
+     * Ejecuta los efectos de cierre de FASE_CARTAS (maldiciones/cartas con efectosFinTurnoEnMano,
+     * como Quemadura, Decaimiento y Duda) antes de pasar a PREGUNTA_PROXIMIDAD.
+     */
+    public static procesarFinFaseCartas(state: SpireState): void {
+        if (state.faseActual !== "COMBAT") return;
+
+        state.jugadores.forEach((jugador) => {
+            if (jugador.hp <= 0 || state.faseActual !== "COMBAT") return;
+
+            this.limpiarSeleccionesManoPendientes(jugador);
+
+            for (let i = 0; i < jugador.mano.length; i++) {
+                const cartaId = jugador.mano[i];
+                const data = obtenerDataCarta(cartaId);
+                if (data?.efectosFinTurnoEnMano && data.efectosFinTurnoEnMano.length > 0) {
+                    this.encolarEfectos(
+                        state,
+                        this.colaActiva,
+                        jugador,
+                        data.efectosFinTurnoEnMano,
+                        undefined,
+                        undefined,
+                        "EFECTO_DIRECTO"
+                    );
+                }
+            }
+
+            this.procesarColaPendiente(state);
+        });
+
+        this.verificarVictoriaCombate(state);
+    }
+
+    /**
+     * Limpieza de fin de ronda (después del turno del enemigo):
+     * - Conserva las cartas en mano (solo agota etéreas y limpia marcadores ~0 de este turno)
+     * - Procesa estados temporales y bloqueo
+     * - Decrementa DEBIL, VULNERABLE y FRAGIL que el jugador ya tenía antes de actuar el enemigo
+     */
+    public static procesarFinDeRonda(
+        state: SpireState,
+        estadosDefensivosPrevios: Map<string, Set<EstadoId>>
+    ): void {
+        if (state.faseActual !== "COMBAT") return;
+
+        state.jugadores.forEach((jugador) => {
+            if (jugador.hp <= 0 || state.faseActual !== "COMBAT") return;
+
+            this.limpiarSeleccionesManoPendientes(jugador);
+
+            const fuerzaTemp = jugador.estados.get("FUERZA_TEMPORAL") || 0;
+            if (fuerzaTemp > 0) {
+                jugador.estados.delete("FUERZA_TEMPORAL");
+                this.colaActiva.encolarAlFinal(
+                    new AccionAplicarEstado(jugador, "FUERZA", -fuerzaTemp)
+                );
+            }
+
+            const recupFuerza = jugador.estados.get("RECUPERAR_FUERZA") || 0;
+            if (recupFuerza > 0) {
+                jugador.estados.delete("RECUPERAR_FUERZA");
+                this.colaActiva.encolarAlFinal(
+                    new AccionAplicarEstado(jugador, "FUERZA", recupFuerza)
+                );
+            }
+
+            if (jugador.estados.has("SIN_ROBO")) {
+                jugador.estados.delete("SIN_ROBO");
+            }
+
+            if (jugador.estados.has("DOBLE_HABILIDAD_TURNO")) {
+                jugador.estados.delete("DOBLE_HABILIDAD_TURNO");
+            }
+
+            const dobleDanioActual = jugador.estados.get("DOBLE_DANIO_TURNO") || 0;
+            if (dobleDanioActual > 1) {
+                jugador.estados.set("DOBLE_DANIO_TURNO", dobleDanioActual - 1);
+            } else if (dobleDanioActual === 1) {
+                jugador.estados.delete("DOBLE_DANIO_TURNO");
+            }
+
+            const deterioro = jugador.estados.get("DETERIORO") || 0;
+            if (deterioro > 0 && jugador.hp > 0) {
+                this.colaActiva.encolarAlFinal(
+                    new AccionAplicarEstado(jugador, "DESTREZA", -deterioro)
+                );
+            }
+
+            this.procesarColaPendiente(state);
+            if (jugador.hp <= 0 || state.faseActual !== "COMBAT") return;
+
+            // La mano NO se descarta: solo se agotan cartas etéreas y se limpian marcadores ~0
+            const cartasActuales = [...jugador.mano];
+            const conservadas: string[] = [];
+            const cartasAgotadas: ICartaDescartadaVisual[] = [];
+
+            for (let i = 0; i < cartasActuales.length; i++) {
+                const carta = cartasActuales[i];
+                if (!carta) continue;
+                const data = obtenerDataCarta(carta);
+                const cartaLimpia = limpiarMarcadoresTemporalesCarta(carta);
+                if (data?.eterea) {
+                    jugador.agotadasInterno.push(cartaLimpia);
+                    cartasAgotadas.push({ indiceMano: i, cartaId: carta });
+                } else {
+                    conservadas.push(cartaLimpia);
+                }
+            }
+
+            if (cartasAgotadas.length > 0) {
+                this.colaActiva.emitirVisual({
+                    tipo: "CARTAS_DESCARTADAS",
+                    jugadorId: jugador.sessionId,
+                    cartas: cartasAgotadas,
+                    destino: "AGOTADAS"
+                });
+                this.procesarColaPendiente(state);
+            }
+
+            this.sincronizarArraySchema(jugador.mano, conservadas);
+            this.actualizarContadoresMazo(jugador);
+
+            // Limpiar bloqueo del jugador (salvo MANTENER_BLOQUEO)
+            const mantenerBloqueo = jugador.estados.get("MANTENER_BLOQUEO") || 0;
+            if (mantenerBloqueo > 0) {
+                if (mantenerBloqueo > 1) {
+                    jugador.estados.set("MANTENER_BLOQUEO", mantenerBloqueo - 1);
+                } else {
+                    jugador.estados.delete("MANTENER_BLOQUEO");
+                }
+            } else {
+                jugador.bloqueo = 0;
+            }
+
+            const intangible = jugador.estados.get("INTANGIBLE") || 0;
+            if (intangible > 1) {
+                jugador.estados.set("INTANGIBLE", intangible - 1);
+            } else if (intangible === 1) {
+                jugador.estados.delete("INTANGIBLE");
+            }
+
+            // Reducir DEBIL, VULNERABLE y FRAGIL que ya estaban antes de la acción enemiga
+            const previos = estadosDefensivosPrevios.get(jugador.sessionId);
+            if (previos) {
+                previos.forEach((est) => {
+                    const val = jugador.estados.get(est) || 0;
+                    if (val > 1) jugador.estados.set(est, val - 1);
+                    else if (val === 1) jugador.estados.delete(est);
+                });
+            }
+        });
+
+        this.verificarVictoriaCombate(state);
     }
 
     public static procesarInicioTurno(entidad: EntidadCombate, state?: SpireState): void {
@@ -2004,6 +2388,26 @@ export class CombatEngine {
         if (entidad.hp <= 0) return;
 
         if (entidad instanceof PlayerState && state) {
+            const cargasCombustion = entidad.estados.get("COMBUSTION") || 0;
+            if (cargasCombustion > 0 && entidad.hp > 0) {
+                this.colaActiva.encolarAlFinal(
+                    new AccionPerderHp(entidad, cargasCombustion, entidad)
+                );
+                const danioCombustion = cargasCombustion * 15;
+                state.enemigos.forEach((enemigo) => {
+                    if (enemigo.hp > 0) {
+                        this.colaActiva.encolarAlFinal(
+                            new AccionAplicarDanio(
+                                entidad,
+                                enemigo,
+                                danioCombustion,
+                                "EFECTO_DIRECTO"
+                            )
+                        );
+                    }
+                });
+            }
+
             const bloqueoSiguiente = entidad.estados.get("BLOQUEO_SIGUIENTE_TURNO") || 0;
             if (bloqueoSiguiente > 0) {
                 entidad.estados.delete("BLOQUEO_SIGUIENTE_TURNO");
@@ -2091,124 +2495,188 @@ export class CombatEngine {
         this.procesarColaPendiente(state);
     }
 
-    public static ejecutarTurnoEnemigos(state: SpireState): void {
-        const jugadoresConVulnerablePrevio = new Set<string>();
-        state.jugadores.forEach((j) => {
-            if (j.hp > 0 && (j.estados.get("VULNERABLE") || 0) > 0) {
-                jugadoresConVulnerablePrevio.add(j.sessionId);
+    /**
+     * Inicia el turno del enemigo único: limpia su bloqueo y ejecuta estados de inicio de turno (ej. Veneno).
+     * Devuelve el enemigo activo y si su intención requiere disparar PREGUNTA_DEFENSA.
+     */
+    public static iniciarTurnoEnemigo(state: SpireState): {
+        enemigo: EnemyState | null;
+        requierePreguntaDefensa: boolean;
+    } {
+        if (state.faseActual !== "COMBAT") {
+            return { enemigo: null, requierePreguntaDefensa: false };
+        }
+
+        const enemigo = this.obtenerEnemigoActivo(state);
+        if (!enemigo) {
+            this.verificarVictoriaCombate(state);
+            return { enemigo: null, requierePreguntaDefensa: false };
+        }
+
+        enemigo.bloqueo = 0;
+        this.procesarInicioTurno(enemigo, state);
+        this.verificarVictoriaCombate(state);
+
+        if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") {
+            return { enemigo: null, requierePreguntaDefensa: false };
+        }
+
+        return {
+            enemigo,
+            requierePreguntaDefensa: esIntencionDeAtaque(enemigo.intencionTipo)
+        };
+    }
+
+    /** Ejecuta una intención enemiga que NO es de ataque (gratis, sin pregunta de defensa) y cierra su turno */
+    public static resolverIntencionEnemigoSinAtaque(
+        state: SpireState,
+        enemigo: EnemyState
+    ): void {
+        if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") return;
+
+        switch (enemigo.intencionTipo) {
+            case "BLOQUEAR": {
+                this.colaActiva.encolarAlFinal(
+                    new AccionGanarBloqueo(enemigo, enemigo.intencionValor)
+                );
+                this.procesarColaPendiente(state);
+                break;
             }
-        });
-
-        const enemigosActuantes: EnemyState[] = [];
-        state.enemigos.forEach((e) => {
-            if (e.hp > 0) enemigosActuantes.push(e);
-        });
-
-        for (const enemigo of enemigosActuantes) {
-            if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") continue;
-
-            enemigo.bloqueo = 0;
-            this.procesarInicioTurno(enemigo, state);
-
-            if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") continue;
-
-            switch (enemigo.intencionTipo) {
-                case "ATACAR": {
-                    this.ejecutarAtaqueEnemigoContraJugadores(state, enemigo);
-                    break;
-                }
-                case "BLOQUEAR": {
-                    this.colaActiva.encolarAlFinal(
-                        new AccionGanarBloqueo(enemigo, enemigo.intencionValor)
-                    );
-                    this.procesarColaPendiente(state);
-                    break;
-                }
-                case "ATACAR_Y_BLOQUEAR": {
-                    this.ejecutarAtaqueEnemigoContraJugadores(state, enemigo);
-                    if (enemigo.hp > 0 && state.faseActual === "COMBAT") {
+            case "EFECTO": {
+                this.aplicarEfectoIntencionEnemigo(state, enemigo);
+                break;
+            }
+            case "GANAR_FUERZA": {
+                this.colaActiva.encolarAlFinal(
+                    new AccionAplicarEstado(enemigo, "FUERZA", enemigo.intencionValor)
+                );
+                this.procesarColaPendiente(state);
+                break;
+            }
+            case "GANAR_ESPINAS": {
+                this.colaActiva.encolarAlFinal(
+                    new AccionAplicarEstado(enemigo, "ESPINAS", enemigo.intencionValor)
+                );
+                this.procesarColaPendiente(state);
+                break;
+            }
+            case "APLICAR_VULNERABLE": {
+                state.jugadores.forEach((jugador) => {
+                    if (jugador.hp > 0) {
                         this.colaActiva.encolarAlFinal(
-                            new AccionGanarBloqueo(enemigo, enemigo.intencionBloqueo)
-                        );
-                        this.procesarColaPendiente(state);
-                    }
-                    break;
-                }
-                case "ATACAR_Y_EFECTO": {
-                    this.ejecutarAtaqueEnemigoContraJugadores(state, enemigo);
-                    this.aplicarEfectoIntencionEnemigo(state, enemigo);
-                    break;
-                }
-                case "EFECTO": {
-                    this.aplicarEfectoIntencionEnemigo(state, enemigo);
-                    break;
-                }
-                case "GANAR_FUERZA": {
-                    this.colaActiva.encolarAlFinal(
-                        new AccionAplicarEstado(enemigo, "FUERZA", enemigo.intencionValor)
-                    );
-                    this.procesarColaPendiente(state);
-                    break;
-                }
-                case "GANAR_ESPINAS": {
-                    this.colaActiva.encolarAlFinal(
-                        new AccionAplicarEstado(enemigo, "ESPINAS", enemigo.intencionValor)
-                    );
-                    this.procesarColaPendiente(state);
-                    break;
-                }
-                case "APLICAR_VULNERABLE": {
-                    state.jugadores.forEach((jugador) => {
-                        if (jugador.hp > 0) {
-                            this.colaActiva.encolarAlFinal(
-                                new AccionAplicarEstado(jugador, "VULNERABLE", enemigo.intencionValor)
-                            );
-                        }
-                    });
-                    this.procesarColaPendiente(state);
-                    break;
-                }
-                case "APLICAR_DEBIL": {
-                    state.jugadores.forEach((jugador) => {
-                        if (jugador.hp > 0) {
-                            this.colaActiva.encolarAlFinal(
-                                new AccionAplicarEstado(jugador, "DEBIL", enemigo.intencionValor)
-                            );
-                        }
-                    });
-                    this.procesarColaPendiente(state);
-                    break;
-                }
-                case "CURAR_ALIADOS": {
-                    state.enemigos.forEach((aliadoEnemigo) => {
-                        if (aliadoEnemigo.hp > 0) {
-                            this.colaActiva.encolarAlFinal(
-                                new AccionCurarHp(aliadoEnemigo, enemigo.intencionValor)
-                            );
-                        }
-                    });
-                    this.procesarColaPendiente(state);
-                    break;
-                }
-                case "INVOCAR": {
-                    if (enemigo.intencionInvocarId) {
-                        this.invocarEnemigosEnCombate(
-                            state,
-                            enemigo.intencionInvocarId,
-                            enemigo.intencionValor
+                            new AccionAplicarEstado(jugador, "VULNERABLE", enemigo.intencionValor)
                         );
                     }
-                    break;
-                }
-                case "ESTUNEADO": {
-                    // Pierde este turno sin actuar
-                    break;
-                }
+                });
+                this.procesarColaPendiente(state);
+                break;
             }
+            case "APLICAR_DEBIL": {
+                state.jugadores.forEach((jugador) => {
+                    if (jugador.hp > 0) {
+                        this.colaActiva.encolarAlFinal(
+                            new AccionAplicarEstado(jugador, "DEBIL", enemigo.intencionValor)
+                        );
+                    }
+                });
+                this.procesarColaPendiente(state);
+                break;
+            }
+            case "CURAR_ALIADOS": {
+                state.enemigos.forEach((aliadoEnemigo) => {
+                    if (aliadoEnemigo.hp > 0) {
+                        this.colaActiva.encolarAlFinal(
+                            new AccionCurarHp(aliadoEnemigo, enemigo.intencionValor)
+                        );
+                    }
+                });
+                this.procesarColaPendiente(state);
+                break;
+            }
+            case "INVOCAR": {
+                if (enemigo.intencionInvocarId) {
+                    this.invocarEnemigosEnCombate(
+                        state,
+                        enemigo.intencionInvocarId,
+                        enemigo.intencionValor
+                    );
+                }
+                break;
+            }
+            case "ESTUNEADO": {
+                break;
+            }
+        }
 
-            if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") continue;
+        this.finalizarTurnoEnemigo(state, enemigo);
+    }
 
-            // Blindaje (ej. Magikarp): al final de su turno gana bloqueo igual a su Blindaje y reduce 1
+    /**
+     * Resuelve una intención enemiga de ataque tras la PREGUNTA_DEFENSA:
+     * - Aplica PREGUNTA_DORADA (+10 oro al acertar, -7 oro al fallar por carga)
+     * - Quien acertó esquiva el ataque y cualquier debuff/maldición asociado (ATACAR_Y_EFECTO)
+     * - Quien falló o no respondió recibe todos los golpes (multi-hit incluido) y debuffs asociados
+     * - Los buffs/bloqueo propios del enemigo se ejecutan siempre si sigue vivo
+     */
+    public static resolverIntencionEnemigoConDefensa(
+        state: SpireState,
+        enemigo: EnemyState,
+        resultadosDefensa: { jugador: PlayerState; acerto: boolean }[]
+    ): void {
+        if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") return;
+
+        // 1. PREGUNTA_DORADA (estado permanente en jugador)
+        for (const { jugador, acerto } of resultadosDefensa) {
+            if (jugador.hp <= 0) continue;
+            const cargasDorada = jugador.estados.get("PREGUNTA_DORADA") || 0;
+            if (cargasDorada > 0) {
+                const deltaOro = acerto
+                    ? cargasDorada * CONFIG_COMBATE_TRIVIA.PREGUNTA_DORADA_ORO_ACIERTO
+                    : -(cargasDorada * CONFIG_COMBATE_TRIVIA.PREGUNTA_DORADA_ORO_FALLO);
+                this.colaActiva.encolarAlFinal(new AccionModificarOro(jugador, deltaOro));
+            }
+        }
+        this.procesarColaPendiente(state);
+
+        // 2. Separar esquivadores vs alcanzados
+        const jugadoresAlcanzados: PlayerState[] = [];
+        for (const { jugador, acerto } of resultadosDefensa) {
+            if (jugador.hp <= 0) continue;
+            if (acerto) {
+                this.colaActiva.emitirVisual({
+                    tipo: "ATAQUE_ESQUIVADO",
+                    atacanteId: enemigo.uid,
+                    objetivoId: jugador.sessionId
+                });
+            } else {
+                jugadoresAlcanzados.push(jugador);
+            }
+        }
+        this.procesarColaPendiente(state);
+
+        // 3. Ejecutar ataque (incluyendo multi-golpe) solo contra quienes fallaron
+        if (jugadoresAlcanzados.length > 0 && enemigo.hp > 0 && state.faseActual === "COMBAT") {
+            this.ejecutarAtaqueEnemigoContraObjetivos(state, enemigo, jugadoresAlcanzados);
+        }
+
+        // 4. Efectos secundarios según intención (bloqueo/buffs propios siempre; debuffs solo a alcanzados)
+        if (enemigo.hp > 0 && state.faseActual === "COMBAT") {
+            if (enemigo.intencionTipo === "ATACAR_Y_BLOQUEAR") {
+                this.colaActiva.encolarAlFinal(
+                    new AccionGanarBloqueo(enemigo, enemigo.intencionBloqueo)
+                );
+                this.procesarColaPendiente(state);
+            } else if (enemigo.intencionTipo === "ATACAR_Y_EFECTO") {
+                this.aplicarEfectoIntencionEnemigo(state, enemigo, jugadoresAlcanzados);
+            }
+        }
+
+        this.finalizarTurnoEnemigo(state, enemigo);
+    }
+
+    /** Cierre del turno enemigo: Blindaje, reducción de estados, recuperación de fuerza y siguiente intención */
+    public static finalizarTurnoEnemigo(state: SpireState, enemigo: EnemyState): void {
+        if (enemigo.hp > 0 && state.faseActual === "COMBAT") {
             const blindaje = enemigo.estados.get("BLINDAJE") || 0;
             if (blindaje > 0) {
                 this.colaActiva.encolarAlFinal(new AccionGanarBloqueo(enemigo, blindaje));
@@ -2219,12 +2687,20 @@ export class CombatEngine {
                 }
                 this.procesarColaPendiente(state);
             }
+        }
 
-            if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") continue;
-
+        if (enemigo.hp > 0 && state.faseActual === "COMBAT") {
             this.reducirEstadosPorTurno(enemigo);
 
-            // Recuperar fuerza perdida temporalmente (ej. por Debilidad) al terminar el turno del enemigo
+            const fuerzaTemp = enemigo.estados.get("FUERZA_TEMPORAL") || 0;
+            if (fuerzaTemp > 0) {
+                enemigo.estados.delete("FUERZA_TEMPORAL");
+                this.colaActiva.encolarAlFinal(
+                    new AccionAplicarEstado(enemigo, "FUERZA", -fuerzaTemp)
+                );
+                this.procesarColaPendiente(state);
+            }
+
             const recupFuerza = enemigo.estados.get("RECUPERAR_FUERZA") || 0;
             if (recupFuerza > 0) {
                 enemigo.estados.delete("RECUPERAR_FUERZA");
@@ -2246,8 +2722,27 @@ export class CombatEngine {
             }
         }
 
+        this.verificarVictoriaCombate(state);
+    }
+
+    /** Compatibilidad directa para pruebas sin trivia: ejecuta el turno enemigo asumiendo que nadie esquiva */
+    public static ejecutarTurnoEnemigos(state: SpireState): void {
+        const previos = this.capturarEstadosDefensivosPrevios(state);
+        const { enemigo, requierePreguntaDefensa } = this.iniciarTurnoEnemigo(state);
+        if (enemigo) {
+            if (requierePreguntaDefensa) {
+                const todosFallan: { jugador: PlayerState; acerto: boolean }[] = [];
+                state.jugadores.forEach((j) => {
+                    if (j.hp > 0) todosFallan.push({ jugador: j, acerto: false });
+                });
+                this.resolverIntencionEnemigoConDefensa(state, enemigo, todosFallan);
+            } else {
+                this.resolverIntencionEnemigoSinAtaque(state, enemigo);
+            }
+        }
+
         state.jugadores.forEach((j) => {
-            if (j.hp > 0 && jugadoresConVulnerablePrevio.has(j.sessionId)) {
+            if (j.hp > 0 && previos.get(j.sessionId)?.has("VULNERABLE")) {
                 const val = j.estados.get("VULNERABLE") || 0;
                 if (val > 1) j.estados.set("VULNERABLE", val - 1);
                 else if (val === 1) j.estados.delete("VULNERABLE");
@@ -2257,13 +2752,14 @@ export class CombatEngine {
         this.verificarVictoriaCombate(state);
     }
 
-    private static ejecutarAtaqueEnemigoContraJugadores(
+    private static ejecutarAtaqueEnemigoContraObjetivos(
         state: SpireState,
-        enemigo: EnemyState
+        enemigo: EnemyState,
+        objetivos: PlayerState[]
     ): void {
         const golpes = Math.max(1, enemigo.intencionGolpes || 1);
         for (let hit = 1; hit <= golpes; hit++) {
-            state.jugadores.forEach((jugador) => {
+            for (const jugador of objetivos) {
                 if (enemigo.hp > 0 && jugador.hp > 0 && state.faseActual === "COMBAT") {
                     this.colaActiva.emitirVisual({
                         tipo: "ATAQUE_EJECUTADO",
@@ -2282,18 +2778,24 @@ export class CombatEngine {
                     );
                     this.procesarColaPendiente(state);
                 }
-            });
+            }
         }
     }
 
     private static aplicarEfectoIntencionEnemigo(
         state: SpireState,
-        enemigo: EnemyState
+        enemigo: EnemyState,
+        jugadoresObjetivos?: PlayerState[]
     ): void {
         const efectos = enemigo.intencionEfectos;
         if (!efectos || efectos.length === 0 || enemigo.hp <= 0 || state.faseActual !== "COMBAT") {
             return;
         }
+
+        const listaJugadores =
+            jugadoresObjetivos !== undefined
+                ? jugadoresObjetivos
+                : Array.from(state.jugadores.values());
 
         for (const efecto of efectos) {
             if (enemigo.hp <= 0 || state.faseActual !== "COMBAT") break;
@@ -2323,7 +2825,7 @@ export class CombatEngine {
                             break;
                         }
                         case "TODOS_JUGADORES": {
-                            state.jugadores.forEach((jugador) => {
+                            for (const jugador of listaJugadores) {
                                 if (jugador.hp > 0) {
                                     this.colaActiva.encolarAlFinal(
                                         new AccionAplicarEstado(
@@ -2333,7 +2835,7 @@ export class CombatEngine {
                                         )
                                     );
                                 }
-                            });
+                            }
                             break;
                         }
                     }
@@ -2341,8 +2843,8 @@ export class CombatEngine {
                 }
                 case "AGREGAR_CARTA_JUGADORES": {
                     if (efecto.cantidad <= 0) break;
-                    state.jugadores.forEach((jugador) => {
-                        if (jugador.hp <= 0) return;
+                    for (const jugador of listaJugadores) {
+                        if (jugador.hp <= 0) continue;
                         if (efecto.destino === "PILA_ROBO") {
                             this.colaActiva.encolarAlFinal(
                                 new AccionAgregarCartaAPilaRobo(
@@ -2368,18 +2870,18 @@ export class CombatEngine {
                                 )
                             );
                         }
-                    });
+                    }
                     break;
                 }
                 case "AGOTAR_DESCARTE_AZAR_JUGADORES": {
                     if (efecto.cantidad <= 0) break;
-                    state.jugadores.forEach((jugador) => {
+                    for (const jugador of listaJugadores) {
                         if (jugador.hp > 0) {
                             this.colaActiva.encolarAlFinal(
                                 new AccionAgotarCartaDescarteAzar(jugador, efecto.cantidad)
                             );
                         }
-                    });
+                    }
                     break;
                 }
             }

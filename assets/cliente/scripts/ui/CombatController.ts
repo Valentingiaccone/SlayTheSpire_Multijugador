@@ -10,7 +10,8 @@ import {
     IJugadorCliente,
     IEnemigoCliente,
     IMapaEstadosCliente,
-    EventoVisualCombate
+    EventoVisualCombate,
+    SubfaseCombate
 } from "../../compartido/GameTypes";
 import {
     esCartaGratisEsteTurno,
@@ -30,6 +31,15 @@ import { CardVfxController } from "../visual/CardVfxController";
 import { IContextoVisualCartaVfx } from "../visual/CartaVisualVfx";
 
 const { ccclass, property } = _decorator;
+
+const NOMBRES_SUBFASE: Record<SubfaseCombate, string> = {
+    FASE_CARTAS: "Fase de Cartas",
+    PREGUNTA_PROXIMIDAD: "Pregunta de Proximidad",
+    RESULTADO_PROXIMIDAD: "Resultado de Proximidad",
+    RESOLUCION_ENEMIGO: "Turno del Enemigo",
+    PREGUNTA_DEFENSA: "Pregunta de Defensa",
+    RESULTADO_DEFENSA: "Resultado de Defensa"
+};
 
 @ccclass("CombatController")
 export class CombatController extends Component {
@@ -367,31 +377,43 @@ export class CombatController extends Component {
 
         if (this.labelTurno) {
             const mundoTxt = NOMBRES_AMBIENTACION[state.ambientacionActual] || "";
+            const subfaseTxt = NOMBRES_SUBFASE[state.subfaseCombate] || "";
             this.labelTurno.string =
                 state.faseActual === "DEFEAT"
                     ? "¡DERROTA! Todos cayeron"
-                    : `Mapa ${state.mapaActual || 1}/3 (${mundoTxt})  —  Piso ${state.pisoActual}  —  Turno ${state.turnoNumero}`;
+                    : `Mapa ${state.mapaActual || 1}/3 (${mundoTxt}) — Piso ${state.pisoActual} — Turno ${state.turnoNumero}${
+                          subfaseTxt ? ` (${subfaseTxt})` : ""
+                      }`;
         }
 
         const miId = NetworkManager.instance?.room?.sessionId;
         const miJugador = miId ? state.jugadores.get(miId) : undefined;
         const animando = this.secuenciador.estaReproduciendo;
 
-        this.renderizarEnemigos(state.enemigos, animando, miJugador?.estados);
-        this.renderizarAliados(state.jugadores, animando, state.turnoNumero);
+        const enemigoActivo = this.renderizarEnemigos(state.enemigos, animando, miJugador?.estados);
+        this.renderizarAliados(state, animando, enemigoActivo?.estados);
     }
 
     private renderizarEnemigos(
         enemigos: IEstadoSalaCliente["enemigos"],
         bloquearHpYBloqueo: boolean,
         estadosMiJugador?: IMapaEstadosCliente
-    ) {
-        if (!this.contenedorEnemigos || !this.templateEnemigo) return;
+    ): IEnemigoCliente | undefined {
+        if (!this.contenedorEnemigos || !this.templateEnemigo) return undefined;
 
         const idsPresentes = new Set<string>();
         this.datosEnemigosPorUid.clear();
 
-        enemigos.forEach((enemigo: IEnemigoCliente) => {
+        // Regla de enemigo único: renderizamos el primer enemigo activo del combate
+        let enemigoUnico: IEnemigoCliente | undefined = undefined;
+        enemigos.forEach((e: IEnemigoCliente) => {
+            if (!enemigoUnico || (enemigoUnico.hp <= 0 && e.hp > 0)) {
+                enemigoUnico = e;
+            }
+        });
+
+        if (enemigoUnico) {
+            const enemigo: IEnemigoCliente = enemigoUnico;
             idsPresentes.add(enemigo.uid);
             this.datosEnemigosPorUid.set(enemigo.uid, enemigo);
 
@@ -409,22 +431,25 @@ export class CombatController extends Component {
             } else {
                 vista.sincronizarEnemigo(enemigo, bloquearHpYBloqueo, estadosMiJugador);
             }
-        });
+        }
 
         this.vistasEnemigos.forEach((vista, uid) => {
             if (!idsPresentes.has(uid)) {
                 vista.node.active = false;
             }
         });
+
+        return enemigoUnico;
     }
 
     private renderizarAliados(
-        jugadores: IEstadoSalaCliente["jugadores"],
+        state: IEstadoSalaCliente,
         bloquearHpYBloqueo: boolean,
-        turnoNumero: number
+        estadosEnemigoUnico?: IMapaEstadosCliente
     ) {
         if (!this.contenedorAliados || !this.templateAliado) return;
 
+        const jugadores = state.jugadores;
         const miId = NetworkManager.instance?.room?.sessionId;
         const idsPresentes = new Set<string>();
         let hayOtroAliadoVivo = false;
@@ -434,6 +459,9 @@ export class CombatController extends Component {
                 hayOtroAliadoVivo = true;
             }
         });
+
+        const subfase: SubfaseCombate = state.subfaseCombate || "FASE_CARTAS";
+        const esFaseCartas = state.faseActual === "COMBAT" && subfase === "FASE_CARTAS";
 
         jugadores.forEach((j: IJugadorCliente) => {
             idsPresentes.add(j.sessionId);
@@ -448,24 +476,27 @@ export class CombatController extends Component {
                 vista.vincularTooltip((nodoOrigen, titulo, desc) =>
                     this.tooltipCombate?.mostrar(nodoOrigen, titulo, desc)
                 );
-                vista.sincronizarAliado(j, esYo, false);
+                vista.sincronizarAliado(j, esYo, false, subfase);
             } else {
-                vista.sincronizarAliado(j, esYo, bloquearHpYBloqueo);
+                vista.sincronizarAliado(j, esYo, bloquearHpYBloqueo, subfase);
             }
 
             if (esYo) {
                 const esperandoSeleccion = Boolean(j.seleccionManoPendienteTipo);
-                if (this.btnTerminarTurno && this.labelBtnTerminarTurno) {
+                if (this.btnTerminarTurno) {
+                    this.btnTerminarTurno.node.active = esFaseCartas;
                     this.btnTerminarTurno.interactable =
-                        !j.turnoTerminado && j.hp > 0 && !esperandoSeleccion;
+                        esFaseCartas && !j.turnoTerminado && j.hp > 0 && !esperandoSeleccion;
+                }
+                if (this.labelBtnTerminarTurno && esFaseCartas) {
                     this.labelBtnTerminarTurno.string = esperandoSeleccion
                         ? "Elegí tus cartas..."
                         : j.turnoTerminado
                         ? "Esperando aliados..."
-                        : "Terminar Turno";
+                        : "Listo";
                 }
                 this.actualizarBotonesPilas(j);
-                this.renderizarMano(j, hayOtroAliadoVivo, turnoNumero);
+                this.renderizarMano(j, hayOtroAliadoVivo, state, estadosEnemigoUnico);
             }
         });
 
@@ -496,10 +527,13 @@ export class CombatController extends Component {
     private renderizarMano(
         miJugador: IJugadorCliente,
         hayOtroAliadoVivo: boolean,
-        turnoNumero: number
+        state: IEstadoSalaCliente,
+        estadosEnemigoUnico?: IMapaEstadosCliente
     ) {
         if (!this.contenedorMano || !this.templateCarta) return;
 
+        const turnoNumero = state.turnoNumero;
+        const subfase: SubfaseCombate = state.subfaseCombate || "FASE_CARTAS";
         const firmaActual = `${turnoNumero}|${miJugador.cantPilaRobo}|${miJugador.cantDescarte}|${miJugador.cantAgotadas}|${Array.from(miJugador.mano).join(",")}`;
         const cambioMazoOMano = firmaActual !== this.ultimaFirmaMazoYMano;
 
@@ -528,6 +562,14 @@ export class CombatController extends Component {
             }
         }
 
+        // En PREGUNTA_DEFENSA, mientras queden > 1 opciones no eliminadas, hay al menos 1 incorrecta eliminable
+        let opcionesActivasDefensa = 0;
+        if (subfase === "PREGUNTA_DEFENSA" && state.triviaCombate && !state.triviaCombate.revelada) {
+            for (const op of state.triviaCombate.opciones) {
+                if (op && !op.eliminada) opcionesActivasDefensa++;
+            }
+        }
+        const hayOpcionesIncorrectasEliminables = opcionesActivasDefensa > 1;
         const bloqueadoPorSeleccion = Boolean(miJugador.seleccionManoPendienteTipo);
 
         this.nodosCartas.forEach((nodo, i) => {
@@ -561,6 +603,24 @@ export class CombatController extends Component {
                 Boolean(data.esCostoX)
             );
 
+            const momentoCarta = data.momentoJuego || "FASE_CARTAS";
+            const eliminaOpcionesDefensa = data.efectos.some(
+                (ef) => ef.tipo === "ELIMINAR_OPCIONES_INCORRECTAS_DEFENSA"
+            );
+
+            let cumpleSubfase = false;
+            if (state.faseActual === "COMBAT") {
+                if (subfase === "FASE_CARTAS") {
+                    cumpleSubfase =
+                        !miJugador.turnoTerminado &&
+                        (momentoCarta === "FASE_CARTAS" || momentoCarta === "CUALQUIERA");
+                } else if (subfase === "PREGUNTA_DEFENSA") {
+                    cumpleSubfase =
+                        (momentoCarta === "EN_PREGUNTA_DEFENSA" || momentoCarta === "CUALQUIERA") &&
+                        (!eliminaOpcionesDefensa || hayOpcionesIncorrectasEliminables);
+                }
+            }
+
             const alcanzaEnergia = Boolean(data.esCostoX) || miJugador.energia >= costoReal;
             const alcanzaOro = !data.costoOro || miJugador.oro >= data.costoOro;
             const cumpleObjetivoAliado =
@@ -574,7 +634,8 @@ export class CombatController extends Component {
                 miJugador.mano.length - 1 >= data.minimoOtrasCartasEnMano;
 
             const puedePagarse =
-                !miJugador.turnoTerminado &&
+                miJugador.hp > 0 &&
+                cumpleSubfase &&
                 !bloqueadoPorSeleccion &&
                 !data.injugable &&
                 alcanzaEnergia &&
@@ -583,6 +644,8 @@ export class CombatController extends Component {
                 cumpleRequisitoClash &&
                 cumplePilaRoboVacia &&
                 cumpleMinimoOtrasCartas;
+
+            const resaltarEspecial = subfase === "PREGUNTA_DEFENSA" && puedePagarse;
 
             const otrosAtaquesEnMano =
                 data.tipo === "ATAQUE"
@@ -623,7 +686,10 @@ export class CombatController extends Component {
                 },
                 encantamiento,
                 gratisEsteTurno,
-                gratisHastaJugar
+                gratisHastaJugar,
+                estadosEnemigoUnico,
+                resaltarEspecial,
+                true
             );
         });
 
