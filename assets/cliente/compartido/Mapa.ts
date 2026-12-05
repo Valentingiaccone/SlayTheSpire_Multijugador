@@ -22,11 +22,11 @@ export interface IReglaAparicionNodo {
 export const CONFIG_MAPA = {
     TOTAL_MAPAS: 3,
     PISOS_POR_MAPA: {
-        1: 16,
-        2: 15,
-        3: 14
+        1: 15,
+        2: 14,
+        3: 13
     } as Record<number, number>,
-    CANTIDAD_PISOS: 16,
+    CANTIDAD_PISOS: 15,
     COLUMNAS: 5,
     MIN_HOJAS_INICIO: 3,
     MAX_HOJAS_INICIO: 4,
