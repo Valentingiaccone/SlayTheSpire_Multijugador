@@ -13,6 +13,36 @@ export interface IInfoVisualIntencion {
     construirDescripcion: (valor: number, golpes: number, invocarId: string) => string;
 }
 
+export interface IInfoVisualReliquia {
+    nombre: string;
+    sprite: string;
+    descripcion: string;
+}
+
+export const INFO_VISUAL_RELIQUIAS_INICIALES: Record<string, IInfoVisualReliquia> = {
+    bandita: {
+        nombre: "Bandita",
+        sprite: "reliquia_bandita",
+        descripcion: "Al finalizar un combate, cura 8 de HP."
+    },
+    veneno: {
+        nombre: "Veneno",
+        sprite: "reliquia_veneno",
+        descripcion: "Cada vez que inflijas daño de ataque a un enemigo, le aplica 1 de Veneno."
+    },
+    sangre_fria: {
+        nombre: "Sangre fría",
+        sprite: "reliquia_sangre_fria",
+        descripcion:
+            "Al inicio de cada turno, si el enemigo tiene 50% o menos de su HP máximo, ganás 1 de Fuerza."
+    },
+    intento_de_abogado: {
+        nombre: "Intento de abogado",
+        sprite: "reliquia_intento_de_abogado",
+        descripcion: "Al inicio de cada turno, vos y todos tus aliados vivos ganan 2 de bloqueo."
+    }
+};
+
 export const INFO_VISUAL_ESTADOS: Record<EstadoId, IInfoVisualEstado> = {
     FUERZA: {
         nombre: "Fuerza",
@@ -280,6 +310,46 @@ export const INFO_VISUAL_ESTADOS: Record<EstadoId, IInfoVisualEstado> = {
         sprite: "resbaladizo",
         construirDescripcion: (v) =>
             `Reduce cualquier daño recibido a 1 y baja en 1 carga por cada golpe recibido (${v} restante${v === 1 ? "" : "s"}).`
+    },
+    VENENO_INICIAL: {
+        nombre: "Veneno Inicial",
+        sprite: "veneno_inicial",
+        construirDescripcion: (v) =>
+            `Al inicio de cada turno de cartas, aplica ${v} de Veneno al enemigo.`
+    },
+    BUEN_GOLPE: {
+        nombre: "Buen Golpe",
+        sprite: "buen_golpe",
+        construirDescripcion: (v) =>
+            `Si obtenés 75% o más en una pregunta de proximidad, añadís ${v} Daga${v === 1 ? "" : "s"} a tu mano.`
+    },
+    DAGA_FILOSA: {
+        nombre: "Daga Filosa",
+        sprite: "daga_filosa",
+        construirDescripcion: (v) => `Tus Dagas infligen +${v} de daño adicional.`
+    },
+    ATACAR_AL_JUGAR_TEMPORAL: {
+        nombre: "Ataque al Jugar (Turno)",
+        sprite: "atacar_al_jugar_temporal",
+        construirDescripcion: (v) =>
+            `Durante esta fase de cartas, cada carta que jugás inflige ${v} de daño al enemigo.`
+    },
+    INVOCACION_DE_DAGA: {
+        nombre: "Invocación de Daga",
+        sprite: "invocacion_de_daga",
+        construirDescripcion: (v) =>
+            `Al inicio de cada turno de cartas, añadís ${v} Daga${v === 1 ? "" : "s"} a tu mano.`
+    },
+    BLOQUEO_REGENERATIVO: {
+        nombre: "Bloqueo Regenerativo",
+        sprite: "bloqueo_regenerativo",
+        construirDescripcion: (v) => `Cada vez que jugás una carta, ganás ${v} de bloqueo.`
+    },
+    DAGAS_VENENOSAS: {
+        nombre: "Dagas Venenosas",
+        sprite: "dagas_venenosas",
+        construirDescripcion: (v) =>
+            `Cada vez que una Daga inflige daño al HP del enemigo, le aplica ${v} de Veneno.`
     }
 };
 

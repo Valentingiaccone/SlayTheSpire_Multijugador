@@ -23,17 +23,19 @@ export type SubfaseCombate =
     | "PREGUNTA_DEFENSA"
     | "RESULTADO_DEFENSA";
 
+export const MAX_JUGADORES_SALA = 6;
+
 export const CONFIG_COMBATE_TRIVIA = {
     ENERGIA_INICIAL_COMBATE: 0,
     ENERGIA_MAXIMA: 10,
-    ENERGIA_POR_TURNO: 1,
+    ENERGIA_POR_TURNO: 2,
     CARTAS_INICIALES_COMBATE: 3,
     CARTAS_POR_TURNO: 1,
     MANO_MAXIMA: 8,
     OPCIONES_DEFENSA_BASE: 4,
     OPCIONES_DEFENSA_MAX: 10,
-    TIEMPO_PROXIMIDAD_SEG: 20,
-    TIEMPO_DEFENSA_SEG: 20,
+    TIEMPO_PROXIMIDAD_SEG: 30,
+    TIEMPO_DEFENSA_SEG: 30,
     PAUSA_RESULTADO_PROXIMIDAD_SEG: 4,
     PAUSA_RESULTADO_DEFENSA_SEG: 4,
     PREGUNTA_DORADA_ORO_ACIERTO: 10,
@@ -87,8 +89,18 @@ export interface IPayloadAccionEvento {
 export type TipoAccionReliquiaPendiente = "" | "ENCANTAR_CARTA" | "ELIMINAR_CARTAS";
 export type TipoSeleccionManoPendiente = "" | TipoAccionSeleccionMano;
 
-export type PersonajeId = "SHELLY" | "CROW";
-export type ClaseId = "combate" | "ladron" | "shelly" | "veneno" | "asesino" | "crow" | "maldicion";
+export type PersonajeId = "SHELLY" | "CROW" | "ALLY" | "EDDY_FENDER";
+export type ClaseId =
+    | "combate"
+    | "ladron"
+    | "shelly"
+    | "veneno"
+    | "asesino"
+    | "crow"
+    | "defensor"
+    | "ally"
+    | "eddy_fender"
+    | "maldicion";
 
 export interface IPersonajeInfo {
     id: PersonajeId;
@@ -116,6 +128,42 @@ const MAZO_INICIAL_SHELLY: string[] = [
     "bash"
 ];
 
+const MAZO_INICIAL_CROW: string[] = [
+    "golpe",
+    "golpe",
+    "golpe",
+    "escudo",
+    "escudo",
+    "escudo",
+    "neutralizar",
+    "daga_venenosa",
+    "superviviente"
+];
+
+const MAZO_INICIAL_ALLY: string[] = [
+    "golpe",
+    "golpe",
+    "golpe",
+    "escudo",
+    "escudo",
+    "escudo",
+    "bash",
+    "danza_de_dagas",
+    "superviviente"
+];
+
+const MAZO_INICIAL_EDDY_FENDER: string[] = [
+    "golpe",
+    "golpe",
+    "golpe",
+    "escudo",
+    "escudo",
+    "escudo",
+    "bash",
+    "muralla",
+    "cobertura"
+];
+
 export const PERSONAJES_INFO: Record<PersonajeId, IPersonajeInfo> = {
     SHELLY: {
         id: "SHELLY",
@@ -139,10 +187,35 @@ export const PERSONAJES_INFO: Record<PersonajeId, IPersonajeInfo> = {
         energiaMax: CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA,
         oroInicial: ECONOMIA_CONFIG.ORO_INICIAL,
         descripcion: "Envenena a sus enemigos y lanza ataques precisos con alto daño base.",
-        // Provisorio: incluye combate y ladrón mientras se diseñan sus cartas propias de veneno/asesino
-        clases: ["combate", "ladron", "veneno", "asesino", "crow"],
-        mazoInicial: [...MAZO_INICIAL_SHELLY],
+        clases: ["veneno", "asesino", "crow"],
+        mazoInicial: [...MAZO_INICIAL_CROW],
         reliquiaInicial: "veneno"
+    },
+    ALLY: {
+        id: "ALLY",
+        nombre: "Ally",
+        icono: "icono_ally",
+        hpMax: 70,
+        danioBase: 23,
+        energiaMax: CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA,
+        oroInicial: ECONOMIA_CONFIG.ORO_INICIAL,
+        descripcion: "Asesina letal que presiona al enemigo cuando pierde vida y brilla con dagas y descartes.",
+        clases: ["combate", "asesino", "ally"],
+        mazoInicial: [...MAZO_INICIAL_ALLY],
+        reliquiaInicial: "sangre_fria"
+    },
+    EDDY_FENDER: {
+        id: "EDDY_FENDER",
+        nombre: "Eddy Fender",
+        icono: "icono_eddy_fender",
+        hpMax: 60,
+        danioBase: 18,
+        energiaMax: CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA,
+        oroInicial: ECONOMIA_CONFIG.ORO_INICIAL,
+        descripcion: "Defensor cooperativo que protege al equipo con bloqueos constantes desde el inicio de cada turno.",
+        clases: ["defensor", "combate", "eddy_fender"],
+        mazoInicial: [...MAZO_INICIAL_EDDY_FENDER],
+        reliquiaInicial: "intento_de_abogado"
     }
 };
 
@@ -389,6 +462,10 @@ export interface ITriviaCombateCliente {
     resultadosDefensa: {
         get(sessionId: string): IResultadoDefensaJugadorCliente | undefined;
         forEach(cb: (res: IResultadoDefensaJugadorCliente, sessionId: string) => void): void;
+    };
+    votosDefensa: {
+        get(sessionId: string): number | undefined;
+        forEach(cb: (indiceOpcion: number, sessionId: string) => void): void;
     };
 }
 

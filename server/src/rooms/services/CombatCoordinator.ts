@@ -224,13 +224,22 @@ export class CombatCoordinator {
         }
 
         const jugador = this.state.jugadores.get(sessionId);
-        if (!jugador || jugador.hp <= 0 || jugador.respondioTrivia) return;
+        if (!jugador || jugador.hp <= 0) return;
 
-        const opcion = this.state.triviaCombate.opciones.find((o) => o.id === opcionId);
+        const indiceOpcion = this.state.triviaCombate.opciones.findIndex((o) => o.id === opcionId);
+        if (indiceOpcion < 0) return;
+
+        const opcion = this.state.triviaCombate.opciones[indiceOpcion];
         if (!opcion || opcion.eliminada) return;
+
+        // Permite cambiar de opción libremente mientras siga abierta PREGUNTA_DEFENSA
+        if (jugador.respondioTrivia && jugador.respuestaDefensaInterna === opcionId) {
+            return;
+        }
 
         jugador.respuestaDefensaInterna = opcionId;
         jugador.respondioTrivia = true;
+        this.state.triviaCombate.votosDefensa.set(sessionId, indiceOpcion);
 
         this.verificarFinPreguntaDefensa();
     }
@@ -302,8 +311,10 @@ export class CombatCoordinator {
             CombatEngine.procesarInicioTurno(j, this.state);
             if (j.hp <= 0) return;
 
-            // Turno 1 mantiene las 3 cartas iniciales; desde Turno 2 roba 1 carta (+ roboExtra) hasta tope 8
+            // Turno 1 mantiene las 3 cartas iniciales; desde Turno 2 aplica descuento en mano ANTES de robar
             if (!esPrimerTurno) {
+                CombatEngine.procesarDescuentoCostoEnManoInicioTurno(j);
+
                 const roboExtra = j.estados.get("ROBAR_SIGUIENTE_TURNO") || 0;
                 if (roboExtra > 0) {
                     j.estados.delete("ROBAR_SIGUIENTE_TURNO");
@@ -585,6 +596,9 @@ export class CombatCoordinator {
         this.state.jugadores.forEach((j) => {
             j.respondioTrivia = j.hp <= 0;
             j.respuestaDefensaInterna = "";
+            if (j.hp > 0) {
+                trivia.votosDefensa.set(j.sessionId, -1);
+            }
         });
 
         this.state.subfaseCombate = "PREGUNTA_DEFENSA";

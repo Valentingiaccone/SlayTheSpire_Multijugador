@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "ani_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Re:Zero - Starting Life in Another World, ¿cómo se llama el protagonista adolescente que es transportado a otro mundo y posee la habilidad \"Regreso por muerte\"?",
+    "respuestaCorrecta": "Subaru Natsuki",
+    "opcionesIncorrectas": [
+      "Kazuma Satou",
+      "Naofumi Iwatani",
+      "Kazuto Kirigaya",
+      "Rudeus Greyrat",
+      "Bell Cranel",
+      "Cid Kagenou",
+      "Reinhard van Astrea",
+      "Otto Suwen",
+      "Julius Juukulius"
+    ]
+  },
+  {
+    "id": "ani_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En My Dress-Up Darling (Sono Bisque Doll wa Koi wo Suru), ¿cuál es la gran pasión otaku de Marin Kitagawa para la que le pide ayuda a Wakana Gojo?",
+    "respuestaCorrecta": "Hacer cosplay",
+    "opcionesIncorrectas": [
+      "Dibujar manga",
+      "Actuar de doblaje",
+      "Componer canciones",
+      "Coleccionar cartas",
+      "Programar videojuegos",
+      "Grabar bailes de idols",
+      "Armar maquetas de mechas",
+      "Escribir novelas ligeras",
+      "Dirigir cortometrajes"
+    ]
+  },
+  {
     "id": "prox_facil_dbz_01",
     "tipo": "PROXIMIDAD",
     "categoria": "ANIME",
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas Esferas del Dragón hay que reunir en la Tierra para invocar a Shenlong en Dragon Ball Z?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "esferas"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Naruto, ¿cuántas colas tiene el demonio zorro Kurama sellado dentro de Naruto Uzumaki?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "colas"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "En One Piece, ¿cuántas espadas utiliza simultáneamente Roronoa Zoro con su estilo de combate característico (Santoryu)?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "espadas"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cuántos poderes de Titanes Cambiantes (como el Titán de Ataque o el Titán Colosal) existen en total en la historia?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "titanes"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Death Note, ¿cuántos episodios tiene en total la serie de anime original?",
     "respuestaCorrecta": 37,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "episodios"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Demon Slayer (Kimetsu no Yaiba), ¿cuántos Pilares (Hashira) conforman el rango más alto del Cuerpo de Exterminio de Demonios al comienzo de la historia?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "pilares"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Los Caballeros del Zodiaco (Saint Seiya), ¿cuántos Caballeros Dorados custodian las casas del Santuario, correspondiendo a los signos del zodiaco?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "caballeros"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó originalmente en Japón el primer episodio del anime Dragon Ball Z?",
     "respuestaCorrecta": 1989,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Fullmetal Alchemist: Brotherhood, ¿cuántos episodios tiene en total la serie completa?",
     "respuestaCorrecta": 64,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "episodios"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Naruto, ¿cuántos integrantes (incluyendo al sensei) conforman un equipo genin estándar como el Equipo 7 de Naruto, Sasuke, Sakura y Kakashi?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "integrantes"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cuántas murallas concéntricas (María, Rose y Sina) protegen a la humanidad dentro de la isla Paradis?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "murallas"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó en Japón la película El viaje de Chihiro (Spirited Away) de Studio Ghibli?",
     "respuestaCorrecta": 2001,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "En One-Punch Man, ¿cuántas flexiones diarias incluye la famosa rutina de entrenamiento de Saitama (al igual que sentadillas y abdominales)?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "flexiones"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Dragon Ball Z, ¿cuántos episodios tuvo en total la emisión japonesa original de la serie antes de Dragon Ball GT?",
     "respuestaCorrecta": 291,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "episodios"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Naruto (primera parte, antes de Shippuden), ¿cuántos episodios tiene en total la serie de anime?",
     "respuestaCorrecta": 220,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "episodios"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "En My Hero Academia, ¿cuántos estudiantes conforman la clase 1-A de la Academia U.A.?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "estudiantes"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Jujutsu Kaisen, ¿cuántos dedos de Ryomen Sukuna existen en total como objetos malditos de grado especial?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "dedos"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Sword Art Online, ¿cuántos pisos tiene el castillo flotante de Aincrad que los jugadores deben superar para escapar del juego?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "pisos"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Dragon Ball Z, ¿cuántos minutos dura en condiciones estándar la Danza de la Fusión (como Gotenks o Gogeta) antes de separarse?",
     "respuestaCorrecta": 30,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "minutos"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "En One Piece, ¿cuántos Emperadores del Mar gobiernan simultáneamente el Nuevo Mundo según el sistema oficial de los Yonko?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "emperadores"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Fullmetal Alchemist: Brotherhood, ¿cuántos Homúnculos representan a los pecados capitales al servicio de Father?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "homúnculos"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó el primer episodio del anime de One Piece en Japón?",
     "respuestaCorrecta": 1999,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó el primer episodio del anime de Naruto en Japón?",
     "respuestaCorrecta": 2002,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cuántos metros mide aproximadamente el Titán Colosal que aparece en el primer episodio?",
     "respuestaCorrecta": 60,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "metros"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Spy x Family, ¿cuántas Estrellas Stella necesita conseguir Anya Forger en la Academia Eden para convertirse en una Alumna Imperial?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "estrellas"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Haikyuu!!, ¿qué número lleva en su camiseta Shoyo Hinata en el equipo de la preparatoria Karasuno, el mismo que usaba el Pequeño Gigante?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "número"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Dragon Ball Z, ¿cuántos días aproximadamente transcurren dentro de la Habitación del Tiempo por cada día que pasa en el mundo exterior?",
     "respuestaCorrecta": 365,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "días"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Naruto Shippuden, ¿cuántos episodios tiene en total la serie de anime completa?",
     "respuestaCorrecta": 500,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "episodios"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "En Death Note, ¿cuántos segundos tarda por defecto en producirse el ataque al corazón de una persona tras escribir su nombre sin especificar causa de muerte?",
     "respuestaCorrecta": 40,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "segundos"
   },
   {
@@ -866,8 +904,28 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó la primera temporada del anime Attack on Titan (Shingeki no Kyojin) en Japón?",
     "respuestaCorrecta": 2013,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
+  },
+  {
+    "id": "ani_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "En Zombie Land Saga, ¿cuántas chicas zombis integran en total el grupo idol Franchouchou?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 8,
+    "unidad": "integrantes"
+  },
+  {
+    "id": "ani_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos episodios tiene la primera temporada del anime Kaguya-sama: Love is War producida por A-1 Pictures?",
+    "respuestaCorrecta": 12,
+    "margenTolerancia": 9,
+    "unidad": "episodios"
   },
   {
     "id": "om_normal_mdud_01",
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "ani_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Kaguya-sama: Love is War, ¿cómo se llama la alegre secretaria de cabello rosado del Consejo Estudiantil de la Academia Shuchiin, famosa por su baile viral en un ending?",
+    "respuestaCorrecta": "Chika Fujiwara",
+    "opcionesIncorrectas": [
+      "Miko Iino",
+      "Nagisa Kashiwagi",
+      "Kobachi Osaragi",
+      "Kei Shirogane",
+      "Tsubame Koyasu",
+      "Maki Shijo",
+      "Karen Kino",
+      "Erika Kose",
+      "Moeha Fujiwara"
+    ]
+  },
+  {
+    "id": "ani_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué estudio japonés de animación produjo la adaptación al anime de My Dress-Up Darling (Sono Bisque Doll wa Koi wo Suru)?",
+    "respuestaCorrecta": "CloverWorks",
+    "opcionesIncorrectas": [
+      "A-1 Pictures",
+      "MAPPA",
+      "Kyoto Animation",
+      "Wit Studio",
+      "Ufotable",
+      "Madhouse",
+      "Bones",
+      "Trigger",
+      "White Fox"
+    ]
+  },
+  {
     "id": "prox_normal_mdud_01",
     "tipo": "PROXIMIDAD",
     "categoria": "ANIME",
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó la primera temporada del anime My Dress-Up Darling (Marin Kitagawa y Wakana Gojo)?",
     "respuestaCorrecta": 2022,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó en Japón el anime original de Neon Genesis Evangelion?",
     "respuestaCorrecta": 1995,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Demon Slayer (Kimetsu no Yaiba)?",
     "respuestaCorrecta": 26,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos episodios tiene en total la adaptación al anime de Hunter x Hunter producida en 2011 por Madhouse?",
     "respuestaCorrecta": 148,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "episodios"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Jujutsu Kaisen?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó en Japón la serie de anime Cowboy Bebop?",
     "respuestaCorrecta": 1998,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos episodios tiene en total la serie original de Cowboy Bebop?",
     "respuestaCorrecta": 26,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año comenzó a publicarse el manga de One Piece de Eiichiro Oda en la revista Weekly Shonen Jump?",
     "respuestaCorrecta": 1997,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "En Dragon Ball Super, ¿cuántos universos existen actualmente en el multiverso liderado por Zeno-sama?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "universos"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "En Dragon Ball Super, ¿cuántos luchadores presenta cada universo participante en el Torneo del Poder?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "luchadores"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó en Japón la serie de anime Death Note?",
     "respuestaCorrecta": 2006,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó el anime Fullmetal Alchemist: Brotherhood en Japón?",
     "respuestaCorrecta": 2009,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Frieren: Más allá del final del viaje?",
     "respuestaCorrecta": 28,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Chainsaw Man?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "episodios"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "En Code Geass: Lelouch of the Rebellion, ¿cuántos episodios suma en total la serie televisiva original entre sus dos temporadas (R1 y R2)?",
     "respuestaCorrecta": 50,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "episodios"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó el primer episodio del anime original de Bleach en Japón?",
     "respuestaCorrecta": 2004,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó en Japón la película de Studio Ghibli Mi vecino Totoro?",
     "respuestaCorrecta": 1988,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos episodios tuvo en total la serie original de Neon Genesis Evangelion emitida en televisión (sin contar las películas)?",
     "respuestaCorrecta": 26,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "En One Piece, ¿de cuántos millones de berries fue la primera recompensa que recibió Monkey D. Luffy tras derrotar a Arlong en el East Blue?",
     "respuestaCorrecta": 30,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "millones de berries"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cuántos años como máximo puede vivir una persona tras heredar el poder de uno de los Nueve Titanes debido a la Maldición de Ymir?",
     "respuestaCorrecta": 13,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "años"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó la primera temporada del anime My Hero Academia (Boku no Hero Academia) en Japón?",
     "respuestaCorrecta": 2016,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Spy x Family sumando sus dos partes?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó el primer episodio del anime original de Dragon Ball (cuando Goku era niño) en Japón?",
     "respuestaCorrecta": 1986,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "En Dragon Ball, ¿cuántos episodios tuvo en total la serie original antes del inicio de Dragon Ball Z?",
     "respuestaCorrecta": 153,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "episodios"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "En Steins;Gate, ¿cuántos episodios tuvo la emisión televisiva original de la primera serie (sin contar el episodio OVA)?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Bocchi the Rock!?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "episodios"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "En Demon Slayer (Kimetsu no Yaiba), ¿cuántos demonios conforman originalmente el rango élite de las Lunas Demoníacas (sumando Lunas Superiores e Inferiores)?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "demonios"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos volúmenes recopilatorios (tomos tankobon) tiene en total el manga original de Naruto creado por Masashi Kishimoto?",
     "respuestaCorrecta": 72,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "volúmenes"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó la primera temporada del anime Sword Art Online en Japón?",
     "respuestaCorrecta": 2012,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1736,8 +1832,28 @@
     "dificultad": "NORMAL",
     "enunciado": "En Attack on Titan (Shingeki no Kyojin), ¿cuántos episodios tuvo la primera temporada del anime?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
+  },
+  {
+    "id": "ani_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "En Re:Zero - Starting Life in Another World, ¿cuántas candidatas reales compiten oficialmente por el trono del Reino de Lugunica en la Selección Real?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 6,
+    "unidad": "candidatas"
+  },
+  {
+    "id": "ani_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se estrenó en Japón la primera temporada del anime Zombie Land Saga producida por MAPPA?",
+    "respuestaCorrecta": 2018,
+    "margenTolerancia": 12,
+    "unidad": "año"
   },
   {
     "id": "om_dificil_rezero_01",
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "ani_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Re:Zero - Starting Life in Another World, ¿cómo se llama el excéntrico Arzobispo del Pecado de la Pereza perteneciente al Culto de la Bruja que se enfrenta a Subaru en la primera temporada?",
+    "respuestaCorrecta": "Petelgeuse Romanee-Conti",
+    "opcionesIncorrectas": [
+      "Regulus Corneas",
+      "Ley Batenkaitos",
+      "Capella Emerada Lugunica",
+      "Sirius Romanee-Conti",
+      "Roswaal L. Mathers",
+      "Elsa Granhiert",
+      "Meili Portroute",
+      "Garfiel Tinsel",
+      "Wilhelm van Astrea"
+    ]
+  },
+  {
+    "id": "ani_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "En Zombie Land Saga, ¿qué integrante del grupo idol Franchouchou lleva el número 0, es presentada por el mánager Kotaro Tatsumi como \"La Legendaria\" y es la única que no recupera su conciencia humana?",
+    "respuestaCorrecta": "Tae Yamada",
+    "opcionesIncorrectas": [
+      "Sakura Minamoto",
+      "Saki Nikaido",
+      "Ai Mizuno",
+      "Junko Konno",
+      "Yugiri",
+      "Lily Hoshikawa",
+      "Maimai Yuzuriha",
+      "Maria Amabuki",
+      "Shiori Baba"
+    ]
+  },
+  {
     "id": "prox_dificil_rezero_01",
     "tipo": "PROXIMIDAD",
     "categoria": "ANIME",
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos episodios tuvo la primera temporada original del anime Re:Zero - Starting Life in Another World (2016)?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "episodios"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó la primera temporada del anime Kaguya-sama: Love is War?",
     "respuestaCorrecta": 2019,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se publicó el primer capítulo del manga de Dragon Ball de Akira Toriyama en la revista Weekly Shonen Jump?",
     "respuestaCorrecta": 1984,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos capítulos tiene en total el manga completo de Attack on Titan (Shingeki no Kyojin) escrito e ilustrado por Hajime Isayama?",
     "respuestaCorrecta": 139,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "capítulos"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos capítulos tiene en total el manga completo de Demon Slayer (Kimetsu no Yaiba) creado por Koyoharu Gotouge?",
     "respuestaCorrecta": 205,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "capítulos"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos capítulos tiene en total el manga original de Naruto escrito e ilustrado por Masashi Kishimoto?",
     "respuestaCorrecta": 700,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "capítulos"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos capítulos tiene en total el manga completo de Fullmetal Alchemist escrito e ilustrado por Hiromu Arakawa?",
     "respuestaCorrecta": 108,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "capítulos"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Haikyuu!!?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En la película Akira (1988), ¿qué número de sujeto experimental tenía asignado el misterioso niño Akira (mientras Tetsuo era el número 41)?",
     "respuestaCorrecta": 28,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "número"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Monster (adaptación de Madhouse), ¿cuántos episodios tiene en total la serie de anime completa?",
     "respuestaCorrecta": 74,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "episodios"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó la película The End of Evangelion en los cines de Japón?",
     "respuestaCorrecta": 1997,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Bleach, ¿cuántos episodios tuvo en total la serie de anime original antes de su pausa y posterior regreso con el arco Thousand-Year Blood War?",
     "respuestaCorrecta": 366,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "episodios"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En JoJo's Bizarre Adventure, ¿cuántos episodios tuvo en total la adaptación al anime de la Parte 3, Stardust Crusaders, sumando sus dos temporadas?",
     "respuestaCorrecta": 48,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "episodios"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Dragon Ball Super, ¿cuántos episodios tuvo en total la serie de televisión emitida originalmente en Japón?",
     "respuestaCorrecta": 131,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "episodios"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Vinland Saga, ¿cuántos episodios tuvo en total la primera temporada del anime producida por Wit Studio?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año ganó El viaje de Chihiro (Spirited Away) el premio Óscar a la Mejor Película Animada?",
     "respuestaCorrecta": 2003,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Kaguya-sama: Love is War, ¿cuántos capítulos tiene en total el manga completo escrito e ilustrado por Aka Akasaka?",
     "respuestaCorrecta": 281,
-    "margenTolerancia": 65,
+    "margenTolerancia": 98,
     "unidad": "capítulos"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Jujutsu Kaisen, ¿cuántos capítulos numerados tiene en total el manga completo creado por Gege Akutami?",
     "respuestaCorrecta": 271,
-    "margenTolerancia": 65,
+    "margenTolerancia": 98,
     "unidad": "capítulos"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos volúmenes recopilatorios (tomos tankobon) tiene en total la edición original del manga de Dragon Ball de Akira Toriyama?",
     "respuestaCorrecta": 42,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "volúmenes"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Mob Psycho 100, ¿cuántos episodios televisivos suma en total la serie de anime completa a lo largo de sus tres temporadas (sin contar OVAs)?",
     "respuestaCorrecta": 37,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "episodios"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó en la televisión japonesa la serie original de Astro Boy (Tetsuwan Atom) de Osamu Tezuka, considerada el hito fundacional del anime televisivo moderno?",
     "respuestaCorrecta": 1963,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó en Japón la serie de anime Steins;Gate?",
     "respuestaCorrecta": 2011,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "año"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En One Piece, ¿de cuántos millones de berries era la recompensa de Portgas D. Ace como comandante de la segunda división de los Piratas de Barbablanca?",
     "respuestaCorrecta": 550,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "millones de berries"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Death Note, ¿cuántos capítulos tiene en total el manga original escrito por Tsugumi Ohba e ilustrado por Takeshi Obata?",
     "respuestaCorrecta": 108,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "capítulos"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Puella Magi Madoka Magica, ¿cuántos episodios tiene en total la serie de anime original emitida en televisión?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "episodios"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó en Japón la primera temporada de la serie de anime Code Geass: Lelouch of the Rebellion?",
     "respuestaCorrecta": 2006,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos episodios tuvo en total la primera temporada del anime Oshi no Ko?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "episodios"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Tengen Toppa Gurren Lagann, ¿cuántos episodios tiene en total la serie de anime original?",
     "respuestaCorrecta": 27,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "episodios"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En Dragon Ball GT, ¿cuántos episodios tuvo en total la serie de anime completa emitida en Japón?",
     "respuestaCorrecta": 64,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "episodios"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó en Japón la película Ghost in the Shell dirigida por Mamoru Oshii, considerada un pilar del anime cyberpunk?",
     "respuestaCorrecta": 1995,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
+  },
+  {
+    "id": "ani_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En cuántos volúmenes recopilatorios (tankōbon) se publicó completo el manga Kaguya-sama: Love is War escrito e ilustrado por Aka Akasaka?",
+    "respuestaCorrecta": 28,
+    "margenTolerancia": 18,
+    "unidad": "volúmenes"
+  },
+  {
+    "id": "ani_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "ANIME",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos capítulos principales tuvo en total el manga My Dress-Up Darling (Sono Bisque Doll wa Koi wo Suru) de Shinichi Fukuda al concluir en 2025?",
+    "respuestaCorrecta": 115,
+    "margenTolerancia": 45,
+    "unidad": "capítulos"
   }
 ]

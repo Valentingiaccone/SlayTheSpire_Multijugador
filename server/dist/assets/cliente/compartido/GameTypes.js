@@ -1,17 +1,18 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.PERSONAJES_INFO = exports.ECONOMIA_CONFIG = exports.MENSAJES = exports.CONFIG_COMBATE_TRIVIA = void 0;
+exports.PERSONAJES_INFO = exports.ECONOMIA_CONFIG = exports.MENSAJES = exports.CONFIG_COMBATE_TRIVIA = exports.MAX_JUGADORES_SALA = void 0;
+exports.MAX_JUGADORES_SALA = 6;
 exports.CONFIG_COMBATE_TRIVIA = {
     ENERGIA_INICIAL_COMBATE: 0,
     ENERGIA_MAXIMA: 10,
-    ENERGIA_POR_TURNO: 1,
+    ENERGIA_POR_TURNO: 2,
     CARTAS_INICIALES_COMBATE: 3,
     CARTAS_POR_TURNO: 1,
     MANO_MAXIMA: 8,
     OPCIONES_DEFENSA_BASE: 4,
     OPCIONES_DEFENSA_MAX: 10,
-    TIEMPO_PROXIMIDAD_SEG: 20,
-    TIEMPO_DEFENSA_SEG: 20,
+    TIEMPO_PROXIMIDAD_SEG: 30,
+    TIEMPO_DEFENSA_SEG: 30,
     PAUSA_RESULTADO_PROXIMIDAD_SEG: 4,
     PAUSA_RESULTADO_DEFENSA_SEG: 4,
     PREGUNTA_DORADA_ORO_ACIERTO: 10,
@@ -60,6 +61,39 @@ const MAZO_INICIAL_SHELLY = [
     "monedas",
     "bash"
 ];
+const MAZO_INICIAL_CROW = [
+    "golpe",
+    "golpe",
+    "golpe",
+    "escudo",
+    "escudo",
+    "escudo",
+    "neutralizar",
+    "daga_venenosa",
+    "superviviente"
+];
+const MAZO_INICIAL_ALLY = [
+    "golpe",
+    "golpe",
+    "golpe",
+    "escudo",
+    "escudo",
+    "escudo",
+    "bash",
+    "danza_de_dagas",
+    "superviviente"
+];
+const MAZO_INICIAL_EDDY_FENDER = [
+    "golpe",
+    "golpe",
+    "golpe",
+    "escudo",
+    "escudo",
+    "escudo",
+    "bash",
+    "muralla",
+    "cobertura"
+];
 exports.PERSONAJES_INFO = {
     SHELLY: {
         id: "SHELLY",
@@ -83,9 +117,34 @@ exports.PERSONAJES_INFO = {
         energiaMax: exports.CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA,
         oroInicial: exports.ECONOMIA_CONFIG.ORO_INICIAL,
         descripcion: "Envenena a sus enemigos y lanza ataques precisos con alto daño base.",
-        // Provisorio: incluye combate y ladrón mientras se diseñan sus cartas propias de veneno/asesino
-        clases: ["combate", "ladron", "veneno", "asesino", "crow"],
-        mazoInicial: [...MAZO_INICIAL_SHELLY],
+        clases: ["veneno", "asesino", "crow"],
+        mazoInicial: [...MAZO_INICIAL_CROW],
         reliquiaInicial: "veneno"
+    },
+    ALLY: {
+        id: "ALLY",
+        nombre: "Ally",
+        icono: "icono_ally",
+        hpMax: 70,
+        danioBase: 23,
+        energiaMax: exports.CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA,
+        oroInicial: exports.ECONOMIA_CONFIG.ORO_INICIAL,
+        descripcion: "Asesina letal que presiona al enemigo cuando pierde vida y brilla con dagas y descartes.",
+        clases: ["combate", "asesino", "ally"],
+        mazoInicial: [...MAZO_INICIAL_ALLY],
+        reliquiaInicial: "sangre_fria"
+    },
+    EDDY_FENDER: {
+        id: "EDDY_FENDER",
+        nombre: "Eddy Fender",
+        icono: "icono_eddy_fender",
+        hpMax: 60,
+        danioBase: 18,
+        energiaMax: exports.CONFIG_COMBATE_TRIVIA.ENERGIA_MAXIMA,
+        oroInicial: exports.ECONOMIA_CONFIG.ORO_INICIAL,
+        descripcion: "Defensor cooperativo que protege al equipo con bloqueos constantes desde el inicio de cada turno.",
+        clases: ["defensor", "combate", "eddy_fender"],
+        mazoInicial: [...MAZO_INICIAL_EDDY_FENDER],
+        reliquiaInicial: "intento_de_abogado"
     }
 };

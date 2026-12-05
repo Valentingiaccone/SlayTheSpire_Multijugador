@@ -13,6 +13,8 @@ export interface IContextoCalculoCarta {
     hpPerdidoCombate?: number;
     energiaActual?: number;
     reduccionDanioCombate?: number;
+    reduccionCostoCombate?: number;
+    esCartaDaga?: boolean;
 }
 
 export interface IResultadoDescripcionDinamica {
@@ -37,10 +39,11 @@ export class CalculadoraCombate {
         hpPerdidoCombate: number = 0,
         encantamiento?: EncantamientoId,
         gratisEsteTurno: boolean = false,
-        reduccionPorDescarteTurno?: boolean,
+        reduccionPorDescarteTurno?: boolean | number,
         cartasDescartadasTurno: number = 0,
         gratisHastaJugar: boolean = false,
-        esCostoX: boolean = false
+        esCostoX: boolean = false,
+        reduccionCostoCombate: number = 0
     ): number {
         if (esCostoX) return 0;
         if (encantamiento === "GRATIS" || gratisEsteTurno || gratisHastaJugar) return 0;
@@ -48,8 +51,17 @@ export class CalculadoraCombate {
         if (reduccionPorHpPerdido) {
             costo -= Math.max(0, hpPerdidoCombate);
         }
-        if (reduccionPorDescarteTurno) {
-            costo -= Math.max(0, cartasDescartadasTurno);
+        const descuentoPorDescarte =
+            typeof reduccionPorDescarteTurno === "number"
+                ? Math.max(0, reduccionPorDescarteTurno)
+                : reduccionPorDescarteTurno
+                ? 1
+                : 0;
+        if (descuentoPorDescarte > 0) {
+            costo -= Math.max(0, cartasDescartadasTurno) * descuentoPorDescarte;
+        }
+        if (reduccionCostoCombate > 0) {
+            costo -= Math.max(0, reduccionCostoCombate);
         }
         return Math.max(0, costo);
     }
@@ -161,15 +173,29 @@ export class CalculadoraCombate {
         estadosObjetivoApuntado?: IMapaEstadosLectura,
         contextoExtra?: IContextoCalculoCarta
     ): IResultadoDescripcionDinamica {
-        const efectoDanio = efectos.find((e) => e.tipo === "DANIO") as
-            | Extract<DescriptorEfecto, { tipo: "DANIO" }>
-            | undefined;
-        const efectoBloqueo = efectos.find((e) => e.tipo === "BLOQUEO") as
-            | Extract<DescriptorEfecto, { tipo: "BLOQUEO" }>
-            | undefined;
-        const efectoRobarBloqueo = efectos.find((e) => e.tipo === "ROBAR_Y_SI_ES_TIPO") as
-            | Extract<DescriptorEfecto, { tipo: "ROBAR_Y_SI_ES_TIPO" }>
-            | undefined;
+        const buscarEfecto = <T extends DescriptorEfecto["tipo"]>(
+            lista: DescriptorEfecto[],
+            tipo: T
+        ): Extract<DescriptorEfecto, { tipo: T }> | undefined => {
+            for (const ef of lista) {
+                if (ef.tipo === tipo) {
+                    return ef as Extract<DescriptorEfecto, { tipo: T }>;
+                }
+                if (ef.tipo === "CONDICIONAL") {
+                    const enSi = buscarEfecto(ef.efectosSiCumple, tipo);
+                    if (enSi) return enSi;
+                    if (ef.efectosSiNoCumple) {
+                        const enNo = buscarEfecto(ef.efectosSiNoCumple, tipo);
+                        if (enNo) return enNo;
+                    }
+                }
+            }
+            return undefined;
+        };
+
+        const efectoDanio = buscarEfecto(efectos, "DANIO");
+        const efectoBloqueo = buscarEfecto(efectos, "BLOQUEO");
+        const efectoRobarBloqueo = buscarEfecto(efectos, "ROBAR_Y_SI_ES_TIPO");
 
         let estadoDanio: "NORMAL" | "AUMENTADO" | "REDUCIDO" = "NORMAL";
         let estadoBloqueo: "NORMAL" | "AUMENTADO" | "REDUCIDO" = "NORMAL";
@@ -188,8 +214,10 @@ export class CalculadoraCombate {
                 base += contextoExtra.ataquesEnMano * efectoDanio.danioExtraPorAtaqueEnMano;
             }
 
-            if (efectoDanio.esDaga) {
-                base += this.leerEstado(estadosLanzador, "PRECISION_DAGAS");
+            if (efectoDanio.esDaga || contextoExtra?.esCartaDaga) {
+                base +=
+                    this.leerEstado(estadosLanzador, "PRECISION_DAGAS") +
+                    this.leerEstado(estadosLanzador, "DAGA_FILOSA");
             }
 
             const multFuerza = efectoDanio.multiplicadorFuerza ?? 1;

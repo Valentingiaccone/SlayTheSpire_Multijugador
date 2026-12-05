@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "fis_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tipo de energía almacena un objeto elevado a cierta altura sobre el suelo debido a la acción de la gravedad?",
+    "respuestaCorrecta": "Energía potencial gravitatoria",
+    "opcionesIncorrectas": [
+      "Energía cinética",
+      "Energía térmica",
+      "Energía sonora",
+      "Energía química",
+      "Energía nuclear",
+      "Energía luminosa",
+      "Energía magnética",
+      "Energía eléctrica",
+      "Energía eólica"
+    ]
+  },
+  {
+    "id": "fis_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la unidad de medida de la intensidad de la corriente eléctrica en el Sistema Internacional?",
+    "respuestaCorrecta": "Amperio",
+    "opcionesIncorrectas": [
+      "Voltio",
+      "Ohmio",
+      "Vatio",
+      "Julio",
+      "Newton",
+      "Hercio",
+      "Pascal",
+      "Tesla",
+      "Culombio"
+    ]
+  },
+  {
     "id": "fis_prox_facil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "FISICA",
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos grados Celsius hierve el agua pura al nivel del mar (a 1 atmósfera de presión)?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "°C"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos grados Celsius se congela el agua pura a presión atmosférica normal?",
     "respuestaCorrecta": 0,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "°C"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas leyes fundamentales del movimiento formuló Isaac Newton?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 1,
+    "margenTolerancia": 2,
     "unidad": "leyes"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos planetas principales orbitan alrededor del Sol en nuestro sistema solar según la Unión Astronómica Internacional?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "planetas"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos metros equivalen exactamente a un kilómetro?",
     "respuestaCorrecta": 1000,
-    "margenTolerancia": 200,
+    "margenTolerancia": 300,
     "unidad": "metros"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos segundos tiene una hora completa?",
     "respuestaCorrecta": 3600,
-    "margenTolerancia": 600,
+    "margenTolerancia": 900,
     "unidad": "segundos"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos colores tradicionales distinguió Isaac Newton en el espectro del arcoíris?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "colores"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Aproximadamente cuántos minutos tarda la luz del Sol en llegar hasta la Tierra?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "minutos"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Aproximadamente cuántos decibelios alcanza el umbral del dolor auditivo humano?",
     "respuestaCorrecta": 120,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "decibelios"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos polos magnéticos tiene siempre un imán común (norte y sur)?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 1,
+    "margenTolerancia": 2,
     "unidad": "polos"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Aproximadamente cuántos grados Celsius marca la temperatura corporal humana normal?",
     "respuestaCorrecta": 37,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "°C"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "Si aplicás una fuerza horizontal constante de 15 newtons para empujar una caja a lo largo de 4 metros, ¿cuántos julios de trabajo realizás?",
     "respuestaCorrecta": 60,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "julios"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos hercios tiene la frecuencia estándar de la corriente alterna en la red eléctrica doméstica de Argentina y Europa?",
     "respuestaCorrecta": 50,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "hercios"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas horas tarda aproximadamente la Tierra en dar una vuelta completa sobre su propio eje?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "horas"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos días tarda aproximadamente la Tierra en completar una órbita alrededor del Sol?",
     "respuestaCorrecta": 365,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "días"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos voltios nominales tiene la batería estándar de un automóvil de pasajeros?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "voltios"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos kilómetros por hora equivale una velocidad constante de 10 metros por segundo?",
     "respuestaCorrecta": 36,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "km/h"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos grados Fahrenheit equivale el punto de congelación del agua (0 °C)?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "°F"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "Si un cuerpo de 5 kilogramos se acelera a 3 m/s², ¿cuántos newtons de fuerza neta actúan sobre él?",
     "respuestaCorrecta": 15,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "newtons"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "Si un tren viaja a una velocidad constante de 80 km/h durante 3 horas, ¿cuántos kilómetros recorre?",
     "respuestaCorrecta": 240,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "km"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la aceleración aproximada de la gravedad en la superficie terrestre, redondeada al número entero más cercano en m/s²?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "m/s²"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos minutos tiene un día completo de 24 horas?",
     "respuestaCorrecta": 1440,
-    "margenTolerancia": 250,
+    "margenTolerancia": 375,
     "unidad": "minutos"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Aproximadamente a cuántos metros por segundo viaja el sonido en el aire seco a 20 °C?",
     "respuestaCorrecta": 343,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "m/s"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas unidades básicas fundamentales define el Sistema Internacional de Unidades (SI)?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "unidades"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos grados Fahrenheit equivale el punto de ebullición del agua al nivel del mar (100 °C)?",
     "respuestaCorrecta": 212,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "°F"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la tensión eléctrica nominal en voltios de los tomacorrientes domésticos en Argentina?",
     "respuestaCorrecta": 220,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "voltios"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año pisó el ser humano por primera vez la superficie lunar en la misión Apolo 11?",
     "respuestaCorrecta": 1969,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Aproximadamente cuántos miles de kilómetros separan a la Tierra de la Luna en promedio?",
     "respuestaCorrecta": 384,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "mil km"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Aproximadamente cuántos millones de kilómetros separan a la Tierra del Sol (una unidad astronómica)?",
     "respuestaCorrecta": 150,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "millones de km"
   },
   {
@@ -866,8 +904,28 @@
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos kelvin equivale aproximadamente una temperatura de 0 grados Celsius?",
     "respuestaCorrecta": 273,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "kelvin"
+  },
+  {
+    "id": "fis_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "Si una lámpara eléctrica de 60 vatios permanece encendida durante 8 horas seguidas, ¿cuántos vatios-hora (Wh) de energía eléctrica consume en total?",
+    "respuestaCorrecta": 480,
+    "margenTolerancia": 150,
+    "unidad": "Wh"
+  },
+  {
+    "id": "fis_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos grados de inclinación axial tiene aproximadamente el eje de rotación de la Tierra respecto a su plano orbital, redondeado al entero más cercano?",
+    "respuestaCorrecta": 23,
+    "margenTolerancia": 9,
+    "unidad": "grados"
   },
   {
     "id": "fis_om_normal_01",
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "fis_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la unidad de medida de la densidad de flujo magnético (intensidad del campo magnético) en el Sistema Internacional?",
+    "respuestaCorrecta": "Tesla",
+    "opcionesIncorrectas": [
+      "Weber",
+      "Henrio",
+      "Faradio",
+      "Siemens",
+      "Ohmio",
+      "Culombio",
+      "Vatio",
+      "Amperio",
+      "Becquerel"
+    ]
+  },
+  {
+    "id": "fis_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se denomina el fenómeno ondulatorio por el cual una onda de luz o sonido se curva y se expande al atravesar una abertura estrecha o bordear un obstáculo?",
+    "respuestaCorrecta": "Difracción",
+    "opcionesIncorrectas": [
+      "Refracción",
+      "Reflexión",
+      "Polarización",
+      "Absorción",
+      "Dispersión",
+      "Resonancia",
+      "Atenuación",
+      "Sublimación",
+      "Ionización"
+    ]
+  },
+  {
     "id": "fis_prox_normal_01",
     "tipo": "PROXIMIDAD",
     "categoria": "FISICA",
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año publicó Albert Einstein sus cuatro artículos del 'Annus Mirabilis', incluida la teoría de la relatividad especial?",
     "respuestaCorrecta": 1905,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año publicó Isaac Newton su obra fundamental 'Philosophiæ Naturalis Principia Mathematica'?",
     "respuestaCorrecta": 1687,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "año"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Aproximadamente cuántos días terrestres tarda el planeta Mercurio en dar una vuelta completa alrededor del Sol?",
     "respuestaCorrecta": 88,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "días"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas fuerzas fundamentales de la naturaleza describe la física moderna (gravedad, electromagnética, nuclear fuerte y nuclear débil)?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 1,
+    "margenTolerancia": 2,
     "unidad": "fuerzas"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Aproximadamente cuántos kilómetros por segundo necesita un objeto para alcanzar la velocidad de escape desde la superficie de la Tierra (redondeado al entero)?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "km/s"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A qué año corresponde el Premio Nobel de Física otorgado a Albert Einstein por su explicación del efecto fotoeléctrico?",
     "respuestaCorrecta": 1921,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es aproximadamente la frecuencia máxima audible en kilohercios (kHz) para un oído humano joven sano?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "kHz"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A cuántos vatios equivale aproximadamente un caballo de fuerza mecánico (HP)?",
     "respuestaCorrecta": 746,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "vatios"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se otorgó por primera vez el Premio Nobel de Física (a Wilhelm Röntgen)?",
     "respuestaCorrecta": 1901,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A cuántos grados Celsius alcanza el agua pura su densidad máxima a presión atmosférica normal?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "°C"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Aproximadamente cuántos kilómetros mide el radio medio de la Tierra?",
     "respuestaCorrecta": 6371,
-    "margenTolerancia": 1200,
+    "margenTolerancia": 1800,
     "unidad": "km"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es aproximadamente la temperatura superficial visible del Sol (fotosfera) en grados Celsius?",
     "respuestaCorrecta": 5500,
-    "margenTolerancia": 1500,
+    "margenTolerancia": 2250,
     "unidad": "°C"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año presentó Albert Einstein las ecuaciones de campo de la teoría de la relatividad general?",
     "respuestaCorrecta": 1915,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas leyes fundamentales de la termodinámica existen en total contando la ley cero?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 1,
+    "margenTolerancia": 2,
     "unidad": "leyes"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A cuántos milímetros de mercurio (mmHg) equivale una atmósfera estándar de presión?",
     "respuestaCorrecta": 760,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "mmHg"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año observó Galileo Galilei por primera vez con un telescopio las cuatro lunas mayores de Júpiter?",
     "respuestaCorrecta": 1610,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Aproximadamente cuántos kilómetros de altitud sobre el ecuador terrestre se ubica la órbita geoestacionaria?",
     "respuestaCorrecta": 35786,
-    "margenTolerancia": 7500,
+    "margenTolerancia": 11250,
     "unidad": "km"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año fue lanzado al espacio el telescopio espacial Hubble?",
     "respuestaCorrecta": 1990,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A cuántos grados Celsius se funde aproximadamente el hierro puro a presión atmosférica normal?",
     "respuestaCorrecta": 1538,
-    "margenTolerancia": 350,
+    "margenTolerancia": 525,
     "unidad": "°C"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "Si una corriente eléctrica de 5 amperios circula por una resistencia de 12 ohmios, ¿cuántos voltios tiene la diferencia de potencial?",
     "respuestaCorrecta": 60,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "voltios"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año descubrió Michael Faraday el fenómeno de la inducción electromagnética?",
     "respuestaCorrecta": 1831,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos quarks de valencia conforman la estructura de un protón o de un neutrón?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 1,
+    "margenTolerancia": 2,
     "unidad": "quarks"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A cuántos kilómetros de altitud sobre el nivel del mar se fija convencionalmente la línea de Kármán, frontera del espacio exterior?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "km"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se anunció oficialmente en el CERN el descubrimiento experimental del bosón de Higgs?",
     "respuestaCorrecta": 2012,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Aproximadamente cuántos minutos tarda la Estación Espacial Internacional en completar una órbita alrededor de la Tierra?",
     "respuestaCorrecta": 93,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "minutos"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Aproximadamente cuántos miles de millones de años tiene el universo según el modelo cosmológico estándar (redondeado al entero)?",
     "respuestaCorrecta": 14,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "mil millones de años"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año fue puesto en órbita el Sputnik 1, el primer satélite artificial construido por la humanidad?",
     "respuestaCorrecta": 1957,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos julios de energía cinética posee un cuerpo de 4 kilogramos que se desplaza a 5 metros por segundo?",
     "respuestaCorrecta": 50,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "julios"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Aproximadamente a cuántos metros por segundo se propaga el sonido en el agua dulce a 20 °C?",
     "respuestaCorrecta": 1480,
-    "margenTolerancia": 350,
+    "margenTolerancia": 525,
     "unidad": "m/s"
   },
   {
@@ -1736,7 +1832,27 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año anunciaron Marie y Pierre Curie el descubrimiento de los elementos radiactivos polonio y radio?",
     "respuestaCorrecta": 1898,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Aproximadamente cuántos días terrestres tarda el planeta Marte en completar una órbita alrededor del Sol?",
+    "respuestaCorrecta": 687,
+    "margenTolerancia": 225,
+    "unidad": "días"
+  },
+  {
+    "id": "fis_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año anunció el físico italiano Alessandro Volta la invención de la primera pila eléctrica (pila voltaica)?",
+    "respuestaCorrecta": 1800,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "fis_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué físico danés propuso en 1913 el modelo atómico con órbitas electrónicas cuantizadas para explicar el espectro de emisión del átomo de hidrógeno?",
+    "respuestaCorrecta": "Niels Bohr",
+    "opcionesIncorrectas": [
+      "Max Born",
+      "Arnold Sommerfeld",
+      "Werner Heisenberg",
+      "Erwin Schrödinger",
+      "Max Planck",
+      "Ernest Rutherford",
+      "Wolfgang Pauli",
+      "Enrico Fermi",
+      "Hendrik Lorentz"
+    ]
+  },
+  {
+    "id": "fis_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama el efecto termoeléctrico por el cual se genera una diferencia de potencial eléctrico entre dos conductores distintos unidos cuando sus uniones se mantienen a diferentes temperaturas?",
+    "respuestaCorrecta": "Efecto Seebeck",
+    "opcionesIncorrectas": [
+      "Efecto Hall",
+      "Efecto Meissner",
+      "Efecto Casimir",
+      "Efecto Zeeman",
+      "Efecto Stark",
+      "Efecto Raman",
+      "Efecto Kerr",
+      "Efecto Mössbauer",
+      "Efecto Joule"
+    ]
+  },
+  {
     "id": "prox_dificil_fisica_01",
     "tipo": "PROXIMIDAD",
     "categoria": "FISICA",
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la velocidad aproximada de la luz en el vacío expresada en miles de kilómetros por segundo?",
     "respuestaCorrecta": 300,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "mil km/s"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año detectó directamente el observatorio LIGO por primera vez ondas gravitacionales (evento GW150914)?",
     "respuestaCorrecta": 2015,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año introdujo Max Planck el cuanto de acción para explicar la radiación del cuerpo negro, dando nacimiento a la física cuántica?",
     "respuestaCorrecta": 1900,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas partículas elementales componen la tabla clásica del Modelo Estándar (6 quarks, 6 leptones, 4 bosones de gauge y el bosón de Higgs)?",
     "respuestaCorrecta": 17,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "partículas"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es aproximadamente la masa del bosón de Higgs expresada en gigaelectronvoltios (GeV/c²)?",
     "respuestaCorrecta": 125,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "GeV/c²"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos sabores distintos de quarks existen en el Modelo Estándar de física de partículas?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "sabores"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es aproximadamente la longitud de circunferencia en kilómetros del anillo principal del Gran Colisionador de Hadrones (LHC) en el CERN?",
     "respuestaCorrecta": 27,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "km"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Aproximadamente cuántas veces mayor es la masa en reposo de un protón en comparación con la masa de un electrón?",
     "respuestaCorrecta": 1836,
-    "margenTolerancia": 450,
+    "margenTolerancia": 675,
     "unidad": "veces"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es aproximadamente el valor inverso de la constante de estructura fina (1/α) en electrodinámica cuántica?",
     "respuestaCorrecta": 137,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "adimensional"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se logró experimentalmente el primer condensado de Bose-Einstein en un gas diluido de átomos de rubidio?",
     "respuestaCorrecta": 1995,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año detectaron Arno Penzias y Robert Wilson por primera vez la radiación cósmica de fondo de microondas?",
     "respuestaCorrecta": 1964,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año descubrió el físico británico James Chadwick el neutrón?",
     "respuestaCorrecta": 1932,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año descubrió Joseph John Thomson el electrón mediante experimentos con tubos de rayos catódicos?",
     "respuestaCorrecta": 1897,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se publicó la primera imagen directa de la sombra de un agujero negro (M87*) obtenida por el Telescopio del Horizonte de Sucesos?",
     "respuestaCorrecta": 2019,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es aproximadamente el diámetro del disco principal de la Vía Láctea expresado en miles de años luz?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "mil años luz"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Aproximadamente cuántos millones de grados Celsius alcanza la temperatura en el núcleo del Sol?",
     "respuestaCorrecta": 15,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "millones de °C"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es aproximadamente la masa en reposo de un protón expresada en megaelectronvoltios (MeV/c²)?",
     "respuestaCorrecta": 938,
-    "margenTolerancia": 220,
+    "margenTolerancia": 330,
     "unidad": "MeV/c²"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es aproximadamente el límite inferior de longitud de onda del espectro visible para el ojo humano (extremo violeta), expresado en nanómetros?",
     "respuestaCorrecta": 380,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "nm"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año publicó Erwin Schrödinger su célebre ecuación de onda de la mecánica cuántica?",
     "respuestaCorrecta": 1926,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año descubrió Heike Kamerlingh Onnes el fenómeno de la superconductividad al enfriar mercurio?",
     "respuestaCorrecta": 1911,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año logró el equipo dirigido por Enrico Fermi la primera reacción nuclear en cadena autosostenida en el reactor Chicago Pile-1?",
     "respuestaCorrecta": 1942,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Aproximadamente cuál es la velocidad orbital media de la Tierra alrededor del Sol expresada en kilómetros por segundo?",
     "respuestaCorrecta": 30,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "km/s"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Aproximadamente cuántos años dura el período de semidesintegración del isótopo radiactivo carbono-14?",
     "respuestaCorrecta": 5730,
-    "margenTolerancia": 1500,
+    "margenTolerancia": 2250,
     "unidad": "años"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es aproximadamente el valor actual de la constante de Hubble expresado en kilómetros por segundo por megapársec (km/s/Mpc)?",
     "respuestaCorrecta": 70,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "km/s/Mpc"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año fue lanzado al espacio el telescopio espacial James Webb?",
     "respuestaCorrecta": 2021,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos grados Celsius bajo cero hierve aproximadamente el nitrógeno líquido a presión atmosférica normal?",
     "respuestaCorrecta": 196,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "°C bajo cero"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año confirmó Arthur Eddington la desviación gravitatoria de la luz durante un eclipse solar total, validando la relatividad general?",
     "respuestaCorrecta": 1919,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Aproximadamente cuántos segundos dura la vida media de un neutrón libre antes de sufrir desintegración beta?",
     "respuestaCorrecta": 880,
-    "margenTolerancia": 250,
+    "margenTolerancia": 375,
     "unidad": "segundos"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se inventó el primer transistor funcional en los Laboratorios Bell?",
     "respuestaCorrecta": 1947,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es aproximadamente la energía en reposo de un electrón expresada en kiloelectronvoltios (keV)?",
     "respuestaCorrecta": 511,
-    "margenTolerancia": 140,
+    "margenTolerancia": 210,
     "unidad": "keV"
+  },
+  {
+    "id": "fis_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año construyó el físico estadounidense Theodore Maiman el primer láser operativo de la historia utilizando un cristal de rubí sintético?",
+    "respuestaCorrecta": 1960,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "fis_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FISICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es aproximadamente la masa del quark cima (top quark), la partícula elemental más pesada conocida, expresada en gigaelectronvoltios (GeV/c²)?",
+    "respuestaCorrecta": 173,
+    "margenTolerancia": 65,
+    "unidad": "GeV/c²"
   }
 ]

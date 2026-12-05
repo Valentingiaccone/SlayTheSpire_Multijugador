@@ -1,7 +1,9 @@
-import { _decorator, Component, Node, Label, Color, instantiate, Prefab } from "cc";
+import { _decorator, Component, Node, Label, Color, instantiate, Prefab, Layout } from "cc";
 import { NetworkManager, NetworkEvents, EVENTO_ESTADO_ACTUALIZADO } from "../network/NetworkManager";
 import {
+    ClaseId,
     IPersonajeInfo,
+    MAX_JUGADORES_SALA,
     PERSONAJES_INFO,
     PersonajeId,
     IEstadoSalaCliente,
@@ -10,6 +12,14 @@ import {
 import { ElegirPersonaje } from "../prefabs/ElegirPersonaje";
 
 const { ccclass, property } = _decorator;
+
+const NOMBRES_CLASES_VISIBLES: Partial<Record<ClaseId, string>> = {
+    combate: "Combate",
+    ladron: "Ladrón",
+    veneno: "Veneno",
+    asesino: "Asesino",
+    defensor: "Defensor"
+};
 
 @ccclass("LobbyController")
 export class LobbyController extends Component {
@@ -22,7 +32,53 @@ export class LobbyController extends Component {
     private ultimaFirmaLobby: string = "";
 
     onLoad() {
+        this.asegurarSlotsLobby();
         this.generarBotonesPersonajes();
+    }
+
+    private asegurarSlotsLobby() {
+        const slotsValidos = this.slotsJugadores.filter((s): s is Label => Boolean(s && s.node));
+        if (slotsValidos.length === 0 || slotsValidos.length >= MAX_JUGADORES_SALA) {
+            return;
+        }
+
+        const plantilla = slotsValidos[slotsValidos.length - 1];
+        const padre = plantilla.node.parent;
+        if (!padre) return;
+
+        const tieneLayoutEnPadre = Boolean(padre.getComponent(Layout));
+        const posInicial = slotsValidos[0].node.position;
+        const yInicio = posInicial.y;
+        const xBase = posInicial.x;
+        const zBase = posInicial.z;
+        const yFinOriginal = slotsValidos[slotsValidos.length - 1].node.position.y;
+
+        while (slotsValidos.length < MAX_JUGADORES_SALA) {
+            const idx = slotsValidos.length;
+            const clonNodo = instantiate(plantilla.node);
+            clonNodo.name = `Slot_${idx}`;
+            padre.addChild(clonNodo);
+
+            const lbl = clonNodo.getComponent(Label);
+            if (!lbl) {
+                clonNodo.destroy();
+                break;
+            }
+            slotsValidos.push(lbl);
+        }
+
+        if (!tieneLayoutEnPadre && slotsValidos.length > 1) {
+            const rangoOriginal = Math.abs(yInicio - yFinOriginal);
+            const pasoVertical =
+                rangoOriginal > 0
+                    ? Math.max(52, Math.min(72, Math.round(rangoOriginal / 4.2)))
+                    : 68;
+            for (let i = 0; i < slotsValidos.length; i++) {
+                slotsValidos[i].node.setPosition(xBase, yInicio - i * pasoVertical, zBase);
+            }
+        }
+
+        this.slotsJugadores = slotsValidos;
     }
 
     onEnable() {
@@ -87,7 +143,12 @@ export class LobbyController extends Component {
         if (miJugador) {
             const infoPj = PERSONAJES_INFO[miJugador.personajeId as PersonajeId];
             if (this.labelInfoPersonaje && infoPj) {
-                this.labelInfoPersonaje.string = `${infoPj.nombre} — HP: ${infoPj.hpMax} | Energía: ${infoPj.energiaMax}\n${infoPj.descripcion}`;
+                const clasesVisibles = infoPj.clases
+                    .map((c) => NOMBRES_CLASES_VISIBLES[c])
+                    .filter((n): n is string => Boolean(n));
+                const textoClases =
+                    clasesVisibles.length > 0 ? ` | Clases: ${clasesVisibles.join(" + ")}` : "";
+                this.labelInfoPersonaje.string = `${infoPj.nombre} — HP: ${infoPj.hpMax} | Daño base: ${infoPj.danioBase}${textoClases}\n${infoPj.descripcion}`;
             }
             if (this.labelBotonListo) {
                 this.labelBotonListo.string = miJugador.listo ? "CANCELAR" : "¡ESTOY LISTO!";

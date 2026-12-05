@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "hist_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué libertador venezolano lideró las campañas que condujeron a la independencia de países como Venezuela, Colombia, Ecuador y Bolivia?",
+    "respuestaCorrecta": "Simón Bolívar",
+    "opcionesIncorrectas": [
+      "José de San Martín",
+      "Bernardo O'Higgins",
+      "Manuel Belgrano",
+      "Miguel Hidalgo",
+      "Antonio José de Sucre",
+      "José Gervasio Artigas",
+      "Francisco de Miranda",
+      "Benito Juárez",
+      "José Martí"
+    ]
+  },
+  {
+    "id": "hist_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué civilización mesoamericana construyó célebres centros ceremoniales como Chichén Itzá y Tikal y desarrolló un sofisticado calendario astronómico?",
+    "respuestaCorrecta": "Los mayas",
+    "opcionesIncorrectas": [
+      "Los aztecas",
+      "Los incas",
+      "Los olmecas",
+      "Los zapotecas",
+      "Los toltecas",
+      "Los mixtecos",
+      "Los muiscas",
+      "Los mapuches",
+      "Los guaraníes"
+    ]
+  },
+  {
     "id": "hist_prox_facil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "HISTORIA",
     "dificultad": "FACIL",
     "enunciado": "¿En qué año llegó Cristóbal Colón por primera vez a América?",
     "respuestaCorrecta": 1492,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "año"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año comenzó la Segunda Guerra Mundial con la invasión alemana de Polonia?",
     "respuestaCorrecta": 1939,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año terminó la Segunda Guerra Mundial?",
     "respuestaCorrecta": 1945,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año comenzó la Primera Guerra Mundial?",
     "respuestaCorrecta": 1914,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año estalló la Revolución Francesa con la toma de la Bastilla?",
     "respuestaCorrecta": 1789,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se firmó la Declaración de Independencia de los Estados Unidos?",
     "respuestaCorrecta": 1776,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año cayó el Muro de Berlín?",
     "respuestaCorrecta": 1989,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se hundió el transatlántico Titanic?",
     "respuestaCorrecta": 1912,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se declaró la Independencia de las Provincias Unidas del Río de la Plata (Argentina) en Tucumán?",
     "respuestaCorrecta": 1816,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año tuvo lugar la Revolución de Mayo en Buenos Aires?",
     "respuestaCorrecta": 1810,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año cayó el Imperio romano de Occidente?",
     "respuestaCorrecta": 476,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "año"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se disolvió oficialmente la Unión Soviética (URSS)?",
     "respuestaCorrecta": 1991,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se celebraron los primeros Juegos Olímpicos de la era moderna en Atenas?",
     "respuestaCorrecta": 1896,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se lanzó el Sputnik 1, el primer satélite artificial de la historia?",
     "respuestaCorrecta": 1957,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año ocurrió el crac de la Bolsa de Nueva York que dio inicio a la Gran Depresión?",
     "respuestaCorrecta": 1929,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año lograron los hermanos Wright el primer vuelo controlado y con motor de la historia?",
     "respuestaCorrecta": 1903,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas colonias británicas originales declararon su independencia para fundar los Estados Unidos?",
     "respuestaCorrecta": 13,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "colonias"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas maravillas integraban la lista clásica de las Maravillas del Mundo Antiguo?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "maravillas"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año cayó Tenochtitlán en manos de los conquistadores comandados por Hernán Cortés?",
     "respuestaCorrecta": 1521,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "año"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año ocurrió la Revolución Rusa que derrocó al régimen zarista?",
     "respuestaCorrecta": 1917,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año ocurrió el atentado contra las Torres Gemelas en Nueva York?",
     "respuestaCorrecta": 2001,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se inauguró la Torre Eiffel para la Exposición Universal de París?",
     "respuestaCorrecta": 1889,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año descubrió Howard Carter la tumba del faraón Tutankamón en el Valle de los Reyes?",
     "respuestaCorrecta": 1922,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año declaró Brasil su independencia de Portugal con el Grito de Ipiranga?",
     "respuestaCorrecta": 1822,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos años tenía Alejandro Magno cuando murió en Babilonia?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "años"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año cayó Constantinopla en poder del Imperio otomano, hito asociado al fin de la Edad Media?",
     "respuestaCorrecta": 1453,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "año"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año comenzó la Guerra de Secesión (Guerra Civil) de los Estados Unidos?",
     "respuestaCorrecta": 1861,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos años duró la Guerra de los Cien Años entre Francia e Inglaterra?",
     "respuestaCorrecta": 116,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "años"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año fue asesinado el presidente estadounidense John F. Kennedy en Dallas?",
     "respuestaCorrecta": 1963,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -866,8 +904,28 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos años permaneció Nelson Mandela en prisión antes de ser liberado en 1990?",
     "respuestaCorrecta": 27,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "años"
+  },
+  {
+    "id": "hist_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año logró la India su independencia del Imperio británico?",
+    "respuestaCorrecta": 1947,
+    "margenTolerancia": 27,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se inauguró la Estatua de la Libertad en el puerto de Nueva York, obsequio de Francia a Estados Unidos?",
+    "respuestaCorrecta": 1886,
+    "margenTolerancia": 38,
+    "unidad": "año"
   },
   {
     "id": "hist_om_normal_01",
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "hist_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué primer emperador de Roma, cuyo nombre original era Cayo Octavio, instauró el Principado y la llamada Pax Romana tras derrotar a Marco Antonio y Cleopatra?",
+    "respuestaCorrecta": "Augusto",
+    "opcionesIncorrectas": [
+      "Julio César",
+      "Nerón",
+      "Trajano",
+      "Adriano",
+      "Marco Aurelio",
+      "Tiberio",
+      "Calígula",
+      "Constantino I",
+      "Diocleciano"
+    ]
+  },
+  {
+    "id": "hist_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué activista afroamericana desencadenó el boicot de autobuses de Montgomery en 1955 al negarse a ceder su asiento en un vehículo segregado?",
+    "respuestaCorrecta": "Rosa Parks",
+    "opcionesIncorrectas": [
+      "Harriet Tubman",
+      "Sojourner Truth",
+      "Coretta Scott King",
+      "Angela Davis",
+      "Ida B. Wells",
+      "Eleanor Roosevelt",
+      "Susan B. Anthony",
+      "Emmeline Pankhurst",
+      "Clara Barton"
+    ]
+  },
+  {
     "id": "prox_normal_historia_01",
     "tipo": "PROXIMIDAD",
     "categoria": "HISTORIA",
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año pisó el ser humano la Luna por primera vez con la misión Apolo 11?",
     "respuestaCorrecta": 1969,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año antes de Cristo (a.C.) fue asesinado Julio César en el Senado romano?",
     "respuestaCorrecta": 44,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año a.C."
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año ocurrió la erupción del Vesubio que sepultó Pompeya y Herculano?",
     "respuestaCorrecta": 79,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "año"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se firmó la Carta Magna en Inglaterra?",
     "respuestaCorrecta": 1215,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "año"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año publicó Martín Lutero sus 95 tesis en Wittenberg?",
     "respuestaCorrecta": 1517,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "año"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año fue derrotado Napoleón Bonaparte en la batalla de Waterloo?",
     "respuestaCorrecta": 1815,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se firmó el Tratado de Versalles al finalizar la Primera Guerra Mundial?",
     "respuestaCorrecta": 1919,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año ocurrió la Crisis de los Misiles en Cuba durante la Guerra Fría?",
     "respuestaCorrecta": 1962,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año comenzó la Guerra Civil Española?",
     "respuestaCorrecta": 1936,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se proclamó la República Popular China bajo el liderazgo de Mao Zedong?",
     "respuestaCorrecta": 1949,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se firmó el Tratado de Tordesillas entre España y Portugal?",
     "respuestaCorrecta": 1494,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año comenzó la construcción del Muro de Berlín?",
     "respuestaCorrecta": 1961,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año terminó la Guerra de Vietnam con la caída de Saigón?",
     "respuestaCorrecta": 1975,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año estalló la Revolución Mexicana contra el régimen de Porfirio Díaz?",
     "respuestaCorrecta": 1910,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año triunfó la Revolución Cubana con la entrada de Fidel Castro en La Habana?",
     "respuestaCorrecta": 1959,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año fue coronado Carlomagno como emperador en Roma por el papa León III?",
     "respuestaCorrecta": 800,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "año"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año antes de Cristo (a.C.) se sitúa tradicionalmente la fundación de Roma?",
     "respuestaCorrecta": 753,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "año a.C."
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se firmó la Paz de Westfalia que puso fin a la Guerra de los Treinta Años?",
     "respuestaCorrecta": 1648,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "año"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año comenzó la Guerra de Corea?",
     "respuestaCorrecta": 1950,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se proclamó la creación del Estado de Israel?",
     "respuestaCorrecta": 1948,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año abolió Brasil definitivamente la esclavitud mediante la Ley Áurea?",
     "respuestaCorrecta": 1888,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se inauguró oficialmente el Canal de Suez en Egipto?",
     "respuestaCorrecta": 1869,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año ocurrió el accidente nuclear de Chernóbil en la Unión Soviética?",
     "respuestaCorrecta": 1986,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se firmó el Tratado de Maastricht, que estableció formalmente la Unión Europea?",
     "respuestaCorrecta": 1992,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se libró la Guerra de las Malvinas entre Argentina y el Reino Unido?",
     "respuestaCorrecta": 1982,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos años gobernó la dinastía Romanov en Rusia desde su ascenso al trono hasta su caída?",
     "respuestaCorrecta": 304,
-    "margenTolerancia": 75,
+    "margenTolerancia": 113,
     "unidad": "años"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos años completos duró el reinado de la reina Victoria del Reino Unido?",
     "respuestaCorrecta": 63,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "años"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos años completos duró el reinado de Isabel II del Reino Unido?",
     "respuestaCorrecta": 70,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "años"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos artículos componen la Declaración Universal de los Derechos Humanos aprobada por la ONU?",
     "respuestaCorrecta": 30,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "artículos"
   },
   {
@@ -1736,7 +1832,27 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año viajó Valentina Tereshkova al espacio a bordo de la nave Vostok 6?",
     "respuestaCorrecta": 1963,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año capturaron las fuerzas de Francisco Pizarro al gobernante inca Atahualpa en Cajamarca?",
+    "respuestaCorrecta": 1532,
+    "margenTolerancia": 55,
+    "unidad": "año"
+  },
+  {
+    "id": "hist_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se convirtió Nueva Zelanda en el primer país moderno en aprobar el derecho al voto femenino a nivel nacional?",
+    "respuestaCorrecta": 1893,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "hist_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué rey persa aqueménida del siglo VI a.C. conquistó Babilonia, fundó el mayor imperio de su época y permitió el retorno de los exiliados judíos a Jerusalén?",
+    "respuestaCorrecta": "Ciro II el Grande",
+    "opcionesIncorrectas": [
+      "Darío I",
+      "Jerjes I",
+      "Cambises II",
+      "Artajerjes I",
+      "Nabucodonosor II",
+      "Asurbanipal",
+      "Sargón de Acad",
+      "Mitrídates VI",
+      "Cosroes I"
+    ]
+  },
+  {
+    "id": "hist_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué acuerdo diplomático firmado en septiembre de 1938 entre Alemania, Reino Unido, Francia e Italia permitió a Hitler anexar la región checoslovaca de los Sudetes?",
+    "respuestaCorrecta": "Los Acuerdos de Múnich",
+    "opcionesIncorrectas": [
+      "El Pacto Ribbentrop-Mólotov",
+      "El Tratado de Locarno",
+      "El Tratado de Rapallo",
+      "La Conferencia de Yalta",
+      "La Conferencia de Potsdam",
+      "El Tratado de Saint-Germain",
+      "El Tratado de Trianón",
+      "El Pacto Briand-Kellogg",
+      "El Tratado de Lausana"
+    ]
+  },
+  {
     "id": "hist_prox_dificil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "HISTORIA",
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año antes de Cristo (a.C.) se libró la batalla de las Termópilas entre griegos y persas?",
     "respuestaCorrecta": 480,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "año a.C."
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año antes de Cristo (a.C.) murió Alejandro Magno en Babilonia?",
     "respuestaCorrecta": 323,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "año a.C."
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año antes de Cristo (a.C.) fue destruida Cartago al finalizar la Tercera Guerra Púnica?",
     "respuestaCorrecta": 146,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "año a.C."
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año promulgó el emperador Constantino el Edicto de Milán?",
     "respuestaCorrecta": 313,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "año"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año ocurrió la Hégira de Mahoma de La Meca a Medina, inicio del calendario islámico?",
     "respuestaCorrecta": 622,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "año"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se produjo el Gran Cisma de Oriente y Occidente entre las iglesias católica y ortodoxa?",
     "respuestaCorrecta": 1054,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "año"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año convocó el papa Urbano II la Primera Cruzada en el Concilio de Clermont?",
     "respuestaCorrecta": 1095,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "año"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año fue proclamado Gengis Kan gran kan de todos los mongoles?",
     "respuestaCorrecta": 1206,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "año"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se sitúa tradicionalmente la fundación de la ciudad azteca de Tenochtitlán?",
     "respuestaCorrecta": 1325,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "año"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año llegó el navegante portugués Vasco da Gama por primera vez a la India bordeando África?",
     "respuestaCorrecta": 1498,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año fue derrotada la Armada Invencible enviada por Felipe II contra Inglaterra?",
     "respuestaCorrecta": 1588,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año fundaron los colonos ingleses Jamestown, su primer asentamiento permanente en Norteamérica?",
     "respuestaCorrecta": 1607,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año ocurrió el Gran Incendio de Londres que devastó gran parte de la ciudad medieval?",
     "respuestaCorrecta": 1666,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año entró en vigor el Acta de Unión que unificó los reinos de Inglaterra y Escocia en Gran Bretaña?",
     "respuestaCorrecta": 1707,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año llegó la Primera Flota británica a Australia para fundar la primera colonia europea en Sídney?",
     "respuestaCorrecta": 1788,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año anunció Jean-François Champollion el desciframiento definitivo de la Piedra de Rosetta?",
     "respuestaCorrecta": 1822,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año publicaron Karl Marx y Friedrich Engels el Manifiesto del Partido Comunista?",
     "respuestaCorrecta": 1848,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año compró Estados Unidos el territorio de Alaska al Imperio ruso?",
     "respuestaCorrecta": 1867,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año comenzó la Guerra del Pacífico entre Chile, Perú y Bolivia?",
     "respuestaCorrecta": 1879,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año estalló la Revolución de Xinhai que puso fin a la dinastía Qing en China?",
     "respuestaCorrecta": 1911,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se proclamó la República de Turquía bajo el liderazgo de Mustafa Kemal Atatürk?",
     "respuestaCorrecta": 1923,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se celebró la Conferencia de Bandung, hito fundacional del movimiento de países no alineados?",
     "respuestaCorrecta": 1955,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se produjo el golpe de Estado en Chile que derrocó al presidente Salvador Allende?",
     "respuestaCorrecta": 1973,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se inauguró la línea ferroviaria Stockton-Darlington en Inglaterra, primera línea pública de trenes a vapor?",
     "respuestaCorrecta": 1825,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año ocurrió el motín del té de Boston (Boston Tea Party) en las Trece Colonias?",
     "respuestaCorrecta": 1773,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas leyes componen la numeración clásica grabada en la estela del Código de Hammurabi?",
     "respuestaCorrecta": 282,
-    "margenTolerancia": 70,
+    "margenTolerancia": 105,
     "unidad": "leyes"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos años completos duró el reinado de Luis XIV de Francia, conocido como el Rey Sol?",
     "respuestaCorrecta": 72,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "años"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos días duró el asedio final del Imperio otomano contra Constantinopla hasta la caída de la ciudad?",
     "respuestaCorrecta": 53,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "días"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos delegados firmaron originalmente la Declaración de Independencia de los Estados Unidos?",
     "respuestaCorrecta": 56,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "firmantes"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos años gobernó la dinastía Ming en China desde su fundación hasta su caída?",
     "respuestaCorrecta": 276,
-    "margenTolerancia": 70,
+    "margenTolerancia": 105,
     "unidad": "años"
+  },
+  {
+    "id": "hist_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año antes de Cristo (a.C.) unificó Qin Shi Huang los Reinos Combatientes y se proclamó primer emperador de China?",
+    "respuestaCorrecta": 221,
+    "margenTolerancia": 75,
+    "unidad": "año a.C."
+  },
+  {
+    "id": "hist_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "HISTORIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se firmó la Paz de Augsburgo en el Sacro Imperio Romano Germánico, consagrando el principio religioso 'cuius regio, eius religio'?",
+    "respuestaCorrecta": 1555,
+    "margenTolerancia": 53,
+    "unidad": "año"
   }
 ]

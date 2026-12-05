@@ -44,6 +44,13 @@ const ORDEN_ESTADOS: EstadoId[] = [
     "MANO_DE_FUEGO",
     "FURIA",
     "RESBALADIZO",
+    "VENENO_INICIAL",
+    "BUEN_GOLPE",
+    "DAGA_FILOSA",
+    "ATACAR_AL_JUGAR_TEMPORAL",
+    "INVOCACION_DE_DAGA",
+    "BLOQUEO_REGENERATIVO",
+    "DAGAS_VENENOSAS",
     "ESPINAS",
     "VENENO",
     "AVARICIA",
@@ -99,6 +106,10 @@ export class CombatEntityView extends Component {
 
     private poolIconosEstado: IconoCombateView[] = [];
     private onSolicitarTooltip: CallbackMostrarTooltip | null = null;
+    private onClickObjetivo: ((entidadId: string) => void) | null = null;
+    private resaltadoObjetivo: boolean = false;
+    private escalaNormalObjetivo: Vec3 = new Vec3(1, 1, 1);
+    private escalaNormalCapturada: boolean = false;
 
     private posBase: Vec3 = new Vec3();
     private posBaseCapturada: boolean = false;
@@ -111,10 +122,50 @@ export class CombatEntityView extends Component {
         if (!this.animador) {
             this.animador = this.node.getComponentInChildren(SpriteSheetAnimator)!;
         }
+        this.node.on(Node.EventType.TOUCH_END, this.onEntidadTouchEnd, this);
+    }
+
+    onDestroy() {
+        this.node.off(Node.EventType.TOUCH_END, this.onEntidadTouchEnd, this);
     }
 
     public vincularTooltip(callback: CallbackMostrarTooltip): void {
         this.onSolicitarTooltip = callback;
+    }
+
+    public vincularClickObjetivo(callback: (entidadId: string) => void): void {
+        this.onClickObjetivo = callback;
+    }
+
+    public setResaltadoObjetivo(activo: boolean): void {
+        if (this.resaltadoObjetivo === activo) return;
+        this.resaltadoObjetivo = activo;
+
+        if (!this.escalaNormalCapturada) {
+            this.escalaNormalObjetivo.set(this.node.scale);
+            this.escalaNormalCapturada = true;
+        }
+
+        if (activo) {
+            this.node.setScale(
+                this.escalaNormalObjetivo.x * 1.07,
+                this.escalaNormalObjetivo.y * 1.07,
+                this.escalaNormalObjetivo.z
+            );
+            if (this.labelNombre) {
+                this.labelNombre.color = new Color(120, 255, 220);
+            }
+        } else {
+            this.node.setScale(this.escalaNormalObjetivo);
+            if (this.labelNombre) {
+                this.labelNombre.color = new Color(255, 255, 255);
+            }
+        }
+    }
+
+    private onEntidadTouchEnd(): void {
+        if (!this.resaltadoObjetivo || !this.entidadId) return;
+        this.onClickObjetivo?.(this.entidadId);
     }
 
     private asegurarPosBase(): void {

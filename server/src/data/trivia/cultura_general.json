@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "cul_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué banda británica de rock liderada por Freddie Mercury grabó éxitos inmortales como 'Bohemian Rhapsody' y 'We Will Rock You'?",
+    "respuestaCorrecta": "Queen",
+    "opcionesIncorrectas": [
+      "The Rolling Stones",
+      "Led Zeppelin",
+      "Pink Floyd",
+      "The Who",
+      "AC/DC",
+      "U2",
+      "Coldplay",
+      "Oasis",
+      "Deep Purple"
+    ]
+  },
+  {
+    "id": "cul_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el célebre escritor británico autor de las novelas de fantasía 'El Hobbit' y 'El Señor de los Anillos'?",
+    "respuestaCorrecta": "J. R. R. Tolkien",
+    "opcionesIncorrectas": [
+      "C. S. Lewis",
+      "George R. R. Martin",
+      "J. K. Rowling",
+      "Terry Pratchett",
+      "Brandon Sanderson",
+      "Julio Verne",
+      "H. G. Wells",
+      "Bram Stoker",
+      "Roald Dahl"
+    ]
+  },
+  {
     "id": "cul_prox_facil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "CULTURA_GENERAL",
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas casillas en total tiene un tablero estándar de ajedrez (8 filas por 8 columnas)?",
     "respuestaCorrecta": 64,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "casillas"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas piezas tiene cada jugador al comenzar una partida estándar de ajedrez?",
     "respuestaCorrecta": 16,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "piezas"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas cartas tiene una baraja francesa estándar (de póker) sin contar los comodines?",
     "respuestaCorrecta": 52,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "cartas"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas cuerdas tiene una guitarra acústica o clásica estándar?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "cuerdas"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas teclas en total (sumando blancas y negras) tiene un piano moderno estándar?",
     "respuestaCorrecta": 88,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "teclas"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos minutos exactos tiene un día completo de 24 horas?",
     "respuestaCorrecta": 1440,
-    "margenTolerancia": 450,
+    "margenTolerancia": 675,
     "unidad": "minutos"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos segundos exactos equivalen a una hora?",
     "respuestaCorrecta": 3600,
-    "margenTolerancia": 1200,
+    "margenTolerancia": 1800,
     "unidad": "segundos"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En cuántos días apuesta Phileas Fogg que puede recorrer el globo en la célebre novela de aventuras de Julio Verne?",
     "respuestaCorrecta": 80,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "días"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos minutos reglamentarios dura un partido estándar de la NBA (sin contar prórrogas ni pausas)?",
     "respuestaCorrecta": 48,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "minutos"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos hoyos completos tiene un recorrido tradicional estándar de golf?",
     "respuestaCorrecta": 18,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "hoyos"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos kilómetros (redondeados al entero más cercano) mide oficialmente una carrera de maratón?",
     "respuestaCorrecta": 42,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "kilómetros"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos se necesitan como mínimo para ganar un set estándar de voleibol (del primero al cuarto set)?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "puntos"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año fue inaugurada la Torre Eiffel en París para la Exposición Universal?",
     "respuestaCorrecta": 1889,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año fue inaugurado oficialmente el Canal de Panamá al tránsito marítimo?",
     "respuestaCorrecta": 1914,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó en cines la exitosa película 'Titanic', dirigida por James Cameron?",
     "respuestaCorrecta": 1997,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó la clásica película animada de Disney 'El Rey León'?",
     "respuestaCorrecta": 1994,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó la primera película de la saga 'Star Wars' (Episodio IV: Una nueva esperanza)?",
     "respuestaCorrecta": 1977,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó 'Toy Story', el primer largometraje animado completamente por computadora de Pixar?",
     "respuestaCorrecta": 1995,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos libros principales conforman la saga original de novelas de 'Harry Potter' escrita por J. K. Rowling?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "libros"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se publicó la primera parte de 'Don Quijote de la Mancha' de Miguel de Cervantes?",
     "respuestaCorrecta": 1605,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "año"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos trabajos tuvo que completar el héroe griego Heracles (Hércules) al servicio del rey Euristeo?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "trabajos"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "Según la mitología griega clásica, ¿cuántos años duró el asedio de la Guerra de Troya?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "años"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas letras tiene actualmente el abecedario oficial del idioma español según la Real Academia Española?",
     "respuestaCorrecta": 27,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "letras"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas letras tiene el alfabeto inglés estándar?",
     "respuestaCorrecta": 26,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "letras"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año fue lanzada la red social Facebook por Mark Zuckerberg y sus compañeros de Harvard?",
     "respuestaCorrecta": 2004,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año presentó Apple el primer modelo de iPhone al público?",
     "respuestaCorrecta": 2007,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año fue fundada la compañía estadounidense de entretenimiento The Walt Disney Company (originalmente Disney Brothers Cartoon Studio)?",
     "respuestaCorrecta": 1923,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año fundaron los hermanos Richard y Maurice McDonald el primer restaurante McDonald's en San Bernardino, California?",
     "respuestaCorrecta": 1940,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se fundó YouTube, la plataforma de videos más popular de internet?",
     "respuestaCorrecta": 2005,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -866,7 +904,27 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó en cines la clásica película de aventuras 'Parque Jurásico' (Jurassic Park), dirigida por Steven Spielberg?",
     "respuestaCorrecta": 1993,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos bolos (pinos) se colocan en formación triangular al inicio de cada cuadro en una partida estándar de bowling?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 6,
+    "unidad": "bolos"
+  },
+  {
+    "id": "cul_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó la película animada 'Shrek' de DreamWorks, ganadora del primer Óscar a Mejor Película de Animación?",
+    "respuestaCorrecta": 2001,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "cul_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué compositor estadounidense creó las emblemáticas bandas sonoras de 'Star Wars', 'Tiburón', 'Indiana Jones' y 'Parque Jurásico'?",
+    "respuestaCorrecta": "John Williams",
+    "opcionesIncorrectas": [
+      "Hans Zimmer",
+      "Ennio Morricone",
+      "Danny Elfman",
+      "Howard Shore",
+      "Alan Silvestri",
+      "James Horner",
+      "Alexandre Desplat",
+      "Michael Giacchino",
+      "Ludwig Göransson"
+    ]
+  },
+  {
+    "id": "cul_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué célebre escultor y pintor renacentista italiano esculpió el 'David' de mármol y pintó los frescos de la bóveda de la Capilla Sixtina?",
+    "respuestaCorrecta": "Miguel Ángel",
+    "opcionesIncorrectas": [
+      "Leonardo da Vinci",
+      "Rafael Sanzio",
+      "Donatello",
+      "Sandro Botticelli",
+      "Gian Lorenzo Bernini",
+      "Caravaggio",
+      "Tiziano",
+      "Benvenuto Cellini",
+      "Filippo Brunelleschi"
+    ]
+  },
+  {
     "id": "cul_prox_normal_01",
     "tipo": "PROXIMIDAD",
     "categoria": "CULTURA_GENERAL",
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se celebró la primera ceremonia de entrega de los Premios Óscar en Hollywood?",
     "respuestaCorrecta": 1929,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos premios Óscar ganó 'Titanic' (1997), empatando el récord histórico junto con 'Ben-Hur' y 'El Señor de los Anillos: El retorno del Rey'?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "premios"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó la película 'El Padrino', dirigida por Francis Ford Coppola?",
     "respuestaCorrecta": 1972,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó la película de ciencia ficción 'Matrix', dirigida por las hermanas Wachowski?",
     "respuestaCorrecta": 1999,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año lanzó Michael Jackson 'Thriller', el álbum más vendido de la historia de la música?",
     "respuestaCorrecta": 1982,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se publicó 'Abbey Road', el penúltimo álbum de estudio lanzado por The Beatles?",
     "respuestaCorrecta": 1969,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas teclas negras tiene un piano moderno estándar de 88 teclas?",
     "respuestaCorrecta": 36,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "teclas"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se celebró el histórico concierto benéfico 'Live Aid' simultáneamente en Londres y Filadelfia, recordado especialmente por la actuación de Queen?",
     "respuestaCorrecta": 1985,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se publicó por primera vez la novela 'Cien años de soledad' de Gabriel García Márquez?",
     "respuestaCorrecta": 1967,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se publicó por primera vez la célebre novela 'El Principito' de Antoine de Saint-Exupéry?",
     "respuestaCorrecta": 1943,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se publicó la novela distópica '1984' de George Orwell?",
     "respuestaCorrecta": 1949,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se publicó por primera vez la novela 'Frankenstein o el moderno Prometeo' de Mary Shelley?",
     "respuestaCorrecta": 1818,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año pintó Vincent van Gogh 'La noche estrellada' durante su estancia en Saint-Rémy-de-Provence?",
     "respuestaCorrecta": 1889,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año pintó Salvador Dalí su famosa obra surrealista 'La persistencia de la memoria'?",
     "respuestaCorrecta": 1931,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la altura total aproximada en metros del rascacielos Burj Khalifa de Dubái, el edificio más alto del mundo?",
     "respuestaCorrecta": 828,
-    "margenTolerancia": 220,
+    "margenTolerancia": 330,
     "unidad": "metros"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año comenzó la construcción de la Basílica de la Sagrada Familia en Barcelona?",
     "respuestaCorrecta": 1882,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la altura aproximada en metros de la Estatua de la Libertad en Nueva York desde la base del pedestal hasta la punta de la antorcha?",
     "respuestaCorrecta": 93,
-    "margenTolerancia": 28,
+    "margenTolerancia": 42,
     "unidad": "metros"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la temperatura de ebullición del agua pura en grados Fahrenheit al nivel del mar?",
     "respuestaCorrecta": 212,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "grados Fahrenheit"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos mililitros contiene una botella estándar internacional de vino?",
     "respuestaCorrecta": 750,
-    "margenTolerancia": 200,
+    "margenTolerancia": 300,
     "unidad": "mililitros"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "Según la mitología griega clásica, ¿cuántos dioses principales conformaban el consejo de los Olímpicos?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "dioses"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas musas inspiradoras de las artes y las ciencias existían en la mitología griega clásica, hijas de Zeus y Mnemósine?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "musas"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas letras tiene el alfabeto griego clásico y moderno estándar?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "letras"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos idiomas oficiales utiliza la Organización de las Naciones Unidas (ONU)?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "idiomas"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año fue fundada la empresa tecnológica Google por Larry Page y Sergey Brin?",
     "respuestaCorrecta": 1998,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año fundaron Bill Gates y Paul Allen la empresa Microsoft?",
     "respuestaCorrecta": 1975,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas fichas en total trae un juego clásico estándar de dominó doble seis?",
     "respuestaCorrecta": 28,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "fichas"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas casillas en total recorre el perímetro del tablero clásico estándar de Monopoly (incluyendo las cuatro esquinas)?",
     "respuestaCorrecta": 40,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "casillas"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año creó el farmacéutico John Pemberton la fórmula original de Coca-Cola en Atlanta?",
     "respuestaCorrecta": 1886,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se comercializó por primera vez la muñeca Barbie, creada por Ruth Handler para Mattel?",
     "respuestaCorrecta": 1959,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1736,8 +1832,28 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se entregaron por primera vez los Premios Nobel en Estocolmo y Oslo?",
     "respuestaCorrecta": 1901,
-    "margenTolerancia": 22,
+    "margenTolerancia": 33,
     "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año lanzó la banda británica Queen su célebre sencillo 'Bohemian Rhapsody', perteneciente al álbum 'A Night at the Opera'?",
+    "respuestaCorrecta": 1975,
+    "margenTolerancia": 18,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas bolas numeradas de colores (sin contar la bola blanca) se utilizan al comenzar una partida estándar de pool bola 8?",
+    "respuestaCorrecta": 15,
+    "margenTolerancia": 8,
+    "unidad": "bolas"
   },
   {
     "id": "cul_om_dificil_01",
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "cul_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué arquitecto estadounidense de origen chino diseñó la famosa pirámide de cristal y acero inaugurada en 1989 en el patio principal del Museo del Louvre en París?",
+    "respuestaCorrecta": "Ieoh Ming Pei",
+    "opcionesIncorrectas": [
+      "Frank Gehry",
+      "Norman Foster",
+      "Renzo Piano",
+      "Zaha Hadid",
+      "Santiago Calatrava",
+      "Le Corbusier",
+      "Tadao Ando",
+      "Rem Koolhaas",
+      "Richard Rogers"
+    ]
+  },
+  {
+    "id": "cul_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué famoso cineasta japonés dirigió clásicos universales del cine como 'Los siete samuráis', 'Rashomon' y 'Ran'?",
+    "respuestaCorrecta": "Akira Kurosawa",
+    "opcionesIncorrectas": [
+      "Yasujirō Ozu",
+      "Kenji Mizoguchi",
+      "Takeshi Kitano",
+      "Hirokazu Kore-eda",
+      "Hayao Miyazaki",
+      "Masaki Kobayashi",
+      "Nagisa Ōshima",
+      "Bong Joon-ho",
+      "Wong Kar-wai"
+    ]
+  },
+  {
     "id": "cul_prox_dificil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "CULTURA_GENERAL",
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año realizaron los hermanos Auguste y Louis Lumière la primera proyección pública y de pago de su cinematógrafo en París?",
     "respuestaCorrecta": 1895,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó 'El ciudadano' (Citizen Kane), la célebre ópera prima dirigida y protagonizada por Orson Welles?",
     "respuestaCorrecta": 1941,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos premios Óscar competitivos ganó Walt Disney a lo largo de su carrera, manteniendo el récord histórico individual?",
     "respuestaCorrecta": 22,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "premios"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó la 'Novena Sinfonía' de Ludwig van Beethoven en el Teatro de la Puerta de Carintia en Viena?",
     "respuestaCorrecta": 1824,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas obras numeradas abarca el catálogo Köchel tradicional de Wolfgang Amadeus Mozart hasta su célebre Réquiem (K. 626)?",
     "respuestaCorrecta": 626,
-    "margenTolerancia": 160,
+    "margenTolerancia": 240,
     "unidad": "obras"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la frecuencia estándar internacional en hercios (Hz) a la que se afina la nota 'La central' (A4) en la música occidental moderna según la norma ISO 16?",
     "respuestaCorrecta": 440,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "hercios"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se publicó en Londres el 'First Folio', la primera edición recopilatoria de las obras teatrales de William Shakespeare?",
     "respuestaCorrecta": 1623,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos cantos en total conforman 'La Divina Comedia' de Dante Alighieri (sumando Infierno, Purgatorio y Paraíso)?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "cantos"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se publicó por primera vez la célebre novela 'Moby-Dick' de Herman Melville?",
     "respuestaCorrecta": 1851,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año publicó Franz Kafka por primera vez su célebre relato 'La metamorfosis'?",
     "respuestaCorrecta": 1915,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año fue robada la Mona Lisa del Museo del Louvre por el empleado italiano Vincenzo Peruggia?",
     "respuestaCorrecta": 1911,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año fundó Walter Gropius la influyente escuela de arquitectura, diseño y arte 'Bauhaus' en Weimar, Alemania?",
     "respuestaCorrecta": 1919,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se inauguró el Museo Guggenheim de Bilbao, diseñado por el arquitecto Frank Gehry?",
     "respuestaCorrecta": 1997,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se inauguró oficialmente el edificio actual del Teatro Colón de Buenos Aires?",
     "respuestaCorrecta": 1908,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año comenzó la construcción de la Catedral de Notre-Dame de París?",
     "respuestaCorrecta": 1163,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "año"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos metros mide la longitud del vano principal (distancia entre las dos torres principales) del puente Golden Gate en San Francisco?",
     "respuestaCorrecta": 1280,
-    "margenTolerancia": 350,
+    "margenTolerancia": 525,
     "unidad": "metros"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se publicó por primera vez la famosa 'Guía Michelin' en Francia, originalmente pensada para automovilistas?",
     "respuestaCorrecta": 1900,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Qué graduación alcohólica mínima en porcentaje de volumen debe tener un whisky escocés (Scotch Whisky) embotellado según la normativa legal del Reino Unido?",
     "respuestaCorrecta": 40,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "por ciento"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos cantos (o libros) componen el poema épico 'La Odisea' atribuido a Homero?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "cantos"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "Según la mitología del antiguo Egipto, ¿cuántos jueces (deidades asesoras de Maat) integraban el tribunal ante el cual el difunto declaraba su inocencia en el Juicio de Osiris?",
     "respuestaCorrecta": 42,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "jueces"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas letras tiene actualmente el alfabeto cirílico ruso moderno?",
     "respuestaCorrecta": 33,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "letras"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se fundó la Real Academia Española (RAE) en Madrid?",
     "respuestaCorrecta": 1713,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "año"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se envió el primer mensaje a través de ARPANET (precursor directo de Internet) entre la UCLA y el Instituto de Investigación de Stanford?",
     "respuestaCorrecta": 1969,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año lanzó Sony el primer reproductor portátil de casetes Walkman (modelo TPS-L2) en Japón?",
     "respuestaCorrecta": 1979,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año derrotó la supercomputadora Deep Blue de IBM al campeón mundial de ajedrez Garri Kaspárov en un match oficial a seis partidas?",
     "respuestaCorrecta": 1997,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas fichas con letras (incluyendo los dos comodines en blanco) trae un juego estándar internacional de Scrabble (en español o en inglés)?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "fichas"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se disputó en Reikiavik el famoso 'Match del Siglo' del campeonato mundial de ajedrez entre Bobby Fischer y Borís Spaski?",
     "respuestaCorrecta": 1972,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año creó el profesor húngaro Ernő Rubik el prototipo original del famoso Cubo de Rubik?",
     "respuestaCorrecta": 1974,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año fundó Ole Kirk Christiansen el taller de carpintería que dio origen a la empresa LEGO?",
     "respuestaCorrecta": 1932,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se publicó por primera vez el 'Libro Guinness de los Récords' en el Reino Unido?",
     "respuestaCorrecta": 1955,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
+    "unidad": "año"
+  },
+  {
+    "id": "cul_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos sonetos componen la colección completa de 'Sonetos' de William Shakespeare publicada en 1609?",
+    "respuestaCorrecta": 154,
+    "margenTolerancia": 60,
+    "unidad": "sonetos"
+  },
+  {
+    "id": "cul_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CULTURA_GENERAL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se inauguró oficialmente al público el Museo del Prado en Madrid como Museo Real de Pinturas?",
+    "respuestaCorrecta": 1819,
+    "margenTolerancia": 45,
     "unidad": "año"
   }
 ]

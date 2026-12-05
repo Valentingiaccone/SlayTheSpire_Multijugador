@@ -247,6 +247,12 @@ class RelicEngine {
                 return portador.oro < condicion.maximoExclusivo;
             case "HP_PORCENTAJE_MENOR_A":
                 return portador.hpMax > 0 && (portador.hp / portador.hpMax) * 100 < condicion.porcentaje;
+            case "ENEMIGO_HP_PORCENTAJE_MAXIMO": {
+                const enemigo = CombatEngine_1.CombatEngine.obtenerEnemigoActivo(state);
+                if (!enemigo || enemigo.hpMax <= 0)
+                    return false;
+                return enemigo.hp * 100 <= enemigo.hpMax * condicion.porcentaje;
+            }
             case "ES_COMBATE_JEFE":
                 return state.esCombateJefe;
             case "CARTA_TIPO_ES":

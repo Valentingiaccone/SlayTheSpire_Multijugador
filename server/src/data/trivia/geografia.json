@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "geo_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la capital de Portugal, situada junto a la desembocadura del río Tajo?",
+    "respuestaCorrecta": "Lisboa",
+    "opcionesIncorrectas": [
+      "Oporto",
+      "Madrid",
+      "Sevilla",
+      "Roma",
+      "Atenas",
+      "Bruselas",
+      "Ámsterdam",
+      "Dublín",
+      "Praga"
+    ]
+  },
+  {
+    "id": "geo_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué gran cordillera asiática, extendida entre India, Nepal, Bután, China y Pakistán, alberga al Monte Everest y a las cumbres más altas del planeta?",
+    "respuestaCorrecta": "Himalaya",
+    "opcionesIncorrectas": [
+      "Cordillera de los Andes",
+      "Alpes",
+      "Montañas Rocosas",
+      "Pirineos",
+      "Montes Urales",
+      "Cáucaso",
+      "Apeninos",
+      "Montes Apalaches",
+      "Montes Cárpatos"
+    ]
+  },
+  {
     "id": "geo_prox_facil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "GEOGRAFIA",
     "dificultad": "FACIL",
     "enunciado": "¿En cuántos husos horarios principales de una hora suele dividirse teóricamente la superficie del planeta Tierra?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "husos horarios"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos estados conforman actualmente los Estados Unidos de América?",
     "respuestaCorrecta": 50,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "estados"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas provincias integran la República Argentina (sin contar la Ciudad Autónoma de Buenos Aires)?",
     "respuestaCorrecta": 23,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "provincias"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos océanos reconoce oficialmente la Organización Hidrográfica Internacional en el planeta Tierra?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "océanos"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos países soberanos independientes conforman América del Sur (sin contar a la Guayana Francesa)?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "países"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos grados de latitud separan la línea del Ecuador de cualquiera de los dos polos geográficos?",
     "respuestaCorrecta": 90,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "grados"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos grados de longitud abarca la circunferencia completa del planeta Tierra?",
     "respuestaCorrecta": 360,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "grados"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se inauguró oficialmente el Canal de Panamá para el tránsito marítimo?",
     "respuestaCorrecta": 1914,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la longitud aproximada del Canal de Panamá de océano a océano, en kilómetros?",
     "respuestaCorrecta": 82,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "km"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la circunferencia aproximada de la Tierra medida sobre el Ecuador, expresada en miles de kilómetros?",
     "respuestaCorrecta": 40,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "mil km"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos países soberanos conforman América Central continental, entre México y Colombia?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "países"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos Estados miembros integran actualmente la Unión Europea tras la salida del Reino Unido?",
     "respuestaCorrecta": 27,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "países"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Con cuántos países soberanos comparte frontera terrestre la República Argentina?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "países"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la población aproximada de la Tierra en la década de 2020, expresada en miles de millones de habitantes?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "mil millones"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Qué porcentaje aproximado de la superficie total del planeta Tierra está cubierto por agua?",
     "respuestaCorrecta": 71,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "%"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la altura aproximada del Monte Fuji en Japón, en metros sobre el nivel del mar?",
     "respuestaCorrecta": 3776,
-    "margenTolerancia": 1000,
+    "margenTolerancia": 1500,
     "unidad": "metros"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la longitud aproximada del río Nilo en África, en kilómetros?",
     "respuestaCorrecta": 6650,
-    "margenTolerancia": 1800,
+    "margenTolerancia": 2700,
     "unidad": "km"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la longitud aproximada de la cordillera de los Andes de norte a sur, en kilómetros?",
     "respuestaCorrecta": 7000,
-    "margenTolerancia": 2000,
+    "margenTolerancia": 3000,
     "unidad": "km"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la población aproximada de Argentina según el Censo Nacional de 2022, en millones de habitantes?",
     "respuestaCorrecta": 46,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "millones"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se inauguró oficialmente la ciudad de Brasilia como nueva capital de Brasil?",
     "respuestaCorrecta": 1960,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la superficie aproximada de Rusia, el país más grande del mundo, en millones de kilómetros cuadrados?",
     "respuestaCorrecta": 17,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "millones de km²"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la población aproximada de Estados Unidos en la década de 2020, en millones de habitantes?",
     "respuestaCorrecta": 335,
-    "margenTolerancia": 90,
+    "margenTolerancia": 135,
     "unidad": "millones"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el radio medio aproximado del planeta Tierra, en kilómetros?",
     "respuestaCorrecta": 6371,
-    "margenTolerancia": 2000,
+    "margenTolerancia": 3000,
     "unidad": "km"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas provincias integran oficialmente la federación de Canadá (sin contar sus tres territorios del norte)?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "provincias"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la profundidad máxima aproximada conocida de los océanos, en la Fosa de las Marianas, expresada en kilómetros?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "km"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la superficie aproximada del desierto del Sahara, en millones de kilómetros cuadrados?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "millones de km²"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas comunidades autónomas integran el territorio de España?",
     "respuestaCorrecta": 17,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "comunidades"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas naciones constitutivas integran el Reino Unido?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "naciones"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la altura aproximada del Salto Ángel en Venezuela, la cascada ininterrumpida más alta del mundo, en metros?",
     "respuestaCorrecta": 979,
-    "margenTolerancia": 300,
+    "margenTolerancia": 450,
     "unidad": "metros"
   },
   {
@@ -866,8 +904,28 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos kilómetros separan a Europa de África en el punto más angosto del Estrecho de Gibraltar?",
     "respuestaCorrecta": 14,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "km"
+  },
+  {
+    "id": "geo_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos estados federativos conforman actualmente la República Federativa de Brasil (sin contar el Distrito Federal de Brasilia)?",
+    "respuestaCorrecta": 26,
+    "margenTolerancia": 15,
+    "unidad": "estados"
+  },
+  {
+    "id": "geo_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la población aproximada de Brasil según el Censo Nacional de 2022, expresada en millones de habitantes?",
+    "respuestaCorrecta": 203,
+    "margenTolerancia": 90,
+    "unidad": "millones"
   },
   {
     "id": "geo_om_normal_01",
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "geo_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la capital oficial de Sudáfrica donde tiene su sede el poder ejecutivo (mientras Ciudad del Cabo alberga el Parlamento)?",
+    "respuestaCorrecta": "Pretoria",
+    "opcionesIncorrectas": [
+      "Johannesburgo",
+      "Durban",
+      "Bloemfontein",
+      "Luanda",
+      "Windhoek",
+      "Gaborone",
+      "Maputo",
+      "Harare",
+      "Lusaka"
+    ]
+  },
+  {
+    "id": "geo_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué gran río de América del Norte, junto con su afluente el Misuri, forma la cuenca hidrográfica más extensa de Estados Unidos hasta desembocar en el golfo de México?",
+    "respuestaCorrecta": "Río Misisipi",
+    "opcionesIncorrectas": [
+      "Río Colorado",
+      "Río Bravo",
+      "Río San Lorenzo",
+      "Río Columbia",
+      "Río Yukón",
+      "Río Hudson",
+      "Río Ohio",
+      "Río Mackenzie",
+      "Río Arkansas"
+    ]
+  },
+  {
     "id": "geo_prox_normal_01",
     "tipo": "PROXIMIDAD",
     "categoria": "GEOGRAFIA",
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos países soberanos africanos son miembros de la Organización de las Naciones Unidas?",
     "respuestaCorrecta": 54,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "países"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la altura aproximada del Cerro Aconcagua en Mendoza, Argentina, en metros sobre el nivel del mar?",
     "respuestaCorrecta": 6961,
-    "margenTolerancia": 1500,
+    "margenTolerancia": 2250,
     "unidad": "metros"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la altura aproximada del Monte Kilimanjaro en Tanzania, en metros sobre el nivel del mar?",
     "respuestaCorrecta": 5895,
-    "margenTolerancia": 1500,
+    "margenTolerancia": 2250,
     "unidad": "metros"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la altura aproximada del Mont Blanc, la cumbre más alta de los Alpes, en metros sobre el nivel del mar?",
     "respuestaCorrecta": 4808,
-    "margenTolerancia": 1200,
+    "margenTolerancia": 1800,
     "unidad": "metros"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la longitud aproximada del río Yangtsé en China, en kilómetros?",
     "respuestaCorrecta": 6300,
-    "margenTolerancia": 1500,
+    "margenTolerancia": 2250,
     "unidad": "km"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la longitud aproximada de la frontera terrestre entre Estados Unidos y Canadá, la más extensa del mundo, en kilómetros?",
     "respuestaCorrecta": 8891,
-    "margenTolerancia": 2200,
+    "margenTolerancia": 3300,
     "unidad": "km"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la longitud aproximada del río Volga en Rusia, en kilómetros?",
     "respuestaCorrecta": 3531,
-    "margenTolerancia": 900,
+    "margenTolerancia": 1350,
     "unidad": "km"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Con cuántos países soberanos limita Brasil por tierra en América del Sur (incluyendo a Francia a través de la Guayana Francesa)?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "países"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Con cuántos países soberanos comparte frontera terrestre la República Popular China?",
     "respuestaCorrecta": 14,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "países"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos husos horarios oficiales abarca el territorio de Rusia de oeste a este?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "husos horarios"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la superficie aproximada de Groenlandia, en miles de kilómetros cuadrados?",
     "respuestaCorrecta": 2166,
-    "margenTolerancia": 600,
+    "margenTolerancia": 900,
     "unidad": "mil km²"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la superficie continental aproximada de la República Argentina, en miles de kilómetros cuadrados?",
     "respuestaCorrecta": 2780,
-    "margenTolerancia": 700,
+    "margenTolerancia": 1050,
     "unidad": "mil km²"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la superficie aproximada de Brasil, en miles de kilómetros cuadrados?",
     "respuestaCorrecta": 8516,
-    "margenTolerancia": 2000,
+    "margenTolerancia": 3000,
     "unidad": "mil km²"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la superficie aproximada del continente antártico, en millones de kilómetros cuadrados?",
     "respuestaCorrecta": 14,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "millones de km²"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la longitud aproximada del Canal de Suez en Egipto, en kilómetros?",
     "respuestaCorrecta": 193,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "km"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A qué altitud aproximada sobre el nivel del mar se encuentra el Lago Titicaca, en metros?",
     "respuestaCorrecta": 3812,
-    "margenTolerancia": 1000,
+    "margenTolerancia": 1500,
     "unidad": "metros"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la profundidad máxima aproximada del Lago Baikal en Siberia, en metros?",
     "respuestaCorrecta": 1642,
-    "margenTolerancia": 500,
+    "margenTolerancia": 750,
     "unidad": "metros"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la población aproximada de Japón en la década de 2020, en millones de habitantes?",
     "respuestaCorrecta": 124,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "millones"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la población aproximada de México en la década de 2020, en millones de habitantes?",
     "respuestaCorrecta": 130,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "millones"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la población aproximada del área metropolitana del Gran Tokio, en millones de habitantes?",
     "respuestaCorrecta": 37,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "millones"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos países soberanos de Oceanía son Estados miembros de la Organización de las Naciones Unidas?",
     "respuestaCorrecta": 14,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "países"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la longitud aproximada de la Gran Barrera de Coral frente a Australia, en kilómetros?",
     "respuestaCorrecta": 2300,
-    "margenTolerancia": 700,
+    "margenTolerancia": 1050,
     "unidad": "km"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos metros de caída tiene aproximadamente el salto principal de las Cataratas Victoria en África?",
     "respuestaCorrecta": 108,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "metros"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año ocurrió la catastrófica erupción del volcán Krakatoa en Indonesia?",
     "respuestaCorrecta": 1883,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año alcanzaron por primera vez la cumbre del Monte Everest Edmund Hillary y Tenzing Norgay?",
     "respuestaCorrecta": 1953,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año alcanzó por primera vez el Polo Sur geográfico la expedición noruega de Roald Amundsen?",
     "respuestaCorrecta": 1911,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la superficie aproximada del Mar Mediterráneo, en miles de kilómetros cuadrados?",
     "respuestaCorrecta": 2500,
-    "margenTolerancia": 700,
+    "margenTolerancia": 1050,
     "unidad": "mil km²"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la altura aproximada del pico Denali, la montaña más alta de América del Norte, en metros sobre el nivel del mar?",
     "respuestaCorrecta": 6190,
-    "margenTolerancia": 1500,
+    "margenTolerancia": 2250,
     "unidad": "metros"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la longitud aproximada del río Rin en Europa occidental, en kilómetros?",
     "respuestaCorrecta": 1233,
-    "margenTolerancia": 350,
+    "margenTolerancia": 525,
     "unidad": "km"
   },
   {
@@ -1736,7 +1832,27 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A cuántos metros por debajo del nivel del mar se encuentra aproximadamente la superficie del Mar Muerto?",
     "respuestaCorrecta": 430,
-    "margenTolerancia": 130,
+    "margenTolerancia": 195,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la longitud aproximada del río Danubio, el segundo río más largo de Europa, en kilómetros?",
+    "respuestaCorrecta": 2850,
+    "margenTolerancia": 1050,
+    "unidad": "km"
+  },
+  {
+    "id": "geo_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la altura aproximada del Monte Elbrús en el Cáucaso, considerada la cumbre más alta de Europa, en metros sobre el nivel del mar?",
+    "respuestaCorrecta": 5642,
+    "margenTolerancia": 2100,
     "unidad": "metros"
   },
   {
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "geo_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la capital de Burkina Faso, país sin litoral ubicado en África Occidental?",
+    "respuestaCorrecta": "Uagadugú",
+    "opcionesIncorrectas": [
+      "Bamako",
+      "Niamey",
+      "Yamusukro",
+      "Lomé",
+      "Porto Novo",
+      "Acra",
+      "Conakri",
+      "Banjul",
+      "Nuakchot"
+    ]
+  },
+  {
+    "id": "geo_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué estrecho marítimo separa la isla principal de Australia del estado insular de Tasmania?",
+    "respuestaCorrecta": "Estrecho de Bass",
+    "opcionesIncorrectas": [
+      "Estrecho de Torres",
+      "Estrecho de Cook",
+      "Estrecho de Sunda",
+      "Estrecho de Malaca",
+      "Estrecho de Ormuz",
+      "Estrecho de Bering",
+      "Estrecho de Lombok",
+      "Estrecho de Foveaux",
+      "Estrecho de Macasar"
+    ]
+  },
+  {
     "id": "prox_dificil_geo_01",
     "tipo": "PROXIMIDAD",
     "categoria": "GEOGRAFIA",
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la altura aproximada del Monte Everest sobre el nivel del mar, en metros?",
     "respuestaCorrecta": 8849,
-    "margenTolerancia": 2000,
+    "margenTolerancia": 3000,
     "unidad": "metros"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la altura aproximada del K2, la segunda montaña más alta del planeta, en metros sobre el nivel del mar?",
     "respuestaCorrecta": 8611,
-    "margenTolerancia": 1800,
+    "margenTolerancia": 2700,
     "unidad": "metros"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Estados miembros integran actualmente la Organización de las Naciones Unidas (ONU)?",
     "respuestaCorrecta": 193,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "Estados"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos husos horarios abarca en total Francia al incluir todos sus departamentos y territorios de ultramar (récord mundial)?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "husos horarios"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la longitud aproximada de norte a sur del territorio continental de Chile, en kilómetros?",
     "respuestaCorrecta": 4300,
-    "margenTolerancia": 1000,
+    "margenTolerancia": 1500,
     "unidad": "km"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la altura aproximada del volcán Chimborazo en Ecuador, en metros sobre el nivel del mar?",
     "respuestaCorrecta": 6263,
-    "margenTolerancia": 1400,
+    "margenTolerancia": 2100,
     "unidad": "metros"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos grados Celsius bajo cero se registraron aproximadamente en el récord de temperatura mínima medida en superficie (Estación Vostok, Antártida, 1983)?",
     "respuestaCorrecta": 89,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "°C bajo cero"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la profundidad máxima aproximada de la Fosa de Puerto Rico en el océano Atlántico, en metros?",
     "respuestaCorrecta": 8376,
-    "margenTolerancia": 2000,
+    "margenTolerancia": 3000,
     "unidad": "metros"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la profundidad máxima aproximada del Lago Tanganica, el segundo lago más profundo del mundo, en metros?",
     "respuestaCorrecta": 1470,
-    "margenTolerancia": 400,
+    "margenTolerancia": 600,
     "unidad": "metros"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la superficie aproximada del Mar Caspio, en miles de kilómetros cuadrados?",
     "respuestaCorrecta": 371,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "mil km²"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la superficie aproximada del Lago Superior en Norteamérica, el mayor lago de agua dulce por área, en miles de kilómetros cuadrados?",
     "respuestaCorrecta": 82,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "mil km²"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la longitud aproximada de la frontera terrestre entre Argentina y Chile, la tercera más larga del mundo, en kilómetros?",
     "respuestaCorrecta": 5308,
-    "margenTolerancia": 1300,
+    "margenTolerancia": 1950,
     "unidad": "km"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la longitud aproximada de la frontera terrestre entre Rusia y Kazajistán, la frontera continua más larga del planeta, en kilómetros?",
     "respuestaCorrecta": 7644,
-    "margenTolerancia": 1800,
+    "margenTolerancia": 2700,
     "unidad": "km"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la longitud aproximada del río Congo en África Central, en kilómetros?",
     "respuestaCorrecta": 4700,
-    "margenTolerancia": 1100,
+    "margenTolerancia": 1650,
     "unidad": "km"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la longitud aproximada del río Mekong en el sudeste asiático, en kilómetros?",
     "respuestaCorrecta": 4350,
-    "margenTolerancia": 1000,
+    "margenTolerancia": 1500,
     "unidad": "km"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la longitud aproximada del río Níger en África occidental, en kilómetros?",
     "respuestaCorrecta": 4180,
-    "margenTolerancia": 1000,
+    "margenTolerancia": 1500,
     "unidad": "km"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la superficie aproximada de la isla de Borneo, en miles de kilómetros cuadrados?",
     "respuestaCorrecta": 743,
-    "margenTolerancia": 200,
+    "margenTolerancia": 300,
     "unidad": "mil km²"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la superficie aproximada de la isla de Madagascar, en miles de kilómetros cuadrados?",
     "respuestaCorrecta": 587,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "mil km²"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la superficie aproximada de la Meseta del Tíbet, en miles de kilómetros cuadrados?",
     "respuestaCorrecta": 2500,
-    "margenTolerancia": 700,
+    "margenTolerancia": 1050,
     "unidad": "mil km²"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A qué altitud aproximada sobre el nivel del mar se ubica el centro de la ciudad de La Paz, sede de gobierno de Bolivia, en metros?",
     "respuestaCorrecta": 3640,
-    "margenTolerancia": 900,
+    "margenTolerancia": 1350,
     "unidad": "metros"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos países soberanos miembros de la ONU carecen por completo de salida al océano (Estados sin litoral)?",
     "respuestaCorrecta": 44,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "países"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la extensión aproximada del litoral marítimo de Canadá, el más largo del mundo, expresada en miles de kilómetros?",
     "respuestaCorrecta": 202,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "mil km"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se firmó el Tratado Antártico, que consagró a la Antártida a la paz y la investigación científica?",
     "respuestaCorrecta": 1959,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas islas aproximadas conforman el archipiélago de Indonesia, expresadas en miles de islas?",
     "respuestaCorrecta": 17,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "mil islas"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la superficie aproximada de la Ciudad del Vaticano, el Estado más pequeño del mundo, expresada en hectáreas?",
     "respuestaCorrecta": 44,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "hectáreas"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la longitud aproximada del Estrecho de Magallanes de extremo a extremo, en kilómetros?",
     "respuestaCorrecta": 570,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "km"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la superficie aproximada de Australia, el sexto país más grande del mundo, en miles de kilómetros cuadrados?",
     "respuestaCorrecta": 7692,
-    "margenTolerancia": 1800,
+    "margenTolerancia": 2700,
     "unidad": "mil km²"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la altura total aproximada del volcán Mauna Kea en Hawái medido desde su base en el fondo del océano Pacífico hasta su cumbre, en metros?",
     "respuestaCorrecta": 10210,
-    "margenTolerancia": 2500,
+    "margenTolerancia": 3750,
     "unidad": "metros"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se independizó Sudán del Sur, convirtiéndose en el país soberano más joven reconocido por la ONU?",
     "respuestaCorrecta": 2011,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos cantones conforman actualmente la Confederación Suiza?",
     "respuestaCorrecta": 26,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "cantones"
+  },
+  {
+    "id": "geo_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la altura aproximada del volcán Ojos del Salado, en la frontera entre Argentina y Chile, en metros sobre el nivel del mar?",
+    "respuestaCorrecta": 6893,
+    "margenTolerancia": 2400,
+    "unidad": "metros"
+  },
+  {
+    "id": "geo_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "GEOGRAFIA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas prefecturas administrativas conforman actualmente el territorio de Japón?",
+    "respuestaCorrecta": 47,
+    "margenTolerancia": 18,
+    "unidad": "prefecturas"
   }
 ]

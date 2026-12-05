@@ -11,7 +11,7 @@ class CalculadoraCombate {
         const val = estados[clave];
         return typeof val === "number" ? val : 0;
     }
-    static calcularCostoCarta(costoBase, reduccionPorHpPerdido, hpPerdidoCombate = 0, encantamiento, gratisEsteTurno = false, reduccionPorDescarteTurno, cartasDescartadasTurno = 0, gratisHastaJugar = false, esCostoX = false) {
+    static calcularCostoCarta(costoBase, reduccionPorHpPerdido, hpPerdidoCombate = 0, encantamiento, gratisEsteTurno = false, reduccionPorDescarteTurno, cartasDescartadasTurno = 0, gratisHastaJugar = false, esCostoX = false, reduccionCostoCombate = 0) {
         if (esCostoX)
             return 0;
         if (encantamiento === "GRATIS" || gratisEsteTurno || gratisHastaJugar)
@@ -20,8 +20,16 @@ class CalculadoraCombate {
         if (reduccionPorHpPerdido) {
             costo -= Math.max(0, hpPerdidoCombate);
         }
-        if (reduccionPorDescarteTurno) {
-            costo -= Math.max(0, cartasDescartadasTurno);
+        const descuentoPorDescarte = typeof reduccionPorDescarteTurno === "number"
+            ? Math.max(0, reduccionPorDescarteTurno)
+            : reduccionPorDescarteTurno
+                ? 1
+                : 0;
+        if (descuentoPorDescarte > 0) {
+            costo -= Math.max(0, cartasDescartadasTurno) * descuentoPorDescarte;
+        }
+        if (reduccionCostoCombate > 0) {
+            costo -= Math.max(0, reduccionCostoCombate);
         }
         return Math.max(0, costo);
     }
@@ -90,9 +98,27 @@ class CalculadoraCombate {
         return Math.max(0, monto);
     }
     static formatearDescripcionCarta(descripcionBase, efectos, estadosLanzador, estadosObjetivoApuntado, contextoExtra) {
-        const efectoDanio = efectos.find((e) => e.tipo === "DANIO");
-        const efectoBloqueo = efectos.find((e) => e.tipo === "BLOQUEO");
-        const efectoRobarBloqueo = efectos.find((e) => e.tipo === "ROBAR_Y_SI_ES_TIPO");
+        const buscarEfecto = (lista, tipo) => {
+            for (const ef of lista) {
+                if (ef.tipo === tipo) {
+                    return ef;
+                }
+                if (ef.tipo === "CONDICIONAL") {
+                    const enSi = buscarEfecto(ef.efectosSiCumple, tipo);
+                    if (enSi)
+                        return enSi;
+                    if (ef.efectosSiNoCumple) {
+                        const enNo = buscarEfecto(ef.efectosSiNoCumple, tipo);
+                        if (enNo)
+                            return enNo;
+                    }
+                }
+            }
+            return undefined;
+        };
+        const efectoDanio = buscarEfecto(efectos, "DANIO");
+        const efectoBloqueo = buscarEfecto(efectos, "BLOQUEO");
+        const efectoRobarBloqueo = buscarEfecto(efectos, "ROBAR_Y_SI_ES_TIPO");
         let estadoDanio = "NORMAL";
         let estadoBloqueo = "NORMAL";
         let texto = descripcionBase;
@@ -106,8 +132,10 @@ class CalculadoraCombate {
             if (efectoDanio.danioExtraPorAtaqueEnMano && contextoExtra?.ataquesEnMano !== undefined) {
                 base += contextoExtra.ataquesEnMano * efectoDanio.danioExtraPorAtaqueEnMano;
             }
-            if (efectoDanio.esDaga) {
-                base += this.leerEstado(estadosLanzador, "PRECISION_DAGAS");
+            if (efectoDanio.esDaga || contextoExtra?.esCartaDaga) {
+                base +=
+                    this.leerEstado(estadosLanzador, "PRECISION_DAGAS") +
+                        this.leerEstado(estadosLanzador, "DAGA_FILOSA");
             }
             const multFuerza = efectoDanio.multiplicadorFuerza ?? 1;
             const calculado = efectoDanio.fuente === "RELIQUIA"

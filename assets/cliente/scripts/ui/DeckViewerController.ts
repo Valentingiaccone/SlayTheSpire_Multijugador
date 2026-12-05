@@ -17,6 +17,7 @@ import {
     obtenerCartaMejorada,
     obtenerDataCarta,
     obtenerEncantamientoCarta,
+    obtenerReduccionCostoCombateCarta,
     obtenerReduccionDanioCombateCarta,
     puedeEncantarseCarta,
     puedeMejorarseCarta
@@ -258,7 +259,8 @@ export class DeckViewerController extends Component {
                                 cData.reduccionCostoPorDescarteTurno,
                                 miJugador.cartasDescartadasTurno || 0,
                                 esCartaGratisHastaJugar(cartaId),
-                                Boolean(cData.esCostoX)
+                                Boolean(cData.esCostoX),
+                                obtenerReduccionCostoCombateCarta(cartaId)
                             );
                             if (costo > 0) {
                                 this.entradasMostradas.push({ indiceRealEnMazo: indiceReal, cartaId });
@@ -431,6 +433,7 @@ export class DeckViewerController extends Component {
                 const gratis = esCartaGratisEsteTurno(entrada.cartaId);
                 const gratisHastaJugar = esCartaGratisHastaJugar(entrada.cartaId);
                 const redDanio = obtenerReduccionDanioCombateCarta(entrada.cartaId);
+                const redCosto = obtenerReduccionCostoCombateCarta(entrada.cartaId);
                 cardView?.setOcultoPorVfx(false);
                 cardView?.configurar(
                     -1,
@@ -446,7 +449,9 @@ export class DeckViewerController extends Component {
                         hpPerdidoCombate: miJugador.hpPerdidoCombate || 0,
                         cartasDescartadasTurno: miJugador.cartasDescartadasTurno || 0,
                         ataquesJugadosTurno: miJugador.ataquesJugadosTurno || 0,
-                        reduccionDanioCombate: redDanio
+                        reduccionDanioCombate: redDanio,
+                        reduccionCostoCombate: redCosto,
+                        esCartaDaga: Boolean(data.esDaga)
                     },
                     enc,
                     gratis,
@@ -627,6 +632,8 @@ export class DeckViewerController extends Component {
                 ? "retener para el próximo turno"
                 : tipoAccion === "COPIAR_PROXIMO_TURNO"
                 ? "copiar para el próximo turno"
+                : tipoAccion === "COPIAR_A_PILA_ROBO"
+                ? "mezclar copias en tu pila de robo"
                 : "descartar";
 
         this.panelPrevisualizacion.active = true;

@@ -28,7 +28,8 @@ class CombatEngine {
         bus.suscribir("AL_JUGAR_CARTA", ({ state, cola, jugador, carta, objetivoId }) => {
             RelicEngine_1.RelicEngine.dispararParaJugador("AL_JUGAR_CARTA", state, jugador, { cartaJugada: carta, objetivoId }, cola);
             if (jugador.hp > 0 && state.faseActual === "COMBAT") {
-                const danioAlJugar = jugador.estados.get("ATACAR_AL_JUGAR") || 0;
+                const danioAlJugar = (jugador.estados.get("ATACAR_AL_JUGAR") || 0) +
+                    (jugador.estados.get("ATACAR_AL_JUGAR_TEMPORAL") || 0);
                 if (danioAlJugar > 0) {
                     state.enemigos.forEach((enemigo) => {
                         if (enemigo.hp > 0) {
@@ -36,7 +37,8 @@ class CombatEngine {
                         }
                     });
                 }
-                const escudoAlJugar = jugador.estados.get("ESCUDO_AL_JUGAR") || 0;
+                const escudoAlJugar = (jugador.estados.get("ESCUDO_AL_JUGAR") || 0) +
+                    (jugador.estados.get("BLOQUEO_REGENERATIVO") || 0);
                 if (escudoAlJugar > 0) {
                     cola.encolarAlFinal(new CombatActions_1.AccionGanarBloqueo(jugador, escudoAlJugar));
                 }
@@ -284,6 +286,11 @@ class CombatEngine {
                 const aliado = state.jugadores.get(objetivoId);
                 return aliado && aliado.hp > 0 ? [aliado] : [];
             }
+            case "OBJETIVO_ALIADO": {
+                const targetId = objetivoId || lanzador.sessionId;
+                const aliado = state.jugadores.get(targetId);
+                return aliado && aliado.hp > 0 ? [aliado] : [];
+            }
             case "TODOS_ALIADOS": {
                 const vivos = [];
                 state.jugadores.forEach((j) => {
@@ -342,7 +349,7 @@ class CombatEngine {
                                         oroPorGolpeAlHp: efecto.oroPorGolpeAlHp,
                                         oroSiMata: efecto.oroSiMata,
                                         multiplicadorFuerza: efecto.multiplicadorFuerza,
-                                        esDaga: efecto.esDaga
+                                        esDaga: Boolean(efecto.esDaga || contextoJuego?.esCartaDaga)
                                     }));
                                 }
                             }
@@ -511,6 +518,36 @@ class CombatEngine {
                             }
                             this.sincronizarArraySchema(lanzador.mano, manoTemp);
                             this.actualizarContadoresMazo(lanzador);
+                        }
+                    });
+                    break;
+                }
+                case "LLENAR_MANO_CON_CARTA": {
+                    cola.encolarAlFinal({
+                        ejecutar: (st, q) => {
+                            const tipoObj = efecto.objetivo || "PROPIO";
+                            const objetivos = this.resolverObjetivos(st, lanzador, tipoObj, objetivoId, atacanteContexto);
+                            const limite = Math.min(GameTypes_1.CONFIG_COMBATE_TRIVIA.MANO_MAXIMA, Math.max(0, efecto.limiteMano ?? GameTypes_1.CONFIG_COMBATE_TRIVIA.MANO_MAXIMA));
+                            for (const obj of objetivos) {
+                                if (!(obj instanceof SpireState_1.PlayerState) || obj.hp <= 0)
+                                    continue;
+                                const manoTemp = [...obj.mano];
+                                let agregadas = 0;
+                                while (manoTemp.length < limite) {
+                                    manoTemp.push(efecto.cartaId);
+                                    agregadas++;
+                                }
+                                if (agregadas > 0) {
+                                    this.sincronizarArraySchema(obj.mano, manoTemp);
+                                    this.actualizarContadoresMazo(obj);
+                                    q.emitirVisual({
+                                        tipo: "CARTA_AGREGADA_MANO",
+                                        jugadorId: obj.sessionId,
+                                        cartaId: efecto.cartaId,
+                                        cantidad: agregadas
+                                    });
+                                }
+                            }
                         }
                     });
                     break;
@@ -808,7 +845,7 @@ class CombatEngine {
                                 const cData = (0, Cartas_1.obtenerDataCarta)(manoTemp[i]);
                                 if (!cData || cData.injugable)
                                     continue;
-                                const costoActual = CalculadoraCombate_1.CalculadoraCombate.calcularCostoCarta(cData.costo, cData.reduccionCostoPorHpPerdido, lanzador.hpPerdidoCombate, (0, Cartas_1.obtenerEncantamientoCarta)(manoTemp[i]), (0, Cartas_1.esCartaGratisEsteTurno)(manoTemp[i]), cData.reduccionCostoPorDescarteTurno, lanzador.cartasDescartadasTurno, (0, Cartas_1.esCartaGratisHastaJugar)(manoTemp[i]), Boolean(cData.esCostoX));
+                                const costoActual = CalculadoraCombate_1.CalculadoraCombate.calcularCostoCarta(cData.costo, cData.reduccionCostoPorHpPerdido, lanzador.hpPerdidoCombate, (0, Cartas_1.obtenerEncantamientoCarta)(manoTemp[i]), (0, Cartas_1.esCartaGratisEsteTurno)(manoTemp[i]), cData.reduccionCostoPorDescarteTurno, lanzador.cartasDescartadasTurno, (0, Cartas_1.esCartaGratisHastaJugar)(manoTemp[i]), Boolean(cData.esCostoX), (0, Cartas_1.obtenerReduccionCostoCombateCarta)(manoTemp[i]));
                                 if (costoActual > 0)
                                     elegibles.push(i);
                             }
@@ -1058,7 +1095,23 @@ class CombatEngine {
             jugador.mano.length - 1 < cartaData.minimoOtrasCartasEnMano) {
             return false;
         }
-        const costoRealEnergia = CalculadoraCombate_1.CalculadoraCombate.calcularCostoCarta(cartaData.costo, cartaData.reduccionCostoPorHpPerdido, jugador.hpPerdidoCombate, (0, Cartas_1.obtenerEncantamientoCarta)(cartaId), (0, Cartas_1.esCartaGratisEsteTurno)(cartaId), cartaData.reduccionCostoPorDescarteTurno, jugador.cartasDescartadasTurno, (0, Cartas_1.esCartaGratisHastaJugar)(cartaId), Boolean(cartaData.esCostoX));
+        if (cartaData.requiereEnemigoHpMaximo !== undefined ||
+            cartaData.requiereEnemigoHpPorcentajeMaximo !== undefined) {
+            const enemigoActivo = this.obtenerEnemigoActivo(state);
+            if (!enemigoActivo)
+                return false;
+            if (cartaData.requiereEnemigoHpMaximo !== undefined &&
+                enemigoActivo.hp > cartaData.requiereEnemigoHpMaximo) {
+                return false;
+            }
+            if (cartaData.requiereEnemigoHpPorcentajeMaximo !== undefined &&
+                (enemigoActivo.hpMax <= 0 ||
+                    enemigoActivo.hp * 100 >
+                        enemigoActivo.hpMax * cartaData.requiereEnemigoHpPorcentajeMaximo)) {
+                return false;
+            }
+        }
+        const costoRealEnergia = CalculadoraCombate_1.CalculadoraCombate.calcularCostoCarta(cartaData.costo, cartaData.reduccionCostoPorHpPerdido, jugador.hpPerdidoCombate, (0, Cartas_1.obtenerEncantamientoCarta)(cartaId), (0, Cartas_1.esCartaGratisEsteTurno)(cartaId), cartaData.reduccionCostoPorDescarteTurno, jugador.cartasDescartadasTurno, (0, Cartas_1.esCartaGratisHastaJugar)(cartaId), Boolean(cartaData.esCostoX), (0, Cartas_1.obtenerReduccionCostoCombateCarta)(cartaId));
         if (!cartaData.esCostoX && jugador.energia < costoRealEnergia)
             return false;
         if (cartaData.costoOro && jugador.oro < cartaData.costoOro)
@@ -1078,6 +1131,13 @@ class CombatEngine {
             const aliado = state.jugadores.get(objetivoFinalId);
             if (!aliado || aliado.hp <= 0)
                 return false;
+        }
+        else if (cartaData.objetivoSeleccion === "OBJETIVO_ALIADO") {
+            const targetId = objetivoFinalId || jugador.sessionId;
+            const aliado = state.jugadores.get(targetId);
+            if (!aliado || aliado.hp <= 0)
+                return false;
+            objetivoFinalId = aliado.sessionId;
         }
         const energiaGastadaX = cartaData.esCostoX ? Math.max(0, jugador.energia) : 0;
         if (cartaData.esCostoX) {
@@ -1112,7 +1172,12 @@ class CombatEngine {
             destinoCarta
         });
         const reduccionDanioCombate = (0, Cartas_1.obtenerReduccionDanioCombateCarta)(cartaId);
-        const contextoJuego = { energiaGastadaX, ataquesPreviosTurno, reduccionDanioCombate };
+        const contextoJuego = {
+            energiaGastadaX,
+            ataquesPreviosTurno,
+            reduccionDanioCombate,
+            esCartaDaga: Boolean(cartaData.esDaga)
+        };
         let duplicarEfectos = false;
         if (cartaData.tipo === "HABILIDAD") {
             const cargasDoble = jugador.estados.get("DOBLE_HABILIDAD_TURNO") || 0;
@@ -1237,7 +1302,7 @@ class CombatEngine {
                 const cData = (0, Cartas_1.obtenerDataCarta)(rawId);
                 if (!cData || cData.injugable)
                     continue;
-                const costoActual = CalculadoraCombate_1.CalculadoraCombate.calcularCostoCarta(cData.costo, cData.reduccionCostoPorHpPerdido, jugador.hpPerdidoCombate, (0, Cartas_1.obtenerEncantamientoCarta)(rawId), (0, Cartas_1.esCartaGratisEsteTurno)(rawId), cData.reduccionCostoPorDescarteTurno, jugador.cartasDescartadasTurno, (0, Cartas_1.esCartaGratisHastaJugar)(rawId), Boolean(cData.esCostoX));
+                const costoActual = CalculadoraCombate_1.CalculadoraCombate.calcularCostoCarta(cData.costo, cData.reduccionCostoPorHpPerdido, jugador.hpPerdidoCombate, (0, Cartas_1.obtenerEncantamientoCarta)(rawId), (0, Cartas_1.esCartaGratisEsteTurno)(rawId), cData.reduccionCostoPorDescarteTurno, jugador.cartasDescartadasTurno, (0, Cartas_1.esCartaGratisHastaJugar)(rawId), Boolean(cData.esCostoX), (0, Cartas_1.obtenerReduccionCostoCombateCarta)(rawId));
                 if (costoActual > 0)
                     res.push(i);
             }
@@ -1271,6 +1336,10 @@ class CombatEngine {
             case "COPIAR_PROXIMO_TURNO": {
                 const copias = Math.max(1, paramNumero || 3);
                 return `🌙 Elegí ${sufijo} para recibir ${copias} copias el próximo turno`;
+            }
+            case "COPIAR_A_PILA_ROBO": {
+                const copias = Math.max(1, paramNumero || 3);
+                return `🌙 Elegí ${sufijo} para mezclar ${copias} copias en tu pila de robo`;
             }
         }
     }
@@ -1393,6 +1462,16 @@ class CombatEngine {
                 cola.encolarAlFinal(new CombatActions_1.AccionAplicarEstado(jugador, "PESADILLA", copias));
             }
         }
+        else if (accion === "COPIAR_A_PILA_ROBO") {
+            const copias = Math.max(1, paramNumero || 3);
+            for (const idx of ordenAsc) {
+                const elegida = manoTemp[idx];
+                if (!elegida)
+                    continue;
+                const copiaExacta = (0, Cartas_1.limpiarTodosMarcadoresTemporalesCarta)(elegida);
+                cola.encolarAlFinal(new CombatActions_1.AccionAgregarCartaAPilaRobo(jugador, copiaExacta, copias));
+            }
+        }
         if (efectosAlCompletar.length > 0) {
             this.encolarEfectos(state, cola, jugador, efectosAlCompletar, undefined, undefined, "EFECTO_DIRECTO");
         }
@@ -1434,6 +1513,27 @@ class CombatEngine {
     static robarCartas(jugador, cantidad) {
         const accion = new CombatActions_1.AccionRobarCartas(jugador, cantidad, (arr) => this.mezclarArray(arr), (j) => this.actualizarContadoresMazo(j));
         accion.ejecutar(undefined, this.colaActiva);
+    }
+    /**
+     * Al iniciar FASE_CARTAS (desde Turno 2, antes de robar), reduce el coste por el resto del combate (~C)
+     * de las cartas que permanecieron en mano y tengan reduccionCostoPorTurnoEnMano.
+     */
+    static procesarDescuentoCostoEnManoInicioTurno(jugador) {
+        if (jugador.hp <= 0 || jugador.mano.length === 0)
+            return;
+        const manoTemp = [...jugador.mano];
+        let huboCambios = false;
+        for (let i = 0; i < manoTemp.length; i++) {
+            const rawId = manoTemp[i];
+            const data = (0, Cartas_1.obtenerDataCarta)(rawId);
+            if (data?.reduccionCostoPorTurnoEnMano && data.reduccionCostoPorTurnoEnMano > 0) {
+                manoTemp[i] = (0, Cartas_1.incrementarReduccionCostoCarta)(rawId, data.reduccionCostoPorTurnoEnMano);
+                huboCambios = true;
+            }
+        }
+        if (huboCambios) {
+            this.sincronizarArraySchema(jugador.mano, manoTemp);
+        }
     }
     static descartarMano(jugador, state, indicesRetener) {
         this.limpiarSeleccionesManoPendientes(jugador);
@@ -1579,6 +1679,18 @@ class CombatEngine {
             }));
             this.procesarColaPendiente(state);
         }
+        // Estado BUEN_GOLPE: si el jugador logró >= 75% de precisión en proximidad, añade X Dagas a su mano (rebalse a descarte)
+        if (state.faseActual === "COMBAT") {
+            for (const { jugador, porcentaje } of resultados) {
+                if (state.faseActual !== "COMBAT" || jugador.hp <= 0)
+                    continue;
+                const buenGolpe = jugador.estados.get("BUEN_GOLPE") || 0;
+                if (buenGolpe > 0 && porcentaje >= 75) {
+                    this.colaActiva.encolarAlFinal(new CombatActions_1.AccionAgregarCartaAManoODescarte(jugador, "daga", buenGolpe));
+                }
+            }
+            this.procesarColaPendiente(state);
+        }
         // Castigo de PRECISION del enemigo si sigue vivo tras los ataques de proximidad
         if (enemigo.hp > 0 && state.faseActual === "COMBAT") {
             const umbralPrecision = enemigo.estados.get("PRECISION") || 0;
@@ -1607,8 +1719,10 @@ class CombatEngine {
         this.verificarVictoriaCombate(state);
     }
     /**
-     * Ejecuta los efectos de cierre de FASE_CARTAS (maldiciones/cartas con efectosFinTurnoEnMano,
-     * como Quemadura, Decaimiento y Duda) antes de pasar a PREGUNTA_PROXIMIDAD.
+     * Ejecuta los efectos de cierre de FASE_CARTAS antes de pasar a PREGUNTA_PROXIMIDAD:
+     * - BLINDAJE en jugadores: otorga bloqueo igual a su valor y reduce Blindaje en 1 (protege de Quemadura)
+     * - Limpia ATACAR_AL_JUGAR_TEMPORAL
+     * - Dispara efectosFinTurnoEnMano (Quemadura, Decaimiento, Duda)
      */
     static procesarFinFaseCartas(state) {
         if (state.faseActual !== "COMBAT")
@@ -1617,6 +1731,20 @@ class CombatEngine {
             if (jugador.hp <= 0 || state.faseActual !== "COMBAT")
                 return;
             this.limpiarSeleccionesManoPendientes(jugador);
+            const blindaje = jugador.estados.get("BLINDAJE") || 0;
+            if (blindaje > 0) {
+                this.colaActiva.encolarAlFinal(new CombatActions_1.AccionGanarBloqueo(jugador, blindaje));
+                if (blindaje > 1) {
+                    jugador.estados.set("BLINDAJE", blindaje - 1);
+                }
+                else {
+                    jugador.estados.delete("BLINDAJE");
+                }
+                this.procesarColaPendiente(state);
+            }
+            if (jugador.estados.has("ATACAR_AL_JUGAR_TEMPORAL")) {
+                jugador.estados.delete("ATACAR_AL_JUGAR_TEMPORAL");
+            }
             for (let i = 0; i < jugador.mano.length; i++) {
                 const cartaId = jugador.mano[i];
                 const data = (0, Cartas_1.obtenerDataCarta)(cartaId);
@@ -1785,11 +1913,13 @@ class CombatEngine {
                     this.colaActiva.encolarAlFinal(new CombatActions_1.AccionModificarOro(entidad, oroGanado));
                 }
             }
-            const dagasInicio = entidad.estados.get("AGREGAR_DAGA") || 0;
+            const dagasInicio = (entidad.estados.get("AGREGAR_DAGA") || 0) +
+                (entidad.estados.get("INVOCACION_DE_DAGA") || 0);
             if (dagasInicio > 0) {
                 this.colaActiva.encolarAlFinal(new CombatActions_1.AccionAgregarCartaAManoODescarte(entidad, "daga", dagasInicio));
             }
-            const venenoTodos = entidad.estados.get("ENVENENAR_A_TODOS") || 0;
+            const venenoTodos = (entidad.estados.get("ENVENENAR_A_TODOS") || 0) +
+                (entidad.estados.get("VENENO_INICIAL") || 0);
             if (venenoTodos > 0) {
                 state.enemigos.forEach((enemigo) => {
                     if (enemigo.hp > 0) {

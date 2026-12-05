@@ -1,4 +1,16 @@
-import { _decorator, Component, Node, Label, Button, Sprite, instantiate, Color } from "cc";
+import {
+    _decorator,
+    Component,
+    Node,
+    Label,
+    Button,
+    Sprite,
+    instantiate,
+    Color,
+    Layout,
+    UITransform,
+    Vec3
+} from "cc";
 import { NetworkManager, NetworkEvents, EVENTO_ESTADO_ACTUALIZADO } from "../network/NetworkManager";
 import { CATALOGO_RELIQUIAS } from "../../compartido/Reliquias";
 import {
@@ -112,6 +124,9 @@ export class ChestController extends Component {
         const miId = NetworkManager.instance?.room?.sessionId;
         const miJugador = miId ? state.jugadores.get(miId) : undefined;
 
+        const usarGrilla = listaIds.length > 4;
+        const escalaItem = usarGrilla ? 0.82 : 1;
+
         this.nodosItems.forEach((nodo, i) => {
             if (i >= listaIds.length) {
                 nodo.active = false;
@@ -129,6 +144,7 @@ export class ChestController extends Component {
             }
 
             nodo.active = true;
+            nodo.setScale(new Vec3(escalaItem, escalaItem, 1));
             const votantes = votantesPorReliquia.get(reliquiaId) || [];
             const laVoteYo = miJugador?.reliquiaCofreVotadaId === reliquiaId;
 
@@ -152,6 +168,29 @@ export class ChestController extends Component {
                 void SpriteManager.aplicarSprite(sprite, "reliquias", data.icono, "generico");
             }
         });
+
+        const layout = this.contenedorReliquias.getComponent(Layout);
+        if (layout) {
+            if (usarGrilla) {
+                layout.type = Layout.Type.GRID;
+                layout.startAxis = Layout.AxisDirection.HORIZONTAL;
+                layout.constraint = Layout.Constraint.FIXED_COL;
+                layout.constraintNum = 3;
+                layout.spacingX = 24;
+                layout.spacingY = 20;
+                layout.affectedByScale = true;
+                const uiTrans = this.contenedorReliquias.getComponent(UITransform);
+                if (uiTrans && uiTrans.width < 660) {
+                    uiTrans.setContentSize(660, uiTrans.height);
+                }
+            } else {
+                layout.type = Layout.Type.HORIZONTAL;
+                layout.spacingX = 35;
+                layout.spacingY = 0;
+                layout.affectedByScale = false;
+            }
+            layout.updateLayout(true);
+        }
     }
 
     public onClickAbrirCofre() {

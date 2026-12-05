@@ -569,7 +569,44 @@
       "Karim Benzema"
     ]
   },
-
+  {
+    "id": "fut_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FUTBOL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué estadio emblemático de Buenos Aires juega sus partidos como local el Club Atlético River Plate y habitualmente la selección argentina?",
+    "respuestaCorrecta": "Estadio Monumental",
+    "opcionesIncorrectas": [
+      "La Bombonera",
+      "Estadio Cilindro de Avellaneda",
+      "Estadio Libertadores de América",
+      "Estadio Nuevo Gasómetro",
+      "Estadio José Amalfitani",
+      "Estadio Tomás Adolfo Ducó",
+      "Estadio Mario Alberto Kempes",
+      "Estadio Maracaná",
+      "Estadio Centenario"
+    ]
+  },
+  {
+    "id": "fut_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FUTBOL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué delantero francés ganó el Mundial de Rusia 2018 con 19 años y marcó un triplete en la final del Mundial de Qatar 2022 frente a Argentina?",
+    "respuestaCorrecta": "Kylian Mbappé",
+    "opcionesIncorrectas": [
+      "Antoine Griezmann",
+      "Olivier Giroud",
+      "Ousmane Dembélé",
+      "Karim Benzema",
+      "Paul Pogba",
+      "N'Golo Kanté",
+      "Thierry Henry",
+      "Randal Kolo Muani",
+      "Kingsley Coman"
+    ]
+  },
   {
     "id": "prox_facil_futbol_01",
     "tipo": "PROXIMIDAD",
@@ -577,7 +614,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos minutos dura un partido reglamentario de fútbol sin contar tiempo añadido ni prórroga?",
     "respuestaCorrecta": 90,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "minutos"
   },
   {
@@ -587,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores por equipo inician en cancha un partido oficial de fútbol profesional?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "jugadores"
   },
   {
@@ -597,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos minutos dura cada uno de los dos tiempos reglamentarios de un partido de fútbol?",
     "respuestaCorrecta": 45,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "minutos"
   },
   {
@@ -607,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cada cuántos años se disputa habitualmente la Copa Mundial de Fútbol de la FIFA?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "años"
   },
   {
@@ -617,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos minutos dura en total una prórroga (tiempo suplementario) reglamentaria en un partido oficial de fútbol?",
     "respuestaCorrecta": 30,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "minutos"
   },
   {
@@ -627,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos minutos como máximo dura el descanso del entretiempo según las Reglas de Juego de la IFAB?",
     "respuestaCorrecta": 15,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "minutos"
   },
   {
@@ -637,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos metros de la línea de gol está ubicado el punto del penal según el reglamento oficial?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "metros"
   },
   {
@@ -647,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos penales iniciales por equipo componen una tanda reglamentaria de definición desde el punto penal?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "penales"
   },
   {
@@ -657,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas sustituciones por equipo permite el reglamento actual de la FIFA durante los 90 minutos reglamentarios de un partido oficial?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "cambios"
   },
   {
@@ -667,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año ganó Argentina su primera Copa Mundial de la FIFA jugando como país anfitrión?",
     "respuestaCorrecta": 1978,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -677,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año conquistó Brasil su quinto título mundial en el torneo organizado por Corea del Sur y Japón?",
     "respuestaCorrecta": 2002,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -687,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Qué número de camiseta emblemático usaron Pelé en Brasil y tanto Diego Maradona como Lionel Messi en Argentina?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "número"
   },
   {
@@ -697,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas selecciones participaron en cada Copa Mundial de la FIFA desde Francia 1998 hasta Qatar 2022?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "selecciones"
   },
   {
@@ -707,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año ganó Italia su cuarta Copa Mundial en Alemania tras vencer a Francia por penales?",
     "respuestaCorrecta": 2006,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -717,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se disputó el Mundial de Estados Unidos en el que Brasil venció a Italia en la primera final decidida por penales?",
     "respuestaCorrecta": 1994,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -727,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos goles anotó Alemania en la histórica semifinal contra Brasil del Mundial 2014 (el célebre 'Mineirazo')?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "goles"
   },
   {
@@ -737,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos Balones de Oro ganó Lionel Messi entre 2009 y 2023?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "trofeos"
   },
   {
@@ -747,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos goles en total (sumando ambos equipos en 120 minutos) se convirtieron en la final del Mundial de Qatar 2022 entre Argentina y Francia?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "goles"
   },
   {
@@ -757,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la cantidad mínima de jugadores que debe tener un equipo en cancha para que un partido oficial de fútbol no sea suspendido según la IFAB?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "jugadores"
   },
   {
@@ -767,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Qué número de camiseta hizo célebre Cristiano Ronaldo en el Manchester United, el Real Madrid y la selección de Portugal?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "número"
   },
   {
@@ -777,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos goles debe marcar un mismo futbolista en un solo partido para lograr un 'hat-trick' (triplete)?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "goles"
   },
   {
@@ -787,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos equipos compiten cada temporada en la Primera División de Inglaterra (Premier League)?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "equipos"
   },
   {
@@ -797,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas selecciones sudamericanas son miembros permanentes de la CONMEBOL?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "selecciones"
   },
   {
@@ -807,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año ganó Inglaterra su única Copa Mundial de la FIFA como país anfitrión?",
     "respuestaCorrecta": 1966,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -817,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas lleva el escudo de la selección brasileña en representación de sus títulos mundiales ganados entre 1958 y 2002?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -827,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año nació Lionel Messi en Rosario, Argentina?",
     "respuestaCorrecta": 1987,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -837,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año ganó Argentina la Copa América en el estadio Maracaná frente a Brasil, primer gran título de Lionel Messi con la selección mayor?",
     "respuestaCorrecta": 2021,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -847,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas selecciones conforman cada grupo en la tradicional fase de grupos de una Copa Mundial de la FIFA?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "selecciones"
   },
   {
@@ -857,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año conquistó Portugal su primera Eurocopa venciendo a Francia en la final de París?",
     "respuestaCorrecta": 2016,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -867,10 +904,29 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas selecciones participarán en el nuevo formato ampliado de la Copa Mundial de la FIFA establecido a partir de 2026?",
     "respuestaCorrecta": 48,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "selecciones"
   },
-
+  {
+    "id": "fut_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FUTBOL",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos suma un equipo por cada victoria en las ligas y fases de grupos modernas de la FIFA?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "puntos"
+  },
+  {
+    "id": "fut_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FUTBOL",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año nació Diego Armando Maradona en Lanús, Argentina?",
+    "respuestaCorrecta": 1960,
+    "margenTolerancia": 23,
+    "unidad": "año"
+  },
   {
     "id": "fut_om_normal_01",
     "tipo": "OPCION_MULTIPLE",
@@ -1441,7 +1497,44 @@
       "Austria"
     ]
   },
-
+  {
+    "id": "fut_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FUTBOL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué histórico defensor alemán, apodado 'El Káiser', revolucionó la posición de líbero y ganó la Copa Mundial tanto como jugador (1974) como entrenador (1990)?",
+    "respuestaCorrecta": "Franz Beckenbauer",
+    "opcionesIncorrectas": [
+      "Lothar Matthäus",
+      "Gerd Müller",
+      "Sepp Maier",
+      "Karl-Heinz Rummenigge",
+      "Berti Vogts",
+      "Jürgen Klinsmann",
+      "Rudi Völler",
+      "Philipp Lahm",
+      "Miroslav Klose"
+    ]
+  },
+  {
+    "id": "fut_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FUTBOL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué club español es el máximo ganador histórico de la UEFA Europa League (incluyendo la antigua Copa de la UEFA) con siete títulos conquistados entre 2006 y 2023?",
+    "respuestaCorrecta": "Sevilla",
+    "opcionesIncorrectas": [
+      "Real Betis",
+      "Valencia",
+      "Villarreal",
+      "Atlético de Madrid",
+      "Athletic Club",
+      "Real Sociedad",
+      "Deportivo La Coruña",
+      "Espanyol",
+      "Celta de Vigo"
+    ]
+  },
   {
     "id": "prox_normal_futbol_01",
     "tipo": "PROXIMIDAD",
@@ -1449,7 +1542,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se disputó la primera Copa Mundial de Fútbol de la FIFA en Uruguay?",
     "respuestaCorrecta": 1930,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -1459,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos goles anotó Lionel Messi durante el año calendario 2012 (sumando Barcelona y Argentina), récord histórico mundial en un solo año?",
     "respuestaCorrecta": 91,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "goles"
   },
   {
@@ -1469,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se disputó la primera edición de la Copa Libertadores de América, ganada por Peñarol?",
     "respuestaCorrecta": 1960,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1479,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos títulos de UEFA Champions League (incluyendo la antigua Copa de Europa) sumó el Real Madrid tras consagrarse campeón en 2024?",
     "respuestaCorrecta": 15,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "títulos"
   },
   {
@@ -1489,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se fundó la FIFA (Federación Internacional de Fútbol Asociación) en París?",
     "respuestaCorrecta": 1904,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1499,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos goles convirtió el francés Just Fontaine en el Mundial de Suecia 1958, récord vigente en una sola edición del certamen?",
     "respuestaCorrecta": 13,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "goles"
   },
   {
@@ -1509,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se fundó el Club Atlético Boca Juniors en Buenos Aires?",
     "respuestaCorrecta": 1905,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1519,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se disputó la primera final de la Copa de Europa de clubes (actual UEFA Champions League), ganada por el Real Madrid ante el Stade de Reims?",
     "respuestaCorrecta": 1956,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1529,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos goles anotó Diego Maradona en total a lo largo de sus cuatro Copas Mundiales de la FIFA (entre 1982 y 1994)?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "goles"
   },
   {
@@ -1539,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año comenzó a disputarse la Premier League inglesa bajo su formato y nombre modernos?",
     "respuestaCorrecta": 1992,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1549,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se utilizó por primera vez el sistema VAR en una Copa Mundial masculina de la FIFA?",
     "respuestaCorrecta": 2018,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1559,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos goles anotó Pelé en total en sus cuatro Copas del Mundo disputadas entre 1958 y 1970?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "goles"
   },
   {
@@ -1569,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año falleció Diego Armando Maradona?",
     "respuestaCorrecta": 2020,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1579,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos goles marcó Cristiano Ronaldo en la UEFA Champions League 2013-14, récord histórico en una sola edición del torneo?",
     "respuestaCorrecta": 17,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "goles"
   },
   {
@@ -1589,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el largo estándar recomendado por la FIFA para un campo de juego en partidos internacionales?",
     "respuestaCorrecta": 105,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "metros"
   },
   {
@@ -1599,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el ancho estándar recomendado por la FIFA para un campo de juego en partidos internacionales?",
     "respuestaCorrecta": 68,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "metros"
   },
   {
@@ -1609,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se fundó el Real Madrid Club de Fútbol?",
     "respuestaCorrecta": 1902,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1619,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se disputó en Argentina la primera edición del Campeonato Sudamericano de Selecciones (actual Copa América)?",
     "respuestaCorrecta": 1916,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1629,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos goles anotó Lionel Messi en sus cinco participaciones en Copas Mundiales de la FIFA entre 2006 y 2022?",
     "respuestaCorrecta": 13,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "goles"
   },
   {
@@ -1639,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos equipos participan cada temporada en la Primera División de Alemania (Bundesliga)?",
     "respuestaCorrecta": 18,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "equipos"
   },
   {
@@ -1649,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año conquistó el Manchester United la inolvidable final de la Champions League en el Camp Nou remontando 2-1 al Bayern Múnich en tiempo añadido?",
     "respuestaCorrecta": 1999,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -1659,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas UEFA Champions League ganó Cristiano Ronaldo a lo largo de su trayectoria en el fútbol europeo?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "títulos"
   },
   {
@@ -1669,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se introdujo por primera vez el sistema de tarjetas amarillas y rojas en una Copa Mundial de la FIFA (disputada en México)?",
     "respuestaCorrecta": 1970,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
     "unidad": "año"
   },
   {
@@ -1679,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos clubes disputaron cada temporada la fase de grupos de la UEFA Champions League entre 1999-2000 y 2023-24?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "clubes"
   },
   {
@@ -1689,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos años tenía Pelé cuando se consagró campeón del mundo por primera vez en Suecia 1958?",
     "respuestaCorrecta": 17,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "años"
   },
   {
@@ -1699,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos títulos de Copa América alcanzó la selección argentina tras consagrarse campeona en Estados Unidos 2024?",
     "respuestaCorrecta": 16,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "títulos"
   },
   {
@@ -1709,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos partidos disputa cada equipo por temporada en la Premier League inglesa desde que cuenta con 20 clubes?",
     "respuestaCorrecta": 38,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "partidos"
   },
   {
@@ -1719,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos títulos de Copa de Europa / UEFA Champions League sumaba el AC Milan en su palmarés histórico hasta 2024?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "títulos"
   },
   {
@@ -1729,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año ganó el Inter de Milán de José Mourinho el triplete de Serie A, Copa Italia y UEFA Champions League?",
     "respuestaCorrecta": 2010,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1739,10 +1832,29 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas selecciones disputaron las fases finales de la Eurocopa desde Francia 2016 hasta Alemania 2024?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "selecciones"
   },
-
+  {
+    "id": "fut_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FUTBOL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año se fundó el Club Atlético River Plate en Buenos Aires?",
+    "respuestaCorrecta": 1901,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "fut_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FUTBOL",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos clubes participan cada temporada en la nueva fase de liga de la UEFA Champions League instaurada a partir de 2024-25?",
+    "respuestaCorrecta": 36,
+    "margenTolerancia": 15,
+    "unidad": "clubes"
+  },
   {
     "id": "fut_om_dificil_01",
     "tipo": "OPCION_MULTIPLE",
@@ -2313,7 +2425,44 @@
       "Telmo Zarra"
     ]
   },
-
+  {
+    "id": "fut_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FUTBOL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué histórico club portugués, bicampeón de la Copa de Europa en 1961 y 1962 bajo la dirección de Béla Guttmann, perdió luego ocho finales europeas consecutivas en la llamada 'maldición de Guttmann'?",
+    "respuestaCorrecta": "Benfica",
+    "opcionesIncorrectas": [
+      "Porto",
+      "Sporting de Lisboa",
+      "Braga",
+      "Boavista",
+      "Ajax",
+      "Juventus",
+      "Atlético de Madrid",
+      "Valencia",
+      "Inter de Milán"
+    ]
+  },
+  {
+    "id": "fut_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "FUTBOL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué delantero alemán, apodado 'El Bombardero de la Nación', anotó 14 goles en Copas Mundiales y marcó el gol del triunfo en la final de Alemania 1974 frente a Países Bajos?",
+    "respuestaCorrecta": "Gerd Müller",
+    "opcionesIncorrectas": [
+      "Karl-Heinz Rummenigge",
+      "Uwe Seeler",
+      "Jürgen Klinsmann",
+      "Rudi Völler",
+      "Miroslav Klose",
+      "Helmut Rahn",
+      "Fritz Walter",
+      "Klaus Fischer",
+      "Paul Breitner"
+    ]
+  },
   {
     "id": "fut_prox_dificil_01",
     "tipo": "PROXIMIDAD",
@@ -2321,7 +2470,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos centímetros de altura mide reglamentariamente un arco oficial de fútbol desde el suelo hasta el borde inferior del travesaño?",
     "respuestaCorrecta": 244,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "centímetros"
   },
   {
@@ -2331,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos centímetros de ancho mide reglamentariamente un arco oficial de fútbol entre la parte interior de los dos postes?",
     "respuestaCorrecta": 732,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "centímetros"
   },
   {
@@ -2341,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se redactaron en Londres las primeras Reglas del Fútbol modernas con la fundación de The Football Association (FA)?",
     "respuestaCorrecta": 1863,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2351,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos goles en total se marcaron en el Mundial de Qatar 2022, estableciendo el récord histórico en una edición de 64 partidos?",
     "respuestaCorrecta": 172,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "goles"
   },
   {
@@ -2361,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos partidos oficiales de Copa Mundial de la FIFA disputó Lionel Messi entre 2006 y 2022, récord absoluto del certamen?",
     "respuestaCorrecta": 26,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "partidos"
   },
   {
@@ -2371,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos goles convirtió el brasileño Ronaldo Nazário en total a lo largo de sus participaciones mundialistas (1998, 2002 y 2006)?",
     "respuestaCorrecta": 15,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "goles"
   },
   {
@@ -2381,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos segundos tardó el turco Hakan Şükür en anotar el gol más rápido en la historia de los Mundiales, ante Corea del Sur en 2002 (redondeado al segundo)?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "segundos"
   },
   {
@@ -2391,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se disputó en Glasgow el primer partido internacional oficial entre selecciones de fútbol (Escocia 0-0 Inglaterra)?",
     "respuestaCorrecta": 1872,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2401,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos goles convirtió Lionel Messi con el Barcelona en partidos oficiales entre 2004 y 2021?",
     "respuestaCorrecta": 672,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "goles"
   },
   {
@@ -2411,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos goles oficiales anotó Cristiano Ronaldo con el Real Madrid entre 2009 y 2018 según las estadísticas oficiales del club?",
     "respuestaCorrecta": 450,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "goles"
   },
   {
@@ -2421,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas selecciones participaron en la primera Copa Mundial de la FIFA celebrada en Uruguay en 1930?",
     "respuestaCorrecta": 13,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "selecciones"
   },
   {
@@ -2431,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se fundó la UEFA (Unión de Asociaciones Europeas de Fútbol) en Basilea, Suiza?",
     "respuestaCorrecta": 1954,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2441,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se decidió por primera vez un partido de Copa Mundial de la FIFA por tanda de penales (la semifinal Alemania Federal vs. Francia)?",
     "respuestaCorrecta": 1982,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2451,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos goles convirtió Cristiano Ronaldo en total en la fase principal de la UEFA Champions League (sin contar rondas previas)?",
     "respuestaCorrecta": 140,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "goles"
   },
   {
@@ -2461,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué minuto del partido marcó Andrés Iniesta el gol que le dio a España la Copa Mundial de Sudáfrica 2010 frente a Países Bajos?",
     "respuestaCorrecta": 116,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "minuto"
   },
   {
@@ -2471,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué minuto del tiempo suplementario marcó Mario Götze el gol que le dio a Alemania la final del Mundial de Brasil 2014 ante Argentina?",
     "respuestaCorrecta": 113,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "minuto"
   },
   {
@@ -2481,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos goles anotó Gerd Müller en la temporada 1971-72 de la Bundesliga, marca vigente durante 49 años hasta que la batió Robert Lewandowski?",
     "respuestaCorrecta": 40,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "goles"
   },
   {
@@ -2491,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos partidos invicto encadenó la selección italiana dirigida por Roberto Mancini entre 2018 y 2021, récord mundial histórico de selecciones?",
     "respuestaCorrecta": 37,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "partidos"
   },
   {
@@ -2501,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos partidos consecutivos de Premier League permaneció invicto el Arsenal de Arsène Wenger entre mayo de 2003 y octubre de 2004?",
     "respuestaCorrecta": 49,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "partidos"
   },
   {
@@ -2511,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se disputó en China la primera Copa Mundial Femenina de la FIFA oficial, conquistada por Estados Unidos?",
     "respuestaCorrecta": 1991,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2521,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos millones de euros pagó el Paris Saint-Germain al Barcelona en 2017 por la cláusula de Neymar, el fichaje más caro de la historia del fútbol?",
     "respuestaCorrecta": 222,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "millones de euros"
   },
   {
@@ -2531,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año conquistó el Real Madrid su séptima Copa de Europa (Champions League) frente a la Juventus en Ámsterdam, rompiendo 32 años de sequía?",
     "respuestaCorrecta": 1998,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -2541,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos goles convirtió la selección de Hungría en la Copa Mundial de Suiza 1954, récord absoluto de un equipo en una sola edición?",
     "respuestaCorrecta": 27,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "goles"
   },
   {
@@ -2551,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos títulos de Primera División inglesa (liga) sumaba el Manchester United en su historia tras la retirada de Alex Ferguson en 2013?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "títulos"
   },
   {
@@ -2561,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año introdujo la IFAB la regla que prohíbe al arquero tomar con las manos un pase intencional hecho con el pie por un compañero?",
     "respuestaCorrecta": 1992,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2571,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se inauguró oficialmente el estadio Alberto J. Armando (La Bombonera) de Boca Juniors en Buenos Aires?",
     "respuestaCorrecta": 1940,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2581,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se inauguró oficialmente el estadio Camp Nou del FC Barcelona?",
     "respuestaCorrecta": 1957,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2591,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos goles en total (sumando ambos equipos) se convirtieron en el encuentro con mayor cantidad de tantos en la historia de los Mundiales (Austria vs. Suiza en 1954)?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "goles"
   },
   {
@@ -2601,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos años de edad tenía el camerunés Roger Milla cuando anotó ante Rusia en Estados Unidos 1994, convirtiéndose en el goleador más veterano de la historia de los Mundiales?",
     "respuestaCorrecta": 42,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "años"
   },
   {
@@ -2611,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la circunferencia máxima reglamentaria de un balón oficial de fútbol tamaño 5 según las Reglas de Juego de la IFAB?",
     "respuestaCorrecta": 70,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "centímetros"
+  },
+  {
+    "id": "fut_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FUTBOL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año se inauguró oficialmente el Estadio Monumental de River Plate en Buenos Aires?",
+    "respuestaCorrecta": 1938,
+    "margenTolerancia": 30,
+    "unidad": "año"
+  },
+  {
+    "id": "fut_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "FUTBOL",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos goles convirtió Lionel Messi en la fase principal de la UEFA Champions League a lo largo de su carrera europea (sumando Barcelona y Paris Saint-Germain)?",
+    "respuestaCorrecta": 129,
+    "margenTolerancia": 45,
+    "unidad": "goles"
   }
 ]

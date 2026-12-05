@@ -43,7 +43,14 @@ export type EstadoId =
     | "OPCIONES_EXTRA"
     | "MANO_DE_FUEGO"
     | "FURIA"
-    | "RESBALADIZO";
+    | "RESBALADIZO"
+    | "VENENO_INICIAL"
+    | "BUEN_GOLPE"
+    | "DAGA_FILOSA"
+    | "ATACAR_AL_JUGAR_TEMPORAL"
+    | "INVOCACION_DE_DAGA"
+    | "BLOQUEO_REGENERATIVO"
+    | "DAGAS_VENENOSAS";
 
 export type TipoObjetivo =
     | "PROPIO"
@@ -51,6 +58,7 @@ export type TipoObjetivo =
     | "ENEMIGO_ALEATORIO"
     | "TODOS_ENEMIGOS"
     | "ALIADO"
+    | "OBJETIVO_ALIADO"
     | "TODOS_ALIADOS"
     | "ATACANTE";
 
@@ -72,7 +80,8 @@ export type TipoAccionSeleccionMano =
     | "HACER_GRATIS"
     | "TRAER_DE_PILA_ROBO_GRATIS"
     | "RETENER"
-    | "COPIAR_PROXIMO_TURNO";
+    | "COPIAR_PROXIMO_TURNO"
+    | "COPIAR_A_PILA_ROBO";
 
 export interface IInfoEncantamiento {
     id: EncantamientoId;
@@ -100,6 +109,7 @@ export type DescriptorCondicion =
     | { tipo: "ORO_MINIMO"; minimo: number }
     | { tipo: "ORO_MENOR_A"; maximoExclusivo: number }
     | { tipo: "HP_PORCENTAJE_MENOR_A"; porcentaje: number }
+    | { tipo: "ENEMIGO_HP_PORCENTAJE_MAXIMO"; porcentaje: number }
     | { tipo: "ES_COMBATE_JEFE" }
     | { tipo: "CARTA_TIPO_ES"; tipoCarta: "ATAQUE" | "HABILIDAD" | "PODER" | "MALDICION" }
     | { tipo: "DESCARTO_EN_TURNO" }
@@ -128,7 +138,7 @@ export type DescriptorEfecto =
       }
     | {
           tipo: "DUPLICAR_BLOQUEO";
-          objetivo: "PROPIO" | "ALIADO" | "TODOS_ALIADOS";
+          objetivo: "PROPIO" | "ALIADO" | "OBJETIVO_ALIADO" | "TODOS_ALIADOS";
       }
     | {
           tipo: "APLICAR_ESTADO";
@@ -154,7 +164,7 @@ export type DescriptorEfecto =
     | {
           tipo: "ROBAR_CARTA";
           valor: number;
-          objetivo: "PROPIO" | "ALIADO" | "TODOS_ALIADOS";
+          objetivo: "PROPIO" | "ALIADO" | "OBJETIVO_ALIADO" | "TODOS_ALIADOS";
       }
     | {
           tipo: "ROBAR_Y_SI_ES_TIPO";
@@ -174,6 +184,12 @@ export type DescriptorEfecto =
           tipo: "AGREGAR_CARTA_A_MANO";
           cartaId: string;
           cantidad: number;
+      }
+    | {
+          tipo: "LLENAR_MANO_CON_CARTA";
+          cartaId: string;
+          limiteMano?: number;
+          objetivo?: "PROPIO" | "ALIADO" | "OBJETIVO_ALIADO" | "TODOS_ALIADOS";
       }
     | {
           tipo: "AGREGAR_PODER_ALEATORIO_GRATIS_MANO";
@@ -204,7 +220,7 @@ export type DescriptorEfecto =
     | {
           tipo: "GANAR_ENERGIA";
           valor: number;
-          objetivo: "PROPIO" | "ALIADO" | "TODOS_ALIADOS";
+          objetivo: "PROPIO" | "ALIADO" | "OBJETIVO_ALIADO" | "TODOS_ALIADOS";
       }
     | {
           tipo: "CURAR_HP";

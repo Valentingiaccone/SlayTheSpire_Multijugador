@@ -80,19 +80,24 @@ function obtenerReliquiasRecompensa(jugadoresMap, cantidad, personajeFiltro, con
     });
     const candidatasPool = Object.values(exports.CATALOGO_RELIQUIAS).filter((r) => r.enPoolRecompensa && clasesValidas.has(r.clase));
     const resultado = [];
+    const yaEnResultado = new Set();
     for (let i = 0; i < cantidad; i++) {
         const calidadBuscada = forzarCalidad || sortearCalidadReliquia(contexto);
-        // 1. Calidad buscada, sin repetir
-        let pool = candidatasPool.filter((r) => r.calidad === calidadBuscada && !yaObtenidas.has(r.id));
-        // 2. Cualquier calidad válida, sin repetir
+        // 1. Calidad buscada, sin repetir en grupo ni en este lote
+        let pool = candidatasPool.filter((r) => r.calidad === calidadBuscada && !yaObtenidas.has(r.id) && !yaEnResultado.has(r.id));
+        // 2. Cualquier calidad válida, sin repetir en grupo ni en este lote
         if (pool.length === 0) {
-            pool = candidatasPool.filter((r) => !yaObtenidas.has(r.id));
+            pool = candidatasPool.filter((r) => !yaObtenidas.has(r.id) && !yaEnResultado.has(r.id));
         }
-        // 3. Fallback: misma calidad aunque repetida
+        // 3. Fallback: misma calidad evitando duplicados dentro del mismo lote (clave en cofres de hasta 6 jugadores)
         if (pool.length === 0) {
-            pool = candidatasPool.filter((r) => r.calidad === calidadBuscada);
+            pool = candidatasPool.filter((r) => r.calidad === calidadBuscada && !yaEnResultado.has(r.id));
         }
-        // 4. Fallback total
+        // 4. Fallback: cualquier reliquia del pool aún no incluida en este lote
+        if (pool.length === 0) {
+            pool = candidatasPool.filter((r) => !yaEnResultado.has(r.id));
+        }
+        // 5. Fallback total (solo si cantidad > tamaño total del pool)
         if (pool.length === 0) {
             pool = candidatasPool;
         }
@@ -101,6 +106,7 @@ function obtenerReliquiasRecompensa(jugadoresMap, cantidad, personajeFiltro, con
         const elegida = pool[Math.floor(Math.random() * pool.length)];
         resultado.push(elegida.id);
         yaObtenidas.add(elegida.id);
+        yaEnResultado.add(elegida.id);
     }
     return resultado;
 }

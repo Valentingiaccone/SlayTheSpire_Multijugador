@@ -1,8 +1,10 @@
 import { _decorator, Component, Node, Label, Sprite, Color } from "cc";
 import {
     esCartaGratisEsteTurno,
+    esCartaGratisHastaJugar,
     obtenerDataCarta,
-    obtenerEncantamientoCarta
+    obtenerEncantamientoCarta,
+    obtenerReduccionCostoCombateCarta
 } from "../../compartido/Cartas";
 import { CATALOGO_ENCANTAMIENTOS } from "../../compartido/CondicionesYEfectos";
 import {
@@ -63,19 +65,30 @@ export class CartaVisualVfx extends Component {
 
         const encantamiento = obtenerEncantamientoCarta(rawCartaId);
         const gratisEsteTurno = esCartaGratisEsteTurno(rawCartaId);
+        const gratisHastaJugar = esCartaGratisHastaJugar(rawCartaId);
+        const reduccionCostoCombate = obtenerReduccionCostoCombateCarta(rawCartaId);
 
         const costoMostrado = CalculadoraCombate.calcularCostoCarta(
             data.costo,
             data.reduccionCostoPorHpPerdido,
             contexto?.contextoExtra?.hpPerdidoCombate || 0,
             encantamiento,
-            gratisEsteTurno
+            gratisEsteTurno,
+            data.reduccionCostoPorDescarteTurno,
+            contexto?.contextoExtra?.cartasDescartadasTurno || 0,
+            gratisHastaJugar,
+            Boolean(data.esCostoX),
+            reduccionCostoCombate
         );
 
         if (this.labelCosto) {
-            this.labelCosto.string = data.injugable ? "-" : `${costoMostrado}`;
+            this.labelCosto.string = data.injugable
+                ? "-"
+                : data.esCostoX
+                ? "X"
+                : `${costoMostrado}`;
             this.labelCosto.color =
-                costoMostrado < data.costo
+                !data.esCostoX && costoMostrado < data.costo
                     ? new Color(130, 255, 140)
                     : new Color(255, 255, 255);
         }
@@ -96,12 +109,15 @@ export class CartaVisualVfx extends Component {
         }
 
         if (this.labelDescripcion) {
+            const contextoConDaga = data.esDaga
+                ? { ...(contexto?.contextoExtra || {}), esCartaDaga: true }
+                : contexto?.contextoExtra;
             const res = CalculadoraCombate.formatearDescripcionCarta(
                 data.descripcion,
                 data.efectos,
                 contexto?.estadosLanzador,
                 undefined,
-                contexto?.contextoExtra
+                contextoConDaga
             );
             this.labelDescripcion.string = res.texto;
             if (res.estadoDanio === "AUMENTADO" || res.estadoBloqueo === "AUMENTADO") {

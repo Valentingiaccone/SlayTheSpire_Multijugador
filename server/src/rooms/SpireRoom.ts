@@ -2,6 +2,7 @@ import { Room, Client } from "colyseus";
 import { SpireState, PlayerState } from "./schema/SpireState";
 import {
     CONFIG_COMBATE_TRIVIA,
+    MAX_JUGADORES_SALA,
     MENSAJES,
     PersonajeId,
     PERSONAJES_INFO,
@@ -23,7 +24,7 @@ import { CombatEngine } from "../engine/CombatEngine";
 import { triviaServiceDefault } from "../engine/TriviaService";
 
 export class SpireRoom extends Room<SpireState> {
-    maxClients = 4;
+    maxClients = MAX_JUGADORES_SALA;
 
     private mapService!: MapService;
     private chestService!: ChestService;
@@ -87,6 +88,7 @@ export class SpireRoom extends Room<SpireState> {
 
     onLeave(client: Client): void {
         this.state.jugadores.delete(client.sessionId);
+        this.state.triviaCombate.votosDefensa.delete(client.sessionId);
         if (this.state.jugadores.size === 0) {
             this.mapService.cancelarCuentaRegresiva();
             this.chestService.cancelarCuentaRegresiva();
@@ -174,10 +176,14 @@ export class SpireRoom extends Room<SpireState> {
             }
         );
 
-        this.onMessage(MENSAJES.JUGAR_CARTA, (client, data: { indiceMano: number; objetivoId?: string }) => {
-            if (!data || typeof data.indiceMano !== "number") return;
-            this.combatCoordinator.jugarCarta(client.sessionId, data.indiceMano, data.objetivoId);
-        });
+        this.onMessage(
+            MENSAJES.JUGAR_CARTA,
+            (client, data: { indiceMano: number; objetivoId?: string; targetSessionId?: string }) => {
+                if (!data || typeof data.indiceMano !== "number") return;
+                const objetivo = data.targetSessionId || data.objetivoId;
+                this.combatCoordinator.jugarCarta(client.sessionId, data.indiceMano, objetivo);
+            }
+        );
 
         this.onMessage(
             MENSAJES.RESOLVER_SELECCION_MANO,

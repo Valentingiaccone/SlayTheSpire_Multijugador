@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "pk_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la evolución final de Squirtle, el Pokémon inicial de tipo Agua de la región de Kanto?",
+    "respuestaCorrecta": "Blastoise",
+    "opcionesIncorrectas": [
+      "Wartortle",
+      "Feraligatr",
+      "Swampert",
+      "Empoleon",
+      "Samurott",
+      "Greninja",
+      "Lapras",
+      "Gyarados",
+      "Golduck"
+    ]
+  },
+  {
+    "id": "pk_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el Pokémon pato de color amarillo de tipo Agua, famoso en el anime por sufrir constantes dolores de cabeza y acompañar a Misty?",
+    "respuestaCorrecta": "Psyduck",
+    "opcionesIncorrectas": [
+      "Golduck",
+      "Slowpoke",
+      "Farfetch'd",
+      "Poliwag",
+      "Togepi",
+      "Staryu",
+      "Meowth",
+      "Pikachu",
+      "Wobbuffet"
+    ]
+  },
+  {
     "id": "pk_prox_facil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "POKEMON",
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el número de Pikachu en la Pokédex Nacional?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "número"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos Pokémon puede llevar como máximo un entrenador en su equipo activo durante la aventura?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "Pokémon"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos movimientos puede conocer como máximo un Pokémon al mismo tiempo?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "movimientos"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas medallas de gimnasio suele ser necesario reunir en una región clásica (como Kanto, Johto o Hoenn) para desafiar a la Liga Pokémon?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "medallas"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas especies de Pokémon existían originalmente en la primera generación (región de Kanto)?",
     "respuestaCorrecta": 151,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "Pokémon"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el nivel máximo que puede alcanzar un Pokémon en los videojuegos principales?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "nivel"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el número de Bulbasaur en la Pokédex Nacional?",
     "respuestaCorrecta": 1,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "número"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el número de Mewtwo en la Pokédex Nacional?",
     "respuestaCorrecta": 150,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "número"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el número de Mew en la Pokédex Nacional?",
     "respuestaCorrecta": 151,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "número"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas evoluciones diferentes tiene Eevee en total actualmente?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "evoluciones"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos tipos elementales oficiales de especies Pokémon existen actualmente (desde la introducción del tipo Hada)?",
     "respuestaCorrecta": 18,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "tipos"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A qué edad inicia oficialmente Ash Ketchum su viaje como entrenador Pokémon en el primer episodio del anime?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "años"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos Pokémon iniciales diferentes ofrece el Profesor Oak a elegir en Pokémon Rojo y Azul?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "Pokémon"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año salieron a la venta en Japón los primeros videojuegos de la franquicia (Pokémon Rojo y Verde para Game Boy)?",
     "respuestaCorrecta": 1996,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A qué nivel evoluciona Magikarp en Gyarados?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "nivel"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas colas tiene el Pokémon de tipo Fuego Ninetales?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "colas"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas generaciones principales de videojuegos de Pokémon existen hasta Pokémon Escarlata y Púrpura?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "generaciones"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el número de Charmander en la Pokédex Nacional?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "número"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el número de Charizard en la Pokédex Nacional?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "número"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el número de Squirtle en la Pokédex Nacional?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "número"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos miembros conforman el Alto Mando (Elite Four) al que se enfrenta el jugador antes del Campeón en la Liga Pokémon?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "miembros"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas cabezas tiene el Pokémon Dodrio?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "cabezas"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A qué nivel evoluciona Charmander en Charmeleon?",
     "respuestaCorrecta": 16,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "nivel"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A qué nivel evoluciona Charmeleon en Charizard?",
     "respuestaCorrecta": 36,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "nivel"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó mundialmente el popular juego móvil Pokémon GO?",
     "respuestaCorrecta": 2016,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos tipos elementales como máximo puede tener simultáneamente una especie de Pokémon?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "tipos"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de salud (PS) restaura una Poción común a un Pokémon?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "PS"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se estrenó en Japón la serie original del anime de Pokémon?",
     "respuestaCorrecta": 1997,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos cuerpos de Diglett aparecen unidos formando un Dugtrio?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "cuerpos"
   },
   {
@@ -866,8 +904,28 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el número de Eevee en la Pokédex Nacional?",
     "respuestaCorrecta": 133,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "número"
+  },
+  {
+    "id": "pk_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos brazos tiene el Pokémon de tipo Lucha Machamp?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 5,
+    "unidad": "brazos"
+  },
+  {
+    "id": "pk_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "FACIL",
+    "enunciado": "¿En qué año se estrenó mundialmente en cines la película live-action Pokémon: Detective Pikachu?",
+    "respuestaCorrecta": 2019,
+    "margenTolerancia": 8,
+    "unidad": "año"
   },
   {
     "id": "om_normal_pokemon_01",
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "pk_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Pokémon de tipo Fantasma y Hada introducido en la región de Alola se oculta bajo un disfraz casero con el aspecto de Pikachu para intentar hacer amigos?",
+    "respuestaCorrecta": "Mimikyu",
+    "opcionesIncorrectas": [
+      "Pachirisu",
+      "Emolga",
+      "Dedenne",
+      "Togedemaru",
+      "Morpeko",
+      "Shuppet",
+      "Banette",
+      "Sableye",
+      "Gengar"
+    ]
+  },
+  {
+    "id": "pk_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Pokémon legendario de tipo Fuego y Volador protagoniza la portada de Pokémon Oro y, según la mitología de Johto, resucitó a las tres bestias legendarias tras el incendio de la Torre Latón?",
+    "respuestaCorrecta": "Ho-Oh",
+    "opcionesIncorrectas": [
+      "Lugia",
+      "Moltres",
+      "Entei",
+      "Reshiram",
+      "Yveltal",
+      "Rayquaza",
+      "Heatran",
+      "Articuno",
+      "Zapdos"
+    ]
+  },
+  {
     "id": "pk_prox_normal_01",
     "tipo": "PROXIMIDAD",
     "categoria": "POKEMON",
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas especies nuevas de Pokémon se introdujeron en la segunda generación (región de Johto)?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "Pokémon"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas especies nuevas de Pokémon se introdujeron en la tercera generación (región de Hoenn)?",
     "respuestaCorrecta": 135,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "Pokémon"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzaron originalmente en Japón Pokémon Oro y Plata para Game Boy Color?",
     "respuestaCorrecta": 1999,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzaron originalmente en Japón Pokémon Rubí y Zafiro para Game Boy Advance?",
     "respuestaCorrecta": 2002,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzaron mundialmente Pokémon X e Y para Nintendo 3DS?",
     "respuestaCorrecta": 2013,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzaron mundialmente Pokémon Espada y Escudo para Nintendo Switch?",
     "respuestaCorrecta": 2019,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzaron mundialmente Pokémon Escarlata y Púrpura para Nintendo Switch?",
     "respuestaCorrecta": 2022,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número de Snorlax en la Pokédex Nacional?",
     "respuestaCorrecta": 143,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "número"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número de Gengar en la Pokédex Nacional?",
     "respuestaCorrecta": 94,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "número"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número de Gyarados en la Pokédex Nacional?",
     "respuestaCorrecta": 130,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "número"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número de Dragonite en la Pokédex Nacional?",
     "respuestaCorrecta": 149,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "número"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número de Lucario en la Pokédex Nacional?",
     "respuestaCorrecta": 448,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "número"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número de Arceus en la Pokédex Nacional?",
     "respuestaCorrecta": 493,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "número"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A qué nivel evoluciona Caterpie en Metapod?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "nivel"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A qué nivel evoluciona Metapod en Butterfree?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "nivel"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A qué nivel evoluciona Dragonair en Dragonite?",
     "respuestaCorrecta": 55,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "nivel"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A qué nivel evoluciona Ivysaur en Venusaur?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "nivel"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas medallas de gimnasio en total se pueden obtener en Pokémon Oro, Plata y Cristal sumando Johto y Kanto?",
     "respuestaCorrecta": 16,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "medallas"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuánto cuesta comprar una Poké Ball común en una Tienda Pokémon en los videojuegos principales?",
     "respuestaCorrecta": 200,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "Pokédólares"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas formas distintas de Unown existen en total (incluyendo las 26 letras del alfabeto latino y los dos signos de puntuación)?",
     "respuestaCorrecta": 28,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "formas"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la potencia base del clásico movimiento Hiperrayo (Hyper Beam) en los videojuegos principales?",
     "respuestaCorrecta": 150,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "de potencia"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la potencia base del movimiento Terremoto (Earthquake) en los videojuegos principales?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "de potencia"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la potencia base del movimiento Psíquico (Psychic) en los videojuegos principales?",
     "respuestaCorrecta": 90,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "de potencia"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la suma total de estadísticas base (BST) de los Pokémon 'pseudolegendarios' clásicos como Dragonite, Tyranitar, Salamence o Garchomp?",
     "respuestaCorrecta": 600,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "puntos"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos tipos elementales existían en la primera generación (Pokémon Rojo, Azul y Amarillo) antes de que se añadieran Acero, Siniestro y Hada?",
     "respuestaCorrecta": 15,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "tipos"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó en Japón la primera película animada de Pokémon (Mewtwo contraataca / Pokémon: The First Movie)?",
     "respuestaCorrecta": 1998,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas especies de Pokémon existían en total en la Pokédex Nacional al finalizar la segunda generación (con Celebi)?",
     "respuestaCorrecta": 251,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "Pokémon"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A qué nivel se ajustan los Pokémon en el formato estándar oficial de combates competitivos (VGC)?",
     "respuestaCorrecta": 50,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "nivel"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas Poké Balls normales hay que comprar juntas en una tienda (desde la tercera generación en adelante) para recibir una Honor Ball (Premier Ball) de regalo?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "Poké Balls"
   },
   {
@@ -1736,8 +1832,28 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número de Lugia en la Pokédex Nacional?",
     "respuestaCorrecta": 249,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "número"
+  },
+  {
+    "id": "pk_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué nivel evoluciona Shelgon en Salamence en los videojuegos principales de Pokémon?",
+    "respuestaCorrecta": 50,
+    "margenTolerancia": 23,
+    "unidad": "nivel"
+  },
+  {
+    "id": "pk_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuánto cuesta comprar una Super Ball (Great Ball) en una Tienda Pokémon en los videojuegos principales?",
+    "respuestaCorrecta": 600,
+    "margenTolerancia": 270,
+    "unidad": "Pokédólares"
   },
   {
     "id": "pk_om_dificil_01",
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "pk_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "Antes de la introducción del tipo Hada en la sexta generación, ¿qué combinación de dos tipos elementales —poseída por Sableye y Spiritomb— carecía por completo de debilidades?",
+    "respuestaCorrecta": "Fantasma y Siniestro",
+    "opcionesIncorrectas": [
+      "Acero y Dragón",
+      "Agua y Tierra",
+      "Bicho y Acero",
+      "Normal y Fantasma",
+      "Eléctrico y Volador",
+      "Siniestro y Acero",
+      "Veneno y Siniestro",
+      "Agua y Dragón",
+      "Hielo y Acero"
+    ]
+  },
+  {
+    "id": "pk_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué pequeño Pokémon de tipo Eléctrico de la cuarta generación se volvió legendario en el competitivo oficial (VGC) cuando el surcoreano Se Jun Park lo utilizó para ganar el Campeonato Mundial de 2014?",
+    "respuestaCorrecta": "Pachirisu",
+    "opcionesIncorrectas": [
+      "Dedenne",
+      "Emolga",
+      "Plusle",
+      "Minun",
+      "Raichu",
+      "Togedemaru",
+      "Morpeko",
+      "Pikachu",
+      "Heliolisk"
+    ]
+  },
+  {
     "id": "pk_prox_dificil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "POKEMON",
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la estadística base de PS (Puntos de Salud) de Blissey, la más alta de cualquier Pokémon obtenible?",
     "respuestaCorrecta": 255,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "PS base"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la suma total de estadísticas base (BST) de Arceus?",
     "respuestaCorrecta": 720,
-    "margenTolerancia": 140,
+    "margenTolerancia": 210,
     "unidad": "puntos"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el valor que tiene Mew en cada una de sus seis estadísticas base (PS, Ataque, Defensa, Ataque Especial, Defensa Especial y Velocidad)?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "puntos"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas especies de Pokémon conformaron la Pokédex Nacional al completarse la novena generación (con Pecharunt como última especie añadida en Escarlata y Púrpura)?",
     "respuestaCorrecta": 1025,
-    "margenTolerancia": 180,
+    "margenTolerancia": 270,
     "unidad": "Pokémon"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas especies nuevas de Pokémon introdujo la quinta generación (región de Teselia), la mayor cantidad de una sola generación?",
     "respuestaCorrecta": 156,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "Pokémon"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas especies nuevas de Pokémon introdujo la sexta generación (región de Kalos), la menor cantidad de una generación principal?",
     "respuestaCorrecta": 72,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "Pokémon"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas especies nuevas de Pokémon se introdujeron en la cuarta generación (región de Sinnoh)?",
     "respuestaCorrecta": 107,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "Pokémon"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el número de Deoxys en la Pokédex Nacional (última especie de la tercera generación)?",
     "respuestaCorrecta": 386,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "número"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el número de Rayquaza en la Pokédex Nacional?",
     "respuestaCorrecta": 384,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "número"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el número de Garchomp en la Pokédex Nacional?",
     "respuestaCorrecta": 445,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "número"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el número de Greninja en la Pokédex Nacional?",
     "respuestaCorrecta": 658,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "número"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas Monedas de Gimmighoul hay que reunir en Pokémon Escarlata y Púrpura para hacer evolucionar a Gimmighoul en Gholdengo (el Pokémon n.º 1000)?",
     "respuestaCorrecta": 999,
-    "margenTolerancia": 250,
+    "margenTolerancia": 375,
     "unidad": "monedas"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año salieron a la venta originalmente en Japón Pokémon Diamante y Perla para Nintendo DS?",
     "respuestaCorrecta": 2006,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se lanzaron originalmente en Japón Pokémon Negro y Blanco para Nintendo DS?",
     "respuestaCorrecta": 2010,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se lanzaron Pokémon Sol y Luna para Nintendo 3DS?",
     "respuestaCorrecta": 2016,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se lanzó mundialmente Leyendas Pokémon: Arceus para Nintendo Switch?",
     "respuestaCorrecta": 2022,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "De la segunda a la quinta generación, ¿cuál era el denominador de la probabilidad base (1 entre X) de encontrar un Pokémon variocolor (shiny) salvaje sin modificadores?",
     "respuestaCorrecta": 8192,
-    "margenTolerancia": 2500,
+    "margenTolerancia": 3750,
     "unidad": "encuentros"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "Desde la sexta generación en adelante (Pokémon X e Y hasta Escarlata y Púrpura), ¿cuál es el denominador de la probabilidad base (1 entre X) de hallar un Pokémon variocolor (shiny) salvaje?",
     "respuestaCorrecta": 4096,
-    "margenTolerancia": 1200,
+    "margenTolerancia": 1800,
     "unidad": "encuentros"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "Desde la tercera generación en adelante, ¿cuál es el valor máximo de los Valores Individuales (IV) que puede tener un Pokémon en una estadística?",
     "respuestaCorrecta": 31,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "IV"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "Desde la tercera generación en adelante, ¿cuántos Puntos de Esfuerzo (EV) puede acumular como máximo un Pokémon sumando todas sus estadísticas?",
     "respuestaCorrecta": 510,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "EV"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas naturalezas diferentes existen en total para un Pokémon (desde su introducción en la tercera generación)?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "naturalezas"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A qué nivel evoluciona Larvesta en Volcarona?",
     "respuestaCorrecta": 59,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "nivel"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A qué nivel evoluciona Gabite en Garchomp?",
     "respuestaCorrecta": 48,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "nivel"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "Desde la segunda generación en adelante, ¿cuál es la potencia base del movimiento Explosión (Explosion)?",
     "respuestaCorrecta": 250,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "de potencia"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la potencia base del movimiento A Bocajarro (Close Combat) en los videojuegos principales?",
     "respuestaCorrecta": 120,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "de potencia"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la estadística base de Velocidad de Pikachu en los videojuegos principales?",
     "respuestaCorrecta": 90,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "de Velocidad base"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos kilogramos pesa Snorlax según su entrada oficial en la Pokédex?",
     "respuestaCorrecta": 460,
-    "margenTolerancia": 140,
+    "margenTolerancia": 210,
     "unidad": "kg"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "Según las entradas clásicas de la Pokédex, ¿cuál es el cociente intelectual (CI) aproximado que se le atribuye a Alakazam?",
     "respuestaCorrecta": 5000,
-    "margenTolerancia": 1500,
+    "margenTolerancia": 2250,
     "unidad": "de CI"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Qué nivel tiene el Pikachu de Rojo (Red) en el combate final del Monte Plateado en los videojuegos originales Pokémon Oro, Plata y Cristal?",
     "respuestaCorrecta": 81,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "nivel"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos pasos dura el efecto de un Máximo Repelente (Max Repel) en los videojuegos principales de Pokémon?",
     "respuestaCorrecta": 250,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "pasos"
+  },
+  {
+    "id": "pk_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "Según la mitología de Sinnoh, ¿cuántos espíritus malévolos quedaron encerrados dentro de una Piedra Espíritu para dar origen al Pokémon Spiritomb?",
+    "respuestaCorrecta": 108,
+    "margenTolerancia": 45,
+    "unidad": "espíritus"
+  },
+  {
+    "id": "pk_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "POKEMON",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la suma total de estadísticas base (BST) de Mega-Rayquaza (y de Mega-Mewtwo X e Y), la más alta entre los Pokémon jugables en combate?",
+    "respuestaCorrecta": 780,
+    "margenTolerancia": 225,
+    "unidad": "puntos"
   }
 ]

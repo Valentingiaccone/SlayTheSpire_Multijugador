@@ -81,15 +81,38 @@ export class MapNodeView extends Component {
             this.nodosIconosVoto.push(iconoNode);
         }
 
+        const usarDosFilas = personajes.length > 4;
+        const iconosEnFilaSuperior = usarDosFilas ? Math.ceil(personajes.length / 2) : personajes.length;
+        const tamanoIcono = usarDosFilas ? 26 : 32;
+        const espaciadoX = usarDosFilas ? 28 : 36;
+        const espaciadoY = 26;
+
         this.nodosIconosVoto.forEach((nodoIcono, i) => {
             if (i >= personajes.length) {
                 nodoIcono.active = false;
                 return;
             }
             nodoIcono.active = true;
-            // Separa los íconos horizontalmente encima del nodo
-            const offset = (i - (personajes.length - 1) / 2) * 36;
-            nodoIcono.setPosition(offset, 0, 0);
+
+            const uiTrans = nodoIcono.getComponent(UITransform);
+            if (uiTrans) {
+                uiTrans.setContentSize(tamanoIcono, tamanoIcono);
+            }
+
+            if (usarDosFilas) {
+                const esFilaSuperior = i < iconosEnFilaSuperior;
+                const cantidadEnFila = esFilaSuperior
+                    ? iconosEnFilaSuperior
+                    : personajes.length - iconosEnFilaSuperior;
+                const idxEnFila = esFilaSuperior ? i : i - iconosEnFilaSuperior;
+                const offsetX = (idxEnFila - (cantidadEnFila - 1) / 2) * espaciadoX;
+                const offsetY = esFilaSuperior ? espaciadoY * 0.5 : -espaciadoY * 0.5;
+                nodoIcono.setPosition(offsetX, offsetY, 0);
+            } else {
+                // Separa los íconos horizontalmente encima del nodo
+                const offset = (i - (personajes.length - 1) / 2) * espaciadoX;
+                nodoIcono.setPosition(offset, 0, 0);
+            }
 
             const pjId = personajes[i];
             const infoPj = PERSONAJES_INFO[pjId];

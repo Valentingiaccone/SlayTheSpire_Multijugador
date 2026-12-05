@@ -19,7 +19,7 @@ const TriviaService_1 = require("../engine/TriviaService");
 class SpireRoom extends colyseus_1.Room {
     constructor() {
         super(...arguments);
-        this.maxClients = 4;
+        this.maxClients = GameTypes_1.MAX_JUGADORES_SALA;
     }
     onCreate() {
         this.setState(new SpireState_1.SpireState());
@@ -59,6 +59,7 @@ class SpireRoom extends colyseus_1.Room {
     }
     onLeave(client) {
         this.state.jugadores.delete(client.sessionId);
+        this.state.triviaCombate.votosDefensa.delete(client.sessionId);
         if (this.state.jugadores.size === 0) {
             this.mapService.cancelarCuentaRegresiva();
             this.chestService.cancelarCuentaRegresiva();
@@ -139,7 +140,8 @@ class SpireRoom extends colyseus_1.Room {
         this.onMessage(GameTypes_1.MENSAJES.JUGAR_CARTA, (client, data) => {
             if (!data || typeof data.indiceMano !== "number")
                 return;
-            this.combatCoordinator.jugarCarta(client.sessionId, data.indiceMano, data.objetivoId);
+            const objetivo = data.targetSessionId || data.objetivoId;
+            this.combatCoordinator.jugarCarta(client.sessionId, data.indiceMano, objetivo);
         });
         this.onMessage(GameTypes_1.MENSAJES.RESOLVER_SELECCION_MANO, (client, data) => {
             if (!Array.isArray(data?.indicesMano))

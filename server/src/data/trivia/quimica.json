@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "quim_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se conoce comúnmente al compuesto de fórmula H2O2 que se emplea como desinfectante de heridas y blanqueador?",
+    "respuestaCorrecta": "Agua oxigenada",
+    "opcionesIncorrectas": [
+      "Agua destilada",
+      "Agua pesada",
+      "Agua regia",
+      "Suero fisiológico",
+      "Alcohol etílico",
+      "Amoníaco líquido",
+      "Ácido bórico",
+      "Cloroformo",
+      "Glicerina"
+    ]
+  },
+  {
+    "id": "quim_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se denomina el cambio de estado físico por el cual un gas se enfría y se transforma en líquido, como ocurre con el vapor en un espejo?",
+    "respuestaCorrecta": "Condensación",
+    "opcionesIncorrectas": [
+      "Vaporización",
+      "Fusión",
+      "Solidificación",
+      "Sublimación",
+      "Ebullición",
+      "Oxidación",
+      "Fermentación",
+      "Destilación",
+      "Ionización"
+    ]
+  },
+  {
     "id": "quim_prox_facil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "QUIMICA",
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos grados Celsius (°C) hierve el agua pura a presión atmosférica normal (1 atm)?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "°C"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos grados Celsius (°C) se congela el agua pura a presión atmosférica normal (1 atm)?",
     "respuestaCorrecta": 0,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "°C"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el valor de pH que representa una solución neutra a 25 °C?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "pH"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos elementos químicos reconocidos oficialmente conforman la tabla periódica actual?",
     "respuestaCorrecta": 118,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "elementos"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el valor máximo de la escala estándar de pH en soluciones acuosas diluidas?",
     "respuestaCorrecta": 14,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "pH"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos enlaces covalentes puede formar habitualmente un átomo de carbono neutro en los compuestos orgánicos?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "enlaces"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Qué porcentaje aproximado del volumen del aire seco corresponde al oxígeno?",
     "respuestaCorrecta": 21,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "%"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Qué porcentaje aproximado del volumen del aire seco corresponde al nitrógeno?",
     "respuestaCorrecta": 78,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "%"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos grupos (columnas verticales) tiene la tabla periódica moderna?",
     "respuestaCorrecta": 18,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "grupos"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos períodos (filas horizontales) tiene la tabla periódica moderna?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "períodos"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protones tiene un átomo de carbono (número atómico del carbono)?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "protones"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protones tiene un átomo de oxígeno (número atómico del oxígeno)?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "protones"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos quilates tiene el oro considerado químicamente puro?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "quilates"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protones tiene un átomo de aluminio (número atómico del aluminio)?",
     "respuestaCorrecta": 13,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "protones"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protones tiene un átomo de neón (número atómico del neón)?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "protones"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos electrones de valencia busca completar un átomo según la regla del octeto?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "electrones"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protones tiene un átomo de nitrógeno (número atómico del nitrógeno)?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "protones"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos kelvin (K) equivale aproximadamente el punto de congelación del agua (0 °C), redondeado al entero?",
     "respuestaCorrecta": 273,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "K"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos átomos en total componen una molécula de glucosa (C6H12O6)?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "átomos"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos elementos conforman actualmente el grupo 18 de la tabla periódica (gases nobles, incluido el oganesón)?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "elementos"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos kelvin (K) equivale aproximadamente el punto de ebullición del agua (100 °C), redondeado al entero?",
     "respuestaCorrecta": 373,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "K"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protones tiene un átomo de sodio (número atómico del sodio)?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "protones"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protones tiene un átomo de cloro (número atómico del cloro)?",
     "respuestaCorrecta": 17,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "protones"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la masa molar aproximada del dióxido de carbono (CO2), redondeada al entero más cercano?",
     "respuestaCorrecta": 44,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "g/mol"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protones tiene un átomo de calcio (número atómico del calcio)?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "protones"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protones tiene un átomo de cobre (número atómico del cobre)?",
     "respuestaCorrecta": 29,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "protones"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protones tiene un átomo de hierro (número atómico del hierro)?",
     "respuestaCorrecta": 26,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "protones"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la masa molar aproximada del agua pura (H2O), redondeada al entero más cercano?",
     "respuestaCorrecta": 18,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "g/mol"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A cuántos grados Celsius (°C) hierve aproximadamente el etanol (alcohol etílico) puro a presión atmosférica normal?",
     "respuestaCorrecta": 78,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "°C"
   },
   {
@@ -866,8 +904,28 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año publicó Dmitri Mendeléyev su célebre tabla periódica de los elementos?",
     "respuestaCorrecta": 1869,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "año"
+  },
+  {
+    "id": "quim_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la masa molar aproximada del oxígeno gaseoso (O2), redondeada al entero más cercano?",
+    "respuestaCorrecta": 32,
+    "margenTolerancia": 24,
+    "unidad": "g/mol"
+  },
+  {
+    "id": "quim_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué porcentaje exacto de oro puro contiene una aleación de oro de 18 quilates?",
+    "respuestaCorrecta": 75,
+    "margenTolerancia": 35,
+    "unidad": "%"
   },
   {
     "id": "quim_om_normal_01",
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "quim_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se denomina un átomo o molécula que ha perdido uno o más electrones y adquiere carga eléctrica positiva?",
+    "respuestaCorrecta": "Catión",
+    "opcionesIncorrectas": [
+      "Anión",
+      "Isótopo",
+      "Radical libre",
+      "Alótropo",
+      "Polímero",
+      "Isómero",
+      "Dipolo",
+      "Enantiómero",
+      "Ligando"
+    ]
+  },
+  {
+    "id": "quim_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué tipo de enlace químico se forma principalmente entre un metal y un no metal mediante la transferencia de electrones y la atracción electrostática entre iones opuestos?",
+    "respuestaCorrecta": "Enlace iónico",
+    "opcionesIncorrectas": [
+      "Enlace covalente",
+      "Enlace metálico",
+      "Puente de hidrógeno",
+      "Fuerza de London",
+      "Enlace peptídico",
+      "Enlace glucosídico",
+      "Enlace coordinado",
+      "Interacción dipolo-dipolo",
+      "Enlace pi"
+    ]
+  },
+  {
     "id": "quim_prox_normal_01",
     "tipo": "PROXIMIDAD",
     "categoria": "QUIMICA",
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número atómico del oro (Au) en la tabla periódica?",
     "respuestaCorrecta": 79,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "protones"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número atómico de la plata (Ag) en la tabla periódica?",
     "respuestaCorrecta": 47,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "protones"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número atómico del uranio (U) en la tabla periódica?",
     "respuestaCorrecta": 92,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "protones"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número atómico del mercurio (Hg) en la tabla periódica?",
     "respuestaCorrecta": 80,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "protones"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número atómico del plomo (Pb) en la tabla periódica?",
     "respuestaCorrecta": 82,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "protones"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el hierro puro a presión normal?",
     "respuestaCorrecta": 1538,
-    "margenTolerancia": 500,
+    "margenTolerancia": 750,
     "unidad": "°C"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el oro puro a presión normal?",
     "respuestaCorrecta": 1064,
-    "margenTolerancia": 350,
+    "margenTolerancia": 525,
     "unidad": "°C"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el aluminio puro a presión normal?",
     "respuestaCorrecta": 660,
-    "margenTolerancia": 250,
+    "margenTolerancia": 375,
     "unidad": "°C"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos átomos de carbono contiene una molécula de octano?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "átomos"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos átomos de carbono conforman el anillo aromático de una molécula de benceno?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "átomos"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la masa molar aproximada del cloruro de sodio (NaCl), redondeada al entero más cercano?",
     "respuestaCorrecta": 58,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "g/mol"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la masa molar aproximada del ácido sulfúrico (H2SO4), redondeada al entero más cercano?",
     "respuestaCorrecta": 98,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "g/mol"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la masa molar aproximada de la glucosa (C6H12O6), redondeada al entero más cercano?",
     "respuestaCorrecta": 180,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "g/mol"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos elementos conforman la serie de los lantánidos en la tabla periódica (del lantano al lutecio inclusive)?",
     "respuestaCorrecta": 15,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "elementos"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos electrones puede alojar como máximo un subnivel de orbitales tipo 'p'?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "electrones"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos electrones puede alojar como máximo un subnivel de orbitales tipo 'd'?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "electrones"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos electrones de valencia posee un átomo neutro de cualquier halógeno (grupo 17)?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "electrones"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A cuántos grados Celsius (°C) hierve aproximadamente el mercurio puro a presión normal?",
     "respuestaCorrecta": 357,
-    "margenTolerancia": 140,
+    "margenTolerancia": 210,
     "unidad": "°C"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos años dura aproximadamente el período de semidesintegración (vida media) del carbono-14?",
     "respuestaCorrecta": 5730,
-    "margenTolerancia": 2000,
+    "margenTolerancia": 3000,
     "unidad": "años"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos átomos de carbono conforman la célebre molécula esférica de buckminsterfullereno (buckybola)?",
     "respuestaCorrecta": 60,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "átomos"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el número atómico del silicio (Si), elemento esencial en la fabricación de microchips?",
     "respuestaCorrecta": 14,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "protones"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el ángulo de enlace, en grados (°), de una molécula lineal de dióxido de carbono (CO2)?",
     "respuestaCorrecta": 180,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "grados"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año sintetizó Friedrich Wöhler la urea en el laboratorio, hito que inauguró la química orgánica moderna?",
     "respuestaCorrecta": 1828,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "año"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la densidad aproximada del oro puro a temperatura ambiente en gramos por centímetro cúbico (g/cm³), redondeada al entero?",
     "respuestaCorrecta": 19,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "g/cm³"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año descubrieron Marie y Pierre Curie los elementos radiactivos polonio y radio?",
     "respuestaCorrecta": 1898,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "año"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año descubrió Joseph John Thomson el electrón mediante experimentos con rayos catódicos?",
     "respuestaCorrecta": 1897,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "año"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año publicó John Dalton su teoría atómica moderna en la obra 'A New System of Chemical Philosophy'?",
     "respuestaCorrecta": 1808,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "año"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año recibió Linus Pauling el Premio Nobel de Química por sus estudios sobre el enlace químico?",
     "respuestaCorrecta": 1954,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año publicó Antoine Lavoisier su célebre 'Tratado elemental de química'?",
     "respuestaCorrecta": 1789,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "año"
   },
   {
@@ -1736,8 +1832,28 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Qué exponente (potencia de 10) aparece en el número de Avogadro (6,022 × 10^X partículas por mol)?",
     "respuestaCorrecta": 23,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "exponente"
+  },
+  {
+    "id": "quim_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el cobre puro a presión atmosférica normal?",
+    "respuestaCorrecta": 1085,
+    "margenTolerancia": 525,
+    "unidad": "°C"
+  },
+  {
+    "id": "quim_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es la masa molar aproximada del etanol (C2H5OH), redondeada al entero más cercano?",
+    "respuestaCorrecta": 46,
+    "margenTolerancia": 30,
+    "unidad": "g/mol"
   },
   {
     "id": "quim_om_dificil_01",
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "quim_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué proceso industrial convierte el dióxido de azufre en trióxido de azufre usando pentóxido de vanadio como catalizador para fabricar ácido sulfúrico a gran escala?",
+    "respuestaCorrecta": "Proceso de contacto",
+    "opcionesIncorrectas": [
+      "Proceso Haber-Bosch",
+      "Proceso Solvay",
+      "Proceso Ostwald",
+      "Proceso Hall-Héroult",
+      "Proceso Bayer",
+      "Proceso Fischer-Tropsch",
+      "Proceso Claus",
+      "Proceso Bessemer",
+      "Proceso Deacon"
+    ]
+  },
+  {
+    "id": "quim_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué químico alemán recibió el Premio Nobel de Química en 1902 por sus investigaciones sobre la síntesis de azúcares y purinas, y dio nombre a una célebre proyección estereoquímica?",
+    "respuestaCorrecta": "Emil Fischer",
+    "opcionesIncorrectas": [
+      "Fritz Haber",
+      "Adolf von Baeyer",
+      "Otto Wallach",
+      "Richard Willstätter",
+      "Heinrich Wieland",
+      "Hans Fischer",
+      "Hermann Staudinger",
+      "Eduard Buchner",
+      "Wilhelm Ostwald"
+    ]
+  },
+  {
     "id": "quim_prox_dificil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "QUIMICA",
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el tungsteno (wolframio), el metal puro con mayor punto de fusión?",
     "respuestaCorrecta": 3422,
-    "margenTolerancia": 900,
+    "margenTolerancia": 1350,
     "unidad": "°C"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el platino puro a presión normal?",
     "respuestaCorrecta": 1768,
-    "margenTolerancia": 500,
+    "margenTolerancia": 750,
     "unidad": "°C"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el titanio puro a presión normal?",
     "respuestaCorrecta": 1668,
-    "margenTolerancia": 500,
+    "margenTolerancia": 750,
     "unidad": "°C"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos kelvin (K) hierve aproximadamente el nitrógeno líquido a presión atmosférica normal, redondeado al entero?",
     "respuestaCorrecta": 77,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "K"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos isómeros estructurales (constitucionales) distintos existen para el alcano octano (C8H18)?",
     "respuestaCorrecta": 18,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "isómeros"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el número atómico del platino (Pt) en la tabla periódica?",
     "respuestaCorrecta": 78,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "protones"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el número atómico del plutonio (Pu) en la tabla periódica?",
     "respuestaCorrecta": 94,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "protones"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el número atómico del radio (Ra) en la tabla periódica?",
     "respuestaCorrecta": 88,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "protones"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el número atómico del tungsteno o wolframio (W) en la tabla periódica?",
     "respuestaCorrecta": 74,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "protones"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos milímetros de mercurio (mmHg o torr) equivale exactamente 1 atmósfera estándar de presión?",
     "respuestaCorrecta": 760,
-    "margenTolerancia": 250,
+    "margenTolerancia": 375,
     "unidad": "mmHg"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el número máximo de electrones que puede alojar el cuarto nivel energético principal (n = 4) de un átomo?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 14,
+    "margenTolerancia": 21,
     "unidad": "electrones"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos elementos químicos de la tabla periódica (sin contar el oganesón sintético) se encuentran en estado gaseoso a 25 °C y 1 atm?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "elementos"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos electrones puede alojar como máximo un subnivel de orbitales tipo 'f'?",
     "respuestaCorrecta": 14,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "electrones"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos átomos de carbono contiene una molécula de aspirina (ácido acetilsalicílico)?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "átomos"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la masa molar aproximada de la cafeína (C8H10N4O2), redondeada al entero más cercano?",
     "respuestaCorrecta": 194,
-    "margenTolerancia": 65,
+    "margenTolerancia": 98,
     "unidad": "g/mol"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la masa molar aproximada de la sacarosa o azúcar común (C12H22O11), redondeada al entero más cercano?",
     "respuestaCorrecta": 342,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "g/mol"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la masa molar aproximada del carbonato de calcio (CaCO3), redondeada al entero más cercano?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "g/mol"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el ángulo de enlace, en grados (°), entre dos enlaces adyacentes en una molécula octaédrica simétrica como el hexafluoruro de azufre (SF6)?",
     "respuestaCorrecta": 90,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "grados"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos grados Celsius (°C) se funde aproximadamente el cloruro de sodio puro (sal de mesa, NaCl) a presión normal?",
     "respuestaCorrecta": 801,
-    "margenTolerancia": 250,
+    "margenTolerancia": 375,
     "unidad": "°C"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos átomos de carbono posee una molécula de colesterol?",
     "respuestaCorrecta": 27,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "átomos"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año introdujo el químico danés Søren Sørensen el concepto y la escala de pH?",
     "respuestaCorrecta": 1909,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año aisló por primera vez Humphry Davy el sodio y el potasio metálicos mediante electrólisis?",
     "respuestaCorrecta": 1807,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "año"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año aisló Joseph Priestley el oxígeno ('aire desflogisticado') calentando óxido de mercurio?",
     "respuestaCorrecta": 1774,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "año"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año publicó Amedeo Avogadro su célebre hipótesis sobre volúmenes iguales de gases y número de moléculas?",
     "respuestaCorrecta": 1811,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "año"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año descubrieron Harold Kroto, Richard Smalley y Robert Curl el buckminsterfullereno (C60)?",
     "respuestaCorrecta": 1985,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año aprobó oficialmente la IUPAC los nombres de los últimos cuatro elementos del período 7 (nihonio, moscovio, teneso y oganesón)?",
     "respuestaCorrecta": 2016,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año anunciaron Lord Rayleigh y William Ramsay el descubrimiento del argón, el primer gas noble aislado en la Tierra?",
     "respuestaCorrecta": 1894,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos isótopos estables posee el estaño (Sn), el récord máximo entre todos los elementos químicos?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "isótopos"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la masa atómica relativa aproximada del uranio natural, redondeada al número entero más cercano?",
     "respuestaCorrecta": 238,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "u"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos kelvin (K) hierve aproximadamente el helio líquido a presión atmosférica normal, redondeado al entero?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "K"
+  },
+  {
+    "id": "quim_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es el número atómico del osmio (Os), el elemento natural más denso de la tabla periódica?",
+    "respuestaCorrecta": 76,
+    "margenTolerancia": 30,
+    "unidad": "protones"
+  },
+  {
+    "id": "quim_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "QUIMICA",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año publicó Gilbert Newton Lewis su célebre artículo sobre el enlace covalente por pares de electrones compartidos y las estructuras de puntos que llevan su nombre?",
+    "respuestaCorrecta": 1916,
+    "margenTolerancia": 45,
+    "unidad": "año"
   }
 ]

@@ -333,5 +333,30 @@ export const CARTAS_COMBATE: ICartaData[] = [
                 { tipo: "APLICAR_ESTADO", estadoId: "COMBUSTION", valor: 1, objetivo: "PROPIO" }
             ]
         }
+    },
+
+    // ================= ÚNICA DE SHELLY =================
+    {
+        id: "escopetazo_final",
+        nombre: "Escopetazo final",
+        costo: 20,
+        reduccionCostoPorTurnoEnMano: 1,
+        requiereEnemigoHpMaximo: 70,
+        sprite: "escopetazo_final",
+        clase: "shelly",
+        personajeUnico: "SHELLY",
+        calidad: "LEGENDARIA",
+        enPoolRecompensa: true,
+        objetivoSeleccion: "ENEMIGO",
+        tipo: "ATAQUE",
+        descripcion:
+            "Al inicio de tu turno en mano cuesta 1 menos por el combate. Solo jugable si el enemigo tiene ≤ 70 HP. Inflige {D} de daño.",
+        efectos: [{ tipo: "DANIO", valor: 70, objetivo: "ENEMIGO" }],
+        mejora: {
+            requiereEnemigoHpMaximo: 85,
+            descripcion:
+                "Al inicio de tu turno en mano cuesta 1 menos por el combate. Solo jugable si el enemigo tiene ≤ 85 HP. Inflige {D} de daño.",
+            efectos: [{ tipo: "DANIO", valor: 85, objetivo: "ENEMIGO" }]
+        }
     }
 ];

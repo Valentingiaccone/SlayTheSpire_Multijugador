@@ -64,6 +64,10 @@ export class TriviaCombateState extends Schema {
     @type({ map: ResultadoDefensaJugadorState })
     resultadosDefensa = new MapSchema<ResultadoDefensaJugadorState>();
 
+    /** Mapa sincronizado en tiempo real durante PREGUNTA_DEFENSA y RESULTADO_DEFENSA: sessionId -> indiceOpcion (-1 si no votó) */
+    @type({ map: "number" })
+    votosDefensa = new MapSchema<number>();
+
     /** Solo en memoria del servidor (sin @type): nunca se serializa ni envía al cliente antes de revelar */
     opcionCorrectaInterna: string = "";
 
@@ -82,6 +86,7 @@ export class TriviaCombateState extends Schema {
         this.opcionCorrectaId = "";
         this.resultadosProximidad.clear();
         this.resultadosDefensa.clear();
+        this.votosDefensa.clear();
         this.opcionCorrectaInterna = "";
     }
 }

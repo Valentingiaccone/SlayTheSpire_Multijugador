@@ -18,6 +18,7 @@ import {
     esCartaGratisHastaJugar,
     obtenerDataCarta,
     obtenerEncantamientoCarta,
+    obtenerReduccionCostoCombateCarta,
     obtenerReduccionDanioCombateCarta
 } from "../../compartido/Cartas";
 import { CalculadoraCombate } from "../../compartido/CalculadoraCombate";
@@ -86,6 +87,11 @@ export class CombatController extends Component {
     private ultimaFirmaMazoYMano: string = "";
     private timestampUltimoCambioMazo: number = 0;
 
+    private indiceManoEsperandoObjetivoAliado: number = -1;
+    private tipoObjetivoAliadoPendiente: "ALIADO" | "OBJETIVO_ALIADO" | null = null;
+    private tipoObjetivoAliadoArrastrando: "ALIADO" | "OBJETIVO_ALIADO" | null = null;
+    private posOrigenCartaObjetivoAliado: Vec3 | null = null;
+
     onLoad() {
         if (this.templateEnemigo) this.templateEnemigo.active = false;
         if (this.templateAliado) this.templateAliado.active = false;
@@ -131,6 +137,7 @@ export class CombatController extends Component {
         this.timestampUltimoCambioMazo = 0;
         this.ultimaPosCartaJugadaMundo = null;
         this.ultimasPosicionesCartasMano = [];
+        this.limpiarSeleccionObjetivoAliado();
 
         this.nodosCartas.forEach((nodo) => {
             if (nodo && nodo.isValid) {
@@ -391,7 +398,7 @@ export class CombatController extends Component {
         const animando = this.secuenciador.estaReproduciendo;
 
         const enemigoActivo = this.renderizarEnemigos(state.enemigos, animando, miJugador?.estados);
-        this.renderizarAliados(state, animando, enemigoActivo?.estados);
+        this.renderizarAliados(state, animando, enemigoActivo);
     }
 
     private renderizarEnemigos(
@@ -445,7 +452,7 @@ export class CombatController extends Component {
     private renderizarAliados(
         state: IEstadoSalaCliente,
         bloquearHpYBloqueo: boolean,
-        estadosEnemigoUnico?: IMapaEstadosCliente
+        enemigoActivo?: IEnemigoCliente
     ) {
         if (!this.contenedorAliados || !this.templateAliado) return;
 
@@ -476,6 +483,7 @@ export class CombatController extends Component {
                 vista.vincularTooltip((nodoOrigen, titulo, desc) =>
                     this.tooltipCombate?.mostrar(nodoOrigen, titulo, desc)
                 );
+                vista.vincularClickObjetivo((targetId) => this.alClickearAliadoObjetivo(targetId));
                 vista.sincronizarAliado(j, esYo, false, subfase);
             } else {
                 vista.sincronizarAliado(j, esYo, bloquearHpYBloqueo, subfase);
@@ -496,15 +504,19 @@ export class CombatController extends Component {
                         : "Listo";
                 }
                 this.actualizarBotonesPilas(j);
-                this.renderizarMano(j, hayOtroAliadoVivo, state, estadosEnemigoUnico);
+                this.renderizarMano(j, hayOtroAliadoVivo, state, enemigoActivo);
             }
         });
 
         this.vistasAliados.forEach((vista, sessionId) => {
             if (!idsPresentes.has(sessionId)) {
+                vista.setResaltadoObjetivo(false);
                 vista.node.active = false;
             }
         });
+
+        this.contenedorAliados.getComponent(Layout)?.updateLayout(true);
+        this.actualizarResaltadoObjetivosAliados(state);
     }
 
     private actualizarBotonesPilas(miJugador: IJugadorCliente) {
@@ -528,9 +540,11 @@ export class CombatController extends Component {
         miJugador: IJugadorCliente,
         hayOtroAliadoVivo: boolean,
         state: IEstadoSalaCliente,
-        estadosEnemigoUnico?: IMapaEstadosCliente
+        enemigoActivo?: IEnemigoCliente
     ) {
         if (!this.contenedorMano || !this.templateCarta) return;
+
+        const estadosEnemigoUnico = enemigoActivo?.estados;
 
         const turnoNumero = state.turnoNumero;
         const subfase: SubfaseCombate = state.subfaseCombate || "FASE_CARTAS";
@@ -572,6 +586,10 @@ export class CombatController extends Component {
         const hayOpcionesIncorrectasEliminables = opcionesActivasDefensa > 1;
         const bloqueadoPorSeleccion = Boolean(miJugador.seleccionManoPendienteTipo);
 
+        if (cambioMazoOMano || subfase !== "FASE_CARTAS" || bloqueadoPorSeleccion || miJugador.turnoTerminado) {
+            this.limpiarSeleccionObjetivoAliado();
+        }
+
         this.nodosCartas.forEach((nodo, i) => {
             if (i >= miJugador.mano.length) {
                 nodo.active = false;
@@ -590,6 +608,7 @@ export class CombatController extends Component {
             const encantamiento = obtenerEncantamientoCarta(rawCartaId);
             const gratisEsteTurno = esCartaGratisEsteTurno(rawCartaId);
             const gratisHastaJugar = esCartaGratisHastaJugar(rawCartaId);
+            const reduccionCostoCombate = obtenerReduccionCostoCombateCarta(rawCartaId);
 
             const costoReal = CalculadoraCombate.calcularCostoCarta(
                 data.costo,
@@ -600,7 +619,8 @@ export class CombatController extends Component {
                 data.reduccionCostoPorDescarteTurno,
                 miJugador.cartasDescartadasTurno || 0,
                 gratisHastaJugar,
-                Boolean(data.esCostoX)
+                Boolean(data.esCostoX),
+                reduccionCostoCombate
             );
 
             const momentoCarta = data.momentoJuego || "FASE_CARTAS";
@@ -632,6 +652,21 @@ export class CombatController extends Component {
             const cumpleMinimoOtrasCartas =
                 !data.minimoOtrasCartasEnMano ||
                 miJugador.mano.length - 1 >= data.minimoOtrasCartasEnMano;
+            const cumpleHpEnemigo =
+                (data.requiereEnemigoHpMaximo === undefined ||
+                    Boolean(
+                        enemigoActivo &&
+                            enemigoActivo.hp > 0 &&
+                            enemigoActivo.hp <= data.requiereEnemigoHpMaximo
+                    )) &&
+                (data.requiereEnemigoHpPorcentajeMaximo === undefined ||
+                    Boolean(
+                        enemigoActivo &&
+                            enemigoActivo.hp > 0 &&
+                            enemigoActivo.hpMax > 0 &&
+                            enemigoActivo.hp * 100 <=
+                                enemigoActivo.hpMax * data.requiereEnemigoHpPorcentajeMaximo
+                    ));
 
             const puedePagarse =
                 miJugador.hp > 0 &&
@@ -643,9 +678,12 @@ export class CombatController extends Component {
                 cumpleObjetivoAliado &&
                 cumpleRequisitoClash &&
                 cumplePilaRoboVacia &&
-                cumpleMinimoOtrasCartas;
+                cumpleMinimoOtrasCartas &&
+                cumpleHpEnemigo;
 
-            const resaltarEspecial = subfase === "PREGUNTA_DEFENSA" && puedePagarse;
+            const resaltarEspecial =
+                (subfase === "PREGUNTA_DEFENSA" && puedePagarse) ||
+                (i === this.indiceManoEsperandoObjetivoAliado && puedePagarse);
 
             const otrosAtaquesEnMano =
                 data.tipo === "ATAQUE"
@@ -682,14 +720,26 @@ export class CombatController extends Component {
                     cartasDescartadasTurno: miJugador.cartasDescartadasTurno || 0,
                     hpPerdidoCombate: miJugador.hpPerdidoCombate || 0,
                     energiaActual: miJugador.energia,
-                    reduccionDanioCombate: obtenerReduccionDanioCombateCarta(rawCartaId)
+                    reduccionDanioCombate: obtenerReduccionDanioCombateCarta(rawCartaId),
+                    reduccionCostoCombate,
+                    esCartaDaga: Boolean(data.esDaga)
                 },
                 encantamiento,
                 gratisEsteTurno,
                 gratisHastaJugar,
                 estadosEnemigoUnico,
                 resaltarEspecial,
-                true
+                true,
+                (tipoObj) => this.alCambiarArrastreObjetivoAliado(tipoObj),
+                (indiceClick, posOrigen) =>
+                    this.alAlternarSeleccionObjetivoAliado(
+                        indiceClick,
+                        data.objetivoSeleccion === "ALIADO" ||
+                            data.objetivoSeleccion === "OBJETIVO_ALIADO"
+                            ? data.objetivoSeleccion
+                            : null,
+                        posOrigen
+                    )
             );
         });
 
@@ -704,18 +754,119 @@ export class CombatController extends Component {
         }
     }
 
-    private detectarObjetivoBajoCursor(tipo: "ENEMIGO" | "ALIADO", touchPos: Vec3): string | undefined {
-        const miId = NetworkManager.instance?.room?.sessionId;
+    private detectarObjetivoBajoCursor(
+        tipo: "ENEMIGO" | "ALIADO" | "OBJETIVO_ALIADO",
+        touchPos: Vec3
+    ): string | undefined {
+        const room = NetworkManager.instance?.room;
+        const miId: string | undefined = room?.sessionId;
+        const state: IEstadoSalaCliente | undefined = room?.state;
         const mapaVistas = tipo === "ENEMIGO" ? this.vistasEnemigos : this.vistasAliados;
 
         for (const [id, vista] of mapaVistas.entries()) {
             if (tipo === "ALIADO" && id === miId) continue;
+            if (tipo !== "ENEMIGO" && state) {
+                const j = state.jugadores.get(id);
+                if (!j || j.hp <= 0) continue;
+            }
 
             if (vista.contienePuntoMundo(touchPos)) {
                 return id;
             }
         }
+
+        // En solitario (sin otros aliados vivos), OBJETIVO_ALIADO se aplica directo al propio jugador
+        if (tipo === "OBJETIVO_ALIADO" && miId && state) {
+            let otrosVivos = 0;
+            state.jugadores.forEach((j, id) => {
+                if (id !== miId && j.hp > 0) otrosVivos++;
+            });
+            const yo = state.jugadores.get(miId);
+            if (otrosVivos === 0 && yo && yo.hp > 0) {
+                return miId;
+            }
+        }
+
         return undefined;
+    }
+
+    private limpiarSeleccionObjetivoAliado(): void {
+        this.indiceManoEsperandoObjetivoAliado = -1;
+        this.tipoObjetivoAliadoPendiente = null;
+        this.tipoObjetivoAliadoArrastrando = null;
+        this.posOrigenCartaObjetivoAliado = null;
+        this.vistasAliados.forEach((vista) => vista.setResaltadoObjetivo(false));
+    }
+
+    private alCambiarArrastreObjetivoAliado(tipo: "ALIADO" | "OBJETIVO_ALIADO" | null): void {
+        this.tipoObjetivoAliadoArrastrando = tipo;
+        const state = NetworkManager.instance?.room?.state;
+        if (state) {
+            this.actualizarResaltadoObjetivosAliados(state);
+        }
+    }
+
+    private alAlternarSeleccionObjetivoAliado(
+        indiceMano: number,
+        tipo: "ALIADO" | "OBJETIVO_ALIADO" | null,
+        posOrigen: Vec3
+    ): void {
+        if (!tipo) return;
+        const state = NetworkManager.instance?.room?.state;
+        if (!state) return;
+
+        if (this.indiceManoEsperandoObjetivoAliado === indiceMano) {
+            this.limpiarSeleccionObjetivoAliado();
+        } else {
+            this.indiceManoEsperandoObjetivoAliado = indiceMano;
+            this.tipoObjetivoAliadoPendiente = tipo;
+            this.posOrigenCartaObjetivoAliado = posOrigen.clone();
+        }
+
+        this.onEstadoCambiado(state);
+    }
+
+    private alClickearAliadoObjetivo(targetSessionId: string): void {
+        const idx = this.indiceManoEsperandoObjetivoAliado;
+        const tipo = this.tipoObjetivoAliadoPendiente;
+        if (idx < 0 || !tipo) return;
+
+        const room = NetworkManager.instance?.room;
+        const miId: string | undefined = room?.sessionId;
+        const state: IEstadoSalaCliente | undefined = room?.state;
+        if (!state || !miId) return;
+
+        if (tipo === "ALIADO" && targetSessionId === miId) return;
+        const objetivo = state.jugadores.get(targetSessionId);
+        if (!objetivo || objetivo.hp <= 0) return;
+
+        if (this.posOrigenCartaObjetivoAliado) {
+            this.ultimaPosCartaJugadaMundo = {
+                indiceMano: idx,
+                pos: this.posOrigenCartaObjetivoAliado.clone(),
+                timestamp: Date.now()
+            };
+        }
+
+        this.limpiarSeleccionObjetivoAliado();
+        NetworkManager.instance?.jugarCarta(idx, targetSessionId);
+    }
+
+    private actualizarResaltadoObjetivosAliados(state: IEstadoSalaCliente): void {
+        const modo = this.tipoObjetivoAliadoArrastrando || this.tipoObjetivoAliadoPendiente;
+        const miId = NetworkManager.instance?.room?.sessionId;
+
+        this.vistasAliados.forEach((vista, sessionId) => {
+            if (!modo) {
+                vista.setResaltadoObjetivo(false);
+                return;
+            }
+            const jugador = state.jugadores.get(sessionId);
+            const esValido =
+                Boolean(jugador && jugador.hp > 0) &&
+                (modo === "OBJETIVO_ALIADO" || sessionId !== miId);
+            vista.setResaltadoObjetivo(esValido);
+        });
     }
 
     public onClickTerminarTurno() {

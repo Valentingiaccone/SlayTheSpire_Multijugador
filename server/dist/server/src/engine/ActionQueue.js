@@ -7,7 +7,7 @@ class ActionQueue {
         this.eventosVisuales = [];
         this.procesando = false;
     }
-    static { this.MAX_PASOS_SEGURIDAD = 500; }
+    static { this.MAX_PASOS_SEGURIDAD = 1000; }
     encolarAlFinal(accion) {
         this.cola.push(accion);
     }

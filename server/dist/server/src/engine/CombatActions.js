@@ -126,7 +126,9 @@ class AccionAplicarDanio {
         }
         let baseConBonos = this.danioBase;
         if (this.extra.esDaga && this.atacante) {
-            baseConBonos += CalculadoraCombate_1.CalculadoraCombate.leerEstado(this.atacante.estados, "PRECISION_DAGAS");
+            baseConBonos +=
+                CalculadoraCombate_1.CalculadoraCombate.leerEstado(this.atacante.estados, "PRECISION_DAGAS") +
+                    CalculadoraCombate_1.CalculadoraCombate.leerEstado(this.atacante.estados, "DAGA_FILOSA");
         }
         const multFuerza = this.extra.multiplicadorFuerza ?? 1;
         let monto;
@@ -308,6 +310,12 @@ class AccionAplicarDanio {
                     danioInfligido: hpPerdidoReal,
                     fuente: this.fuente
                 });
+                if (this.extra.esDaga) {
+                    const dagasVenenosas = this.atacante.estados.get("DAGAS_VENENOSAS") || 0;
+                    if (dagasVenenosas > 0) {
+                        cola.encolarAlInicio(new AccionAplicarEstado(this.defensor, "VENENO", dagasVenenosas));
+                    }
+                }
             }
             const espinasEnemigo = this.defensor.estados.get("ESPINAS") || 0;
             if (espinasEnemigo > 0 && this.atacante.hp > 0) {
@@ -658,7 +666,7 @@ class AccionEliminarOpcionesIncorrectasDefensa {
         }
         if (eliminadasIds.length === 0)
             return;
-        // Si un aliado (o el propio lanzador) había elegido una opción recién eliminada, limpiar su elección
+        // Si un aliado (o el propio lanzador) había elegido una opción recién eliminada, limpiar su elección y su voto sincronizado
         const jugadoresReiniciadosIds = [];
         state.jugadores.forEach((j) => {
             if (j.hp <= 0)
@@ -666,6 +674,7 @@ class AccionEliminarOpcionesIncorrectasDefensa {
             if (j.respuestaDefensaInterna && eliminadasSet.has(j.respuestaDefensaInterna)) {
                 j.respuestaDefensaInterna = "";
                 j.respondioTrivia = false;
+                state.triviaCombate.votosDefensa.set(j.sessionId, -1);
                 jugadoresReiniciadosIds.push(j.sessionId);
             }
         });
@@ -692,6 +701,9 @@ class AccionProcesarMuerte {
             this.entidadMuerta.respondioTrivia = true;
             this.entidadMuerta.respuestaDefensaInterna = "";
             this.entidadMuerta.respuestaProximidadInterna = null;
+            if (state.subfaseCombate === "PREGUNTA_DEFENSA") {
+                state.triviaCombate.votosDefensa.delete(this.entidadMuerta.sessionId);
+            }
         }
         cola.emitirVisual({
             tipo: "ENTIDAD_MURIO",

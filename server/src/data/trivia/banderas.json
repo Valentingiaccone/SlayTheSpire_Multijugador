@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "band_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país asiático pertenece la bandera con una amplia franja horizontal roja central separada por finas líneas blancas de dos franjas azules arriba y abajo, con una estrella roja de cinco puntas dentro de un círculo blanco hacia el asta?",
+    "respuestaCorrecta": "Corea del Norte",
+    "opcionesIncorrectas": [
+      "Corea del Sur",
+      "China",
+      "Vietnam",
+      "Laos",
+      "Camboya",
+      "Tailandia",
+      "Mongolia",
+      "Myanmar",
+      "Filipinas"
+    ]
+  },
+  {
+    "id": "band_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿A qué país asiático pertenece la bandera de fondo verde oscuro con una franja vertical blanca junto al asta, acompañada en la zona verde por una luna creciente blanca inclinada y una estrella blanca de cinco puntas?",
+    "respuestaCorrecta": "Pakistán",
+    "opcionesIncorrectas": [
+      "Argelia",
+      "Turquía",
+      "Malasia",
+      "Bangladés",
+      "Arabia Saudita",
+      "Mauritania",
+      "Túnez",
+      "Azerbaiyán",
+      "Irán"
+    ]
+  },
+  {
     "id": "band_prox_facil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "BANDERAS",
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas blancas aparecen en el cantón azul de la bandera actual de Estados Unidos?",
     "respuestaCorrecta": 50,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "estrellas"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas franjas horizontales en total (sumando las rojas y las blancas) tiene la bandera de Estados Unidos?",
     "respuestaCorrecta": 13,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "franjas"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas doradas forman un círculo en la bandera de la Unión Europea?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "estrellas"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas amarillas en total tiene la bandera nacional de China?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos anillos entrelazados de distintos colores aparecen en la bandera olímpica?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "anillos"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas blancas aparecen en total dentro de la esfera azul de la bandera actual de Brasil?",
     "respuestaCorrecta": 27,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "estrellas"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas blancas forman el arco en la franja azul de la bandera actual de Venezuela?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "estrellas"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos colores distintos componen en total la bandera nacional actual de Sudáfrica?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "colores"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas blancas en total aparecen sobre el fondo azul de la bandera de Australia?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas rojas con borde blanco aparecen en la bandera de Nueva Zelanda?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas franjas horizontales en total (sumando blancas y azules) tiene la bandera de Uruguay?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "franjas"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas franjas horizontales en total (azules y blancas sumadas) tiene la bandera de Grecia?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "franjas"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas puntas tiene la Estrella de David azul en el centro de la bandera de Israel?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntas"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas azules aparecen en la franja blanca central de la bandera de Honduras?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas franjas horizontales en total (sumando azules y blancas) tiene la bandera de Cuba?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "franjas"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos rayos en total (sumando rectos y flamígeros) tiene el Sol de Mayo en la bandera oficial de Argentina?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "rayos"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año izó Manuel Belgrano por primera vez la bandera argentina a orillas del río Paraná?",
     "respuestaCorrecta": 1812,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas puntas tiene la hoja de arce roja en el centro de la bandera de Canadá?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "puntas"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos rayos tiene el Sol de Mayo en el cantón blanco de la bandera oficial de Uruguay?",
     "respuestaCorrecta": 16,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "rayos"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas franjas horizontales en total componen la bandera de Costa Rica?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "franjas"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas franjas horizontales en total componen la bandera de Tailandia?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "franjas"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos radios tiene la rueda azul marino (Ashoka Chakra) en el centro de la bandera de India?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "radios"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas doradas aparecen en los vértices del triángulo blanco de la bandera de Filipinas?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "estrellas"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas aparecen en total en la bandera de Panamá (sumando la azul y la roja)?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "estrellas"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos trigramas negros rodean el símbolo central (Taegeuk) en la bandera de Corea del Sur?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "trigramas"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas blancas acompañan a la luna creciente en la bandera de Singapur?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se adoptó oficialmente la versión actual de 50 estrellas de la bandera de Estados Unidos tras la incorporación de Hawái?",
     "respuestaCorrecta": 1960,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año adoptó Canadá oficialmente su actual bandera roja y blanca con la hoja de arce?",
     "respuestaCorrecta": 1965,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año adoptó Sudáfrica su actual bandera multicolor de seis colores al finalizar el apartheid?",
     "respuestaCorrecta": 1994,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -866,8 +904,28 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos rayos principales tiene el sol dorado ubicado dentro del triángulo blanco en la bandera de Filipinas?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "rayos"
+  },
+  {
+    "id": "band_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos colores distintos componen en total la bandera nacional actual de Brasil?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 4,
+    "unidad": "colores"
+  },
+  {
+    "id": "band_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas cruces heráldicas nacionales de distintos reinos británicos se combinan en el diseño actual de la Union Jack del Reino Unido?",
+    "respuestaCorrecta": 3,
+    "margenTolerancia": 3,
+    "unidad": "cruces"
   },
   {
     "id": "om_normal_banderas_01",
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "band_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país del sur de Asia pertenece la bandera de fondo verde oscuro liso con un gran círculo rojo ligeramente desplazado hacia el asta, sin estrellas ni franjas?",
+    "respuestaCorrecta": "Bangladés",
+    "opcionesIncorrectas": [
+      "Japón",
+      "Palaos",
+      "Pakistán",
+      "India",
+      "Sri Lanka",
+      "Laos",
+      "Myanmar",
+      "Nepal",
+      "Maldivas"
+    ]
+  },
+  {
+    "id": "band_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿A qué país centroamericano pertenece la bandera de tres franjas verticales iguales —celeste en los extremos y blanca en el centro— con un escudo central que incluye un quetzal verde, un pergamino y dos rifles cruzados?",
+    "respuestaCorrecta": "Guatemala",
+    "opcionesIncorrectas": [
+      "Honduras",
+      "El Salvador",
+      "Nicaragua",
+      "Belice",
+      "Costa Rica",
+      "Panamá",
+      "Argentina",
+      "Uruguay",
+      "México"
+    ]
+  },
+  {
     "id": "band_prox_normal_01",
     "tipo": "PROXIMIDAD",
     "categoria": "BANDERAS",
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas franjas horizontales en total (sumando rojas y blancas) tiene la bandera nacional de Malasia?",
     "respuestaCorrecta": 14,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "franjas"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas franjas horizontales en total (sumando rojas y blancas) tiene la bandera nacional de Liberia?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "franjas"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas estrellas amarillas forman un círculo en la bandera de Cabo Verde?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "estrellas"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas estrellas amarillas aparecen sobre el fondo celeste de la bandera de Tuvalu?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "estrellas"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas estrellas verdes rodean al loro sisserou en el disco central de la bandera de Dominica?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "estrellas"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas estrellas amarillas en total (sumando las del borde rojo y la central) tiene la bandera de Granada?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos rayos dorados irradian desde el sol central hacia los bordes en la bandera de Macedonia del Norte?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "rayos"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos rayos tiene el sol blanco en el cantón azul de la bandera de Taiwán (República de China)?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "rayos"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas puntas tiene la gran Estrella de la Mancomunidad ubicada debajo de la Union Jack en la bandera de Australia?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntas"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas puntas tiene la estrella blanca ubicada dentro del triángulo rojo de la bandera de Jordania?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntas"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas estrellas blancas aparecen en el cantón azul de la bandera de Samoa?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas estrellas blancas aparecen en el triángulo azul superior izquierdo de la bandera de las Islas Salomón?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas estrellas blancas aparecen dispuestas en diamante en la bandera de los Estados Federados de Micronesia?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas franjas oblicuas de distintos colores nacen en abanico desde la esquina inferior izquierda en la bandera de Seychelles?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "franjas"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas franjas horizontales de igual grosor componen la bandera nacional de Mauricio?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "franjas"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas franjas horizontales en total (sumando verdes y amarillas) tiene la bandera de Togo?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "franjas"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas franjas horizontales en total (celestes, blancas y negra) componen la bandera de Botsuana?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "franjas"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos rayos tiene el sol dorado ubicado en la esquina superior izquierda de la bandera de Namibia?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "rayos"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas puntas tiene la gran estrella blanca ubicada debajo de la franja amarilla en la bandera de Nauru?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "puntas"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas estrellas blancas acompañan a la luna creciente en la franja superior de la bandera de Uzbekistán?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "estrellas"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas estrellas doradas forman un arco sobre la corona en el centro de la bandera de Tayikistán?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos pequeños escudos históricos forman la corona sobre el tablero ajedrezado en la bandera de Croacia?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "escudos"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se adoptó oficialmente la bandera republicana de Brasil con la esfera azul y el lema «Ordem e Progresso»?",
     "respuestaCorrecta": 1889,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año adoptó el Consejo de Europa la bandera azul de doce estrellas doradas que hoy identifica a la Unión Europea?",
     "respuestaCorrecta": 1955,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se adoptó la versión actual de la Union Jack del Reino Unido al incorporar la cruz de San Patricio?",
     "respuestaCorrecta": 1801,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año fue adoptada oficialmente la actual bandera de Chile, conocida como «La Estrella Solitaria»?",
     "respuestaCorrecta": 1817,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estableció por ley el diseño definitivo de nueve franjas de la actual bandera de Uruguay?",
     "respuestaCorrecta": 1830,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año adoptó oficialmente la República Federal de Alemania su actual bandera tricolor negra, roja y dorada de posguerra?",
     "respuestaCorrecta": 1949,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se aprobó oficialmente el diseño vigente de la bandera de España con su escudo constitucional actual?",
     "respuestaCorrecta": 1981,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -1736,8 +1832,28 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se adoptó oficialmente el diseño vigente de la bandera de México con su actual escudo nacional?",
     "respuestaCorrecta": 1968,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
+  },
+  {
+    "id": "band_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas cruces rojas en total aparecen sobre el fondo blanco en la bandera nacional de Georgia?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 5,
+    "unidad": "cruces"
+  },
+  {
+    "id": "band_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas puntas tiene la estrella blanca que acompaña a la luna creciente en el centro de la bandera nacional de Azerbaiyán?",
+    "respuestaCorrecta": 8,
+    "margenTolerancia": 6,
+    "unidad": "puntas"
   },
   {
     "id": "om_dificil_banderas_01",
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "band_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país insular europeo del Mediterráneo pertenece la bandera dividida verticalmente en dos mitades iguales —blanca junto al asta y roja a la derecha— con la Cruz de Jorge plateada bordeada de rojo en la esquina superior izquierda?",
+    "respuestaCorrecta": "Malta",
+    "opcionesIncorrectas": [
+      "Chipre",
+      "San Marino",
+      "Mónaco",
+      "Polonia",
+      "Singapur",
+      "Baréin",
+      "Catar",
+      "Georgia",
+      "Andorra"
+    ]
+  },
+  {
+    "id": "band_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿A qué país insular de Oceanía pertenece la bandera de mitad superior roja —con un ave fragata dorada volando sobre un sol naciente— y mitad inferior formada por seis franjas onduladas alternadas blancas y azules?",
+    "respuestaCorrecta": "Kiribati",
+    "opcionesIncorrectas": [
+      "Tuvalu",
+      "Nauru",
+      "Islas Marshall",
+      "Fiyi",
+      "Samoa",
+      "Islas Salomón",
+      "Vanuatu",
+      "Palaos",
+      "Tonga"
+    ]
+  },
+  {
     "id": "band_prox_dificil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "BANDERAS",
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos rayos tiene el sol dorado ubicado en el centro de la bandera nacional de Kirguistán?",
     "respuestaCorrecta": 40,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "rayos"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos rayos tiene el sol dorado sobre el águila esteparia en la bandera de Kazajistán?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "rayos"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos rayos tiene el sol naciente rojo que aparece en la franja superior de la bandera de Malaui?",
     "respuestaCorrecta": 31,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "rayos"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos rayos en total (sumando los largos y los cortos) tiene la estrella blanca en la bandera de las Islas Marshall?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "rayos"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos rayos tiene el sol dorado ubicado en la esquina superior derecha de la bandera de Ruanda?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "rayos"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos rayos tiene el sol dorado naciente sobre las olas en la bandera de Kiribati?",
     "respuestaCorrecta": 17,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "rayos"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas estrellas blancas forman el anillo circular en la bandera de las Islas Cook?",
     "respuestaCorrecta": 15,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "estrellas"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas puntas tiene la estrella amarilla que acompaña a la luna creciente en la bandera de Malasia?",
     "respuestaCorrecta": 14,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "puntas"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos rayos tiene el sol blanco ubicado en el triángulo inferior de la bandera nacional de Nepal?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "rayos"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas puntas triangulares blancas forman el borde dentado en zigzag de la bandera de Catar?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "puntas"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas puntas triangulares blancas forman el borde dentado de la bandera actual de Baréin (adoptada en 2002)?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntas"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos castillos dorados rodean el borde rojo del escudo nacional en la bandera de Portugal?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "castillos"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos cuadrados rojos y blancos en total componen el tablero ajedrezado central del escudo en la bandera de Croacia?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "cuadrados"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas hojas de caoba forman la guirnalda circular que rodea el escudo en la bandera de Belice?",
     "respuestaCorrecta": 50,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "hojas"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas estrellas blancas aparecen formando un arco sobre el mapa dorado en la bandera de Kosovo?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año sitúa la tradición histórica el nacimiento de la Dannebrog, la bandera de Dinamarca, en la batalla de Lyndanisse?",
     "respuestaCorrecta": 1219,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "año"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año aprobó el Congreso Continental la primera Ley de la Bandera de Estados Unidos (con 13 franjas y 13 estrellas)?",
     "respuestaCorrecta": 1777,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año decretó oficialmente la Convención Nacional francesa la bandera tricolor vertical azul, blanca y roja?",
     "respuestaCorrecta": 1794,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se decretó oficialmente la actual bandera de Colombia con sus tres franjas horizontales amarilla, azul y roja?",
     "respuestaCorrecta": 1861,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año quedó fijada legalmente la forma cuadrada oficial actual de la bandera nacional de Suiza?",
     "respuestaCorrecta": 1889,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "año"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año adoptó oficialmente Portugal su actual bandera republicana verde y roja?",
     "respuestaCorrecta": 1911,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año ondeó por primera vez la bandera olímpica de cinco anillos en unos Juegos Olímpicos (en Amberes)?",
     "respuestaCorrecta": 1920,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año adoptó la República Italiana oficialmente su actual bandera tricolor verde, blanca y roja sin el escudo de la Casa de Saboya?",
     "respuestaCorrecta": 1946,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año adoptó oficialmente la Asamblea General la bandera celeste actual de la Organización de las Naciones Unidas (ONU)?",
     "respuestaCorrecta": 1947,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año adoptó oficialmente la República Popular China su actual bandera roja con cinco estrellas amarillas?",
     "respuestaCorrecta": 1949,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año estandarizó constitucionalmente Nepal las proporciones y el diseño actual de su bandera de dos triángulos?",
     "respuestaCorrecta": 1962,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año estableció Grecia oficialmente el diseño de nueve franjas azules y blancas como su única bandera nacional de tierra y mar?",
     "respuestaCorrecta": 1978,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año incorporó la bandera de Brasil sus últimas estrellas para alcanzar el total vigente de 27?",
     "respuestaCorrecta": 1992,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "año"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año promulgó Japón la ley que estableció formalmente al Hinomaru (disco rojo sobre fondo blanco) como su bandera nacional?",
     "respuestaCorrecta": 1999,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año incorporó Venezuela la octava estrella blanca al arco de su bandera nacional?",
     "respuestaCorrecta": 2006,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
+  },
+  {
+    "id": "band_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas veces en total aparece repetida la inscripción cúfica «Allahu Akbar» a lo largo de los bordes de las franjas verde y roja en la bandera actual de Irán?",
+    "respuestaCorrecta": 22,
+    "margenTolerancia": 11,
+    "unidad": "veces"
+  },
+  {
+    "id": "band_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BANDERAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas versiones oficiales distintas (según la cantidad de estrellas) ha tenido la bandera de Estados Unidos desde 1777 hasta la actual de 50 estrellas?",
+    "respuestaCorrecta": 27,
+    "margenTolerancia": 12,
+    "unidad": "versiones"
   }
 ]

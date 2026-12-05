@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "mat_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el triángulo que tiene exactamente dos lados de igual longitud y un tercer lado diferente?",
+    "respuestaCorrecta": "Isósceles",
+    "opcionesIncorrectas": [
+      "Equilátero",
+      "Escaleno",
+      "Rectángulo",
+      "Obtusángulo",
+      "Acutángulo",
+      "Trapecio",
+      "Romboide",
+      "Paralelogramo",
+      "Regular"
+    ]
+  },
+  {
+    "id": "mat_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el segmento que une dos puntos de una circunferencia pasando exactamente por su centro?",
+    "respuestaCorrecta": "Diámetro",
+    "opcionesIncorrectas": [
+      "Radio",
+      "Tangente",
+      "Secante",
+      "Arco",
+      "Perímetro",
+      "Apotema",
+      "Mediana",
+      "Bisectriz",
+      "Diagonal"
+    ]
+  },
+  {
     "id": "mat_prox_facil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "MATEMATICAS",
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos grados suman siempre los ángulos interiores de cualquier triángulo en geometría euclidiana?",
     "respuestaCorrecta": 180,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "grados"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos grados tiene una vuelta completa alrededor de una circunferencia?",
     "respuestaCorrecta": 360,
-    "margenTolerancia": 90,
+    "margenTolerancia": 135,
     "unidad": "grados"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el resultado de multiplicar 12 por 12?",
     "respuestaCorrecta": 144,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "unidades"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas caras cuadradas tiene un cubo?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "caras"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos lados tiene un decágono?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "lados"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos segundos hay exactamente en una hora completa?",
     "respuestaCorrecta": 3600,
-    "margenTolerancia": 900,
+    "margenTolerancia": 1350,
     "unidad": "segundos"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el área, en centímetros cuadrados, de un rectángulo que mide 15 cm de base por 8 cm de altura?",
     "respuestaCorrecta": 120,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "cm²"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos minutos hay exactamente en un día completo de 24 horas?",
     "respuestaCorrecta": 1440,
-    "margenTolerancia": 350,
+    "margenTolerancia": 525,
     "unidad": "minutos"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos metros equivalen exactamente a 1 kilómetro?",
     "respuestaCorrecta": 1000,
-    "margenTolerancia": 300,
+    "margenTolerancia": 450,
     "unidad": "metros"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el resultado de sumar todos los números enteros del 1 al 10 inclusive?",
     "respuestaCorrecta": 55,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "unidades"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas aristas tiene un cubo?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "aristas"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el perímetro, en metros, de un cuadrado cuyo lado mide 18 metros?",
     "respuestaCorrecta": 72,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "metros"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuánto es el 50% de 340?",
     "respuestaCorrecta": 170,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "unidades"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es la raíz cuadrada positiva de 81?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "unidades"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos grados mide cada ángulo interior de un triángulo equilátero?",
     "respuestaCorrecta": 60,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "grados"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuánto vale 3 elevado a la cuarta potencia (3⁴)?",
     "respuestaCorrecta": 81,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "unidades"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el valor en nuestro sistema decimal del número romano XC?",
     "respuestaCorrecta": 90,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "unidades"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el área, en metros cuadrados, de un triángulo que tiene 14 metros de base y 10 metros de altura?",
     "respuestaCorrecta": 70,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "m²"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos números primos existen entre el 1 y el 20 inclusive?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "números primos"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el resultado exacto de la operación 15 × 4 + 20?",
     "respuestaCorrecta": 80,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "unidades"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el volumen, en centímetros cúbicos, de un cubo cuya arista mide 5 centímetros?",
     "respuestaCorrecta": 125,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "cm³"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el promedio (media aritmética) de los cuatro números 10, 20, 30 y 40?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "unidades"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el cociente exacto de dividir 540 entre 12?",
     "respuestaCorrecta": 45,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "unidades"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "Si una docena equivale a 12 unidades, ¿cuántas unidades hay en 7 docenas?",
     "respuestaCorrecta": 84,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "unidades"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el valor de x en la ecuación lineal 2x + 6 = 40?",
     "respuestaCorrecta": 17,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "unidades"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos centímetros equivalen exactamente a 3,5 metros?",
     "respuestaCorrecta": 350,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "cm"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el resultado de calcular 2 elevado a la sexta potencia (2⁶)?",
     "respuestaCorrecta": 64,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "unidades"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuánto es el 20% de 450?",
     "respuestaCorrecta": 90,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "unidades"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "Si un tren viaja a velocidad constante de 80 km/h durante 3 horas y media, ¿cuántos kilómetros recorre en total?",
     "respuestaCorrecta": 280,
-    "margenTolerancia": 70,
+    "margenTolerancia": 105,
     "unidad": "km"
   },
   {
@@ -866,7 +904,27 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el mínimo común múltiplo (MCM) de 6 y 8?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es el valor en nuestro sistema decimal del número romano D?",
+    "respuestaCorrecta": 500,
+    "margenTolerancia": 180,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuál es la suma de todos los números pares positivos del 2 al 20 inclusive (2 + 4 + 6 + ... + 20)?",
+    "respuestaCorrecta": 110,
+    "margenTolerancia": 45,
     "unidad": "unidades"
   },
   {
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "mat_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la curva cónica abierta cuyos puntos equidistan siempre de un punto fijo llamado foco y de una recta fija llamada directriz?",
+    "respuestaCorrecta": "Parábola",
+    "opcionesIncorrectas": [
+      "Elipse",
+      "Hipérbola",
+      "Circunferencia",
+      "Espiral",
+      "Cicloide",
+      "Catenaria",
+      "Sinusoide",
+      "Cardioide",
+      "Lemniscata"
+    ]
+  },
+  {
+    "id": "mat_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué filósofo y matemático de la Antigua Grecia dio nombre al teorema que establece que rectas paralelas determinan segmentos proporcionales sobre dos rectas secantes?",
+    "respuestaCorrecta": "Tales de Mileto",
+    "opcionesIncorrectas": [
+      "Pitágoras",
+      "Euclides",
+      "Arquímedes",
+      "Apolonio de Perga",
+      "Eratóstenes",
+      "Diofanto",
+      "Herón de Alejandría",
+      "Zenón de Elea",
+      "Hipatia de Alejandría"
+    ]
+  },
+  {
     "id": "mat_prox_normal_01",
     "tipo": "PROXIMIDAD",
     "categoria": "MATEMATICAS",
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos números primos existen entre el 1 y el 100 inclusive?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "números primos"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la suma de todos los números enteros del 1 al 100 inclusive?",
     "respuestaCorrecta": 5050,
-    "margenTolerancia": 1200,
+    "margenTolerancia": 1800,
     "unidad": "unidades"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos grados suman los ángulos interiores de un pentágono convexo?",
     "respuestaCorrecta": 540,
-    "margenTolerancia": 140,
+    "margenTolerancia": 210,
     "unidad": "grados"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el valor exacto del factorial de 6 (6!)?",
     "respuestaCorrecta": 720,
-    "margenTolerancia": 200,
+    "margenTolerancia": 300,
     "unidad": "unidades"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el duodécimo número de la sucesión de Fibonacci, comenzando con F₁ = 1, F₂ = 1, F₃ = 2, F₄ = 3, F₅ = 5, ...?",
     "respuestaCorrecta": 144,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "unidades"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas caras pentagonales tiene un dodecaedro regular?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "caras"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuánto vale 2 elevado a la décima potencia (2¹⁰)?",
     "respuestaCorrecta": 1024,
-    "margenTolerancia": 250,
+    "margenTolerancia": 375,
     "unidad": "unidades"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas diagonales en total pueden trazarse dentro de un hexágono convexo?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "diagonales"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el valor en sistema decimal del número binario 101010?",
     "respuestaCorrecta": 42,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "unidades"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos grados mide cada ángulo interior de un octágono regular?",
     "respuestaCorrecta": 135,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "grados"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuánto mide la hipotenusa, en centímetros, de un triángulo rectángulo cuyos catetos miden 5 cm y 12 cm?",
     "respuestaCorrecta": 13,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "cm"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el valor en sistema decimal del número romano CDXLIV?",
     "respuestaCorrecta": 444,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "unidades"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos sólidos platónicos (poliedros regulares convexos) existen en el espacio tridimensional?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "sólidos"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿De cuántas formas distintas (permutaciones) pueden ordenarse 4 libros diferentes en fila sobre un estante?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "permutaciones"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la raíz cuadrada positiva de 625?",
     "respuestaCorrecta": 25,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "unidades"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el volumen, en centímetros cúbicos, de un prisma rectangular que mide 12 cm de largo, 7 cm de ancho y 5 cm de alto?",
     "respuestaCorrecta": 420,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "cm³"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se entregó por primera vez la Medalla Fields durante el Congreso Internacional de Matemáticos de Oslo?",
     "respuestaCorrecta": 1936,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "año"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos pares ordenados de resultados posibles existen al lanzar dos dados estándar de 6 caras?",
     "respuestaCorrecta": 36,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "resultados"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el tercer número perfecto positivo (después del 6 y del 28)?",
     "respuestaCorrecta": 496,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "unidades"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el área, en centímetros cuadrados, de un rombo cuyas diagonales miden 16 cm y 12 cm?",
     "respuestaCorrecta": 96,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "cm²"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el resultado de elevar 15 al cuadrado (15²)?",
     "respuestaCorrecta": 225,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "unidades"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos grados gira la aguja horaria de un reloj analógico clásico en 5 horas exactas?",
     "respuestaCorrecta": 150,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "grados"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "Si un artículo que cuesta 800 dólares tiene un descuento del 15%, ¿cuál es su precio final en dólares?",
     "respuestaCorrecta": 680,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "dólares"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas maneras distintas hay de elegir un comité de 2 personas a partir de un grupo de 10 personas (sin importar el orden)?",
     "respuestaCorrecta": 45,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "combinaciones"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es la suma de los primeros 10 números impares positivos (1 + 3 + 5 + ... + 19)?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "unidades"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el perímetro, en centímetros, de un triángulo rectángulo cuyos catetos miden 8 cm y 15 cm?",
     "respuestaCorrecta": 40,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "cm"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año nació el célebre matemático alemán Carl Friedrich Gauss?",
     "respuestaCorrecta": 1777,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "año"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el resultado exacto de calcular el logaritmo en base 2 de 256 (log₂ 256)?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "unidades"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos subconjuntos en total (incluyendo el conjunto vacío y el conjunto completo) posee un conjunto de 6 elementos?",
     "respuestaCorrecta": 64,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "subconjuntos"
   },
   {
@@ -1736,7 +1832,27 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál es el mínimo común múltiplo (MCM) de 12, 15 y 20?",
     "respuestaCorrecta": 60,
-    "margenTolerancia": 18,
+    "margenTolerancia": 27,
+    "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el área, en centímetros cuadrados, de un círculo cuyo radio mide 10 centímetros, redondeada al número entero más cercano?",
+    "respuestaCorrecta": 314,
+    "margenTolerancia": 115,
+    "unidad": "cm²"
+  },
+  {
+    "id": "mat_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuál es el valor en nuestro sistema decimal del número hexadecimal FF?",
+    "respuestaCorrecta": 255,
+    "margenTolerancia": 95,
     "unidad": "unidades"
   },
   {
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "mat_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cómo se llama la superficie topológica cerrada, no orientable y sin borde descrita en 1882 que no puede incrustarse en el espacio tridimensional sin autointersecarse?",
+    "respuestaCorrecta": "Botella de Klein",
+    "opcionesIncorrectas": [
+      "Banda de Möbius",
+      "Toro geométrico",
+      "Esfera de Riemann",
+      "Superficie de Boy",
+      "Plano proyectivo real",
+      "Paraboloide hiperbólico",
+      "Catenoide",
+      "Helicoide",
+      "Superficie de Enneper"
+    ]
+  },
+  {
+    "id": "mat_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué premio internacional de matemáticas, instituido en 2002 por el gobierno de Noruega y entregado anualmente desde 2003, reconoce la trayectoria científica sin límite de edad?",
+    "respuestaCorrecta": "Premio Abel",
+    "opcionesIncorrectas": [
+      "Medalla Fields",
+      "Premio Wolf",
+      "Premio Turing",
+      "Premio Clay",
+      "Medalla Chern",
+      "Premio Gauss",
+      "Premio Nevanlinna",
+      "Premio Shaw",
+      "Premio Ramanujan"
+    ]
+  },
+  {
     "id": "mat_prox_dificil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "MATEMATICAS",
     "dificultad": "DIFICIL",
     "enunciado": "Según la paradoja del cumpleaños, ¿cuál es el número mínimo de personas necesarias en una sala para que la probabilidad de que al menos dos cumplan años el mismo día supere el 50%?",
     "respuestaCorrecta": 23,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "personas"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el cuarto número perfecto positivo (después de 6, 28 y 496)?",
     "respuestaCorrecta": 8128,
-    "margenTolerancia": 2000,
+    "margenTolerancia": 3000,
     "unidad": "unidades"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos números primos menores que 1000 existen en total?",
     "respuestaCorrecta": 168,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "números primos"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el valor exacto del factorial de 8 (8!)?",
     "respuestaCorrecta": 40320,
-    "margenTolerancia": 10000,
+    "margenTolerancia": 15000,
     "unidad": "unidades"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año publicó el lógico Kurt Gödel sus célebres teoremas de incompletitud?",
     "respuestaCorrecta": 1931,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas aristas tiene en total un dodecaedro regular?",
     "respuestaCorrecta": 30,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "aristas"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En cuántos libros está dividida la obra clásica 'Los Elementos' de Euclides?",
     "respuestaCorrecta": 13,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "libros"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas diagonales en total tiene un dodecágono convexo (polígono de 12 lados)?",
     "respuestaCorrecta": 54,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "diagonales"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el 15.º término de la sucesión de Fibonacci, comenzando con F₁ = 1, F₂ = 1, F₃ = 2, ...?",
     "respuestaCorrecta": 610,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "unidades"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año presentó Bernhard Riemann su célebre memoria sobre la cantidad de números primos donde planteó la Hipótesis de Riemann?",
     "respuestaCorrecta": 1859,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "año"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año lograron Kenneth Appel y Wolfgang Haken la primera demostración asistida por computadora del Teorema de los Cuatro Colores?",
     "respuestaCorrecta": 1976,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "año"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el valor del coeficiente binomial C(12, 4), es decir, de cuántas maneras pueden elegirse 4 elementos de un conjunto de 12 sin importar el orden?",
     "respuestaCorrecta": 495,
-    "margenTolerancia": 120,
+    "margenTolerancia": 180,
     "unidad": "combinaciones"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos grados suman todos los ángulos interiores de un icoságono convexo (polígono de 20 lados)?",
     "respuestaCorrecta": 3240,
-    "margenTolerancia": 700,
+    "margenTolerancia": 1050,
     "unidad": "grados"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la suma de los cuadrados de los primeros 10 enteros positivos (1² + 2² + 3² + ... + 10²)?",
     "respuestaCorrecta": 385,
-    "margenTolerancia": 100,
+    "margenTolerancia": 150,
     "unidad": "unidades"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el valor exacto de 2 elevado a la decimosexta potencia (2¹⁶)?",
     "respuestaCorrecta": 65536,
-    "margenTolerancia": 15000,
+    "margenTolerancia": 22500,
     "unidad": "unidades"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año publicó René Descartes su tratado 'La Géométrie' junto al 'Discurso del método', fundando la geometría analítica?",
     "respuestaCorrecta": 1637,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "año"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el número de particiones enteras p(10), es decir, de cuántas formas distintas puede escribirse el 10 como suma de enteros positivos sin importar el orden?",
     "respuestaCorrecta": 42,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "particiones"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la suma exacta de los cubos de los primeros 6 enteros positivos (1³ + 2³ + 3³ + 4³ + 5³ + 6³)?",
     "respuestaCorrecta": 441,
-    "margenTolerancia": 110,
+    "margenTolerancia": 165,
     "unidad": "unidades"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año anunció el Instituto Clay de Matemáticas la lista de los siete Problemas del Milenio?",
     "respuestaCorrecta": 2000,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el quinto número primo de Mersenne (de la forma 2ᵖ - 1), después de 3, 7, 31 y 127?",
     "respuestaCorrecta": 8191,
-    "margenTolerancia": 2000,
+    "margenTolerancia": 3000,
     "unidad": "unidades"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el sexto número de Catalan (C₆), que cuenta por ejemplo las formas válidas de emparejar 6 pares de paréntesis?",
     "respuestaCorrecta": 132,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "formas"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos grados sexagesimales mide aproximadamente un radián, redondeado al número entero más cercano?",
     "respuestaCorrecta": 57,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "grados"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es la suma de todos los divisores positivos de 120 (incluyendo al 1 y al propio 120)?",
     "respuestaCorrecta": 360,
-    "margenTolerancia": 90,
+    "margenTolerancia": 135,
     "unidad": "unidades"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos vértices tiene un icosaedro regular?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "vértices"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el resultado de la función phi de Euler φ(100), es decir, cuántos enteros entre 1 y 100 son coprimos con 100?",
     "respuestaCorrecta": 40,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "números"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el menor número de Carmichael (entero compuesto que pasa la prueba de Fermat para todas las bases coprimas con él)?",
     "respuestaCorrecta": 561,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "unidades"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el área exacta, en centímetros cuadrados, de un triángulo cuyos lados miden 13, 14 y 15 centímetros?",
     "respuestaCorrecta": 84,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "cm²"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año nació el prolífico matemático suizo Leonhard Euler?",
     "respuestaCorrecta": 1707,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos desarreglos (!5), es decir, permutaciones donde ningún elemento queda en su posición original, existen para un conjunto de 5 elementos?",
     "respuestaCorrecta": 44,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "desarreglos"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el 100.º número primo (siendo 2 el primero, 3 el segundo y 5 el tercero)?",
     "respuestaCorrecta": 541,
-    "margenTolerancia": 130,
+    "margenTolerancia": 195,
     "unidad": "unidades"
+  },
+  {
+    "id": "mat_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos problemas matemáticos conformaron la célebre lista publicada por David Hilbert a raíz del Congreso Internacional de Matemáticos de París de 1900?",
+    "respuestaCorrecta": 23,
+    "margenTolerancia": 10,
+    "unidad": "problemas"
+  },
+  {
+    "id": "mat_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "MATEMATICAS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año demostró el matemático alemán Ferdinand von Lindemann que π es un número trascendente, probando la imposibilidad de cuadrar el círculo con regla y compás?",
+    "respuestaCorrecta": 1882,
+    "margenTolerancia": 38,
+    "unidad": "año"
   }
 ]

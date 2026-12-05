@@ -10,7 +10,7 @@ export class ActionQueue {
     private cola: IAccionCombate[] = [];
     private eventosVisuales: EventoVisualCombate[] = [];
     private procesando: boolean = false;
-    private static readonly MAX_PASOS_SEGURIDAD = 500;
+    private static readonly MAX_PASOS_SEGURIDAD = 1000;
 
     public encolarAlFinal(accion: IAccionCombate): void {
         this.cola.push(accion);

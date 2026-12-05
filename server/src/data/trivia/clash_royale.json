@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "cr_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué clásica carta épica despliega una numerosa multitud de esqueletos terrestres capaz de derribar rápidamente a tanques como el Gigante o el P.E.K.K.A.?",
+    "respuestaCorrecta": "Ejército de Esqueletos",
+    "opcionesIncorrectas": [
+      "Horda de Esbirros",
+      "Pandilla de Duendes",
+      "Barril de Esqueletos",
+      "Guardias",
+      "Bárbaros",
+      "Puercos Reales",
+      "Reclutas Reales",
+      "Lápida",
+      "Cementerio"
+    ]
+  },
+  {
+    "id": "cr_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Qué tropa aérea legendaria lleva un casco blindado y dispara un rayo de calor continuo cuyo daño crece cuanto más tiempo ataca al mismo objetivo?",
+    "respuestaCorrecta": "Dragón Infernal",
+    "opcionesIncorrectas": [
+      "Bebé Dragón",
+      "Dragón Eléctrico",
+      "Dragones Esqueleto",
+      "Sabueso de Lava",
+      "Fénix",
+      "Megasesbirro",
+      "Máquina Voladora",
+      "Globo Bombástico",
+      "Murciélagos"
+    ]
+  },
+  {
     "id": "cr_prox_facil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "CLASH_ROYALE",
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas cartas conforman un mazo estándar de batalla en Clash Royale?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "cartas"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el máximo de puntos de elixir que podés acumular en tu barra durante una partida estándar?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "puntos de elixir"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas cartas tenés visibles y listas para jugar al mismo tiempo en tu mano durante una batalla?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "cartas"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas torres propias tiene cada jugador al comenzar una partida estándar, contando la Torre del Rey y las laterales?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "torres"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el número máximo de coronas que puede obtener un jugador en una sola partida?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "coronas"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos minutos dura el tiempo reglamentario de una partida estándar 1c1 antes de pasar a muerte súbita?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "minutos"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores participan en total en una partida del modo 2c2 (en parejas)?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "jugadores"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puentes cruzan el río en una arena estándar de Clash Royale?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puentes"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En qué año se produjo el lanzamiento global oficial de Clash Royale?",
     "respuestaCorrecta": 2016,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos miembros puede albergar como máximo un Clan en Clash Royale?",
     "respuestaCorrecta": 50,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "miembros"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Montapuercos?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Bola de Fuego?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Gigante?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta jugar la carta común Esqueletos?",
     "respuestaCorrecta": 1,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo legendario El Tronco?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Caballero?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Flechas?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Valquiria?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar el Globo Bombástico?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Megacaballero?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Gólem?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Descarga?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas unidades despliega la carta Arqueras al jugarla?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "arqueras"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos esbirros despliega la carta básica Esbirros (sin confundirla con la Horda)?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "esbirros"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos esbirros despliega la carta Horda de Esbirros?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "esbirros"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos duendes salen del Barril de Duendes al impactar en la arena?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "duendes"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿En cuántos Golemitas se divide el Gólem cuando es destruido?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "golemitas"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos esqueletos aparecen al jugar la carta común Esqueletos (no el Ejército de Esqueletos)?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "esqueletos"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas rarezas o calidades distintas de cartas existen en Clash Royale, desde Común hasta Campeón?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "rarezas"
   },
   {
@@ -866,8 +904,28 @@
     "dificultad": "FACIL",
     "enunciado": "¿Con cuántas derrotas quedás eliminado en un Desafío Clásico o en un Gran Desafío?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "derrotas"
+  },
+  {
+    "id": "cr_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta épica Bebé Dragón en Clash Royale?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 5,
+    "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la estructura defensiva Torre Infernal en Clash Royale?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 5,
+    "unidad": "puntos de elixir"
   },
   {
     "id": "om_normal_clash_01",
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "cr_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué hechizo épico crea copias frágiles de un solo punto de vida de todas tus tropas aliadas situadas dentro de su área?",
+    "respuestaCorrecta": "Clon",
+    "opcionesIncorrectas": [
+      "Espejo",
+      "Furia",
+      "Hielo",
+      "Tornado",
+      "Cementerio",
+      "Veneno",
+      "Terremoto",
+      "Vacío",
+      "Maldición Duende"
+    ]
+  },
+  {
+    "id": "cr_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué hechizo épico de bajo coste rueda por el suelo infligiendo daño terrestre en línea recta y, al romperse, libera un Bárbaro para seguir combatiendo?",
+    "respuestaCorrecta": "Barril de Bárbaro",
+    "opcionesIncorrectas": [
+      "El Tronco",
+      "Barril de Duendes",
+      "Barril de Esqueletos",
+      "Ariete de Batalla",
+      "Paquete Real",
+      "Bola de Nieve Gigante",
+      "Flechas",
+      "Descarga",
+      "Tornado"
+    ]
+  },
+  {
     "id": "cr_prox_normal_01",
     "tipo": "PROXIMIDAD",
     "categoria": "CLASH_ROYALE",
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas victorias necesitás alcanzar para completar al máximo un Desafío Clásico o un Gran Desafío?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "victorias"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas gemas cuesta inscribirse en un Desafío Clásico?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "gemas"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas gemas cuesta inscribirse en un Gran Desafío?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "gemas"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos minutos dura como máximo el tiempo extra (muerte súbita) en una partida estándar 1c1?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "minutos"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Con cuántos puntos de elixir comienza cada jugador al iniciar una partida estándar 1c1?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos mazos de guerra distintos podés armar para competir en Guerras de Clanes 2?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "mazos"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos fragmentos de evolución necesitás reunir para desbloquear la Evolución de una carta?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "fragmentos"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos emotes (reacciones) podés equipar en tu mazo principal de acceso rápido durante el combate?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "emotes"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año introdujo Clash Royale el Pass Royale junto con el formato de temporadas mensuales?",
     "respuestaCorrecta": 2019,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año debutó la rareza Campeón en Clash Royale con sus tres primeros héroes?",
     "respuestaCorrecta": 2021,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzó la mecánica de Evoluciones de cartas en Clash Royale?",
     "respuestaCorrecta": 2023,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se incorporó el modo 2c2 (batallas en pareja) a Clash Royale?",
     "respuestaCorrecta": 2017,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Trío de Mosqueteras?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Sabueso de Lava?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Gigante Noble?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Cohete?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Rayo?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Príncipe?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Bruja?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo legendario Cementerio?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de elixir"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Mini P.E.K.K.A.?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Minero?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar el Espíritu de Hielo?",
     "respuestaCorrecta": 1,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos Cachorros de Lava surgen cuando el Sabueso de Lava es destruido?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "cachorros de lava"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos esqueletos con escudo despliega la carta Guardias?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "guardias"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas unidades despliega la carta Puercos Reales?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puercos reales"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas unidades despliega la carta Bárbaros de Élite?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "bárbaros de élite"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas unidades despliega la carta Rompemuros?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "rompemuros"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos bárbaros aparecen al romperse o impactar el Ariete de Batalla?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "bárbaros"
   },
   {
@@ -1736,8 +1832,28 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos Reclutas Reales se despliegan en fila a lo ancho de la arena al jugar esta carta?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "reclutas reales"
+  },
+  {
+    "id": "cr_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos murciélagos despliega la carta común Murciélagos al jugarla en la arena?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 5,
+    "unidad": "murciélagos"
+  },
+  {
+    "id": "cr_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántas horas debés esperar como tiempo de recarga estándar antes de poder pedir cartas nuevamente a tu Clan?",
+    "respuestaCorrecta": 7,
+    "margenTolerancia": 5,
+    "unidad": "horas"
   },
   {
     "id": "cr_om_dificil_01",
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "cr_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué carta de hechizo fue retirada definitivamente de Clash Royale en abril de 2020 —la única carta eliminada del juego— para ser reemplazada por el Espíritu Sanador?",
+    "respuestaCorrecta": "Curación",
+    "opcionesIncorrectas": [
+      "Clon",
+      "Furia",
+      "Espejo",
+      "Hielo",
+      "Veneno",
+      "Terremoto",
+      "Tornado",
+      "Vacío",
+      "Descarga"
+    ]
+  },
+  {
+    "id": "cr_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué jugador egipcio considerado el mejor de la historia de Clash Royale conquistó múltiples títulos mundiales individuales de la Clash Royale League (2022, 2024 y 2025)?",
+    "respuestaCorrecta": "Mohamed Light",
+    "opcionesIncorrectas": [
+      "Mugi",
+      "Morten",
+      "Surgical Goblin",
+      "Lciop",
+      "LucasXGamer",
+      "Ryley",
+      "Samuel Bassotto",
+      "Pedro",
+      "Ian77"
+    ]
+  },
+  {
     "id": "cr_prox_dificil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "CLASH_ROYALE",
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas casillas (tiles) de ancho tiene una arena estándar de Clash Royale?",
     "respuestaCorrecta": 18,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "casillas"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas casillas (tiles) de largo total mide una arena estándar de Clash Royale?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "casillas"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el alcance de ataque básico de la Princesa medido en casillas (tiles)?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "casillas"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas monedas de oro cuesta fundar un Clan nuevo en Clash Royale?",
     "respuestaCorrecta": 1000,
-    "margenTolerancia": 400,
+    "margenTolerancia": 600,
     "unidad": "monedas de oro"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas cartas en total se muestran en el tablero compartido de selección al inicio del modo Megaelección (Mega Draft)?",
     "respuestaCorrecta": 36,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "cartas"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas cartas componen cada mazo en el modo especial Megamazo (Mega Deck)?",
     "respuestaCorrecta": 18,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "cartas"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas cartas únicas en total necesitás para completar todos tus mazos de guerra en Guerras de Clanes 2 sin repetir ninguna?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "cartas"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos segundos totales dura como máximo una partida estándar 1c1 si se agotan por completo el tiempo reglamentario y la muerte súbita?",
     "respuestaCorrecta": 300,
-    "margenTolerancia": 90,
+    "margenTolerancia": 135,
     "unidad": "segundos"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos segundos transcurren desde el inicio de una partida estándar 1c1 hasta que se activa el Doble Elixir (x2)?",
     "respuestaCorrecta": 120,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "segundos"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de elixir en total le entrega al rival un Gólem de Elixir al ser destruidas por completo todas sus formas y fragmentos?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos objetivos como máximo puede golpear el hechizo Rayo dentro de su radio?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "objetivos"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas oleadas consecutivas de proyectiles dispara el hechizo Flechas en cada lanzamiento?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "oleadas"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos enemigos como máximo puede alcanzar la cadena eléctrica del Espíritu Eléctrico en un solo salto?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "objetivos"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos objetivos como máximo rebota cada rayo en cadena del Dragón Eléctrico?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "objetivos"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas unidades en total despliega la carta Pillos al jugarla, sumando al Niño Pillo y a las Niñas Pillas?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "unidades"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos dragones despliega la carta Dragones Esqueleto?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "dragones"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos bárbaros despliega la carta común Bárbaros?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "bárbaros"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la estructura ofensiva Ballesta?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta legendaria Chispitas?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Esqueleto Gigante?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta construir el Recolector de Elixir?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar la carta Lanzarrocas?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Mago Eléctrico?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta lanzar el hechizo Tornado?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta desplegar al Gólem de Hielo?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se introdujeron las primeras Guerras de Clanes (Clan Wars 1) y la temporada inaugural de la Clash Royale League?",
     "respuestaCorrecta": 2018,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año llegaron las Guerras de Clanes 2 con el formato de carrera del río y barcos de clan?",
     "respuestaCorrecta": 2020,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se incorporaron a Clash Royale las Maestrías de Cartas y el Camino de Leyendas?",
     "respuestaCorrecta": 2022,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se lanzó Clash of Clans, el juego predecesor de Supercell cuyo universo dio origen a Clash Royale?",
     "respuestaCorrecta": 2012,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de elixir cuesta activar la habilidad \"Rescate Real\" del Campeón Principito?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "puntos de elixir"
+  },
+  {
+    "id": "cr_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Con cuántas cartas comenzó originalmente Clash Royale en su lanzamiento inicial de prueba (soft launch) de enero de 2016, repartidas en partes iguales entre Comunes, Especiales y Épicas?",
+    "respuestaCorrecta": 42,
+    "margenTolerancia": 21,
+    "unidad": "cartas"
+  },
+  {
+    "id": "cr_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "CLASH_ROYALE",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Con cuántas derrotas quedás eliminado en un Torneo Real (Global Tournament) de Clash Royale?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 3,
+    "unidad": "derrotas"
   }
 ]

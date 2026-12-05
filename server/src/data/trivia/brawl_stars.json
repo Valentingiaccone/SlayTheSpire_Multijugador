@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "bs_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "En Brawl Stars, ¿qué Brawler botánica golpea cuerpo a cuerpo con guantes de boxeo y se envuelve en un escudo vegetal al activar su Súper?",
+    "respuestaCorrecta": "Rosa",
+    "opcionesIncorrectas": [
+      "Bea",
+      "Sprout",
+      "Shelly",
+      "Nita",
+      "Pam",
+      "Jacky",
+      "Bibi",
+      "Emz",
+      "Max"
+    ]
+  },
+  {
+    "id": "bs_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "En el modo de juego Caza Estelar (Bounty) de Brawl Stars, ¿qué coleccionable suman los equipos al derrotar enemigos para ganar la partida?",
+    "respuestaCorrecta": "Estrellas",
+    "opcionesIncorrectas": [
+      "Gemas",
+      "Trofeos",
+      "Cubos de fuerza",
+      "Monedas",
+      "Blines",
+      "Créditos",
+      "Coronas",
+      "Tornillos",
+      "Medallas"
+    ]
+  },
+  {
     "id": "prox_facil_brawl_01",
     "tipo": "PROXIMIDAD",
     "categoria": "BRAWL_STARS",
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores participan en total en una partida estándar de Supervivencia (Showdown) en Brawl Stars?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "jugadores"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas gemas debe reunir un equipo en el modo Atrapagemas estándar para iniciar la cuenta regresiva de victoria?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "gemas"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos goles necesita marcar un equipo para ganar de inmediato una partida de Balón Brawl antes de que acabe el reloj?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "goles"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores integran cada equipo en los modos clásicos por equipos como Atrapagemas, Balón Brawl o Atraco?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "jugadores"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos equipos de parejas compiten entre sí en una partida estándar de Supervivencia Dúo (Duo Showdown)?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "equipos"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores participan en total sumando ambos bandos en una partida clásica de Balón Brawl o Atraco?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "jugadores"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos segundos dura la cuenta regresiva final en Atrapagemas cuando un equipo alcanza la cantidad requerida de gemas?",
     "respuestaCorrecta": 15,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "segundos"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas barras de munición estándar tiene la gran mayoría de los Brawlers (como Shelly, Colt o Nita)?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "barras"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos Brawlers componen habitualmente cada trío temático dentro del universo de Starr Park?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "Brawlers"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas rondas debe ganar un equipo para llevarse la victoria definitiva en una partida del modo Noqueo (Knockout)?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "rondas"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el nivel de fuerza máximo al que se puede mejorar un Brawler en Brawl Stars?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "nivel"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Hasta qué porcentaje debe llenar su barra de progreso un equipo en Zona Restringida (Hot Zone) para ganar la partida?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "por ciento"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas debe alcanzar un equipo en el modo Caza Estelar (Bounty) moderno para ganar anticipadamente?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "estrellas"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas Habilidades Estelares diferentes tiene disponibles para elegir cada Brawler estándar?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "habilidades"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos Gadgets distintos tiene disponibles en su repertorio cada Brawler estándar?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "gadgets"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A partir de qué nivel de fuerza desbloquea un Brawler la ranura para usar Gadgets?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "nivel"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A partir de qué nivel de fuerza desbloquea un Brawler la ranura para equipar Habilidades Estelares?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "nivel"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿A partir de qué nivel de fuerza puede un Brawler desbloquear y utilizar su Hipercarga en combate?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "nivel"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos Brawlers selecciona cada jugador para formar su alineación en una partida del modo Duelos (Duels)?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "Brawlers"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas ranuras de Refuerzos (Gears) puede equipar simultáneamente como máximo un Brawler al llegar a su nivel máximo?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "ranuras"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores actúan como cazadores contra el Megabrawler en el modo especial Todos contra uno (Big Game)?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "cazadores"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas dagas dispara Crow en abanico con cada uso de su ataque básico?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "dagas"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos cartuchos de dinamita lanza Dynamike en cada ataque básico estándar?",
     "respuestaCorrecta": 2,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "cartuchos"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas flechas dispara Bo consecutivamente en cada uso de su ataque básico?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "flechas"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas minas explosivas ocultas coloca Bo en el terreno al usar su Súper?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "minas"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas cartas del tarot lanza Tara en abanico con cada ataque básico?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "cartas"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas minas pequeñas arroja Tick en cada disparo de su ataque principal?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "minas"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos segundos dura la prórroga (tiempo extra) cuando una partida de Balón Brawl termina empatada en tiempo reglamentario?",
     "respuestaCorrecta": 60,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "segundos"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores colaboran juntos en una partida cooperativa de Pelea Robótica (Robo Rumble) para defender la caja fuerte?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "jugadores"
   },
   {
@@ -866,8 +904,28 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas barras de munición básicas tiene Carl, ya que debe esperar a que su pico regrese antes de lanzarlo otra vez?",
     "respuestaCorrecta": 1,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "barra"
+  },
+  {
+    "id": "bs_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántos puñetazos consecutivos lanza El Primo en cada uso de su ataque básico en Brawl Stars?",
+    "respuestaCorrecta": 4,
+    "margenTolerancia": 4,
+    "unidad": "puñetazos"
+  },
+  {
+    "id": "bs_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Con cuántas estrellas sobre la cabeza comienza cada Brawler al iniciarse una partida estándar de Caza Estelar (Bounty)?",
+    "respuestaCorrecta": 2,
+    "margenTolerancia": 3,
+    "unidad": "estrellas"
   },
   {
     "id": "om_normal_brawl_01",
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "bs_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Qué Brawler curandera de la familia Chatarrera despliega con su Súper una torreta fija que cura de forma continua a los aliados dentro de su radio?",
+    "respuestaCorrecta": "Pam",
+    "opcionesIncorrectas": [
+      "Jessie",
+      "Penny",
+      "Poco",
+      "Byron",
+      "Berry",
+      "8-Bit",
+      "Nani",
+      "Gus",
+      "Max"
+    ]
+  },
+  {
+    "id": "bs_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama la mecánica de combate de nivel 11 que envuelve temporalmente a un Brawler en llamas moradas para potenciar sus estadísticas y mejorar su Súper?",
+    "respuestaCorrecta": "Hipercarga",
+    "opcionesIncorrectas": [
+      "Habilidad Estelar",
+      "Gadget",
+      "Refuerzo",
+      "Premio Starr",
+      "Maestría",
+      "Camino Starr",
+      "Sobrecarga",
+      "Brawl Pass",
+      "Superataque"
+    ]
+  },
+  {
     "id": "prox_normal_brawl_01",
     "tipo": "PROXIMIDAD",
     "categoria": "BRAWL_STARS",
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se produjo el lanzamiento global oficial de Brawl Stars?",
     "respuestaCorrecta": 2018,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas monedas cuesta comprar un Gadget individual para un Brawler que ya tiene esa ranura desbloqueada?",
     "respuestaCorrecta": 1000,
-    "margenTolerancia": 400,
+    "margenTolerancia": 600,
     "unidad": "monedas"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas monedas cuesta comprar una Habilidad Estelar individual para un Brawler que ya desbloqueó su ranura?",
     "respuestaCorrecta": 2000,
-    "margenTolerancia": 700,
+    "margenTolerancia": 1050,
     "unidad": "monedas"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas monedas cuesta comprar una Hipercarga individual para un Brawler que ya alcanzó el nivel máximo?",
     "respuestaCorrecta": 5000,
-    "margenTolerancia": 1500,
+    "margenTolerancia": 2250,
     "unidad": "monedas"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas monedas cuesta adquirir un Refuerzo (Gear) de rareza Superespecial?",
     "respuestaCorrecta": 1000,
-    "margenTolerancia": 400,
+    "margenTolerancia": 600,
     "unidad": "monedas"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas monedas cuesta adquirir un Refuerzo (Gear) de rareza Épica?",
     "respuestaCorrecta": 1500,
-    "margenTolerancia": 500,
+    "margenTolerancia": 750,
     "unidad": "monedas"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas monedas cuesta adquirir un Refuerzo (Gear) de rareza Mítica exclusivo de ciertos Brawlers?",
     "respuestaCorrecta": 2000,
-    "margenTolerancia": 700,
+    "margenTolerancia": 1050,
     "unidad": "monedas"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A partir de qué nivel de fuerza desbloquea un Brawler su primera ranura de Refuerzo (Gear)?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "nivel"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿A partir de qué nivel de fuerza desbloquea un Brawler su segunda ranura de Refuerzo (Gear)?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "nivel"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas balas dispara Colt en ráfaga con cada ataque básico estándar?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "balas"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas balas dispara Colt en total al activar su Súper «Tormenta de balas»?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "balas"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En cuántas espinas radiales se fragmenta la granada de cactus de Spike al explotar?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "espinas"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas cuchillas giratorias lanza Leon en cada uso de su ataque básico?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "cuchillas"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas balas rebotantes dispara Rico en cada ataque principal?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "balas"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas barras de munición base tiene Max en su arma estándar?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "barras"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas fases totales de evolución (contando su fase inicial) puede alcanzar Surge usando su Súper en una partida?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "fases"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos perdigones dispara Shelly en abanico con cada ataque básico estándar?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "perdigones"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos perdigones dispara Shelly en total cuando activa su Súper «Superbalas»?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "perdigones"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos segundos dura el tiempo reglamentario estándar de una partida de Balón Brawl sin contar la prórroga?",
     "respuestaCorrecta": 150,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "segundos"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos segundos dura como máximo una partida estándar de Caza Estelar (Bounty)?",
     "respuestaCorrecta": 120,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "segundos"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas estrellas puede acumular como máximo sobre su cabeza un solo Brawler en el modo Caza Estelar?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos miembros puede tener como máximo un Club en Brawl Stars?",
     "respuestaCorrecta": 30,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "miembros"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos toques de oportunidad de mejora tiene un Premio Starr antes de abrirse definitivamente?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 2,
+    "margenTolerancia": 3,
     "unidad": "toques"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas gemas cuesta de forma estándar un aspecto (skin) de rareza Especial en el catálogo?",
     "respuestaCorrecta": 29,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "gemas"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas gemas cuesta de forma estándar un aspecto (skin) de rareza Superespecial en el catálogo?",
     "respuestaCorrecta": 79,
-    "margenTolerancia": 30,
+    "margenTolerancia": 45,
     "unidad": "gemas"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas gemas cuesta de forma estándar un aspecto (skin) de rareza Épica en el catálogo?",
     "respuestaCorrecta": 149,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "gemas"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas gemas cuesta de forma estándar un aspecto (skin) de rareza Legendaria en el catálogo?",
     "respuestaCorrecta": 299,
-    "margenTolerancia": 80,
+    "margenTolerancia": 120,
     "unidad": "gemas"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzó la primera fase beta (soft launch) de Brawl Stars en iOS?",
     "respuestaCorrecta": 2017,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se introdujo el primer Brawl Pass en Brawl Stars?",
     "respuestaCorrecta": 2020,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -1736,8 +1832,28 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año llegaron los Premios Starr (Starr Drops) a Brawl Stars?",
     "respuestaCorrecta": 2023,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
+  },
+  {
+    "id": "bs_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos cohetes dispara Brock en total sobre la zona elegida cuando activa su Súper «Lluvia de cohetes»?",
+    "respuestaCorrecta": 9,
+    "margenTolerancia": 6,
+    "unidad": "cohetes"
+  },
+  {
+    "id": "bs_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Entre cuántos Súpers diferentes elige de forma aleatoria el Brawler legendario Chester cada vez que carga su barra de Súper?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 5,
+    "unidad": "Súpers"
   },
   {
     "id": "om_dificil_brawl_01",
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "bs_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué trío de Brawlers conforma oficialmente el entorno del Cine Turbo (Starr Theatre) en el universo de Starr Park?",
+    "respuestaCorrecta": "Fang, Buster y Maisie",
+    "opcionesIncorrectas": [
+      "Lola, Gray y Mico",
+      "Colt, Shelly y Spike",
+      "Gale, Lou y Mr. P",
+      "Belle, Sam y Pearl",
+      "Tara, Genio y Sandy",
+      "Mortis, Frank y Emz",
+      "Pam, Jessie y Nani",
+      "Max, Surge y Meg",
+      "Bo, Nita y Leon"
+    ]
+  },
+  {
+    "id": "bs_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué organización europea de deportes electrónicos rompió la racha de tres títulos consecutivos de ZETA DIVISION al conquistar la Brawl Stars World Finals 2024?",
+    "respuestaCorrecta": "HMBLE",
+    "opcionesIncorrectas": [
+      "Crazy Raccoon",
+      "SK Gaming",
+      "Tribe Gaming",
+      "Nova Esports",
+      "PSG Esports",
+      "TOTEM Esports",
+      "FUT Esports",
+      "Spacestation Gaming",
+      "Luminosity Gaming"
+    ]
+  },
+  {
     "id": "bs_prox_dificil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "BRAWL_STARS",
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Brawlers formaban el plantel inicial cuando Brawl Stars se lanzó por primera vez en fase beta en Canadá?",
     "respuestaCorrecta": 15,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "Brawlers"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Brawlers había disponibles en total en el juego el día de su lanzamiento global oficial?",
     "respuestaCorrecta": 22,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "Brawlers"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Brawlers pertenecían a la rareza Cromática en el momento en que esta fue eliminada definitivamente en diciembre de 2023?",
     "respuestaCorrecta": 21,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "Brawlers"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Brawlers del antiguo Camino de Trofeos (sin contar a Shelly) fueron redistribuidos en rarezas estándar al llegar el Camino Starr?",
     "respuestaCorrecta": 11,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "Brawlers"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Brawlers recibieron Hipercarga en la primera tanda oficial cuando esta mecánica debutó en septiembre de 2023?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "Brawlers"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Créditos cuesta desbloquear un Brawler de rareza Especial (Rare) en el Camino Starr?",
     "respuestaCorrecta": 160,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "créditos"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Créditos cuesta desbloquear un Brawler de rareza Superespecial en el Camino Starr?",
     "respuestaCorrecta": 430,
-    "margenTolerancia": 150,
+    "margenTolerancia": 225,
     "unidad": "créditos"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Créditos cuesta desbloquear un Brawler de rareza Épica en el Camino Starr?",
     "respuestaCorrecta": 925,
-    "margenTolerancia": 300,
+    "margenTolerancia": 450,
     "unidad": "créditos"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Créditos cuesta desbloquear un Brawler de rareza Mítica en el Camino Starr?",
     "respuestaCorrecta": 1900,
-    "margenTolerancia": 550,
+    "margenTolerancia": 825,
     "unidad": "créditos"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Créditos cuesta desbloquear un Brawler de rareza Legendaria en el Camino Starr?",
     "respuestaCorrecta": 3800,
-    "margenTolerancia": 1000,
+    "margenTolerancia": 1500,
     "unidad": "créditos"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas monedas cuesta comprar un aspecto Plateado (True Silver) para un Brawler?",
     "respuestaCorrecta": 10000,
-    "margenTolerancia": 3500,
+    "margenTolerancia": 5250,
     "unidad": "monedas"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas monedas cuesta comprar un aspecto Dorado (True Gold) para un Brawler?",
     "respuestaCorrecta": 25000,
-    "margenTolerancia": 8000,
+    "margenTolerancia": 12000,
     "unidad": "monedas"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Blines cuesta comprar un aspecto de rareza Superespecial en el catálogo?",
     "respuestaCorrecta": 2750,
-    "margenTolerancia": 900,
+    "margenTolerancia": 1350,
     "unidad": "blines"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Blines cuesta comprar un aspecto de rareza Épica en el catálogo?",
     "respuestaCorrecta": 5000,
-    "margenTolerancia": 1500,
+    "margenTolerancia": 2250,
     "unidad": "blines"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas gemas cuesta de forma estándar un aspecto de rareza Mítica en el catálogo?",
     "respuestaCorrecta": 199,
-    "margenTolerancia": 50,
+    "margenTolerancia": 75,
     "unidad": "gemas"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas monedas se necesitan en total para mejorar un Brawler del nivel 1 al nivel 11 (sin contar Gadgets, Habilidades Estelares, Refuerzos ni Hipercarga)?",
     "respuestaCorrecta": 7765,
-    "margenTolerancia": 2200,
+    "margenTolerancia": 3300,
     "unidad": "monedas"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos Puntos de Fuerza se necesitan en total para mejorar un Brawler desde el nivel 1 hasta el nivel 11?",
     "respuestaCorrecta": 3740,
-    "margenTolerancia": 1200,
+    "margenTolerancia": 1800,
     "unidad": "puntos de fuerza"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas gemas costaba el Brawl Pass estándar en su formato clásico antes de la remodelación de enero de 2024?",
     "respuestaCorrecta": 169,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "gemas"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos niveles (tiers) tenía el recorrido principal del Brawl Pass clásico bimestral antes del rediseño de enero de 2024?",
     "respuestaCorrecta": 70,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "niveles"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿A cuántos niveles (tiers) se redujo el recorrido principal del Brawl Pass mensual tras su rediseño en enero de 2024?",
     "respuestaCorrecta": 50,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "niveles"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos trofeos se necesitaban con un solo Brawler para alcanzar el legendario Rango 35 antes de la remodelación de trofeos de octubre de 2024?",
     "respuestaCorrecta": 1250,
-    "margenTolerancia": 350,
+    "margenTolerancia": 525,
     "unidad": "trofeos"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de Maestría se requerían para alcanzar Oro III y desbloquear el título exclusivo de un Brawler en el sistema de Maestrías estrenado en 2023?",
     "respuestaCorrecta": 24800,
-    "margenTolerancia": 7000,
+    "margenTolerancia": 10500,
     "unidad": "puntos"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos segundos dura como máximo una partida estándar de Atraco (Heist) si ninguna caja fuerte es destruida antes?",
     "respuestaCorrecta": 150,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "segundos"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos segundos dura como máximo una partida estándar de Atrapagemas antes de finalizar automáticamente por tiempo?",
     "respuestaCorrecta": 210,
-    "margenTolerancia": 55,
+    "margenTolerancia": 83,
     "unidad": "segundos"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas balas rebotantes dispara Rico en total al activar su Súper «Disparo destructor»?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "balas"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se disputó la primera edición de la Brawl Stars World Finals en Busan, Corea del Sur?",
     "respuestaCorrecta": 2019,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se eliminaron las Cajas Brawl y se estrenó el Camino Starr?",
     "respuestaCorrecta": 2022,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año llegaron los Refuerzos (Gears) y la Liga de Clubes a Brawl Stars?",
     "respuestaCorrecta": 2021,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se publicó el icónico «Starr Park: Investor Video» durante la Brawl Talk de septiembre?",
     "respuestaCorrecta": 2020,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "año"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año reemplazó el Modo Competitivo (Ranked) a la antigua Liga Estelar?",
     "respuestaCorrecta": 2024,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "año"
+  },
+  {
+    "id": "bs_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuál es la cantidad máxima de gemas que puede llegar a generar la mina central durante una misma partida estándar de Atrapagemas (Gem Grab)?",
+    "respuestaCorrecta": 29,
+    "margenTolerancia": 15,
+    "unidad": "gemas"
+  },
+  {
+    "id": "bs_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "BRAWL_STARS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántos trofeos necesita alcanzar un solo Brawler para llegar al Rango Máximo (Max Tier) introducido en la remodelación de trofeos de octubre de 2024?",
+    "respuestaCorrecta": 1000,
+    "margenTolerancia": 450,
+    "unidad": "trofeos"
   }
 ]

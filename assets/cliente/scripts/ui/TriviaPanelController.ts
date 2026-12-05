@@ -9,6 +9,9 @@ import {
     Color,
     UIOpacity,
     Layout,
+    Prefab,
+    ProgressBar,
+    UITransform,
     instantiate
 } from "cc";
 import {
@@ -18,10 +21,13 @@ import {
     EVENTO_SECUENCIA_COMBATE
 } from "../network/NetworkManager";
 import {
+    CONFIG_COMBATE_TRIVIA,
     EventoVisualCombate,
     IEstadoSalaCliente,
     IJugadorCliente,
     IOpcionDefensaCliente,
+    PERSONAJES_INFO,
+    PersonajeId,
     SubfaseCombate
 } from "../../compartido/GameTypes";
 import {
@@ -30,10 +36,12 @@ import {
     NOMBRES_CATEGORIA_TRIVIA,
     NOMBRES_DIFICULTAD_TRIVIA
 } from "../../compartido/TriviaTypes";
+import { SpriteManager } from "../utils/SpriteManager";
 
 const { ccclass, property } = _decorator;
 
 const MAX_OPCIONES_DEFENSA_POOL = 10;
+const NOMBRE_NODO_CONTENEDOR_VOTOS = "ContenedorVotos";
 
 const COLOR_FONDO_NORMAL = new Color(58, 74, 112, 255);
 const COLOR_FONDO_SELECCIONADA = new Color(60, 128, 220, 255);
@@ -57,6 +65,7 @@ export class TriviaPanelController extends Component {
     @property(Label) labelCategoriaProximidad: Label = null!;
     @property(Label) labelDificultadProximidad: Label = null!;
     @property(Label) labelTimerProximidad: Label = null!;
+    @property(ProgressBar) barraTiempoProximidad: ProgressBar = null!;
     @property(Label) labelEnunciadoProximidad: Label = null!;
     @property(Label) labelUnidadProximidad: Label = null!;
     @property(EditBox) inputProximidad: EditBox = null!;
@@ -71,12 +80,19 @@ export class TriviaPanelController extends Component {
     @property(Label) labelCategoriaDefensa: Label = null!;
     @property(Label) labelDificultadDefensa: Label = null!;
     @property(Label) labelTimerDefensa: Label = null!;
+    @property(ProgressBar) barraTiempoDefensa: ProgressBar = null!;
     @property(Label) labelEnunciadoDefensa: Label = null!;
     @property(Label) labelEstadoDefensa: Label = null!;
     @property(Node) contenedorOpcionesDefensa: Node = null!;
     @property(Node) templateBotonOpcion: Node = null!;
+    @property(Prefab) prefabIconoVoto: Prefab = null!;
+    @property tamanoIconoVoto: number = 32;
 
     private nodosOpcionesDefensa: Node[] = [];
+    private poolIconosVotoPorBoton: Map<Node, Node[]> = new Map();
+    private firmaVotosPorBoton: Map<Node, string> = new Map();
+    private claveSpriteDeseadaPorIcono: WeakMap<Node, string> = new WeakMap();
+    private claveSpriteCargadaPorIcono: WeakMap<Node, string> = new WeakMap();
     private ultimaPreguntaId: string = "";
     private ultimaSubfase: SubfaseCombate | "" = "";
     private opcionLocalElegidaId: string = "";
@@ -130,6 +146,7 @@ export class TriviaPanelController extends Component {
         if (this.inputProximidad) {
             this.inputProximidad.string = "";
         }
+        this.limpiarTodosLosContenedoresVotos();
         if (this.panelRaiz) {
             this.panelRaiz.active = false;
         }
@@ -191,6 +208,7 @@ export class TriviaPanelController extends Component {
             this.servidorConfirmoMiRespuesta = false;
             this.avisoOpcionEliminada = false;
             this.avisoErrorInput = "";
+            this.limpiarTodosLosContenedoresVotos();
             if (this.inputProximidad) {
                 this.inputProximidad.string = "";
             }
@@ -239,6 +257,13 @@ export class TriviaPanelController extends Component {
                     ? COLOR_TEXTO_ROJO
                     : COLOR_TEXTO_BLANCO;
         }
+        this.actualizarBarraTiempo(
+            this.barraTiempoProximidad,
+            state.tiempoRestanteSubfase,
+            esResultado
+                ? CONFIG_COMBATE_TRIVIA.PAUSA_RESULTADO_PROXIMIDAD_SEG
+                : CONFIG_COMBATE_TRIVIA.TIEMPO_PROXIMIDAD_SEG
+        );
         if (this.labelEnunciadoProximidad) {
             this.labelEnunciadoProximidad.string = trivia.enunciado || "";
         }
@@ -282,7 +307,8 @@ export class TriviaPanelController extends Component {
                 } else if (miJugador?.respondioTrivia) {
                     encabezado = "✓ Respuesta enviada. Esperando a los demás...\n";
                 }
-                this.labelEstadoJugadoresProximidad.string = `${encabezado}${estados.join("   |   ")}`;
+                const textoEstados = this.formatearListaEstados(estados, estados.length > 3 ? 2 : 3);
+                this.labelEstadoJugadoresProximidad.string = `${encabezado}${textoEstados}`;
             } else {
                 this.labelEstadoJugadoresProximidad.string = "Resultados de aproximación:";
             }
@@ -357,8 +383,28 @@ export class TriviaPanelController extends Component {
             if (op) opciones.push(op);
         }
 
-        if (!esResultado && miJugador?.respondioTrivia) {
-            this.servidorConfirmoMiRespuesta = true;
+        const miId = miJugador?.sessionId;
+        const votoServidorLocal = miId ? trivia.votosDefensa?.get(miId) : undefined;
+
+        if (!esResultado) {
+            if (typeof votoServidorLocal === "number") {
+                if (
+                    votoServidorLocal >= 0 &&
+                    votoServidorLocal < opciones.length &&
+                    !opciones[votoServidorLocal].eliminada
+                ) {
+                    this.servidorConfirmoMiRespuesta = true;
+                    if (!this.opcionLocalElegidaId) {
+                        this.opcionLocalElegidaId = opciones[votoServidorLocal].id;
+                    }
+                } else if (votoServidorLocal < 0 && this.servidorConfirmoMiRespuesta) {
+                    this.avisoOpcionEliminada = true;
+                    this.opcionLocalElegidaId = "";
+                    this.servidorConfirmoMiRespuesta = false;
+                }
+            } else if (miJugador?.respondioTrivia) {
+                this.servidorConfirmoMiRespuesta = true;
+            }
         }
 
         // Si la opción que el jugador local había elegido fue eliminada por Soborno/Corrupción/Oso en punto, limpiar selección
@@ -390,22 +436,47 @@ export class TriviaPanelController extends Component {
                     ? COLOR_TEXTO_ROJO
                     : COLOR_TEXTO_BLANCO;
         }
+        this.actualizarBarraTiempo(
+            this.barraTiempoDefensa,
+            state.tiempoRestanteSubfase,
+            esResultado
+                ? CONFIG_COMBATE_TRIVIA.PAUSA_RESULTADO_DEFENSA_SEG
+                : CONFIG_COMBATE_TRIVIA.TIEMPO_DEFENSA_SEG
+        );
         if (this.labelEnunciadoDefensa) {
             this.labelEnunciadoDefensa.string = trivia.enunciado || "";
         }
 
-        const puedoElegir =
-            !esResultado &&
-            Boolean(miJugador && miJugador.hp > 0 && !miJugador.respondioTrivia && !this.opcionLocalElegidaId);
+        // Permite elegir o cambiar de opción libremente durante PREGUNTA_DEFENSA mientras el jugador esté vivo
+        const puedoElegir = !esResultado && Boolean(miJugador && miJugador.hp > 0);
 
         const miResultado = miJugador ? trivia.resultadosDefensa?.get(miJugador.sessionId) : undefined;
         const idElegidoParaReveal = miResultado?.opcionElegidaId || this.opcionLocalElegidaId;
+
+        const votantesPorIndiceOpcion: Map<number, PersonajeId[]> = new Map();
+        if (trivia.votosDefensa) {
+            state.jugadores.forEach((j: IJugadorCliente, sessionId: string) => {
+                const idxVoto = trivia.votosDefensa.get(sessionId);
+                if (
+                    typeof idxVoto !== "number" ||
+                    idxVoto < 0 ||
+                    idxVoto >= opciones.length ||
+                    opciones[idxVoto]?.eliminada
+                ) {
+                    return;
+                }
+                const lista = votantesPorIndiceOpcion.get(idxVoto) || [];
+                lista.push(j.personajeId);
+                votantesPorIndiceOpcion.set(idxVoto, lista);
+            });
+        }
 
         this.asegurarPoolBotonesDefensa(opciones.length);
 
         for (let i = 0; i < this.nodosOpcionesDefensa.length; i++) {
             const nodo = this.nodosOpcionesDefensa[i];
             if (i >= opciones.length) {
+                this.actualizarIconosVotosEnBoton(nodo, []);
                 nodo.active = false;
                 continue;
             }
@@ -420,6 +491,7 @@ export class TriviaPanelController extends Component {
                 trivia.opcionCorrectaId,
                 idElegidoParaReveal
             );
+            this.actualizarIconosVotosEnBoton(nodo, votantesPorIndiceOpcion.get(i) || []);
         }
 
         this.contenedorOpcionesDefensa?.getComponent(Layout)?.updateLayout(true);
@@ -441,7 +513,11 @@ export class TriviaPanelController extends Component {
                         : "✗ ¡Incorrecto! Recibís el ataque enemigo.\n"
                     : "";
 
-                this.labelEstadoDefensa.string = `${encabezadoLocal}${resumenes.join("   |   ")}`;
+                const textoResumenes = this.formatearListaEstados(
+                    resumenes,
+                    resumenes.length > 3 ? 2 : 3
+                );
+                this.labelEstadoDefensa.string = `${encabezadoLocal}${textoResumenes}`;
                 this.labelEstadoDefensa.color = miResultado
                     ? miResultado.acerto
                         ? COLOR_TEXTO_VERDE
@@ -460,9 +536,8 @@ export class TriviaPanelController extends Component {
                     if (j.hp <= 0) return;
                     estados.push(`${j.nombre}: ${j.respondioTrivia ? "✓" : "⏳"}`);
                 });
-                this.labelEstadoDefensa.string = `✓ Respuesta marcada. Esperando aliados (${estados.join(
-                    "  "
-                )})`;
+                const textoEstados = this.formatearListaEstados(estados, estados.length > 3 ? 3 : 4);
+                this.labelEstadoDefensa.string = `✓ Respuesta marcada (podés cambiar de opción).\n${textoEstados}`;
                 this.labelEstadoDefensa.color = COLOR_TEXTO_VERDE;
             } else {
                 this.labelEstadoDefensa.string =
@@ -494,10 +569,11 @@ export class TriviaPanelController extends Component {
 
         const miId = NetworkManager.instance?.room?.sessionId;
         const miJugador = miId ? state.jugadores.get(miId) : undefined;
-        if (!miJugador || miJugador.hp <= 0 || miJugador.respondioTrivia) return;
+        if (!miJugador || miJugador.hp <= 0) return;
 
         const op = state.triviaCombate.opciones[indiceOpcion];
         if (!op || op.eliminada) return;
+        if (this.opcionLocalElegidaId === op.id) return;
 
         this.opcionLocalElegidaId = op.id;
         this.avisoOpcionEliminada = false;
@@ -516,7 +592,7 @@ export class TriviaPanelController extends Component {
     ): void {
         const btn = nodo.getComponent(Button);
         const sprite = nodo.getComponent(Sprite);
-        const lbl = nodo.getComponent(Label) || nodo.getComponentInChildren(Label);
+        const lbl = this.obtenerLabelTextoOpcion(nodo);
         const uiOpacity = nodo.getComponent(UIOpacity) || nodo.addComponent(UIOpacity);
 
         let colorFondo = COLOR_FONDO_NORMAL;
@@ -596,6 +672,150 @@ export class TriviaPanelController extends Component {
         }
 
         uiOpacity.opacity = opacidad;
+    }
+
+    private actualizarBarraTiempo(
+        barra: ProgressBar | null,
+        restanteSeg: number,
+        duracionTotalSeg: number
+    ): void {
+        if (!barra) return;
+        const total = Math.max(1, duracionTotalSeg);
+        barra.progress = Math.max(0, Math.min(1, restanteSeg / total));
+    }
+
+    private obtenerLabelTextoOpcion(nodoBoton: Node): Label | null {
+        const lblRaiz = nodoBoton.getComponent(Label);
+        if (lblRaiz) return lblRaiz;
+
+        const nodoLabel = nodoBoton.getChildByName("Label");
+        const lblDirecto = nodoLabel?.getComponent(Label);
+        if (lblDirecto) return lblDirecto;
+
+        const contenedorVotos = nodoBoton.getChildByName(NOMBRE_NODO_CONTENEDOR_VOTOS);
+        for (const hijo of nodoBoton.children) {
+            if (hijo === contenedorVotos) continue;
+            const lbl = hijo.getComponent(Label) || hijo.getComponentInChildren(Label);
+            if (lbl) return lbl;
+        }
+        return null;
+    }
+
+    private limpiarTodosLosContenedoresVotos(): void {
+        this.firmaVotosPorBoton.clear();
+        for (const nodoBoton of this.nodosOpcionesDefensa) {
+            if (!nodoBoton || !nodoBoton.isValid) continue;
+            this.actualizarIconosVotosEnBoton(nodoBoton, []);
+        }
+    }
+
+    private actualizarIconosVotosEnBoton(
+        nodoBoton: Node,
+        personajesVotantes: PersonajeId[]
+    ): void {
+        const contenedorVotos = nodoBoton.getChildByName(NOMBRE_NODO_CONTENEDOR_VOTOS);
+        if (!contenedorVotos) return;
+
+        const firma = personajesVotantes.join(",");
+        if (this.firmaVotosPorBoton.get(nodoBoton) === firma) {
+            return;
+        }
+        this.firmaVotosPorBoton.set(nodoBoton, firma);
+
+        let pool = this.poolIconosVotoPorBoton.get(nodoBoton) || [];
+        pool = pool.filter((n) => Boolean(n && n.isValid));
+        this.poolIconosVotoPorBoton.set(nodoBoton, pool);
+
+        while (pool.length < personajesVotantes.length) {
+            const nodoIcono = this.crearNodoIconoVoto(pool.length);
+            contenedorVotos.addChild(nodoIcono);
+            pool.push(nodoIcono);
+        }
+
+        for (let i = 0; i < pool.length; i++) {
+            const nodoIcono = pool[i];
+            if (i >= personajesVotantes.length) {
+                nodoIcono.active = false;
+                continue;
+            }
+
+            nodoIcono.active = true;
+            const personajeId = personajesVotantes[i];
+            const spriteComp = this.obtenerSpriteIconoVoto(nodoIcono);
+            if (spriteComp) {
+                void this.aplicarSpritePersonajeVoto(nodoIcono, spriteComp, personajeId);
+            }
+        }
+
+        // Refresca el Layout configurado en el editor sin modificar ninguna propiedad de ContenedorVotos
+        contenedorVotos.getComponent(Layout)?.updateLayout(true);
+    }
+
+    private crearNodoIconoVoto(indice: number): Node {
+        if (this.prefabIconoVoto) {
+            const nodoPrefab = instantiate(this.prefabIconoVoto);
+            nodoPrefab.name = `IconoVoto_${indice}`;
+            return nodoPrefab;
+        }
+
+        // Fallback defensivo solo si no se asignó prefabIconoVoto en el Inspector
+        const nodo = new Node(`IconoVoto_${indice}`);
+        const uiTrans = nodo.addComponent(UITransform);
+        const tam = Math.max(8, this.tamanoIconoVoto || 32);
+        uiTrans.setContentSize(tam, tam);
+        const sprite = nodo.addComponent(Sprite);
+        sprite.sizeMode = Sprite.SizeMode.CUSTOM;
+        return nodo;
+    }
+
+    private obtenerSpriteIconoVoto(nodoIcono: Node): Sprite | null {
+        const hijoIcono =
+            nodoIcono.getChildByName("Icono") || nodoIcono.getChildByName("SpriteIcono");
+        if (hijoIcono) {
+            const spHijo = hijoIcono.getComponent(Sprite);
+            if (spHijo) return spHijo;
+        }
+        return nodoIcono.getComponent(Sprite) || nodoIcono.getComponentInChildren(Sprite);
+    }
+
+    private async aplicarSpritePersonajeVoto(
+        nodoIcono: Node,
+        spriteComp: Sprite,
+        personajeId: PersonajeId
+    ): Promise<void> {
+        const clave = String(personajeId);
+        this.claveSpriteDeseadaPorIcono.set(nodoIcono, clave);
+        if (this.claveSpriteCargadaPorIcono.get(nodoIcono) === clave && spriteComp.spriteFrame) {
+            return;
+        }
+
+        const infoPj = PERSONAJES_INFO[personajeId];
+        const nombreBase = personajeId.toLowerCase();
+        const nombreIcono = infoPj?.icono || `icono_${nombreBase}`;
+
+        let frame = await SpriteManager.obtenerSprite("iconos", nombreIcono, nombreBase);
+        if (!frame) {
+            frame = await SpriteManager.obtenerSprite("entidades", nombreBase);
+        }
+
+        if (
+            frame &&
+            nodoIcono.isValid &&
+            spriteComp.isValid &&
+            this.claveSpriteDeseadaPorIcono.get(nodoIcono) === clave
+        ) {
+            spriteComp.spriteFrame = frame;
+            this.claveSpriteCargadaPorIcono.set(nodoIcono, clave);
+        }
+    }
+
+    private formatearListaEstados(items: string[], porLinea: number): string {
+        if (items.length <= porLinea) return items.join("   |   ");
+        const lineas: string[] = [];
+        for (let i = 0; i < items.length; i += porLinea) {
+            lineas.push(items.slice(i, i + porLinea).join("   |   "));
+        }
+        return lineas.join("\n");
     }
 
     private formatearCategoria(categoria: "" | CategoriaTrivia): string {

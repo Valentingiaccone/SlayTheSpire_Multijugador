@@ -60,6 +60,45 @@ export const CATALOGO_ANIMACIONES_ENTIDADES: Record<string, IConfigSpriteEntidad
             morir: { fila: 2, desdeCol: 0, hastaCol: 3, fps: 7, loop: false, mantenerUltimoFrame: true }
         }
     },
+    CROW: {
+        archivo: "crow",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 120, alto: 130 },
+        voltearX: false,
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 5, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 8, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 8, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 8, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+    ALLY: {
+        archivo: "ally",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 120, alto: 130 },
+        voltearX: false,
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 5, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 8, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 8, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 8, loop: false, mantenerUltimoFrame: true }
+        }
+    },
+    EDDY_FENDER: {
+        archivo: "eddy_fender",
+        columnas: 1,
+        filas: 1,
+        tamano: { ancho: 120, alto: 130 },
+        voltearX: false,
+        animaciones: {
+            idle: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 5, loop: true },
+            atacar: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 8, loop: false },
+            recibir_danio: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 8, loop: false },
+            morir: { fila: 0, desdeCol: 0, hastaCol: 0, fps: 8, loop: false, mantenerUltimoFrame: true }
+        }
+    },
     robot_pequeno: {
         archivo: "robot_pequeno",
         columnas: 7,

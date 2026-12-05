@@ -92,6 +92,8 @@ class TriviaCombateState extends schema_1.Schema {
         this.opcionCorrectaId = "";
         this.resultadosProximidad = new schema_1.MapSchema();
         this.resultadosDefensa = new schema_1.MapSchema();
+        /** Mapa sincronizado en tiempo real durante PREGUNTA_DEFENSA y RESULTADO_DEFENSA: sessionId -> indiceOpcion (-1 si no votó) */
+        this.votosDefensa = new schema_1.MapSchema();
         /** Solo en memoria del servidor (sin @type): nunca se serializa ni envía al cliente antes de revelar */
         this.opcionCorrectaInterna = "";
     }
@@ -110,6 +112,7 @@ class TriviaCombateState extends schema_1.Schema {
         this.opcionCorrectaId = "";
         this.resultadosProximidad.clear();
         this.resultadosDefensa.clear();
+        this.votosDefensa.clear();
         this.opcionCorrectaInterna = "";
     }
 }
@@ -156,6 +159,9 @@ __decorate([
 __decorate([
     (0, schema_1.type)({ map: ResultadoDefensaJugadorState })
 ], TriviaCombateState.prototype, "resultadosDefensa", void 0);
+__decorate([
+    (0, schema_1.type)({ map: "number" })
+], TriviaCombateState.prototype, "votosDefensa", void 0);
 class MapNodeState extends schema_1.Schema {
     constructor() {
         super(...arguments);

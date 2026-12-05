@@ -27,6 +27,7 @@ export class CardView extends Component {
     private ultimoSpriteEncantamiento: string = "";
     private posOriginal: Vec3 = new Vec3();
     private arrastrando: boolean = false;
+    private desplazamientoTotalTouch: number = 0;
     private arrastreHabilitado: boolean = true;
     private ocultoPorVfx: boolean = false;
     private opacidadBase: number = 255;
@@ -41,10 +42,16 @@ export class CardView extends Component {
         | ((indiceMano: number, objetivoId?: string, posOrigenMundo?: Vec3) => void)
         | null = null;
     private buscarObjetivoEnPunto:
-        | ((tipo: "ENEMIGO" | "ALIADO", touchPosWorld: Vec3) => string | undefined)
+        | ((tipo: "ENEMIGO" | "ALIADO" | "OBJETIVO_ALIADO", touchPosWorld: Vec3) => string | undefined)
         | null = null;
     private obtenerEstadosObjetivo:
         | ((objetivoId: string) => IMapaEstadosLectura | undefined)
+        | null = null;
+    private onEstadoArrastreObjetivo:
+        | ((tipoObjetivo: "ALIADO" | "OBJETIVO_ALIADO" | null, indiceMano: number) => void)
+        | null = null;
+    private onClickSeleccionarObjetivo:
+        | ((indiceMano: number, posOrigenMundo: Vec3) => void)
         | null = null;
 
     public get estaArrastrando(): boolean {
@@ -60,6 +67,9 @@ export class CardView extends Component {
     }
 
     onDisable() {
+        if (this.arrastrando) {
+            this.onEstadoArrastreObjetivo?.(null, this.indiceMano);
+        }
         this.arrastrando = false;
         this.ultimoObjetivoHoverId = undefined;
     }
@@ -90,7 +100,10 @@ export class CardView extends Component {
         data: ICartaData,
         puedePagarse: boolean,
         onJugar: (indiceMano: number, objetivoId?: string, posOrigenMundo?: Vec3) => void,
-        buscarObjetivo: (tipo: "ENEMIGO" | "ALIADO", pos: Vec3) => string | undefined,
+        buscarObjetivo: (
+            tipo: "ENEMIGO" | "ALIADO" | "OBJETIVO_ALIADO",
+            pos: Vec3
+        ) => string | undefined,
         estadosLanzador?: IMapaEstadosLectura,
         obtenerEstadosObjetivo?: (objetivoId: string) => IMapaEstadosLectura | undefined,
         permitirArrastre: boolean = true,
@@ -100,7 +113,12 @@ export class CardView extends Component {
         gratisHastaJugar: boolean = false,
         estadosEnemigoUnico?: IMapaEstadosLectura,
         resaltarEspecial: boolean = false,
-        atenuarSiNoJugable: boolean = true
+        atenuarSiNoJugable: boolean = true,
+        onEstadoArrastreObjetivo?: (
+            tipoObjetivo: "ALIADO" | "OBJETIVO_ALIADO" | null,
+            indiceMano: number
+        ) => void,
+        onClickSeleccionarObjetivo?: (indiceMano: number, posOrigenMundo: Vec3) => void
     ) {
         this.indiceMano = indice;
         this.onSolicitarJugar = onJugar;
@@ -109,6 +127,8 @@ export class CardView extends Component {
         this.estadosEnemigoUnicoActual = estadosEnemigoUnico;
         this.contextoExtraActual = contextoExtra;
         this.obtenerEstadosObjetivo = obtenerEstadosObjetivo || null;
+        this.onEstadoArrastreObjetivo = onEstadoArrastreObjetivo || null;
+        this.onClickSeleccionarObjetivo = onClickSeleccionarObjetivo || null;
         this.arrastreHabilitado = permitirArrastre && !data.injugable;
 
         if (this.arrastrando && this.cartaData?.id === data.id) {
@@ -128,7 +148,8 @@ export class CardView extends Component {
             data.reduccionCostoPorDescarteTurno,
             contextoExtra?.cartasDescartadasTurno || 0,
             gratisHastaJugar,
-            Boolean(data.esCostoX)
+            Boolean(data.esCostoX),
+            contextoExtra?.reduccionCostoCombate || 0
         );
 
         if (this.labelCosto) {
@@ -231,12 +252,16 @@ export class CardView extends Component {
     private refrescarTextoDinamico(estadosObjetivo?: IMapaEstadosLectura) {
         if (!this.cartaData || !this.labelDescripcion) return;
 
+        const contextoConDaga: IContextoCalculoCarta | undefined = this.cartaData.esDaga
+            ? { ...(this.contextoExtraActual || {}), esCartaDaga: true }
+            : this.contextoExtraActual;
+
         const resultado = CalculadoraCombate.formatearDescripcionCarta(
             this.cartaData.descripcion,
             this.cartaData.efectos,
             this.estadosLanzadorActual,
             estadosObjetivo,
-            this.contextoExtraActual
+            contextoConDaga
         );
 
         this.labelDescripcion.string = resultado.texto;
@@ -253,13 +278,22 @@ export class CardView extends Component {
     private onTouchStart() {
         if (!this.arrastreHabilitado || this.ocultoPorVfx) return;
         this.arrastrando = true;
+        this.desplazamientoTotalTouch = 0;
         this.ultimoObjetivoHoverId = undefined;
         this.posOriginal.set(this.node.position);
+
+        if (
+            this.cartaData?.objetivoSeleccion === "ALIADO" ||
+            this.cartaData?.objetivoSeleccion === "OBJETIVO_ALIADO"
+        ) {
+            this.onEstadoArrastreObjetivo?.(this.cartaData.objetivoSeleccion, this.indiceMano);
+        }
     }
 
     private onTouchMove(event: EventTouch) {
         if (!this.arrastrando || !this.cartaData) return;
         const delta = event.getUIDelta();
+        this.desplazamientoTotalTouch += Math.hypot(delta.x, delta.y);
         this.node.setPosition(this.node.position.x + delta.x, this.node.position.y + delta.y, 0);
     }
 
@@ -273,12 +307,29 @@ export class CardView extends Component {
         const desplazamientoY = this.node.position.y - this.posOriginal.y;
         this.node.setPosition(this.posOriginal);
 
+        const esObjetivoAliado =
+            this.cartaData.objetivoSeleccion === "ALIADO" ||
+            this.cartaData.objetivoSeleccion === "OBJETIVO_ALIADO";
+
+        if (esObjetivoAliado) {
+            this.onEstadoArrastreObjetivo?.(null, this.indiceMano);
+
+            // Click corto sobre la carta: activa/desactiva modo selección de aliado por click
+            if (this.desplazamientoTotalTouch < 25 && desplazamientoY < 90) {
+                this.onClickSeleccionarObjetivo?.(this.indiceMano, posSoltadoMundo);
+                return;
+            }
+        }
+
         if (desplazamientoY < 90) return;
 
-        if (this.cartaData.objetivoSeleccion === "ALIADO") {
+        if (
+            this.cartaData.objetivoSeleccion === "ALIADO" ||
+            this.cartaData.objetivoSeleccion === "OBJETIVO_ALIADO"
+        ) {
             const uiPos = event.getUILocation();
             const objetivoId = this.buscarObjetivoEnPunto?.(
-                "ALIADO",
+                this.cartaData.objetivoSeleccion,
                 new Vec3(uiPos.x, uiPos.y, 0)
             );
             if (objetivoId) {

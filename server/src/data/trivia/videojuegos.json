@@ -570,13 +570,51 @@
     ]
   },
   {
+    "id": "vid_om_facil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama el simpático dinosaurio verde que acompaña y sirve de montura a Mario en numerosos juegos de Nintendo?",
+    "respuestaCorrecta": "Yoshi",
+    "opcionesIncorrectas": [
+      "Toad",
+      "Koopa Troopa",
+      "Wario",
+      "Waluigi",
+      "Donkey Kong",
+      "Kirby",
+      "Birdo",
+      "Bowser Jr.",
+      "Diddy Kong"
+    ]
+  },
+  {
+    "id": "vid_om_facil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cómo se llama la famosa arqueóloga y aventurera británica protagonista de la saga de videojuegos Tomb Raider?",
+    "respuestaCorrecta": "Lara Croft",
+    "opcionesIncorrectas": [
+      "Jill Valentine",
+      "Aloy",
+      "Samus Aran",
+      "Claire Redfield",
+      "Bayonetta",
+      "Ellie Williams",
+      "Chun-Li",
+      "Tifa Lockhart",
+      "Faith Connors"
+    ]
+  },
+  {
     "id": "vid_prox_facil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "VIDEOJUEGOS",
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos bloques iguales de un recurso común (como madera, piedra o tierra) caben como máximo en una pila o stack estándar de Minecraft?",
     "respuestaCorrecta": 64,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "bloques"
   },
   {
@@ -586,7 +624,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores en total participan en una partida estándar de 5 contra 5 en League of Legends?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "jugadores"
   },
   {
@@ -596,7 +634,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores como máximo caen en la isla al iniciar una partida estándar de Fortnite Battle Royale?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "jugadores"
   },
   {
@@ -606,7 +644,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos protagonistas jugables puedes alternar durante el modo historia de Grand Theft Auto V (Michael, Franklin y Trevor)?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "protagonistas"
   },
   {
@@ -616,7 +654,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos fantasmas clásicos persiguen a Pac-Man en el laberinto del juego arcade original?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "fantasmas"
   },
   {
@@ -626,7 +664,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas piezas geométricas distintas (tetrominós) existen en una partida clásica de Tetris?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "piezas"
   },
   {
@@ -636,7 +674,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos mundos principales componen el Super Mario Bros. original de NES y Famicom?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "mundos"
   },
   {
@@ -646,7 +684,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores forman cada equipo en una partida competitiva estándar de Counter-Strike o Valorant?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "jugadores"
   },
   {
@@ -656,7 +694,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos corazones de vida máxima tiene Link al comenzar una partida nueva en The Legend of Zelda: Breath of the Wild?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "corazones"
   },
   {
@@ -666,7 +704,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas Esmeraldas del Caos existen en el universo clásico de Sonic the Hedgehog?",
     "respuestaCorrecta": 7,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "esmeraldas"
   },
   {
@@ -676,7 +714,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas casillas en total tiene la cuadrícula de fabricación (3 por 3) de una mesa de trabajo en Minecraft?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "casillas"
   },
   {
@@ -686,7 +724,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos carriles principales (superior, central e inferior) tiene el mapa La Grieta del Invocador en League of Legends?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "carriles"
   },
   {
@@ -696,7 +734,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos corazones de salud completa tiene un jugador sin efectos adicionales en el modo Supervivencia de Minecraft?",
     "respuestaCorrecta": 10,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "corazones"
   },
   {
@@ -706,7 +744,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estrellas de búsqueda policial como máximo puede alcanzar el jugador en Grand Theft Auto V?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estrellas"
   },
   {
@@ -716,7 +754,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas rondas necesita ganar un equipo para llevarse una partida competitiva estándar (sin prórroga) de Valorant?",
     "respuestaCorrecta": 13,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "rondas"
   },
   {
@@ -726,7 +764,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos botones frontales de acción clásicos con símbolos geométricos (triángulo, círculo, equis y cuadrado) tiene un mando de PlayStation?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "botones"
   },
   {
@@ -736,7 +774,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos niveles componen cada mundo en el Super Mario Bros. original (por ejemplo, del 1-1 al 1-4)?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "niveles"
   },
   {
@@ -746,7 +784,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos personajes jugables tiene Slay the Spire en su versión completa definitiva (El Blindado, La Silenciosa, El Defecto y La Vigía)?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "personajes"
   },
   {
@@ -756,7 +794,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos segundos dura exactamente la cuenta regresiva antes de que explote la bomba C4 una vez plantada en el modo competitivo estándar de Counter-Strike 2?",
     "respuestaCorrecta": 40,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "segundos"
   },
   {
@@ -766,7 +804,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas cartas roba normalmente un jugador al inicio de cada turno en Slay the Spire sin reliquias ni efectos adicionales?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "cartas"
   },
   {
@@ -776,7 +814,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos puntos de energía base recibe el jugador al comienzo de cada turno en Slay the Spire sin reliquias de energía?",
     "respuestaCorrecta": 3,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "puntos de energía"
   },
   {
@@ -786,7 +824,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores en total compiten dentro de la cancha en un partido estándar de 3 contra 3 en Rocket League?",
     "respuestaCorrecta": 6,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "jugadores"
   },
   {
@@ -796,7 +834,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos minutos reales dura un ciclo completo de día y noche dentro de Minecraft?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "minutos"
   },
   {
@@ -806,7 +844,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas máscaras de vida iniciales tiene el Caballero al comenzar una partida nueva en Hollow Knight?",
     "respuestaCorrecta": 5,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "máscaras"
   },
   {
@@ -816,7 +854,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas monedas rojas deben recolectarse en un nivel de Super Mario 64 para hacer aparecer su Estrella de Poder correspondiente?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "monedas"
   },
   {
@@ -826,7 +864,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuál es el nivel máximo que puede alcanzar un campeón durante una partida estándar de League of Legends?",
     "respuestaCorrecta": 18,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "niveles"
   },
   {
@@ -836,7 +874,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántas estaciones del año componen un año completo dentro de Stardew Valley?",
     "respuestaCorrecta": 4,
-    "margenTolerancia": 3,
+    "margenTolerancia": 5,
     "unidad": "estaciones"
   },
   {
@@ -846,7 +884,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos días dura exactamente cada estación del año en Stardew Valley?",
     "respuestaCorrecta": 28,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "días"
   },
   {
@@ -856,7 +894,7 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos niveles en total se pueden jugar de principio a fin en el Super Mario Bros. original (8 mundos de 4 fases cada uno)?",
     "respuestaCorrecta": 32,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "niveles"
   },
   {
@@ -866,8 +904,28 @@
     "dificultad": "FACIL",
     "enunciado": "¿Cuántos jugadores en total participaban en una partida estándar de 6 contra 6 en el primer Overwatch?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "jugadores"
+  },
+  {
+    "id": "vid_prox_facil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas monedas doradas debe recolectar Mario para ganar automáticamente una vida extra (1-UP) en los juegos clásicos de Super Mario?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 60,
+    "unidad": "monedas"
+  },
+  {
+    "id": "vid_prox_facil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "FACIL",
+    "enunciado": "¿Cuántas filas horizontales de césped (carriles) tiene el jardín delantero diurno donde avanzan los zombis en el primer Plants vs. Zombies?",
+    "respuestaCorrecta": 5,
+    "margenTolerancia": 5,
+    "unidad": "filas"
   },
   {
     "id": "vid_om_normal_01",
@@ -1440,13 +1498,51 @@
     ]
   },
   {
+    "id": "vid_om_normal_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cómo se llama el príncipe del Inframundo, hijo de Hades, al que controlas para intentar escapar del reino de los muertos en el roguelike Hades (2020)?",
+    "respuestaCorrecta": "Zagreus",
+    "opcionesIncorrectas": [
+      "Tánatos",
+      "Aquiles",
+      "Orfeo",
+      "Perseo",
+      "Teseo",
+      "Melínoe",
+      "Hypnos",
+      "Cronos",
+      "Patroclo"
+    ]
+  },
+  {
+    "id": "vid_om_normal_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué ciudad submarina distópica fundada por Andrew Ryan transcurre la historia del primer BioShock (2007)?",
+    "respuestaCorrecta": "Rapture",
+    "opcionesIncorrectas": [
+      "Columbia",
+      "Ciudad 17",
+      "Midgar",
+      "Raccoon City",
+      "Night City",
+      "Silent Hill",
+      "Dunwall",
+      "Yharnam",
+      "Citadel"
+    ]
+  },
+  {
     "id": "vid_prox_normal_01",
     "tipo": "PROXIMIDAD",
     "categoria": "VIDEOJUEGOS",
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzó oficialmente la versión completa 1.0 de Minecraft (tras sus etapas Alpha y Beta)?",
     "respuestaCorrecta": 2011,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1456,7 +1552,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año salió al mercado por primera vez Grand Theft Auto V (para PlayStation 3 y Xbox 360)?",
     "respuestaCorrecta": 2013,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1466,7 +1562,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó el primer Portal de Valve, incluido originalmente en el paquete The Orange Box?",
     "respuestaCorrecta": 2007,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1476,7 +1572,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzó la consola Nintendo Switch en todo el mundo?",
     "respuestaCorrecta": 2017,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1486,7 +1582,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzó The Witcher 3: Wild Hunt, ganador del premio a Juego del Año en The Game Awards?",
     "respuestaCorrecta": 2015,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1496,7 +1592,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año salió a la venta Elden Ring, desarrollado por FromSoftware?",
     "respuestaCorrecta": 2022,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -1506,7 +1602,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año debutó Super Mario Bros. en Japón para la consola Famicom?",
     "respuestaCorrecta": 1985,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1516,7 +1612,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzó oficialmente League of Legends?",
     "respuestaCorrecta": 2009,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1526,7 +1622,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año salió al mercado la primera consola PlayStation en Japón?",
     "respuestaCorrecta": 1994,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1536,7 +1632,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se estrenó Red Dead Redemption 2 para PlayStation 4 y Xbox One?",
     "respuestaCorrecta": 2018,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1546,7 +1642,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzaron mundialmente las consolas PlayStation 5 y Xbox Series X/S?",
     "respuestaCorrecta": 2020,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -1556,7 +1652,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año salió el primer Sonic the Hedgehog para Sega Genesis / Mega Drive?",
     "respuestaCorrecta": 1991,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1566,7 +1662,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año se lanzó originalmente el clásico arcade Pac-Man en Japón?",
     "respuestaCorrecta": 1980,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "año"
   },
   {
@@ -1576,7 +1672,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año salió al mercado Counter-Strike: Global Offensive (CS:GO)?",
     "respuestaCorrecta": 2012,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -1586,7 +1682,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿En qué año debutó Final Fantasy VII originalmente en la primera PlayStation?",
     "respuestaCorrecta": 1997,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -1596,7 +1692,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas Estrellas de Poder en total existen para recolectar en Super Mario 64?",
     "respuestaCorrecta": 120,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "estrellas"
   },
   {
@@ -1606,7 +1702,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos Pokémon conformaban la Pokédex original de la primera generación (Rojo y Azul)?",
     "respuestaCorrecta": 151,
-    "margenTolerancia": 40,
+    "margenTolerancia": 60,
     "unidad": "Pokémon"
   },
   {
@@ -1616,7 +1712,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos diamantes se necesitan para fabricar un conjunto completo de armadura de diamante (casco, pechera, grebas y botas) en Minecraft?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "diamantes"
   },
   {
@@ -1626,7 +1722,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos colosos gigantes debe derrotar Wander a lo largo de Shadow of the Colossus?",
     "respuestaCorrecta": 16,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "colosos"
   },
   {
@@ -1636,7 +1732,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos niveles de experiencia requiere como máximo una mesa de encantamientos rodeada de 15 librerías para desbloquear sus mejores encantamientos en Minecraft?",
     "respuestaCorrecta": 30,
-    "margenTolerancia": 10,
+    "margenTolerancia": 15,
     "unidad": "niveles"
   },
   {
@@ -1646,7 +1742,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos puntos de vida máxima tiene El Blindado (The Ironclad) al iniciar una partida estándar sin Ascensión en Slay the Spire?",
     "respuestaCorrecta": 80,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "puntos de vida"
   },
   {
@@ -1656,7 +1752,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos segundos dura la cuenta regresiva de la Spike en Valorant desde que se planta hasta que detona?",
     "respuestaCorrecta": 45,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "segundos"
   },
   {
@@ -1666,7 +1762,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuánto cuesta en dólares del juego comprar un rifle AK-47 en el modo competitivo de Counter-Strike 2?",
     "respuestaCorrecta": 2700,
-    "margenTolerancia": 700,
+    "margenTolerancia": 1050,
     "unidad": "dólares"
   },
   {
@@ -1676,7 +1772,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos corredores compiten simultáneamente en una carrera estándar completa de Mario Kart 8 Deluxe?",
     "respuestaCorrecta": 12,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "corredores"
   },
   {
@@ -1686,7 +1782,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos anillos debe recolectar Sonic para conseguir una vida extra en los juegos clásicos en 2D de Sonic the Hedgehog?",
     "respuestaCorrecta": 100,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "anillos"
   },
   {
@@ -1696,7 +1792,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos luchadores seleccionables conformaban originalmente el plantel jugable del arcade Street Fighter II: The World Warrior (1991)?",
     "respuestaCorrecta": 8,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "luchadores"
   },
   {
@@ -1706,7 +1802,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos héroes jugables tenía el primer Overwatch en su lanzamiento inicial en mayo de 2016?",
     "respuestaCorrecta": 21,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "héroes"
   },
   {
@@ -1716,7 +1812,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántas habilidades distintas componen el sistema de constelaciones de un personaje en The Elder Scrolls V: Skyrim?",
     "respuestaCorrecta": 18,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "habilidades"
   },
   {
@@ -1726,7 +1822,7 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuántos reinos de la mitología nórdica puede visitar Kratos a lo largo de God of War Ragnarök?",
     "respuestaCorrecta": 9,
-    "margenTolerancia": 4,
+    "margenTolerancia": 6,
     "unidad": "reinos"
   },
   {
@@ -1736,8 +1832,28 @@
     "dificultad": "NORMAL",
     "enunciado": "¿Cuál era el nivel máximo que podía alcanzar un personaje en el lanzamiento original de World of Warcraft (2004)?",
     "respuestaCorrecta": 60,
-    "margenTolerancia": 20,
+    "margenTolerancia": 30,
     "unidad": "niveles"
+  },
+  {
+    "id": "vid_prox_normal_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿En qué año lanzó Nintendo al mercado mundial la consola doméstica Wii, famosa por su control por movimiento Wii Remote?",
+    "respuestaCorrecta": 2006,
+    "margenTolerancia": 9,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_normal_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "NORMAL",
+    "enunciado": "¿Cuántos bloques de obsidiana como mínimo se necesitan para construir un portal funcional al Nether en Minecraft (dejando vacías las cuatro esquinas)?",
+    "respuestaCorrecta": 10,
+    "margenTolerancia": 6,
+    "unidad": "bloques"
   },
   {
     "id": "vid_om_dificil_01",
@@ -2310,13 +2426,51 @@
     ]
   },
   {
+    "id": "vid_om_dificil_31",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué estudio independiente fundado por Amir Rao y Greg Kasavin desarrolló aclamados juegos como Bastion, Transistor y Hades?",
+    "respuestaCorrecta": "Supergiant Games",
+    "opcionesIncorrectas": [
+      "Team Cherry",
+      "Motion Twin",
+      "Red Hook Studios",
+      "Klei Entertainment",
+      "Subset Games",
+      "Playdead",
+      "Moon Studios",
+      "Hopoo Games",
+      "Dodge Roll"
+    ]
+  },
+  {
+    "id": "vid_om_dificil_32",
+    "tipo": "OPCION_MULTIPLE",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Qué diseñador y director japonés creó las aclamadas obras Ico, Shadow of the Colossus y The Last Guardian?",
+    "respuestaCorrecta": "Fumito Ueda",
+    "opcionesIncorrectas": [
+      "Hidetaka Miyazaki",
+      "Hideo Kojima",
+      "Shinji Mikami",
+      "Hideki Kamiya",
+      "Yoko Taro",
+      "Shigeru Miyamoto",
+      "Eiji Aonuma",
+      "Tetsuya Nomura",
+      "Masahiro Sakurai"
+    ]
+  },
+  {
     "id": "vid_prox_dificil_01",
     "tipo": "PROXIMIDAD",
     "categoria": "VIDEOJUEGOS",
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se lanzó en Japón la consola Famicom (antecedente directo de la Nintendo Entertainment System)?",
     "respuestaCorrecta": 1983,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -2326,7 +2480,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó el primer Half-Life, desarrollado por Valve?",
     "respuestaCorrecta": 1998,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -2336,7 +2490,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año salió al mercado el primer Dark Souls de FromSoftware?",
     "respuestaCorrecta": 2011,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -2346,7 +2500,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se lanzó originalmente Resident Evil (Biohazard) para la primera PlayStation?",
     "respuestaCorrecta": 1996,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -2356,7 +2510,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se publicó inicialmente Hollow Knight para PC?",
     "respuestaCorrecta": 2017,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -2366,7 +2520,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año salió Stardew Valley originalmente para PC?",
     "respuestaCorrecta": 2016,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -2376,7 +2530,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó el primer God of War para PlayStation 2?",
     "respuestaCorrecta": 2005,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -2386,7 +2540,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año lanzó Nintendo su exitosa consola portátil Game Boy en Japón y Norteamérica?",
     "respuestaCorrecta": 1989,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "año"
   },
   {
@@ -2396,7 +2550,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se lanzó la versión definitiva 1.0 de Slay the Spire tras su etapa en acceso anticipado?",
     "respuestaCorrecta": 2019,
-    "margenTolerancia": 5,
+    "margenTolerancia": 8,
     "unidad": "año"
   },
   {
@@ -2406,7 +2560,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año salió al mercado el primer Halo: Combat Evolved junto con el estreno de la primera Xbox?",
     "respuestaCorrecta": 2001,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -2416,7 +2570,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se estrenó el arcade original de Mortal Kombat?",
     "respuestaCorrecta": 1992,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "año"
   },
   {
@@ -2426,7 +2580,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se fundó originalmente la compañía japonesa Nintendo como fabricante de cartas hanafuda?",
     "respuestaCorrecta": 1889,
-    "margenTolerancia": 35,
+    "margenTolerancia": 53,
     "unidad": "año"
   },
   {
@@ -2436,7 +2590,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año se lanzó el arcade Pong de Atari, uno de los primeros videojuegos comerciales exitosos de la historia?",
     "respuestaCorrecta": 1972,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "año"
   },
   {
@@ -2446,7 +2600,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año publicó id Software el histórico shooter en primera persona DOOM?",
     "respuestaCorrecta": 1993,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "año"
   },
   {
@@ -2456,7 +2610,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿En qué año salió originalmente Grand Theft Auto: San Andreas para PlayStation 2?",
     "respuestaCorrecta": 2004,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "año"
   },
   {
@@ -2466,7 +2620,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas Semillas Kolog (Korok Seeds) en total están escondidas por todo Hyrule en The Legend of Zelda: Breath of the Wild?",
     "respuestaCorrecta": 900,
-    "margenTolerancia": 250,
+    "margenTolerancia": 375,
     "unidad": "semillas"
   },
   {
@@ -2476,7 +2630,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas salidas de nivel en total existen en Super Mario World para alcanzar la máxima marca de completado en la pantalla de archivo?",
     "respuestaCorrecta": 96,
-    "margenTolerancia": 25,
+    "margenTolerancia": 38,
     "unidad": "salidas"
   },
   {
@@ -2486,7 +2640,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el nivel máximo de Ascensión que se puede desbloquear y completar en Slay the Spire?",
     "respuestaCorrecta": 20,
-    "margenTolerancia": 6,
+    "margenTolerancia": 9,
     "unidad": "niveles"
   },
   {
@@ -2496,7 +2650,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas larvas (grubs) atrapadas en frascos debe rescatar el Caballero por todo Hallownest en Hollow Knight?",
     "respuestaCorrecta": 46,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "larvas"
   },
   {
@@ -2506,7 +2660,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el porcentaje máximo de completado que puede alcanzar una partida en Hollow Knight incluyendo todas sus expansiones gratuitas?",
     "respuestaCorrecta": 112,
-    "margenTolerancia": 12,
+    "margenTolerancia": 18,
     "unidad": "por ciento"
   },
   {
@@ -2516,7 +2670,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas fresas rojas regulares (sin contar las fresas doradas ni la fresa lunar) se pueden recolectar en los capítulos del juego base de Celeste?",
     "respuestaCorrecta": 175,
-    "margenTolerancia": 45,
+    "margenTolerancia": 68,
     "unidad": "fresas"
   },
   {
@@ -2526,7 +2680,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuánto cuesta en dólares del juego comprar un rifle de francotirador AWP en el modo competitivo de Counter-Strike 2?",
     "respuestaCorrecta": 4750,
-    "margenTolerancia": 1000,
+    "margenTolerancia": 1500,
     "unidad": "dólares"
   },
   {
@@ -2536,7 +2690,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos campeones jugables tenía League of Legends en su lanzamiento oficial en octubre de 2009?",
     "respuestaCorrecta": 40,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "campeones"
   },
   {
@@ -2546,7 +2700,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de vida (sabiendo que cada corazón equivale a 2 puntos) tiene el Dragón del End en Minecraft?",
     "respuestaCorrecta": 200,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "puntos de vida"
   },
   {
@@ -2556,7 +2710,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos jefes en total (incluyendo los opcionales) tenía el lanzamiento original de Dark Souls antes del DLC Artorias of the Abyss?",
     "respuestaCorrecta": 22,
-    "margenTolerancia": 7,
+    "margenTolerancia": 11,
     "unidad": "jefes"
   },
   {
@@ -2566,7 +2720,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuál es el famoso nivel de 'pantalla dividida' (split-screen) del Pac-Man arcade original donde un desbordamiento de byte impide seguir avanzando normalmente?",
     "respuestaCorrecta": 256,
-    "margenTolerancia": 60,
+    "margenTolerancia": 90,
     "unidad": "nivel"
   },
   {
@@ -2576,7 +2730,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos fragmentos de carta debe encontrar el jugador en Grand Theft Auto V para resolver el misterio del asesinato de Leonora Johnson?",
     "respuestaCorrecta": 50,
-    "margenTolerancia": 15,
+    "margenTolerancia": 23,
     "unidad": "fragmentos"
   },
   {
@@ -2586,7 +2740,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "En el Final Fantasy VII original (1997), ¿cuál es el daño máximo que puede infligir un solo golpe normal al alcanzar el tope numérico estándar del juego?",
     "respuestaCorrecta": 9999,
-    "margenTolerancia": 2500,
+    "margenTolerancia": 3750,
     "unidad": "puntos de daño"
   },
   {
@@ -2596,7 +2750,7 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántas Piedras de Barenziah (gemas inusuales) debe recolectar el jugador para completar la misión 'No hay piedra sin remover' en Skyrim?",
     "respuestaCorrecta": 24,
-    "margenTolerancia": 8,
+    "margenTolerancia": 12,
     "unidad": "piedras"
   },
   {
@@ -2606,7 +2760,27 @@
     "dificultad": "DIFICIL",
     "enunciado": "¿Cuántos puntos de vida máxima tiene El Corazón Corrupto (The Corrupt Heart) en el Acto 4 jugando sin Ascensión en Slay the Spire?",
     "respuestaCorrecta": 750,
-    "margenTolerancia": 200,
+    "margenTolerancia": 300,
     "unidad": "puntos de vida"
+  },
+  {
+    "id": "vid_prox_dificil_31",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿En qué año lanzó Nintendo en Japón la consola de 16 bits Super Famicom (conocida en Occidente como Super Nintendo)?",
+    "respuestaCorrecta": 1990,
+    "margenTolerancia": 11,
+    "unidad": "año"
+  },
+  {
+    "id": "vid_prox_dificil_32",
+    "tipo": "PROXIMIDAD",
+    "categoria": "VIDEOJUEGOS",
+    "dificultad": "DIFICIL",
+    "enunciado": "¿Cuántas Skulltulas Doradas en total se pueden recolectar a lo largo de todo Hyrule en The Legend of Zelda: Ocarina of Time?",
+    "respuestaCorrecta": 100,
+    "margenTolerancia": 45,
+    "unidad": "Skulltulas"
   }
 ]
