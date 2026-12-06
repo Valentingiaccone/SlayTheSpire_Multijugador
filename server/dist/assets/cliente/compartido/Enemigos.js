@@ -41,13 +41,13 @@ exports.ESCALADO_ENEMIGOS_POR_MAPA = {
         aumentoMinimoAccion: 0
     },
     2: {
-        porcentajeVidaExtra: 0.70, // +70% vida
+        porcentajeVidaExtra: 0.6, // +60% vida
         aumentoMinimoVida: 2,
         porcentajeAccionExtra: 0.5, // +50% daño, bloqueo, fuerza, espinas y curación
         aumentoMinimoAccion: 2
     },
     3: {
-        porcentajeVidaExtra: 1.50, // +150% vida
+        porcentajeVidaExtra: 1.1, // +110% vida
         aumentoMinimoVida: 4,
         porcentajeAccionExtra: 1, // +100% daño, bloqueo, fuerza, espinas y curación
         aumentoMinimoAccion: 4
@@ -62,8 +62,8 @@ exports.ENEMIGOS_INFO = {
         nombre: "Robot pequeño",
         ambientacion: "BRAWL_STARS",
         categoria: "NORMAL",
-        hpMin: 100,
-        hpMax: 100,
+        hpMin: 55,
+        hpMax: 65,
         patron: [
             { tipo: "ATACAR", valorMin: 7, valorMax: 9 },
             { tipo: "ATACAR", valorMin: 9, valorMax: 11 },
@@ -75,8 +75,8 @@ exports.ENEMIGOS_INFO = {
         nombre: "Robot pistola",
         ambientacion: "BRAWL_STARS",
         categoria: "NORMAL",
-        hpMin: 150,
-        hpMax: 150,
+        hpMin: 57,
+        hpMax: 67,
         estadosIniciales: { PRECISION: 20 },
         patron: [
             { tipo: "ATACAR", valorMin: 6, valorMax: 7 },
@@ -99,8 +99,8 @@ exports.ENEMIGOS_INFO = {
         nombre: "Robot puño",
         ambientacion: "BRAWL_STARS",
         categoria: "NORMAL",
-        hpMin: 200,
-        hpMax: 200,
+        hpMin: 59,
+        hpMax: 69,
         patron: [
             { tipo: "ATACAR", valorMin: 4, valorMax: 5 },
             {

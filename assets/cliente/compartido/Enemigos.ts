@@ -166,8 +166,8 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "Robot pequeño",
         ambientacion: "BRAWL_STARS",
         categoria: "NORMAL",
-        hpMin: 100,
-        hpMax: 100,
+        hpMin: 55,
+        hpMax: 65,
         patron: [
             { tipo: "ATACAR", valorMin: 7, valorMax: 9 },
             { tipo: "ATACAR", valorMin: 9, valorMax: 11 },
@@ -179,8 +179,8 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "Robot pistola",
         ambientacion: "BRAWL_STARS",
         categoria: "NORMAL",
-        hpMin: 150,
-        hpMax: 150,
+        hpMin: 57,
+        hpMax: 67,
         estadosIniciales: { PRECISION: 20 },
         patron: [
             { tipo: "ATACAR", valorMin: 6, valorMax: 7 },
@@ -203,8 +203,8 @@ export const ENEMIGOS_INFO: Record<string, IEnemigoInfo> = {
         nombre: "Robot puño",
         ambientacion: "BRAWL_STARS",
         categoria: "NORMAL",
-        hpMin: 200,
-        hpMax: 200,
+        hpMin: 59,
+        hpMax: 69,
         patron: [
             { tipo: "ATACAR", valorMin: 4, valorMax: 5 },
             {

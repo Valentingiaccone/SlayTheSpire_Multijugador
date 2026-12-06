@@ -54,7 +54,10 @@ export class UIManager extends Component {
     }
 
     private onTeclaDebugPresionada(event: EventKeyboard) {
-        const room = NetworkManager.instance?.room;
+        const network = NetworkManager.instance;
+        if (!network?.usarServidorLocal) return;
+
+        const room = network.room;
         if (!room) return;
 
         switch (event.keyCode) {

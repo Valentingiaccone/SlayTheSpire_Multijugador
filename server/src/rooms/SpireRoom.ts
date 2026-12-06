@@ -311,6 +311,8 @@ export class SpireRoom extends Room<SpireState> {
         });
 
         this.onMessage("debug_comando", (client, data: { accion: string }) => {
+            if (!SpireRoom.esModoAdminPermitido()) return;
+
             const jugador = this.state.jugadores.get(client.sessionId);
             if (!jugador || !data?.accion) return;
 
@@ -352,6 +354,25 @@ export class SpireRoom extends Room<SpireState> {
                     break;
             }
         });
+    }
+
+    private static esModoAdminPermitido(): boolean {
+        const envFlag = process.env.HABILITAR_MODO_ADMIN?.trim().toLowerCase();
+        if (envFlag === "true") return true;
+        if (envFlag === "false") return false;
+
+        const enProduccion = process.env.NODE_ENV?.trim().toLowerCase() === "production";
+        const enHostRemoto = Boolean(
+            process.env.RENDER ||
+                process.env.RENDER_SERVICE_ID ||
+                process.env.RENDER_EXTERNAL_URL ||
+                process.env.RAILWAY_ENVIRONMENT ||
+                process.env.FLY_APP_NAME ||
+                process.env.DYNO ||
+                process.env.VERCEL
+        );
+
+        return !enProduccion && !enHostRemoto;
     }
 
     private verificarInicioPartida(): void {

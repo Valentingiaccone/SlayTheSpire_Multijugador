@@ -1716,16 +1716,6 @@
     "unidad": "grados Fahrenheit"
   },
   {
-    "id": "cul_prox_normal_19",
-    "tipo": "PROXIMIDAD",
-    "categoria": "CULTURA_GENERAL",
-    "dificultad": "NORMAL",
-    "enunciado": "¿Cuántos mililitros contiene una botella estándar internacional de vino?",
-    "respuestaCorrecta": 750,
-    "margenTolerancia": 300,
-    "unidad": "mililitros"
-  },
-  {
     "id": "cul_prox_normal_20",
     "tipo": "PROXIMIDAD",
     "categoria": "CULTURA_GENERAL",
@@ -2632,16 +2622,6 @@
     "respuestaCorrecta": 1900,
     "margenTolerancia": 30,
     "unidad": "año"
-  },
-  {
-    "id": "cul_prox_dificil_18",
-    "tipo": "PROXIMIDAD",
-    "categoria": "CULTURA_GENERAL",
-    "dificultad": "DIFICIL",
-    "enunciado": "¿Qué graduación alcohólica mínima en porcentaje de volumen debe tener un whisky escocés (Scotch Whisky) embotellado según la normativa legal del Reino Unido?",
-    "respuestaCorrecta": 40,
-    "margenTolerancia": 15,
-    "unidad": "por ciento"
   },
   {
     "id": "cul_prox_dificil_19",
